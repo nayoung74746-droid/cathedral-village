@@ -1,0 +1,14 @@
+{
+  "name": "cathedral-village",
+  "version": "0.1.0",
+  "private": true,
+  "description": "실시간 도트 캐릭터 마을 (광장·성당·기도실)",
+  "scripts": {
+    "start": "node server.js",
+    "bots": "node bots.js"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "ws": "^8.23.4"
+  }
+}

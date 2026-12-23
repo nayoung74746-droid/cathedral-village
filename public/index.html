@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>성당 마을</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: #1b1724; color: #f3ead8;
+    font-family: "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif; }
+  #wrap { position: relative; width: min(100vw, calc((100vh - 56px) * 4 / 3)); margin: 0 auto; }
+  canvas { display: block; width: 100%; aspect-ratio: 4 / 3; image-rendering: pixelated; touch-action: none; }
+  #hud { position: absolute; top: 8px; left: 8px; right: 8px; display: flex; justify-content: space-between;
+    font-size: 14px; pointer-events: none; text-shadow: 0 1px 0 #000, 0 0 3px #000; }
+  #bar { display: flex; gap: 6px; padding: 8px; width: min(100vw, calc((100vh - 56px) * 4 / 3)); margin: 0 auto; }
+  #chat { flex: 1; padding: 8px 10px; font-size: 15px; border: 2px solid #4a3f5c; background: #2a2337;
+    color: inherit; border-radius: 6px; outline: none; }
+  #chat:focus { border-color: #c9a64a; }
+  button { font: inherit; padding: 8px 14px; border: 0; border-radius: 6px; background: #c9a64a; color: #1b1724;
+    font-weight: 700; cursor: pointer; }
+  #start { position: fixed; inset: 0; display: grid; place-items: center; background: rgba(20, 16, 28, .92); z-index: 5; }
+  #start .card { background: #2a2337; border: 2px solid #4a3f5c; border-radius: 12px; padding: 24px; width: min(90vw, 320px);
+    text-align: center; }
+  #start h1 { margin: 0 0 4px; font-size: 22px; }
+  #start p { margin: 0 0 16px; color: #b9aec9; font-size: 14px; }
+  #preview { width: 96px; height: 128px; image-rendering: pixelated; margin: 0 auto 12px; display: block;
+    background: #3a3148; border-radius: 8px; }
+  #name { width: 100%; padding: 10px; font-size: 16px; border-radius: 6px; border: 2px solid #4a3f5c;
+    background: #1b1724; color: inherit; margin-bottom: 10px; text-align: center; }
+  .row { display: flex; gap: 8px; justify-content: center; }
+  .ghost { background: #4a3f5c; color: #f3ead8; }
+  #msg { margin-top: 10px; color: #e88; font-size: 14px; min-height: 1em; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="c" width="960" height="720"></canvas>
+  <div id="hud"><span id="roomName"></span><span id="status">연결 중…</span></div>
+</div>
+<div id="bar">
+  <input id="chat" maxlength="60" placeholder="Enter를 눌러 말하기" autocomplete="off">
+  <button id="say">말하기</button>
+</div>
+<div id="start">
+  <div class="card">
+    <h1>성당 마을</h1>
+    <p>방향키·WASD 또는 화면을 눌러 이동해요</p>
+    <canvas id="preview" width="24" height="32"></canvas>
+    <input id="name" maxlength="12" placeholder="이름 (12자까지)">
+    <div class="row">
+      <button class="ghost" id="reroll">모습 바꾸기</button>
+      <button id="enter">입장</button>
+    </div>
+    <div id="msg"></div>
+  </div>
+</div>
+<script src="world.js"></script>
+<script>
+const { TILE, COLS, ROWS, SPEED, MAPS, canStand, doorAt } = WORLD;
+const SCALE = 3;
+const cv = document.getElementById('c'), ctx = cv.getContext('2d');
+ctx.imageSmoothingEnabled = false;
+
+// ---------- 색 ----------
+const HAIR = ['#2b1d14', '#6b4226', '#d9a441', '#1c1c1c', '#a33b2b', '#e8e0d0'];
+const SHIRT = ['#3e6fb0', '#b33a3a', '#3f8f5a', '#7a4fa3', '#d98a2b', '#2c2c3a', '#e6e0d0', '#2f8c8c'];
+const SKIN = ['#f2c9a0', '#d9a07a', '#9c6b4a'];
+
+// ---------- 타일 그리기 (한 번만 그려 둠) ----------
+function rng(seed) { return () => ((seed = (seed * 1103515245 + 12345) & 0x7fffffff) / 0x7fffffff); }
+
+function drawTile(g, map, ch, tx, ty) {
+  const x = tx * TILE, y = ty * TILE, r = rng(tx * 73 + ty * 151 + 7);
+  const px = (a, b, w, h, c) => { g.fillStyle = c; g.fillRect(x + a, y + b, w, h); };
+  const at = (dx, dy) => { const yy = ty + dy, xx = tx + dx;
+    return yy < 0 || yy >= ROWS || xx < 0 || xx >= COLS ? '#' : MAPS[map].rows[yy][xx]; };
+  const indoor = map !== 'plaza';
+  const stone = () => { px(0, 0, 16, 16, '#8d8578'); px(0, 7, 16, 1, '#7a7366'); px(0, 15, 16, 1, '#7a7366');
+    px(7, 0, 1, 7, '#7a7366'); px(15, 8, 1, 7, '#7a7366');
+    for (let i = 0; i < 5; i++) px(Math.floor(r() * 16), Math.floor(r() * 16), 1, 1, '#9b9386'); };
+  const grass = () => { px(0, 0, 16, 16, '#5c9a48');
+    for (let i = 0; i < 10; i++) px(Math.floor(r() * 16), Math.floor(r() * 15), 1, 2, r() < .5 ? '#4f8a3e' : '#6cab55'); };
+  const floor = () => (indoor ? stone() : grass());
+  switch (ch) {
+    case '.': stone(); break;
+    case ',': grass(); break;
+    case 'f': grass(); for (let i = 0; i < 4; i++) { const a = 2 + Math.floor(r() * 11), b = 2 + Math.floor(r() * 11);
+        px(a, b, 2, 2, ['#f4d35e', '#ee6c8a', '#f4f1ea', '#b48ee0'][i]); px(a, b + 2, 1, 2, '#3f7a32'); } break;
+    case '=': px(0, 0, 16, 16, '#cdb88f');
+      for (let i = 0; i < 4; i++) for (let j = 0; j < 4; j++) px(i * 4 + (j % 2) * 2, j * 4 + 3, 3, 1, '#b39d74');
+      break;
+    case '~': {
+      px(0, 0, 16, 16, '#3b78c9');
+      for (let i = 0; i < 4; i++) px(Math.floor(r() * 12), Math.floor(r() * 14), 4, 1, '#5b98e0');
+      if (at(0, -1) !== '~') px(0, 0, 16, 3, '#b8b0a2');
+      if (at(0, 1) !== '~') { px(0, 13, 16, 3, '#b8b0a2'); px(0, 15, 16, 1, '#8d8578'); }
+      if (at(-1, 0) !== '~') px(0, 0, 3, 16, '#b8b0a2');
+      if (at(1, 0) !== '~') px(13, 0, 3, 16, '#b8b0a2');
+      break; }
+    case 'T': grass(); px(7, 10, 3, 6, '#6b4428'); px(1, 1, 14, 10, '#3d7a35'); px(3, 0, 10, 1, '#3d7a35');
+      px(3, 11, 10, 1, '#3d7a35'); px(4, 2, 4, 3, '#55994a'); px(10, 6, 3, 2, '#2f6329'); break;
+    case 'r': stone(); px(0, 0, 16, 16, '#8e2433');
+      for (let i = 0; i < 4; i++) px(Math.floor(r() * 15), Math.floor(r() * 15), 1, 1, '#a03040');
+      if (at(-1, 0) !== 'r') px(0, 0, 1, 16, '#d4af37');
+      if (at(1, 0) !== 'r') px(15, 0, 1, 16, '#d4af37');
+      break;
+    case 'b': stone(); px(0, 3, 16, 4, '#7a4a2a'); px(0, 3, 16, 1, '#9b6538'); px(0, 8, 16, 5, '#6a3f23');
+      px(0, 8, 16, 1, '#8a5530'); px(1, 13, 2, 3, '#4e2e18'); px(13, 13, 2, 3, '#4e2e18'); break;
+    case 'k': stone(); px(1, 6, 14, 5, '#5a3820'); px(1, 6, 14, 1, '#7a4f2e'); px(2, 11, 12, 3, '#7a2a35'); break;
+    case 'A': stone(); px(0, 3, 16, 12, '#efe8d8'); px(0, 3, 16, 1, '#ffffff'); px(0, 12, 16, 3, '#d4af37');
+      if (at(-1, 0) !== 'A') px(0, 3, 1, 12, '#cfc6b2');
+      if (at(1, 0) !== 'A') px(15, 3, 1, 12, '#cfc6b2');
+      break;
+    case 'c': stone(); px(6, 14, 5, 2, '#a88a2e'); px(7, 6, 3, 8, '#d4af37'); px(7, 3, 3, 4, '#f4f0e0'); break;
+    case 'w': drawTile(g, map, '#', tx, ty);
+      px(3, 3, 10, 12, '#2a2236'); px(5, 1, 6, 2, '#2a2236');
+      [['#c23b3b', 4, 4], ['#3b6ec2', 8, 4], ['#e0b43b', 4, 9], ['#3ba35b', 8, 9]].forEach(([c, a, b]) => px(a, b, 4, 5, c));
+      px(5, 2, 6, 2, '#7a4fa3'); px(7, 4, 2, 10, '#2a2236'); px(4, 8, 8, 1, '#2a2236');
+      break;
+    case 'D': floor(); px(1, 0, 14, 16, '#3a2414'); px(2, 1, 12, 15, '#6b4428');
+      for (let i = 0; i < 3; i++) px(4 + i * 4, 1, 1, 15, '#553419');
+      px(at(1, 0) === 'D' ? 13 : 2, 8, 1, 2, '#d4af37');
+      if (map === 'plaza') { px(0, 0, 1, 16, '#5c5466'); px(15, 0, 1, 16, '#5c5466'); }
+      break;
+    default: { // 벽
+      const wallish = (c) => c === '#' || c === 'w';
+      let nearFloor = false;
+      for (let a = -1; a <= 1; a++) for (let b = -1; b <= 1; b++) if (!wallish(at(a, b))) nearFloor = true;
+      if (map === 'chapel' && !nearFloor) { px(0, 0, 16, 16, '#141019'); break; }
+      px(0, 0, 16, 16, map === 'plaza' ? '#766b80' : '#5c5466');
+      const line = map === 'plaza' ? '#62586c' : '#4a4354';
+      px(0, 7, 16, 1, line); px(0, 15, 16, 1, line);
+      px(ty % 2 ? 4 : 11, 0, 1, 7, line); px(ty % 2 ? 11 : 4, 8, 1, 7, line);
+      if (at(0, 1) !== '#' && at(0, 1) !== 'w' && at(0, 1) !== 'D') px(0, 14, 16, 2, '#3a3344');
+    }
+  }
+}
+
+const mapCache = {};
+function mapImage(map) {
+  if (mapCache[map]) return mapCache[map];
+  const c = document.createElement('canvas'); c.width = COLS * TILE; c.height = ROWS * TILE;
+  const g = c.getContext('2d');
+  MAPS[map].rows.forEach((row, ty) => [...row].forEach((ch, tx) => drawTile(g, map, ch, tx, ty)));
+  // 제단 가운데 십자가
+  MAPS[map].rows.forEach((row, ty) => {
+    const a = row.indexOf('A'); if (a < 0) return;
+    const cx = ((a + row.lastIndexOf('A') + 1) / 2) * TILE;
+    g.fillStyle = '#d4af37'; g.fillRect(cx - 1, ty * TILE + 4, 2, 8); g.fillRect(cx - 3, ty * TILE + 6, 6, 2);
+  });
+  return (mapCache[map] = c);
+}
+
+// ---------- 캐릭터 ----------
+// (x, y)는 발 가운데. 12x16 픽셀
+function drawChar(g, x, y, look, dir, frame) {
+  x = Math.round(x) - 6; y = Math.round(y) - 16;
+  const px = (a, b, w, h, c) => { g.fillStyle = c; g.fillRect(x + a, y + b, w, h); };
+  const hair = HAIR[look.hair], shirt = SHIRT[look.shirt], skin = SKIN[look.skin];
+  g.fillStyle = 'rgba(0,0,0,.25)'; g.fillRect(x + 2, y + 15, 8, 2);
+  // 다리
+  const l = frame === 1 ? 1 : 0, rr = frame === 2 ? 1 : 0;
+  px(3, 13, 2, 3 - l, '#3a3040'); px(7, 13, 2, 3 - rr, '#3a3040');
+  // 몸과 팔
+  px(2, 8, 8, 5, shirt); px(2, 12, 8, 1, 'rgba(0,0,0,.2)');
+  if (dir === 1 || dir === 2) { px(dir === 1 ? 4 : 6, 9 + l, 2, 3, skin); }
+  else { px(1, 9 + l, 1, 3, skin); px(10, 9 + rr, 1, 3, skin); }
+  // 머리
+  px(2, 2, 8, 6, skin);
+  px(2, 0, 8, 3, hair); px(3, -1, 6, 1, hair);
+  if (dir === 0) { px(2, 3, 1, 2, hair); px(9, 3, 1, 2, hair); px(4, 5, 1, 1, '#1b1724'); px(7, 5, 1, 1, '#1b1724'); }
+  else if (dir === 3) { px(2, 2, 8, 5, hair); }
+  else if (dir === 1) { px(6, 2, 4, 5, hair); px(3, 5, 1, 1, '#1b1724'); }
+  else { px(2, 2, 4, 5, hair); px(8, 5, 1, 1, '#1b1724'); }
+}
+
+// ---------- 상태 ----------
+const me = { id: 0, x: 0, y: 0, dir: 0, moving: false, look: randomLook(), name: '' };
+let room = 'plaza', others = new Map(), ws = null, ping = 0, banner = 0, target = null;
+const keys = new Set();
+const bubbles = new Map(); // id -> {text, until}
+
+function randomLook() { return { hair: Math.floor(Math.random() * 6), shirt: Math.floor(Math.random() * 8), skin: Math.floor(Math.random() * 3) }; }
+
+// ---------- 시작 화면 ----------
+const pv = document.getElementById('preview'), pg = pv.getContext('2d');
+let pvFrame = 0;
+function drawPreview() { pg.clearRect(0, 0, 24, 32); pg.save(); pg.scale(2, 2); drawChar(pg, 6, 16, me.look, 0, [0, 1, 0, 2][pvFrame % 4]); pg.restore(); }
+setInterval(() => { pvFrame++; drawPreview(); }, 250);
+document.getElementById('reroll').onclick = () => { me.look = randomLook(); drawPreview(); };
+const nameIn = document.getElementById('name');
+nameIn.value = localStorage.getItem('name') || '';
+document.getElementById('enter').onclick = start;
+nameIn.addEventListener('keydown', (e) => e.key === 'Enter' && start());
+
+function start() {
+  me.name = nameIn.value.trim() || '순례자';
+  localStorage.setItem('name', me.name);
+  document.getElementById('msg').textContent = '연결 중…';
+  connect();
+}
+
+// ---------- 연결 ----------
+const WS_URL = new URLSearchParams(location.search).get('server') ||
+  (location.protocol === 'https:' ? 'wss://' : 'ws://') + location.host;
+
+function connect() {
+  ws = new WebSocket(WS_URL);
+  ws.onopen = () => ws.send(JSON.stringify({ t: 'hello', name: me.name, look: me.look }));
+  ws.onmessage = (e) => onMsg(JSON.parse(e.data));
+  ws.onclose = () => { setStatus('연결이 끊겼어요. 3초 뒤 다시 연결해요'); setTimeout(connect, 3000); };
+  ws.onerror = () => { document.getElementById('msg').textContent = '서버에 연결하지 못했어요'; };
+}
+function sendMsg(o) { if (ws && ws.readyState === 1) ws.send(JSON.stringify(o)); }
+
+function onMsg(m) {
+  switch (m.t) {
+    case 'welcome': me.id = m.id; document.getElementById('start').style.display = 'none'; break;
+    case 'full': document.getElementById('msg').textContent = '정원이 다 찼어요. 잠시 뒤에 다시 와 주세요'; ws.onclose = null; break;
+    case 'room':
+      room = m.room; me.x = m.x; me.y = m.y; target = null; others.clear();
+      for (const p of m.players) if (p.id !== me.id) addOther(p);
+      banner = performance.now(); updateHud(); break;
+    case 'join': if (m.p.id !== me.id) addOther(m.p); updateHud(); break;
+    case 'leave': others.delete(m.id); updateHud(); break;
+    case 's':
+      for (const [id, x, y, d, mv] of m.p) { const o = others.get(id); if (o) Object.assign(o, { tx: x, ty: y, dir: d, mv }); }
+      break;
+    case 'fix': me.x = m.x; me.y = m.y; target = null; break;
+    case 'c': bubbles.set(m.id, { text: m.text, until: performance.now() + 5000 }); break;
+    case 'pong': ping = Math.round(performance.now() - m.c); updateHud(); break;
+  }
+}
+function addOther(p) { others.set(p.id, { ...p, tx: p.x, ty: p.y, dir: p.d, mv: 0, anim: 0 }); }
+function setStatus(t) { document.getElementById('status').textContent = t; }
+function updateHud() {
+  document.getElementById('roomName').textContent = MAPS[room].name;
+  setStatus(`이 방 ${others.size + 1}명 · 응답 ${ping}ms`);
+}
+setInterval(() => sendMsg({ t: 'ping', c: performance.now() }), 3000);
+
+// ---------- 입력 ----------
+const chat = document.getElementById('chat');
+addEventListener('keydown', (e) => {
+  if (document.activeElement === chat || document.activeElement === nameIn) return;
+  if (e.key === 'Enter') { chat.focus(); e.preventDefault(); return; }
+  keys.add(e.key.toLowerCase()); target = null;
+  if (e.key.startsWith('Arrow')) e.preventDefault();
+});
+addEventListener('keyup', (e) => keys.delete(e.key.toLowerCase()));
+addEventListener('blur', () => keys.clear());
+function say() {
+  const t = chat.value.trim(); if (t) sendMsg({ t: 'c', text: t });
+  chat.value = ''; chat.blur();
+}
+chat.addEventListener('keydown', (e) => { e.stopPropagation(); if (e.key === 'Enter') { e.preventDefault(); say(); } if (e.key === 'Escape') chat.blur(); });
+document.getElementById('say').onclick = say;
+cv.addEventListener('pointerdown', (e) => {
+  const b = cv.getBoundingClientRect();
+  target = { x: ((e.clientX - b.left) / b.width) * COLS * TILE, y: ((e.clientY - b.top) / b.height) * ROWS * TILE + 4 };
+});
+
+// ---------- 이동 ----------
+let lastSend = 0, sentMoving = false, animT = 0;
+function update(dt, now) {
+  if (!me.id) return;
+  let dx = 0, dy = 0;
+  if (keys.has('arrowleft') || keys.has('a')) dx--;
+  if (keys.has('arrowright') || keys.has('d')) dx++;
+  if (keys.has('arrowup') || keys.has('w')) dy--;
+  if (keys.has('arrowdown') || keys.has('s')) dy++;
+  if (!dx && !dy && target) {
+    const tx = target.x - me.x, ty = target.y - me.y, dist = Math.hypot(tx, ty);
+    if (dist < 2) target = null; else { dx = tx / dist; dy = ty / dist; }
+  }
+  const len = Math.hypot(dx, dy);
+  me.moving = len > 0;
+  if (me.moving) {
+    const step = (SPEED * dt) / len;
+    const nx = me.x + dx * step, ny = me.y + dy * step;
+    let moved = false;
+    if (canStand(room, nx, me.y)) { me.x = nx; moved = true; }
+    if (canStand(room, me.x, ny)) { me.y = ny; moved = true; }
+    if (!moved) { target = null; me.moving = false; }
+    me.dir = Math.abs(dx) > Math.abs(dy) ? (dx < 0 ? 1 : 2) : (dy < 0 ? 3 : 0);
+  }
+  if ((me.moving && now - lastSend > 100) || (!me.moving && sentMoving)) {
+    sendMsg({ t: 'm', x: +me.x.toFixed(1), y: +me.y.toFixed(1), d: me.dir, mv: me.moving ? 1 : 0 });
+    lastSend = now; sentMoving = me.moving;
+  }
+  for (const o of others.values()) {
+    const ex = o.tx - o.x, ey = o.ty - o.y, d = Math.hypot(ex, ey);
+    if (d > 48) { o.x = o.tx; o.y = o.ty; }
+    else if (d > 0.3) { const s = Math.min(d, SPEED * 1.25 * dt); o.x += (ex / d) * s; o.y += (ey / d) * s; }
+    o.walking = o.mv || d > 0.5;
+  }
+}
+
+// ---------- 그리기 ----------
+function render(now) {
+  ctx.setTransform(SCALE, 0, 0, SCALE, 0, 0);
+  ctx.drawImage(mapImage(room), 0, 0);
+  drawEffects(now);
+  const frame = (w) => (w ? [0, 1, 0, 2][Math.floor(now / 140) % 4] : 0);
+  const list = [...others.values()].map((o) => ({ ...o, f: frame(o.walking) }));
+  if (me.id) list.push({ ...me, f: frame(me.moving), self: true });
+  list.sort((a, b) => a.y - b.y);
+  for (const c of list) drawChar(ctx, c.x, c.y, c.look, c.dir, c.f);
+  // 이름과 말풍선은 선명하게 화면 해상도로
+  ctx.setTransform(1, 0, 0, 1, 0, 0);
+  ctx.textAlign = 'center'; ctx.textBaseline = 'bottom';
+  for (const c of list) {
+    const sx = c.x * SCALE, sy = (c.y - 18) * SCALE;
+    ctx.font = '600 13px sans-serif'; ctx.lineWidth = 3; ctx.strokeStyle = 'rgba(0,0,0,.75)';
+    ctx.fillStyle = c.self ? '#ffe27a' : '#ffffff';
+    ctx.strokeText(c.name, sx, sy); ctx.fillText(c.name, sx, sy);
+    const b = bubbles.get(c.id);
+    if (b && b.until > now) {
+      ctx.font = '15px sans-serif';
+      const w = Math.min(ctx.measureText(b.text).width, 260) + 16, by = sy - 20;
+      ctx.fillStyle = '#fffaf0'; ctx.strokeStyle = '#2a2337'; ctx.lineWidth = 2;
+      roundRect(sx - w / 2, by - 26, w, 26, 8); ctx.fill(); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(sx - 5, by); ctx.lineTo(sx, by + 6); ctx.lineTo(sx + 5, by); ctx.fill();
+      ctx.fillStyle = '#2a2337'; ctx.fillText(b.text, sx, by - 5, 250);
+    }
+  }
+  if (now - banner < 2500) {
+    ctx.globalAlpha = Math.min(1, (2500 - (now - banner)) / 600);
+    ctx.font = '700 34px sans-serif'; ctx.textBaseline = 'middle'; ctx.lineWidth = 6; ctx.strokeStyle = 'rgba(0,0,0,.7)';
+    ctx.fillStyle = '#f3e3b0'; ctx.strokeText(MAPS[room].name, 480, 360); ctx.fillText(MAPS[room].name, 480, 360);
+    ctx.globalAlpha = 1;
+  }
+}
+function roundRect(x, y, w, h, r) { ctx.beginPath(); ctx.roundRect(x, y, w, h, r); }
+
+function drawEffects(now) {
+  const rows = MAPS[room].rows;
+  for (let ty = 0; ty < ROWS; ty++) for (let tx = 0; tx < COLS; tx++) {
+    const ch = rows[ty][tx], x = tx * TILE, y = ty * TILE;
+    if (ch === 'c') { // 촛불
+      const f = Math.sin(now / 90 + tx * 3) > 0 ? 1 : 0;
+      ctx.fillStyle = 'rgba(255,200,90,.18)'; ctx.fillRect(x + 2, y - 3, 12, 10);
+      ctx.fillStyle = '#ffb02e'; ctx.fillRect(x + 7, y + 1 - f, 3, 3 + f);
+      ctx.fillStyle = '#fff3b0'; ctx.fillRect(x + 8, y + 2, 1, 2);
+    } else if (ch === '~' && (Math.floor(now / 300) + tx * 7 + ty * 3) % 9 === 0) {
+      ctx.fillStyle = '#cfe6ff'; ctx.fillRect(x + 5 + (tx % 3) * 2, y + 6, 2, 1);
+    }
+  }
+}
+
+let last = performance.now();
+function loop(now) {
+  const dt = Math.min((now - last) / 1000, 0.1); last = now;
+  update(dt, now); render(now);
+  requestAnimationFrame(loop);
+}
+drawPreview();
+requestAnimationFrame(loop);
+</script>
+</body>
+</html>
