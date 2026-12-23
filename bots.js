@@ -9,7 +9,7 @@ const URL = process.argv[4] || 'ws://localhost:8080';
 const LINES = ['안녕하세요', '평화를 빕니다', '날씨 좋네요', '성당 가실 분?', '반가워요', '아멘'];
 
 const rtts = [];
-let bytesIn = 0, connected = 0;
+let bytesIn = 0, connected = 0, wireIn = 0;
 
 function bot(i) {
   const ws = new WebSocket(URL);
@@ -45,7 +45,7 @@ function bot(i) {
     if (Math.random() < 0.004) ws.send(JSON.stringify({ t: 'c', text: LINES[Math.floor(Math.random() * LINES.length)] }));
   }, 100);
   const pinger = setInterval(() => ws.readyState === 1 && ws.send(JSON.stringify({ t: 'ping', c: Date.now() })), 2000);
-  return () => { clearInterval(timer); clearInterval(pinger); ws.close(); };
+  return () => { clearInterval(timer); clearInterval(pinger); if (ws._socket) wireIn += ws._socket.bytesRead; ws.close(); };
 }
 
 const stops = [];
@@ -59,6 +59,8 @@ setTimeout(() => {
     bots: N, connected, seconds: SECONDS,
     rttMs: { p50: q(0.5), p95: q(0.95), max: rtts[rtts.length - 1] },
     kbInPerBotPerSec: +(bytesIn / 1024 / N / SECONDS).toFixed(1),
+    wireKbPerBotPerSec: +(wireIn / 1024 / N / SECONDS).toFixed(1),
+    serverOutMBps: +(wireIn / 1048576 / SECONDS).toFixed(2),
   }));
   setTimeout(() => process.exit(0), 300);
 }, SECONDS * 1000);

@@ -69,7 +69,11 @@ After=network.target
 [Service]
 User=$APP_USER
 WorkingDirectory=$APP_DIR
-Environment=PORT=$PORT HOST=127.0.0.1 MAX_PLAYERS=120
+Environment=PORT=$PORT HOST=127.0.0.1 MAX_PLAYERS=200
+# 추가 요금 방지: iwinv 기본 제공(하루 20GB, 한 달 600GB)보다 낮게 잡은 한도
+Environment=DAY_GB=19 MONTH_GB=560
+# 트래픽 기록을 /var/lib/cathedral-village 에 저장 (재시작해도 이어서 셈)
+StateDirectory=cathedral-village
 ExecStart=$(command -v node) server.js
 Restart=always
 RestartSec=2

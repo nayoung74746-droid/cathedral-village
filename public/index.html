@@ -224,7 +224,16 @@ function onMsg(m) {
     case 'join': if (m.p.id !== me.id) addOther(m.p); updateHud(); break;
     case 'leave': others.delete(m.id); updateHud(); break;
     case 's':
-      for (const [id, x, y, d, mv] of m.p) { const o = others.get(id); if (o) Object.assign(o, { tx: x, ty: y, dir: d, mv }); }
+      for (let i = 0; i < m.p.length; i += 4) {
+        const o = others.get(m.p[i]);
+        if (o) Object.assign(o, { tx: m.p[i + 1], ty: m.p[i + 2], dir: m.p[i + 3] & 3, mv: m.p[i + 3] >> 2 });
+      }
+      break;
+    case 'closed':
+      ws.onclose = null; me.id = 0; others.clear();
+      document.getElementById('start').style.display = '';
+      document.getElementById('msg').textContent = m.reason;
+      setStatus('잠시 문을 닫았어요');
       break;
     case 'fix': me.x = m.x; me.y = m.y; target = null; break;
     case 'c': bubbles.set(m.id, { text: m.text, until: performance.now() + 5000 }); break;
