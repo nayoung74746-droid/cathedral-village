@@ -1,0 +1,28 @@
+{
+  "id": "herbalist-portrait",
+  "nameKo": "공방 약초사의 표정",
+  "nameEn": "Herbalist Expressions",
+  "category": "portraits",
+  "regions": [
+    "workshop"
+  ],
+  "image": "library/herbalist-portrait/base.png",
+  "width": 128,
+  "height": 128,
+  "pivot": [
+    64,
+    126
+  ],
+  "animations": [],
+  "variants": [
+    "library/herbalist-portrait/thoughtful.png"
+  ],
+  "expressions": {
+    "welcome": "library/herbalist-portrait/base.png",
+    "thoughtful": "library/herbalist-portrait/thoughtful.png"
+  },
+  "licenseStatus": "CC0-1.0",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

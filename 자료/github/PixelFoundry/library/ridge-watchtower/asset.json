@@ -1,0 +1,36 @@
+{
+  "id": "ridge-watchtower",
+  "planId": "planned-buildings-035",
+  "nameKo": "감시 망루",
+  "nameEn": "Ridge Watchtower",
+  "category": "buildings",
+  "regions": [
+    "mountain"
+  ],
+  "image": "library/ridge-watchtower/base.png",
+  "width": 114,
+  "height": 189,
+  "pivot": [
+    57,
+    187
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/ridge-watchtower/source/shadow-ink.png",
+    "library/ridge-watchtower/source/body-color.png",
+    "library/ridge-watchtower/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -53,
+    -26,
+    106,
+    26
+  ],
+  "shadow": "library/ridge-watchtower/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

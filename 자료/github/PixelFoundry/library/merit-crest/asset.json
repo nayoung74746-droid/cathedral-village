@@ -1,0 +1,81 @@
+{
+  "id": "merit-crest",
+  "planId": "planned-ui-020",
+  "nameKo": "업적 문장",
+  "nameEn": "Merit Crest",
+  "category": "ui",
+  "regions": [
+    "village",
+    "ruins"
+  ],
+  "width": 90,
+  "height": 94,
+  "pivot": [
+    0,
+    0
+  ],
+  "image": "library/merit-crest/base.png",
+  "animations": [],
+  "variants": [
+    "library/merit-crest/states/silver.png",
+    "library/merit-crest/states/bronze.png"
+  ],
+  "transitions": [],
+  "editable": [
+    "library/merit-crest/source/backplate.png",
+    "library/merit-crest/source/controls.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "components": {
+    "laurel-medal": {
+      "image": "library/merit-crest/parts/laurel-medal.png",
+      "width": 51,
+      "height": 52,
+      "positions": [
+        [
+          19,
+          7
+        ]
+      ]
+    },
+    "engraving-strip": {
+      "image": "library/merit-crest/parts/engraving-strip.png",
+      "width": 70,
+      "height": 16,
+      "positions": [
+        [
+          10,
+          65
+        ]
+      ]
+    }
+  },
+  "textAreas": {
+    "achievement": [
+      15,
+      69,
+      60,
+      7
+    ]
+  },
+  "slots": {},
+  "scalableFrame": {
+    "image": "library/merit-crest/parts/scalable-frame.png",
+    "nineSlice": {
+      "left": 7,
+      "top": 7,
+      "right": 7,
+      "bottom": 7
+    },
+    "tileCenter": true
+  },
+  "states": {
+    "normal": "library/merit-crest/base.png",
+    "silver": "library/merit-crest/states/silver.png",
+    "bronze": "library/merit-crest/states/bronze.png"
+  },
+  "method": "Native nine-slice materials and silhouettes, individually registered ornaments, separately addressable controls and localized text bounds",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "mine-foreman-portrait",
+  "planId": "planned-portraits-006",
+  "nameKo": "광산 감독 표정",
+  "nameEn": "Mine Foreman Expressions",
+  "category": "portraits",
+  "regions": [
+    "cavern"
+  ],
+  "image": "library/mine-foreman-portrait/base.png",
+  "width": 128,
+  "height": 128,
+  "pivot": [
+    64,
+    125
+  ],
+  "animations": [],
+  "variants": [
+    "library/mine-foreman-portrait/laughing.png",
+    "library/mine-foreman-portrait/determined.png",
+    "library/mine-foreman-portrait/embarrassed.png"
+  ],
+  "editable": [
+    "library/mine-foreman-portrait/source/collar-and-costume.png",
+    "library/mine-foreman-portrait/source/head-and-face.png",
+    "library/mine-foreman-portrait/source/lit-details.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "subjectId": "mine-foreman",
+  "expressions": {
+    "base": "library/mine-foreman-portrait/base.png",
+    "laughing": "library/mine-foreman-portrait/laughing.png",
+    "determined": "library/mine-foreman-portrait/determined.png",
+    "embarrassed": "library/mine-foreman-portrait/embarrassed.png"
+  },
+  "method": "Four separate bust expressions, registered to a shared native pixel palette",
+  "sourceModel": "library/mine-foreman-portrait/source/model.json",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

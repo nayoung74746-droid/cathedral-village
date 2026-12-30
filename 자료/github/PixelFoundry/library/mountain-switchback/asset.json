@@ -1,0 +1,98 @@
+{
+  "id": "mountain-switchback",
+  "planId": "planned-terrain-013",
+  "nameKo": "산길 비탈",
+  "nameEn": "Mountain Switchback",
+  "category": "terrain",
+  "regions": [
+    "mountain"
+  ],
+  "width": 32,
+  "height": 32,
+  "pivot": [
+    0,
+    0
+  ],
+  "image": "library/mountain-switchback/base.png",
+  "animations": [],
+  "variants": [
+    "library/mountain-switchback/cells/0-0.png",
+    "library/mountain-switchback/cells/2-1.png",
+    "library/mountain-switchback/cells/1-2.png"
+  ],
+  "transitions": [
+    "library/mountain-switchback/edges/00.png",
+    "library/mountain-switchback/edges/01.png",
+    "library/mountain-switchback/edges/02.png",
+    "library/mountain-switchback/edges/03.png",
+    "library/mountain-switchback/edges/04.png",
+    "library/mountain-switchback/edges/05.png",
+    "library/mountain-switchback/edges/06.png",
+    "library/mountain-switchback/edges/07.png",
+    "library/mountain-switchback/edges/08.png",
+    "library/mountain-switchback/edges/09.png",
+    "library/mountain-switchback/edges/10.png",
+    "library/mountain-switchback/edges/11.png",
+    "library/mountain-switchback/edges/12.png",
+    "library/mountain-switchback/edges/13.png",
+    "library/mountain-switchback/edges/14.png",
+    "library/mountain-switchback/edges/15.png",
+    "library/mountain-switchback/edges/inside-nw.png",
+    "library/mountain-switchback/edges/inside-ne.png",
+    "library/mountain-switchback/edges/inside-se.png",
+    "library/mountain-switchback/edges/inside-sw.png"
+  ],
+  "editable": [
+    "library/mountain-switchback/source/bed.png",
+    "library/mountain-switchback/source/finish.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "macroSize": 3,
+  "macroTiles": {
+    "0,0": "library/mountain-switchback/cells/0-0.png",
+    "1,0": "library/mountain-switchback/cells/1-0.png",
+    "2,0": "library/mountain-switchback/cells/2-0.png",
+    "0,1": "library/mountain-switchback/cells/0-1.png",
+    "1,1": "library/mountain-switchback/cells/1-1.png",
+    "2,1": "library/mountain-switchback/cells/2-1.png",
+    "0,2": "library/mountain-switchback/cells/0-2.png",
+    "1,2": "library/mountain-switchback/cells/1-2.png",
+    "2,2": "library/mountain-switchback/cells/2-2.png"
+  },
+  "tileSize": 32,
+  "macroSource": "library/mountain-switchback/source/material-field.png",
+  "transitionBitmask": {
+    "north": 1,
+    "east": 2,
+    "south": 4,
+    "west": 8
+  },
+  "cardinalMasks": {
+    "0": "library/mountain-switchback/edges/00.png",
+    "1": "library/mountain-switchback/edges/01.png",
+    "2": "library/mountain-switchback/edges/02.png",
+    "3": "library/mountain-switchback/edges/03.png",
+    "4": "library/mountain-switchback/edges/04.png",
+    "5": "library/mountain-switchback/edges/05.png",
+    "6": "library/mountain-switchback/edges/06.png",
+    "7": "library/mountain-switchback/edges/07.png",
+    "8": "library/mountain-switchback/edges/08.png",
+    "9": "library/mountain-switchback/edges/09.png",
+    "10": "library/mountain-switchback/edges/10.png",
+    "11": "library/mountain-switchback/edges/11.png",
+    "12": "library/mountain-switchback/edges/12.png",
+    "13": "library/mountain-switchback/edges/13.png",
+    "14": "library/mountain-switchback/edges/14.png",
+    "15": "library/mountain-switchback/edges/15.png"
+  },
+  "innerCorners": {
+    "nw": "library/mountain-switchback/edges/inside-nw.png",
+    "ne": "library/mountain-switchback/edges/inside-ne.png",
+    "se": "library/mountain-switchback/edges/inside-se.png",
+    "sw": "library/mountain-switchback/edges/inside-sw.png"
+  },
+  "method": "Material study and discrete source-cell registration, minimum-error periodic joins, region-specific native detail and shared surface phases",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

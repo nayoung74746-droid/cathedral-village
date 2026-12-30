@@ -1,0 +1,35 @@
+{
+  "id": "three-leg-stool",
+  "nameKo": "물푸레나무 걸상",
+  "nameEn": "Ashwood Stool",
+  "category": "furniture",
+  "regions": [
+    "workshop"
+  ],
+  "image": "library/three-leg-stool/base.png",
+  "width": 31,
+  "height": 28,
+  "pivot": [
+    15,
+    27
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/three-leg-stool/source/deep.png",
+    "library/three-leg-stool/source/material.png",
+    "library/three-leg-stool/source/light.png"
+  ],
+  "method": "Pixel-art master, occupied-cell reconstruction, indexed material and lighting cels",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -10,
+    -4,
+    19,
+    4
+  ],
+  "shadow": "library/three-leg-stool/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

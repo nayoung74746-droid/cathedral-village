@@ -1,0 +1,36 @@
+{
+  "id": "spindle-dining-chair",
+  "planId": "planned-furniture-002",
+  "nameKo": "등받이 식당 의자",
+  "nameEn": "Spindle Dining Chair",
+  "category": "furniture",
+  "regions": [
+    "residential"
+  ],
+  "image": "library/spindle-dining-chair/base.png",
+  "width": 27,
+  "height": 56,
+  "pivot": [
+    13,
+    54
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/spindle-dining-chair/source/shadow-ink.png",
+    "library/spindle-dining-chair/source/body-color.png",
+    "library/spindle-dining-chair/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -11,
+    -8,
+    23,
+    8
+  ],
+  "shadow": "library/spindle-dining-chair/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

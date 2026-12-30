@@ -1,0 +1,109 @@
+{
+  "id": "vitality-mana",
+  "planId": "planned-ui-016",
+  "nameKo": "체력과 마나",
+  "nameEn": "Vitality and Mana",
+  "category": "ui",
+  "regions": [
+    "cavern",
+    "ruins"
+  ],
+  "width": 112,
+  "height": 44,
+  "pivot": [
+    0,
+    0
+  ],
+  "image": "library/vitality-mana/base.png",
+  "animations": [],
+  "variants": [
+    "library/vitality-mana/states/focused.png",
+    "library/vitality-mana/states/disabled.png"
+  ],
+  "transitions": [],
+  "editable": [
+    "library/vitality-mana/source/backplate.png",
+    "library/vitality-mana/source/controls.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "components": {
+    "gems": {
+      "image": "library/vitality-mana/parts/gems.png",
+      "width": 24,
+      "height": 17,
+      "positions": [
+        [
+          6,
+          6
+        ]
+      ]
+    },
+    "health-track": {
+      "image": "library/vitality-mana/parts/health-track.png",
+      "width": 68,
+      "height": 11,
+      "positions": [
+        [
+          35,
+          9
+        ]
+      ]
+    },
+    "mana-track": {
+      "image": "library/vitality-mana/parts/mana-track.png",
+      "width": 68,
+      "height": 10,
+      "positions": [
+        [
+          35,
+          25
+        ]
+      ]
+    }
+  },
+  "textAreas": {},
+  "slots": {},
+  "scalableFrame": {
+    "image": "library/vitality-mana/parts/scalable-frame.png",
+    "nineSlice": {
+      "left": 7,
+      "top": 7,
+      "right": 7,
+      "bottom": 7
+    },
+    "tileCenter": true
+  },
+  "meters": {
+    "health": {
+      "track": "health-track",
+      "fill": "library/vitality-mana/parts/health-fill.png",
+      "rect": [
+        38,
+        11,
+        62,
+        6
+      ],
+      "axis": "x"
+    },
+    "mana": {
+      "track": "mana-track",
+      "fill": "library/vitality-mana/parts/mana-fill.png",
+      "rect": [
+        38,
+        27,
+        62,
+        5
+      ],
+      "axis": "x"
+    }
+  },
+  "states": {
+    "normal": "library/vitality-mana/base.png",
+    "focused": "library/vitality-mana/states/focused.png",
+    "disabled": "library/vitality-mana/states/disabled.png"
+  },
+  "method": "Native nine-slice materials and silhouettes, individually registered ornaments, separately addressable controls and localized text bounds",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

@@ -1,0 +1,89 @@
+{
+  "id": "cryptomeria",
+  "planId": "planned-nature-004",
+  "nameKo": "삼나무",
+  "nameEn": "Cryptomeria",
+  "category": "nature",
+  "regions": [
+    "forest"
+  ],
+  "image": "library/cryptomeria/base.png",
+  "width": 91,
+  "height": 163,
+  "pivot": [
+    45,
+    158
+  ],
+  "animations": [
+    {
+      "name": "wind",
+      "frames": [
+        "library/cryptomeria/wind/0.png",
+        "library/cryptomeria/wind/1.png",
+        "library/cryptomeria/wind/2.png",
+        "library/cryptomeria/wind/3.png",
+        "library/cryptomeria/wind/4.png",
+        "library/cryptomeria/wind/5.png",
+        "library/cryptomeria/wind/6.png",
+        "library/cryptomeria/wind/7.png",
+        "library/cryptomeria/wind/8.png",
+        "library/cryptomeria/wind/9.png",
+        "library/cryptomeria/wind/10.png",
+        "library/cryptomeria/wind/11.png",
+        "library/cryptomeria/wind/12.png",
+        "library/cryptomeria/wind/13.png",
+        "library/cryptomeria/wind/14.png",
+        "library/cryptomeria/wind/15.png",
+        "library/cryptomeria/wind/16.png",
+        "library/cryptomeria/wind/17.png",
+        "library/cryptomeria/wind/18.png",
+        "library/cryptomeria/wind/19.png",
+        "library/cryptomeria/wind/20.png"
+      ],
+      "durationsMs": [
+        397,
+        107,
+        161,
+        228,
+        262,
+        261,
+        261,
+        262,
+        261,
+        262,
+        261,
+        262,
+        261,
+        262,
+        261,
+        262,
+        261,
+        262,
+        228,
+        161,
+        107
+      ],
+      "loop": true,
+      "sheet": "library/cryptomeria/wind-sheet.png",
+      "rig": "library/cryptomeria/source/wind-rig.json"
+    }
+  ],
+  "variants": [],
+  "editable": [
+    "library/cryptomeria/source/shadow-ink.png",
+    "library/cryptomeria/source/body-color.png",
+    "library/cryptomeria/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -15,
+    -15,
+    26,
+    15
+  ],
+  "shadow": "library/cryptomeria/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

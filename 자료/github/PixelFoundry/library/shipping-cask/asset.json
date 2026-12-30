@@ -1,0 +1,36 @@
+{
+  "id": "shipping-cask",
+  "planId": "planned-furniture-024",
+  "nameKo": "해운 나무통",
+  "nameEn": "Shipping Cask",
+  "category": "furniture",
+  "regions": [
+    "harbor"
+  ],
+  "image": "library/shipping-cask/base.png",
+  "width": 48,
+  "height": 68,
+  "pivot": [
+    24,
+    66
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/shipping-cask/source/shadow-ink.png",
+    "library/shipping-cask/source/body-color.png",
+    "library/shipping-cask/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -16,
+    -9,
+    32,
+    9
+  ],
+  "shadow": "library/shipping-cask/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

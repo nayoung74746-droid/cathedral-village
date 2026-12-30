@@ -1,0 +1,29 @@
+{
+  "id": "madder-cloth",
+  "planId": "planned-items-047",
+  "nameKo": "염색 천",
+  "nameEn": "Madder Cloth",
+  "category": "items",
+  "regions": [
+    "cavern"
+  ],
+  "image": "library/madder-cloth/base.png",
+  "animations": [],
+  "variants": [],
+  "licenseStatus": "CC0-1.0",
+  "width": 40,
+  "height": 40,
+  "pivot": [
+    20,
+    20
+  ],
+  "editable": [
+    "library/madder-cloth/source/deep.png",
+    "library/madder-cloth/source/material.png",
+    "library/madder-cloth/source/light.png"
+  ],
+  "method": "Occupied native cells, material-specific indexed palette and editable light planes",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

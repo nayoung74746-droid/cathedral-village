@@ -1,0 +1,88 @@
+{
+  "id": "cold-water-moss",
+  "planId": "planned-nature-040",
+  "nameKo": "찬물 물이끼",
+  "nameEn": "Cold Water Moss",
+  "category": "nature",
+  "regions": [
+    "forest"
+  ],
+  "image": "library/cold-water-moss/base.png",
+  "width": 65,
+  "height": 39,
+  "pivot": [
+    32,
+    34
+  ],
+  "animations": [
+    {
+      "name": "wind",
+      "frames": [
+        "library/cold-water-moss/wind/0.png",
+        "library/cold-water-moss/wind/1.png",
+        "library/cold-water-moss/wind/2.png",
+        "library/cold-water-moss/wind/3.png",
+        "library/cold-water-moss/wind/4.png",
+        "library/cold-water-moss/wind/5.png",
+        "library/cold-water-moss/wind/6.png",
+        "library/cold-water-moss/wind/7.png",
+        "library/cold-water-moss/wind/8.png",
+        "library/cold-water-moss/wind/9.png",
+        "library/cold-water-moss/wind/10.png",
+        "library/cold-water-moss/wind/11.png",
+        "library/cold-water-moss/wind/12.png",
+        "library/cold-water-moss/wind/13.png",
+        "library/cold-water-moss/wind/14.png",
+        "library/cold-water-moss/wind/15.png",
+        "library/cold-water-moss/wind/16.png",
+        "library/cold-water-moss/wind/17.png",
+        "library/cold-water-moss/wind/18.png",
+        "library/cold-water-moss/wind/19.png",
+        "library/cold-water-moss/wind/20.png",
+        "library/cold-water-moss/wind/21.png",
+        "library/cold-water-moss/wind/22.png",
+        "library/cold-water-moss/wind/23.png"
+      ],
+      "durationsMs": [
+        192,
+        191,
+        192,
+        192,
+        191,
+        192,
+        192,
+        191,
+        192,
+        192,
+        191,
+        192,
+        192,
+        191,
+        192,
+        192,
+        191,
+        192,
+        192,
+        191,
+        192,
+        192,
+        191,
+        192
+      ],
+      "loop": true,
+      "sheet": "library/cold-water-moss/wind-sheet.png",
+      "rig": "library/cold-water-moss/source/wind-rig.json"
+    }
+  ],
+  "variants": [],
+  "editable": [
+    "library/cold-water-moss/source/shadow-ink.png",
+    "library/cold-water-moss/source/body-color.png",
+    "library/cold-water-moss/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

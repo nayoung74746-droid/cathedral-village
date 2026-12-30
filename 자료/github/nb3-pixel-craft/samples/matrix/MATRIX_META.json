@@ -1,0 +1,132 @@
+{
+  "styles": [
+    {
+      "id": "jp_urban",
+      "name": "1. 日系都市风",
+      "enName": "Japanese Urban Indie",
+      "sub": "东京少女 · 针织开衫 + 酒红围巾",
+      "games": "小镇故事 · 都市 RPG",
+      "ref1": "samples/styles/ref1_jp_urban.png"
+    },
+    {
+      "id": "cn_wuxia",
+      "name": "2. 中华武侠风",
+      "enName": "Chinese Wuxia Martial",
+      "sub": "江湖剑客 · 墨青交领 + 玉佩",
+      "games": "国风生活模拟 · 仙侠小镇",
+      "ref1": "samples/styles/ref1_cn_wuxia.png"
+    },
+    {
+      "id": "west_fantasy",
+      "name": "3. 西方奇幻风",
+      "enName": "Western Fantasy JRPG",
+      "sub": "圣骑游侠 · 银金肩甲 + 披风",
+      "games": "新复古 JRPG · 复古战棋",
+      "ref1": "samples/styles/ref1_west_fantasy.png"
+    }
+  ],
+  "archetypes": [
+    "chibi_32",
+    "cozy_48",
+    "studio_64",
+    "heroic_128"
+  ],
+  "cells": {
+    "jp_urban_chibi_32": {
+      "strip8": "samples/matrix/jp_urban_chibi_32_walk_SE_8f.png",
+      "cell": 32,
+      "footY": 27,
+      "leakPct": 0.21,
+      "minH": 24,
+      "maxH": 26
+    },
+    "jp_urban_cozy_48": {
+      "strip8": "samples/matrix/jp_urban_cozy_48_walk_SE_8f.png",
+      "cell": 48,
+      "footY": 40,
+      "leakPct": 0.0,
+      "minH": 32,
+      "maxH": 36
+    },
+    "jp_urban_studio_64": {
+      "strip8": "samples/matrix/jp_urban_studio_64_walk_SE_8f.png",
+      "cell": 64,
+      "footY": 51,
+      "leakPct": 0.42,
+      "minH": 41,
+      "maxH": 45
+    },
+    "jp_urban_heroic_128": {
+      "strip8": "samples/matrix/jp_urban_heroic_128_walk_SE_8f.png",
+      "cell": 128,
+      "footY": 110,
+      "leakPct": 0.08,
+      "minH": 84,
+      "maxH": 89
+    },
+    "cn_wuxia_chibi_32": {
+      "strip8": "samples/matrix/cn_wuxia_chibi_32_walk_SE_8f.png",
+      "cell": 32,
+      "footY": 27,
+      "leakPct": 0.0,
+      "minH": 26,
+      "maxH": 28
+    },
+    "cn_wuxia_cozy_48": {
+      "strip8": "samples/matrix/cn_wuxia_cozy_48_walk_SE_8f.png",
+      "cell": 48,
+      "footY": 40,
+      "leakPct": 0.03,
+      "minH": 35,
+      "maxH": 39
+    },
+    "cn_wuxia_studio_64": {
+      "strip8": "samples/matrix/cn_wuxia_studio_64_walk_SE_8f.png",
+      "cell": 64,
+      "footY": 51,
+      "leakPct": 0.02,
+      "minH": 44,
+      "maxH": 46
+    },
+    "cn_wuxia_heroic_128": {
+      "strip8": "samples/matrix/cn_wuxia_heroic_128_walk_SE_8f.png",
+      "cell": 128,
+      "footY": 110,
+      "leakPct": 3.66,
+      "minH": 87,
+      "maxH": 92
+    },
+    "west_fantasy_chibi_32": {
+      "strip8": "samples/matrix/west_fantasy_chibi_32_walk_SE_8f.png",
+      "cell": 32,
+      "footY": 27,
+      "leakPct": 0.3,
+      "minH": 25,
+      "maxH": 27
+    },
+    "west_fantasy_cozy_48": {
+      "strip8": "samples/matrix/west_fantasy_cozy_48_walk_SE_8f.png",
+      "cell": 48,
+      "footY": 40,
+      "leakPct": 0.11,
+      "minH": 34,
+      "maxH": 37
+    },
+    "west_fantasy_studio_64": {
+      "strip8": "samples/matrix/west_fantasy_studio_64_walk_SE_8f.png",
+      "cell": 64,
+      "footY": 51,
+      "leakPct": 0.0,
+      "minH": 41,
+      "maxH": 45
+    },
+    "west_fantasy_heroic_128": {
+      "strip8": "samples/matrix/west_fantasy_heroic_128_walk_SE_8f.png",
+      "cell": 128,
+      "footY": 110,
+      "leakPct": 3.75,
+      "minH": 83,
+      "maxH": 89
+    }
+  }
+}

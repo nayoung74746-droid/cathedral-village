@@ -1,0 +1,225 @@
+{
+  "id": "waterfall-lip",
+  "planId": "planned-terrain-012",
+  "nameKo": "폭포 턱과 낙수",
+  "nameEn": "Waterfall Lip",
+  "category": "terrain",
+  "regions": [
+    "mountain",
+    "forest"
+  ],
+  "width": 32,
+  "height": 32,
+  "pivot": [
+    0,
+    0
+  ],
+  "image": "library/waterfall-lip/base.png",
+  "animations": [
+    {
+      "name": "flow",
+      "frames": [
+        "library/waterfall-lip/cells/1-1-0.png",
+        "library/waterfall-lip/cells/1-1-1.png",
+        "library/waterfall-lip/cells/1-1-2.png",
+        "library/waterfall-lip/cells/1-1-3.png",
+        "library/waterfall-lip/cells/1-1-4.png",
+        "library/waterfall-lip/cells/1-1-5.png",
+        "library/waterfall-lip/cells/1-1-6.png",
+        "library/waterfall-lip/cells/1-1-7.png"
+      ],
+      "durationsMs": [
+        145,
+        155,
+        175,
+        145,
+        155,
+        175,
+        165,
+        150
+      ],
+      "loop": true,
+      "sheet": "library/waterfall-lip/sheets/flow.png"
+    }
+  ],
+  "variants": [
+    "library/waterfall-lip/cells/0-0-0.png",
+    "library/waterfall-lip/cells/2-1-0.png",
+    "library/waterfall-lip/cells/1-2-0.png"
+  ],
+  "transitions": [
+    "library/waterfall-lip/edges/00.png",
+    "library/waterfall-lip/edges/01.png",
+    "library/waterfall-lip/edges/02.png",
+    "library/waterfall-lip/edges/03.png",
+    "library/waterfall-lip/edges/04.png",
+    "library/waterfall-lip/edges/05.png",
+    "library/waterfall-lip/edges/06.png",
+    "library/waterfall-lip/edges/07.png",
+    "library/waterfall-lip/edges/08.png",
+    "library/waterfall-lip/edges/09.png",
+    "library/waterfall-lip/edges/10.png",
+    "library/waterfall-lip/edges/11.png",
+    "library/waterfall-lip/edges/12.png",
+    "library/waterfall-lip/edges/13.png",
+    "library/waterfall-lip/edges/14.png",
+    "library/waterfall-lip/edges/15.png",
+    "library/waterfall-lip/edges/inside-nw.png",
+    "library/waterfall-lip/edges/inside-ne.png",
+    "library/waterfall-lip/edges/inside-se.png",
+    "library/waterfall-lip/edges/inside-sw.png"
+  ],
+  "editable": [
+    "library/waterfall-lip/source/bed.png",
+    "library/waterfall-lip/source/finish.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "macroSize": 3,
+  "macroTiles": {
+    "0,0": "library/waterfall-lip/cells/0-0-0.png",
+    "1,0": "library/waterfall-lip/cells/1-0-0.png",
+    "2,0": "library/waterfall-lip/cells/2-0-0.png",
+    "0,1": "library/waterfall-lip/cells/0-1-0.png",
+    "1,1": "library/waterfall-lip/cells/1-1-0.png",
+    "2,1": "library/waterfall-lip/cells/2-1-0.png",
+    "0,2": "library/waterfall-lip/cells/0-2-0.png",
+    "1,2": "library/waterfall-lip/cells/1-2-0.png",
+    "2,2": "library/waterfall-lip/cells/2-2-0.png"
+  },
+  "tileSize": 32,
+  "macroFrames": {
+    "0,0": [
+      "library/waterfall-lip/cells/0-0-0.png",
+      "library/waterfall-lip/cells/0-0-1.png",
+      "library/waterfall-lip/cells/0-0-2.png",
+      "library/waterfall-lip/cells/0-0-3.png",
+      "library/waterfall-lip/cells/0-0-4.png",
+      "library/waterfall-lip/cells/0-0-5.png",
+      "library/waterfall-lip/cells/0-0-6.png",
+      "library/waterfall-lip/cells/0-0-7.png"
+    ],
+    "1,0": [
+      "library/waterfall-lip/cells/1-0-0.png",
+      "library/waterfall-lip/cells/1-0-1.png",
+      "library/waterfall-lip/cells/1-0-2.png",
+      "library/waterfall-lip/cells/1-0-3.png",
+      "library/waterfall-lip/cells/1-0-4.png",
+      "library/waterfall-lip/cells/1-0-5.png",
+      "library/waterfall-lip/cells/1-0-6.png",
+      "library/waterfall-lip/cells/1-0-7.png"
+    ],
+    "2,0": [
+      "library/waterfall-lip/cells/2-0-0.png",
+      "library/waterfall-lip/cells/2-0-1.png",
+      "library/waterfall-lip/cells/2-0-2.png",
+      "library/waterfall-lip/cells/2-0-3.png",
+      "library/waterfall-lip/cells/2-0-4.png",
+      "library/waterfall-lip/cells/2-0-5.png",
+      "library/waterfall-lip/cells/2-0-6.png",
+      "library/waterfall-lip/cells/2-0-7.png"
+    ],
+    "0,1": [
+      "library/waterfall-lip/cells/0-1-0.png",
+      "library/waterfall-lip/cells/0-1-1.png",
+      "library/waterfall-lip/cells/0-1-2.png",
+      "library/waterfall-lip/cells/0-1-3.png",
+      "library/waterfall-lip/cells/0-1-4.png",
+      "library/waterfall-lip/cells/0-1-5.png",
+      "library/waterfall-lip/cells/0-1-6.png",
+      "library/waterfall-lip/cells/0-1-7.png"
+    ],
+    "1,1": [
+      "library/waterfall-lip/cells/1-1-0.png",
+      "library/waterfall-lip/cells/1-1-1.png",
+      "library/waterfall-lip/cells/1-1-2.png",
+      "library/waterfall-lip/cells/1-1-3.png",
+      "library/waterfall-lip/cells/1-1-4.png",
+      "library/waterfall-lip/cells/1-1-5.png",
+      "library/waterfall-lip/cells/1-1-6.png",
+      "library/waterfall-lip/cells/1-1-7.png"
+    ],
+    "2,1": [
+      "library/waterfall-lip/cells/2-1-0.png",
+      "library/waterfall-lip/cells/2-1-1.png",
+      "library/waterfall-lip/cells/2-1-2.png",
+      "library/waterfall-lip/cells/2-1-3.png",
+      "library/waterfall-lip/cells/2-1-4.png",
+      "library/waterfall-lip/cells/2-1-5.png",
+      "library/waterfall-lip/cells/2-1-6.png",
+      "library/waterfall-lip/cells/2-1-7.png"
+    ],
+    "0,2": [
+      "library/waterfall-lip/cells/0-2-0.png",
+      "library/waterfall-lip/cells/0-2-1.png",
+      "library/waterfall-lip/cells/0-2-2.png",
+      "library/waterfall-lip/cells/0-2-3.png",
+      "library/waterfall-lip/cells/0-2-4.png",
+      "library/waterfall-lip/cells/0-2-5.png",
+      "library/waterfall-lip/cells/0-2-6.png",
+      "library/waterfall-lip/cells/0-2-7.png"
+    ],
+    "1,2": [
+      "library/waterfall-lip/cells/1-2-0.png",
+      "library/waterfall-lip/cells/1-2-1.png",
+      "library/waterfall-lip/cells/1-2-2.png",
+      "library/waterfall-lip/cells/1-2-3.png",
+      "library/waterfall-lip/cells/1-2-4.png",
+      "library/waterfall-lip/cells/1-2-5.png",
+      "library/waterfall-lip/cells/1-2-6.png",
+      "library/waterfall-lip/cells/1-2-7.png"
+    ],
+    "2,2": [
+      "library/waterfall-lip/cells/2-2-0.png",
+      "library/waterfall-lip/cells/2-2-1.png",
+      "library/waterfall-lip/cells/2-2-2.png",
+      "library/waterfall-lip/cells/2-2-3.png",
+      "library/waterfall-lip/cells/2-2-4.png",
+      "library/waterfall-lip/cells/2-2-5.png",
+      "library/waterfall-lip/cells/2-2-6.png",
+      "library/waterfall-lip/cells/2-2-7.png"
+    ]
+  },
+  "courses": {
+    "crest": "library/waterfall-lip/cells/1-0-0.png",
+    "fall": "library/waterfall-lip/cells/1-1-0.png",
+    "plunge": "library/waterfall-lip/cells/1-2-0.png"
+  },
+  "repeatAxes": [
+    "x"
+  ],
+  "macroSource": "library/waterfall-lip/source/material-field.png",
+  "transitionBitmask": {
+    "north": 1,
+    "east": 2,
+    "south": 4,
+    "west": 8
+  },
+  "cardinalMasks": {
+    "0": "library/waterfall-lip/edges/00.png",
+    "1": "library/waterfall-lip/edges/01.png",
+    "2": "library/waterfall-lip/edges/02.png",
+    "3": "library/waterfall-lip/edges/03.png",
+    "4": "library/waterfall-lip/edges/04.png",
+    "5": "library/waterfall-lip/edges/05.png",
+    "6": "library/waterfall-lip/edges/06.png",
+    "7": "library/waterfall-lip/edges/07.png",
+    "8": "library/waterfall-lip/edges/08.png",
+    "9": "library/waterfall-lip/edges/09.png",
+    "10": "library/waterfall-lip/edges/10.png",
+    "11": "library/waterfall-lip/edges/11.png",
+    "12": "library/waterfall-lip/edges/12.png",
+    "13": "library/waterfall-lip/edges/13.png",
+    "14": "library/waterfall-lip/edges/14.png",
+    "15": "library/waterfall-lip/edges/15.png"
+  },
+  "innerCorners": {
+    "nw": "library/waterfall-lip/edges/inside-nw.png",
+    "ne": "library/waterfall-lip/edges/inside-ne.png",
+    "se": "library/waterfall-lip/edges/inside-se.png",
+    "sw": "library/waterfall-lip/edges/inside-sw.png"
+  },
+  "method": "Material study and discrete source-cell registration, minimum-error periodic joins, region-specific native detail and shared surface phases",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

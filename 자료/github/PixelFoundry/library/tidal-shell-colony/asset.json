@@ -1,0 +1,29 @@
+{
+  "id": "tidal-shell-colony",
+  "planId": "planned-nature-035",
+  "nameKo": "조개 군상",
+  "nameEn": "Tidal Shell Colony",
+  "category": "nature",
+  "regions": [
+    "harbor"
+  ],
+  "image": "library/tidal-shell-colony/base.png",
+  "width": 57,
+  "height": 43,
+  "pivot": [
+    28,
+    38
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/tidal-shell-colony/source/shadow-ink.png",
+    "library/tidal-shell-colony/source/body-color.png",
+    "library/tidal-shell-colony/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

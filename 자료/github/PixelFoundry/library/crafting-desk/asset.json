@@ -1,0 +1,189 @@
+{
+  "id": "crafting-desk",
+  "planId": "planned-ui-007",
+  "nameKo": "제작 창",
+  "nameEn": "Crafting Desk",
+  "category": "ui",
+  "regions": [
+    "workshop"
+  ],
+  "width": 136,
+  "height": 84,
+  "pivot": [
+    0,
+    0
+  ],
+  "image": "library/crafting-desk/base.png",
+  "animations": [],
+  "variants": [
+    "library/crafting-desk/states/focused.png",
+    "library/crafting-desk/states/disabled.png"
+  ],
+  "transitions": [],
+  "editable": [
+    "library/crafting-desk/source/backplate.png",
+    "library/crafting-desk/source/controls.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "components": {
+    "pestle": {
+      "image": "library/crafting-desk/parts/pestle.png",
+      "width": 19,
+      "height": 19,
+      "positions": [
+        [
+          8,
+          4
+        ]
+      ]
+    },
+    "ingredient-0": {
+      "image": "library/crafting-desk/parts/ingredient-0.png",
+      "width": 23,
+      "height": 23,
+      "positions": [
+        [
+          10,
+          31
+        ]
+      ]
+    },
+    "ingredient-art-0": {
+      "image": "library/crafting-desk/parts/ingredient-art-0.png",
+      "width": 15,
+      "height": 11,
+      "positions": [
+        [
+          14,
+          35
+        ]
+      ]
+    },
+    "ingredient-1": {
+      "image": "library/crafting-desk/parts/ingredient-1.png",
+      "width": 23,
+      "height": 23,
+      "positions": [
+        [
+          38,
+          31
+        ]
+      ]
+    },
+    "ingredient-art-1": {
+      "image": "library/crafting-desk/parts/ingredient-art-1.png",
+      "width": 12,
+      "height": 15,
+      "positions": [
+        [
+          42,
+          35
+        ]
+      ]
+    },
+    "combine": {
+      "image": "library/crafting-desk/parts/combine.png",
+      "width": 7,
+      "height": 9,
+      "positions": [
+        [
+          73,
+          39
+        ]
+      ]
+    },
+    "result": {
+      "image": "library/crafting-desk/parts/result.png",
+      "width": 34,
+      "height": 34,
+      "positions": [
+        [
+          98,
+          26
+        ]
+      ]
+    },
+    "result-study": {
+      "image": "library/crafting-desk/parts/result-study.png",
+      "width": 20,
+      "height": 20,
+      "positions": [
+        [
+          104,
+          32
+        ]
+      ]
+    },
+    "progress-track": {
+      "image": "library/crafting-desk/parts/progress-track.png",
+      "width": 106,
+      "height": 9,
+      "positions": [
+        [
+          14,
+          66
+        ]
+      ]
+    }
+  },
+  "textAreas": {
+    "recipe": [
+      35,
+      10,
+      89,
+      8
+    ]
+  },
+  "slots": {
+    "ingredient-0": [
+      13,
+      34,
+      17,
+      17
+    ],
+    "ingredient-1": [
+      41,
+      34,
+      17,
+      17
+    ],
+    "result": [
+      101,
+      29,
+      28,
+      28
+    ]
+  },
+  "scalableFrame": {
+    "image": "library/crafting-desk/parts/scalable-frame.png",
+    "nineSlice": {
+      "left": 7,
+      "top": 7,
+      "right": 7,
+      "bottom": 7
+    },
+    "tileCenter": true
+  },
+  "meters": {
+    "progress": {
+      "track": "progress-track",
+      "fill": "library/crafting-desk/parts/progress-fill.png",
+      "rect": [
+        17,
+        68,
+        100,
+        4
+      ],
+      "axis": "x"
+    }
+  },
+  "states": {
+    "normal": "library/crafting-desk/base.png",
+    "focused": "library/crafting-desk/states/focused.png",
+    "disabled": "library/crafting-desk/states/disabled.png"
+  },
+  "method": "Native nine-slice materials and silhouettes, individually registered ornaments, separately addressable controls and localized text bounds",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "towering-cumulus",
+  "planId": "planned-backgrounds-006",
+  "nameKo": "쌓이는 뭉게구름",
+  "nameEn": "Towering Cumulus",
+  "category": "backgrounds",
+  "regions": [
+    "farm"
+  ],
+  "image": "library/towering-cumulus/base.png",
+  "animations": [],
+  "variants": [],
+  "licenseStatus": "CC0-1.0",
+  "width": 480,
+  "height": 240,
+  "pivot": [
+    0,
+    0
+  ],
+  "editable": [
+    "library/towering-cumulus/source/distance.png",
+    "library/towering-cumulus/source/midground.png",
+    "library/towering-cumulus/source/foreground.png"
+  ],
+  "parallax": [
+    {
+      "image": "library/towering-cumulus/source/distance.png",
+      "scrollFactor": 0.14
+    },
+    {
+      "image": "library/towering-cumulus/source/midground.png",
+      "scrollFactor": 0.36
+    },
+    {
+      "image": "library/towering-cumulus/source/foreground.png",
+      "scrollFactor": 0.68
+    }
+  ],
+  "method": "Native cluster sampling, indexed color art, contrast-traced depth masks with occlusion extension",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

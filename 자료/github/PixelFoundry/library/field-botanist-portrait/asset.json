@@ -1,0 +1,41 @@
+{
+  "id": "field-botanist-portrait",
+  "planId": "planned-portraits-001",
+  "nameKo": "채집가 표정",
+  "nameEn": "Field Botanist Expressions",
+  "category": "portraits",
+  "regions": [
+    "farm"
+  ],
+  "image": "library/field-botanist-portrait/base.png",
+  "width": 128,
+  "height": 128,
+  "pivot": [
+    64,
+    125
+  ],
+  "animations": [],
+  "variants": [
+    "library/field-botanist-portrait/delighted.png",
+    "library/field-botanist-portrait/worried.png",
+    "library/field-botanist-portrait/startled.png"
+  ],
+  "editable": [
+    "library/field-botanist-portrait/source/collar-and-costume.png",
+    "library/field-botanist-portrait/source/head-and-face.png",
+    "library/field-botanist-portrait/source/lit-details.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "subjectId": "field-botanist",
+  "expressions": {
+    "base": "library/field-botanist-portrait/base.png",
+    "delighted": "library/field-botanist-portrait/delighted.png",
+    "worried": "library/field-botanist-portrait/worried.png",
+    "startled": "library/field-botanist-portrait/startled.png"
+  },
+  "method": "Four separate bust expressions, registered to a shared native pixel palette",
+  "sourceModel": "library/field-botanist-portrait/source/model.json",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

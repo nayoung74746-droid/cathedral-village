@@ -1,0 +1,87 @@
+{
+  "id": "mandarin-tree",
+  "planId": "planned-nature-007",
+  "nameKo": "귤나무",
+  "nameEn": "Mandarin Tree",
+  "category": "nature",
+  "regions": [
+    "farm"
+  ],
+  "image": "library/mandarin-tree/base.png",
+  "width": 112,
+  "height": 117,
+  "pivot": [
+    56,
+    112
+  ],
+  "animations": [
+    {
+      "name": "wind",
+      "frames": [
+        "library/mandarin-tree/wind/0.png",
+        "library/mandarin-tree/wind/1.png",
+        "library/mandarin-tree/wind/2.png",
+        "library/mandarin-tree/wind/3.png",
+        "library/mandarin-tree/wind/4.png",
+        "library/mandarin-tree/wind/5.png",
+        "library/mandarin-tree/wind/6.png",
+        "library/mandarin-tree/wind/7.png",
+        "library/mandarin-tree/wind/8.png",
+        "library/mandarin-tree/wind/9.png",
+        "library/mandarin-tree/wind/10.png",
+        "library/mandarin-tree/wind/11.png",
+        "library/mandarin-tree/wind/12.png",
+        "library/mandarin-tree/wind/13.png",
+        "library/mandarin-tree/wind/14.png",
+        "library/mandarin-tree/wind/15.png",
+        "library/mandarin-tree/wind/16.png",
+        "library/mandarin-tree/wind/17.png",
+        "library/mandarin-tree/wind/18.png",
+        "library/mandarin-tree/wind/19.png"
+      ],
+      "durationsMs": [
+        477,
+        125,
+        188,
+        241,
+        252,
+        251,
+        251,
+        251,
+        251,
+        251,
+        251,
+        251,
+        252,
+        251,
+        251,
+        251,
+        251,
+        242,
+        188,
+        124
+      ],
+      "loop": true,
+      "sheet": "library/mandarin-tree/wind-sheet.png",
+      "rig": "library/mandarin-tree/source/wind-rig.json"
+    }
+  ],
+  "variants": [],
+  "editable": [
+    "library/mandarin-tree/source/shadow-ink.png",
+    "library/mandarin-tree/source/body-color.png",
+    "library/mandarin-tree/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -25,
+    -11,
+    24,
+    11
+  ],
+  "shadow": "library/mandarin-tree/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

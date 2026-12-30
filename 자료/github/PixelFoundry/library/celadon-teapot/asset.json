@@ -1,0 +1,29 @@
+{
+  "id": "celadon-teapot",
+  "planId": "planned-furniture-013",
+  "nameKo": "사기 주전자",
+  "nameEn": "Celadon Teapot",
+  "category": "furniture",
+  "regions": [
+    "residential"
+  ],
+  "image": "library/celadon-teapot/base.png",
+  "width": 32,
+  "height": 34,
+  "pivot": [
+    16,
+    32
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/celadon-teapot/source/shadow-ink.png",
+    "library/celadon-teapot/source/body-color.png",
+    "library/celadon-teapot/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "ripe-wheat",
+  "planId": "planned-items-021",
+  "nameKo": "밀 이삭",
+  "nameEn": "Ripe Wheat",
+  "category": "items",
+  "regions": [
+    "farm"
+  ],
+  "image": "library/ripe-wheat/base.png",
+  "animations": [],
+  "variants": [],
+  "licenseStatus": "CC0-1.0",
+  "width": 40,
+  "height": 40,
+  "pivot": [
+    20,
+    20
+  ],
+  "editable": [
+    "library/ripe-wheat/source/deep.png",
+    "library/ripe-wheat/source/material.png",
+    "library/ripe-wheat/source/light.png"
+  ],
+  "method": "Occupied native cells, material-specific indexed palette and editable light planes",
+  "fieldCrop": {
+    "seed": "wheat-seed",
+    "harvest": "ripe-wheat",
+    "stages": [
+      "library/ripe-wheat/growth/0.png",
+      "library/ripe-wheat/growth/1.png",
+      "library/ripe-wheat/growth/2.png",
+      "library/ripe-wheat/growth/3.png",
+      "library/ripe-wheat/growth/4.png"
+    ],
+    "labels": [
+      "sown",
+      "sprout",
+      "growing",
+      "ripe",
+      "harvested"
+    ],
+    "size": [
+      32,
+      40
+    ],
+    "pivot": [
+      16,
+      37
+    ]
+  },
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

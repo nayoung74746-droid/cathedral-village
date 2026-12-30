@@ -1,0 +1,36 @@
+{
+  "id": "linen-cupboard",
+  "planId": "planned-furniture-006",
+  "nameKo": "린넨 찬장",
+  "nameEn": "Linen Cupboard",
+  "category": "furniture",
+  "regions": [
+    "residential"
+  ],
+  "image": "library/linen-cupboard/base.png",
+  "width": 70,
+  "height": 96,
+  "pivot": [
+    35,
+    94
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/linen-cupboard/source/shadow-ink.png",
+    "library/linen-cupboard/source/body-color.png",
+    "library/linen-cupboard/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -31,
+    -13,
+    58,
+    13
+  ],
+  "shadow": "library/linen-cupboard/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

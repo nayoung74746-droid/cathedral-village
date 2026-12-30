@@ -1,0 +1,109 @@
+{
+  "id": "reed-frog",
+  "planId": "planned-animals-017",
+  "nameKo": "청개구리",
+  "nameEn": "Reed Frog",
+  "category": "animals",
+  "regions": [
+    "forest"
+  ],
+  "image": "library/reed-frog/base.png",
+  "width": 43,
+  "height": 36,
+  "pivot": [
+    21,
+    34
+  ],
+  "animations": [
+    {
+      "name": "leap",
+      "frames": [
+        "library/reed-frog/leap/0.png",
+        "library/reed-frog/leap/1.png",
+        "library/reed-frog/leap/2.png",
+        "library/reed-frog/leap/3.png",
+        "library/reed-frog/leap/4.png",
+        "library/reed-frog/leap/5.png",
+        "library/reed-frog/leap/6.png",
+        "library/reed-frog/leap/7.png",
+        "library/reed-frog/leap/8.png",
+        "library/reed-frog/leap/9.png",
+        "library/reed-frog/leap/10.png",
+        "library/reed-frog/leap/11.png"
+      ],
+      "durationsMs": [
+        69,
+        69,
+        70,
+        69,
+        69,
+        69,
+        69,
+        69,
+        69,
+        70,
+        69,
+        69
+      ],
+      "loop": true
+    },
+    {
+      "name": "call",
+      "frames": [
+        "library/reed-frog/call/0.png",
+        "library/reed-frog/call/1.png",
+        "library/reed-frog/call/2.png",
+        "library/reed-frog/call/3.png",
+        "library/reed-frog/call/4.png",
+        "library/reed-frog/call/5.png",
+        "library/reed-frog/call/6.png",
+        "library/reed-frog/call/7.png",
+        "library/reed-frog/call/8.png",
+        "library/reed-frog/call/9.png"
+      ],
+      "durationsMs": [
+        140,
+        70,
+        70,
+        75,
+        80,
+        105,
+        180,
+        80,
+        85,
+        120
+      ],
+      "loop": false
+    }
+  ],
+  "variants": [],
+  "editable": [
+    "library/reed-frog/source/ink-shadows.png",
+    "library/reed-frog/source/local-material.png",
+    "library/reed-frog/source/key-light.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "sheet": "library/reed-frog/sheet.png",
+  "behavior": "call",
+  "locomotion": "leap",
+  "movable": true,
+  "collisionRectRelativeToPivot": [
+    -6,
+    -5,
+    12,
+    6
+  ],
+  "method": "Native-grid poses with individually registered anatomical landmarks and timed follow-through",
+  "shadow": "library/reed-frog/shadow.png",
+  "sourceModel": "library/reed-frog/source/model.json",
+  "motionProfile": {
+    "facing": "e",
+    "stridePixels": 28,
+    "grounded": true,
+    "contacts": [],
+    "restImage": "library/reed-frog/base.png"
+  },
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

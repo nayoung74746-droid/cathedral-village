@@ -1,0 +1,36 @@
+{
+  "id": "customs-warehouse",
+  "planId": "planned-buildings-020",
+  "nameKo": "세관 창고",
+  "nameEn": "Customs Warehouse",
+  "category": "buildings",
+  "regions": [
+    "harbor"
+  ],
+  "image": "library/customs-warehouse/base.png",
+  "width": 225,
+  "height": 135,
+  "pivot": [
+    112,
+    133
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/customs-warehouse/source/shadow-ink.png",
+    "library/customs-warehouse/source/body-color.png",
+    "library/customs-warehouse/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -97,
+    -18,
+    197,
+    18
+  ],
+  "shadow": "library/customs-warehouse/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

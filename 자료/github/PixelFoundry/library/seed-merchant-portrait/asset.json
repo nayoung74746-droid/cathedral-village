@@ -1,0 +1,41 @@
+{
+  "id": "seed-merchant-portrait",
+  "planId": "planned-portraits-004",
+  "nameKo": "종자상 표정",
+  "nameEn": "Seed Merchant Expressions",
+  "category": "portraits",
+  "regions": [
+    "village"
+  ],
+  "image": "library/seed-merchant-portrait/base.png",
+  "width": 128,
+  "height": 128,
+  "pivot": [
+    64,
+    125
+  ],
+  "animations": [],
+  "variants": [
+    "library/seed-merchant-portrait/delighted.png",
+    "library/seed-merchant-portrait/worried.png",
+    "library/seed-merchant-portrait/startled.png"
+  ],
+  "editable": [
+    "library/seed-merchant-portrait/source/collar-and-costume.png",
+    "library/seed-merchant-portrait/source/head-and-face.png",
+    "library/seed-merchant-portrait/source/lit-details.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "subjectId": "seed-merchant",
+  "expressions": {
+    "base": "library/seed-merchant-portrait/base.png",
+    "delighted": "library/seed-merchant-portrait/delighted.png",
+    "worried": "library/seed-merchant-portrait/worried.png",
+    "startled": "library/seed-merchant-portrait/startled.png"
+  },
+  "method": "Four separate bust expressions, registered to a shared native pixel palette",
+  "sourceModel": "library/seed-merchant-portrait/source/model.json",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

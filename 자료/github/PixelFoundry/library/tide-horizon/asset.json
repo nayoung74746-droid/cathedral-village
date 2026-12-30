@@ -1,0 +1,43 @@
+{
+  "id": "tide-horizon",
+  "planId": "planned-backgrounds-004",
+  "nameKo": "바다 수평선",
+  "nameEn": "Tide Horizon",
+  "category": "backgrounds",
+  "regions": [
+    "harbor"
+  ],
+  "image": "library/tide-horizon/base.png",
+  "animations": [],
+  "variants": [],
+  "licenseStatus": "CC0-1.0",
+  "width": 480,
+  "height": 240,
+  "pivot": [
+    0,
+    0
+  ],
+  "editable": [
+    "library/tide-horizon/source/distance.png",
+    "library/tide-horizon/source/midground.png",
+    "library/tide-horizon/source/foreground.png"
+  ],
+  "parallax": [
+    {
+      "image": "library/tide-horizon/source/distance.png",
+      "scrollFactor": 0.14
+    },
+    {
+      "image": "library/tide-horizon/source/midground.png",
+      "scrollFactor": 0.36
+    },
+    {
+      "image": "library/tide-horizon/source/foreground.png",
+      "scrollFactor": 0.68
+    }
+  ],
+  "method": "Native cluster sampling, indexed color art, contrast-traced depth masks with occlusion extension",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "brewers-aging-tun",
+  "planId": "planned-furniture-046",
+  "nameKo": "양조 숙성통",
+  "nameEn": "Brewers Aging Tun",
+  "category": "furniture",
+  "regions": [
+    "workshop"
+  ],
+  "image": "library/brewers-aging-tun/base.png",
+  "width": 71,
+  "height": 78,
+  "pivot": [
+    35,
+    76
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/brewers-aging-tun/source/shadow-ink.png",
+    "library/brewers-aging-tun/source/body-color.png",
+    "library/brewers-aging-tun/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -32,
+    -11,
+    65,
+    11
+  ],
+  "shadow": "library/brewers-aging-tun/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

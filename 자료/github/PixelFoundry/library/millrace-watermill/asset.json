@@ -1,0 +1,36 @@
+{
+  "id": "millrace-watermill",
+  "planId": "planned-buildings-018",
+  "nameKo": "물레방앗간",
+  "nameEn": "Millrace Watermill",
+  "category": "buildings",
+  "regions": [
+    "farm"
+  ],
+  "image": "library/millrace-watermill/base.png",
+  "width": 211,
+  "height": 153,
+  "pivot": [
+    105,
+    151
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/millrace-watermill/source/shadow-ink.png",
+    "library/millrace-watermill/source/body-color.png",
+    "library/millrace-watermill/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -88,
+    -21,
+    176,
+    21
+  ],
+  "shadow": "library/millrace-watermill/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

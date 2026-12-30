@@ -1,0 +1,131 @@
+{
+  "id": "black-pig",
+  "planId": "planned-animals-010",
+  "nameKo": "흑돼지",
+  "nameEn": "Black Pig",
+  "category": "animals",
+  "regions": [
+    "farm"
+  ],
+  "image": "library/black-pig/base.png",
+  "width": 71,
+  "height": 51,
+  "pivot": [
+    35,
+    49
+  ],
+  "animations": [
+    {
+      "name": "walk",
+      "frames": [
+        "library/black-pig/walk/0.png",
+        "library/black-pig/walk/1.png",
+        "library/black-pig/walk/2.png",
+        "library/black-pig/walk/3.png",
+        "library/black-pig/walk/4.png",
+        "library/black-pig/walk/5.png",
+        "library/black-pig/walk/6.png",
+        "library/black-pig/walk/7.png",
+        "library/black-pig/walk/8.png",
+        "library/black-pig/walk/9.png",
+        "library/black-pig/walk/10.png",
+        "library/black-pig/walk/11.png"
+      ],
+      "durationsMs": [
+        65,
+        65,
+        65,
+        65,
+        65,
+        65,
+        65,
+        65,
+        65,
+        65,
+        65,
+        65
+      ],
+      "loop": true
+    },
+    {
+      "name": "root",
+      "frames": [
+        "library/black-pig/root/0.png",
+        "library/black-pig/root/1.png",
+        "library/black-pig/root/2.png",
+        "library/black-pig/root/3.png",
+        "library/black-pig/root/4.png",
+        "library/black-pig/root/5.png",
+        "library/black-pig/root/6.png",
+        "library/black-pig/root/7.png",
+        "library/black-pig/root/8.png",
+        "library/black-pig/root/9.png"
+      ],
+      "durationsMs": [
+        90,
+        75,
+        95,
+        110,
+        100,
+        110,
+        135,
+        85,
+        95,
+        115
+      ],
+      "loop": false
+    }
+  ],
+  "variants": [],
+  "editable": [
+    "library/black-pig/source/ink-shadows.png",
+    "library/black-pig/source/local-material.png",
+    "library/black-pig/source/key-light.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "sheet": "library/black-pig/sheet.png",
+  "behavior": "root",
+  "locomotion": "walk",
+  "movable": true,
+  "collisionRectRelativeToPivot": [
+    -10,
+    -5,
+    20,
+    6
+  ],
+  "method": "Four limb chains with planted contact intervals, rigid coat markings and native pixel joints",
+  "shadow": "library/black-pig/shadow.png",
+  "sourceModel": "library/black-pig/source/model.json",
+  "motionProfile": {
+    "facing": "e",
+    "stridePixels": 18,
+    "grounded": true,
+    "contacts": [
+      {
+        "leg": "far hind",
+        "startsAt": 0.0,
+        "stanceFraction": 0.64
+      },
+      {
+        "leg": "far fore",
+        "startsAt": 0.31,
+        "stanceFraction": 0.64
+      },
+      {
+        "leg": "near hind",
+        "startsAt": 0.5,
+        "stanceFraction": 0.64
+      },
+      {
+        "leg": "near fore",
+        "startsAt": 0.81,
+        "stanceFraction": 0.64
+      }
+    ],
+    "restClip": null,
+    "restImage": "library/black-pig/base.png"
+  },
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

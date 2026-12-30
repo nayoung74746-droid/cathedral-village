@@ -1,0 +1,100 @@
+{
+  "id": "kiln-brick-wall",
+  "planId": "planned-terrain-034",
+  "nameKo": "벽돌 실내벽",
+  "nameEn": "Kiln Brick Wall",
+  "category": "terrain",
+  "regions": [
+    "residential",
+    "village",
+    "workshop"
+  ],
+  "width": 32,
+  "height": 32,
+  "pivot": [
+    0,
+    0
+  ],
+  "image": "library/kiln-brick-wall/base.png",
+  "animations": [],
+  "variants": [
+    "library/kiln-brick-wall/cells/0-0.png",
+    "library/kiln-brick-wall/cells/2-1.png",
+    "library/kiln-brick-wall/cells/1-2.png"
+  ],
+  "transitions": [
+    "library/kiln-brick-wall/edges/00.png",
+    "library/kiln-brick-wall/edges/01.png",
+    "library/kiln-brick-wall/edges/02.png",
+    "library/kiln-brick-wall/edges/03.png",
+    "library/kiln-brick-wall/edges/04.png",
+    "library/kiln-brick-wall/edges/05.png",
+    "library/kiln-brick-wall/edges/06.png",
+    "library/kiln-brick-wall/edges/07.png",
+    "library/kiln-brick-wall/edges/08.png",
+    "library/kiln-brick-wall/edges/09.png",
+    "library/kiln-brick-wall/edges/10.png",
+    "library/kiln-brick-wall/edges/11.png",
+    "library/kiln-brick-wall/edges/12.png",
+    "library/kiln-brick-wall/edges/13.png",
+    "library/kiln-brick-wall/edges/14.png",
+    "library/kiln-brick-wall/edges/15.png",
+    "library/kiln-brick-wall/edges/inside-nw.png",
+    "library/kiln-brick-wall/edges/inside-ne.png",
+    "library/kiln-brick-wall/edges/inside-se.png",
+    "library/kiln-brick-wall/edges/inside-sw.png"
+  ],
+  "editable": [
+    "library/kiln-brick-wall/source/bed.png",
+    "library/kiln-brick-wall/source/finish.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "macroSize": 3,
+  "macroTiles": {
+    "0,0": "library/kiln-brick-wall/cells/0-0.png",
+    "1,0": "library/kiln-brick-wall/cells/1-0.png",
+    "2,0": "library/kiln-brick-wall/cells/2-0.png",
+    "0,1": "library/kiln-brick-wall/cells/0-1.png",
+    "1,1": "library/kiln-brick-wall/cells/1-1.png",
+    "2,1": "library/kiln-brick-wall/cells/2-1.png",
+    "0,2": "library/kiln-brick-wall/cells/0-2.png",
+    "1,2": "library/kiln-brick-wall/cells/1-2.png",
+    "2,2": "library/kiln-brick-wall/cells/2-2.png"
+  },
+  "tileSize": 32,
+  "macroSource": "library/kiln-brick-wall/source/material-field.png",
+  "transitionBitmask": {
+    "north": 1,
+    "east": 2,
+    "south": 4,
+    "west": 8
+  },
+  "cardinalMasks": {
+    "0": "library/kiln-brick-wall/edges/00.png",
+    "1": "library/kiln-brick-wall/edges/01.png",
+    "2": "library/kiln-brick-wall/edges/02.png",
+    "3": "library/kiln-brick-wall/edges/03.png",
+    "4": "library/kiln-brick-wall/edges/04.png",
+    "5": "library/kiln-brick-wall/edges/05.png",
+    "6": "library/kiln-brick-wall/edges/06.png",
+    "7": "library/kiln-brick-wall/edges/07.png",
+    "8": "library/kiln-brick-wall/edges/08.png",
+    "9": "library/kiln-brick-wall/edges/09.png",
+    "10": "library/kiln-brick-wall/edges/10.png",
+    "11": "library/kiln-brick-wall/edges/11.png",
+    "12": "library/kiln-brick-wall/edges/12.png",
+    "13": "library/kiln-brick-wall/edges/13.png",
+    "14": "library/kiln-brick-wall/edges/14.png",
+    "15": "library/kiln-brick-wall/edges/15.png"
+  },
+  "innerCorners": {
+    "nw": "library/kiln-brick-wall/edges/inside-nw.png",
+    "ne": "library/kiln-brick-wall/edges/inside-ne.png",
+    "se": "library/kiln-brick-wall/edges/inside-se.png",
+    "sw": "library/kiln-brick-wall/edges/inside-sw.png"
+  },
+  "method": "Material study and discrete source-cell registration, minimum-error periodic joins, region-specific native detail and shared surface phases",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

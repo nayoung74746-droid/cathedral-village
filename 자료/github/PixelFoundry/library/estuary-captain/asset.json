@@ -1,0 +1,578 @@
+{
+  "id": "estuary-captain",
+  "planId": "planned-characters-001",
+  "nameKo": "강어귀 선장",
+  "nameEn": "Estuary Captain",
+  "category": "characters",
+  "regions": [
+    "harbor"
+  ],
+  "image": "library/estuary-captain/base.png",
+  "width": 64,
+  "height": 64,
+  "pivot": [
+    32,
+    61
+  ],
+  "animations": [
+    {
+      "name": "walk-s",
+      "frames": [
+        "library/estuary-captain/walk-s/0.png",
+        "library/estuary-captain/walk-s/1.png",
+        "library/estuary-captain/walk-s/2.png",
+        "library/estuary-captain/walk-s/3.png",
+        "library/estuary-captain/walk-s/4.png",
+        "library/estuary-captain/walk-s/5.png",
+        "library/estuary-captain/walk-s/6.png",
+        "library/estuary-captain/walk-s/7.png"
+      ],
+      "durationsMs": [
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle",
+      "frames": [
+        "library/estuary-captain/idle/0.png",
+        "library/estuary-captain/idle/1.png",
+        "library/estuary-captain/idle/2.png",
+        "library/estuary-captain/idle/3.png",
+        "library/estuary-captain/idle/4.png",
+        "library/estuary-captain/idle/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-se",
+      "frames": [
+        "library/estuary-captain/walk-se/0.png",
+        "library/estuary-captain/walk-se/1.png",
+        "library/estuary-captain/walk-se/2.png",
+        "library/estuary-captain/walk-se/3.png",
+        "library/estuary-captain/walk-se/4.png",
+        "library/estuary-captain/walk-se/5.png",
+        "library/estuary-captain/walk-se/6.png",
+        "library/estuary-captain/walk-se/7.png"
+      ],
+      "durationsMs": [
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-se",
+      "frames": [
+        "library/estuary-captain/idle-se/0.png",
+        "library/estuary-captain/idle-se/1.png",
+        "library/estuary-captain/idle-se/2.png",
+        "library/estuary-captain/idle-se/3.png",
+        "library/estuary-captain/idle-se/4.png",
+        "library/estuary-captain/idle-se/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-e",
+      "frames": [
+        "library/estuary-captain/walk-e/0.png",
+        "library/estuary-captain/walk-e/1.png",
+        "library/estuary-captain/walk-e/2.png",
+        "library/estuary-captain/walk-e/3.png",
+        "library/estuary-captain/walk-e/4.png",
+        "library/estuary-captain/walk-e/5.png",
+        "library/estuary-captain/walk-e/6.png",
+        "library/estuary-captain/walk-e/7.png"
+      ],
+      "durationsMs": [
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-e",
+      "frames": [
+        "library/estuary-captain/idle-e/0.png",
+        "library/estuary-captain/idle-e/1.png",
+        "library/estuary-captain/idle-e/2.png",
+        "library/estuary-captain/idle-e/3.png",
+        "library/estuary-captain/idle-e/4.png",
+        "library/estuary-captain/idle-e/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-ne",
+      "frames": [
+        "library/estuary-captain/walk-ne/0.png",
+        "library/estuary-captain/walk-ne/1.png",
+        "library/estuary-captain/walk-ne/2.png",
+        "library/estuary-captain/walk-ne/3.png",
+        "library/estuary-captain/walk-ne/4.png",
+        "library/estuary-captain/walk-ne/5.png",
+        "library/estuary-captain/walk-ne/6.png",
+        "library/estuary-captain/walk-ne/7.png"
+      ],
+      "durationsMs": [
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-ne",
+      "frames": [
+        "library/estuary-captain/idle-ne/0.png",
+        "library/estuary-captain/idle-ne/1.png",
+        "library/estuary-captain/idle-ne/2.png",
+        "library/estuary-captain/idle-ne/3.png",
+        "library/estuary-captain/idle-ne/4.png",
+        "library/estuary-captain/idle-ne/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-n",
+      "frames": [
+        "library/estuary-captain/walk-n/0.png",
+        "library/estuary-captain/walk-n/1.png",
+        "library/estuary-captain/walk-n/2.png",
+        "library/estuary-captain/walk-n/3.png",
+        "library/estuary-captain/walk-n/4.png",
+        "library/estuary-captain/walk-n/5.png",
+        "library/estuary-captain/walk-n/6.png",
+        "library/estuary-captain/walk-n/7.png"
+      ],
+      "durationsMs": [
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-n",
+      "frames": [
+        "library/estuary-captain/idle-n/0.png",
+        "library/estuary-captain/idle-n/1.png",
+        "library/estuary-captain/idle-n/2.png",
+        "library/estuary-captain/idle-n/3.png",
+        "library/estuary-captain/idle-n/4.png",
+        "library/estuary-captain/idle-n/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-nw",
+      "frames": [
+        "library/estuary-captain/walk-nw/0.png",
+        "library/estuary-captain/walk-nw/1.png",
+        "library/estuary-captain/walk-nw/2.png",
+        "library/estuary-captain/walk-nw/3.png",
+        "library/estuary-captain/walk-nw/4.png",
+        "library/estuary-captain/walk-nw/5.png",
+        "library/estuary-captain/walk-nw/6.png",
+        "library/estuary-captain/walk-nw/7.png"
+      ],
+      "durationsMs": [
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-nw",
+      "frames": [
+        "library/estuary-captain/idle-nw/0.png",
+        "library/estuary-captain/idle-nw/1.png",
+        "library/estuary-captain/idle-nw/2.png",
+        "library/estuary-captain/idle-nw/3.png",
+        "library/estuary-captain/idle-nw/4.png",
+        "library/estuary-captain/idle-nw/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-w",
+      "frames": [
+        "library/estuary-captain/walk-w/0.png",
+        "library/estuary-captain/walk-w/1.png",
+        "library/estuary-captain/walk-w/2.png",
+        "library/estuary-captain/walk-w/3.png",
+        "library/estuary-captain/walk-w/4.png",
+        "library/estuary-captain/walk-w/5.png",
+        "library/estuary-captain/walk-w/6.png",
+        "library/estuary-captain/walk-w/7.png"
+      ],
+      "durationsMs": [
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-w",
+      "frames": [
+        "library/estuary-captain/idle-w/0.png",
+        "library/estuary-captain/idle-w/1.png",
+        "library/estuary-captain/idle-w/2.png",
+        "library/estuary-captain/idle-w/3.png",
+        "library/estuary-captain/idle-w/4.png",
+        "library/estuary-captain/idle-w/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-sw",
+      "frames": [
+        "library/estuary-captain/walk-sw/0.png",
+        "library/estuary-captain/walk-sw/1.png",
+        "library/estuary-captain/walk-sw/2.png",
+        "library/estuary-captain/walk-sw/3.png",
+        "library/estuary-captain/walk-sw/4.png",
+        "library/estuary-captain/walk-sw/5.png",
+        "library/estuary-captain/walk-sw/6.png",
+        "library/estuary-captain/walk-sw/7.png"
+      ],
+      "durationsMs": [
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-sw",
+      "frames": [
+        "library/estuary-captain/idle-sw/0.png",
+        "library/estuary-captain/idle-sw/1.png",
+        "library/estuary-captain/idle-sw/2.png",
+        "library/estuary-captain/idle-sw/3.png",
+        "library/estuary-captain/idle-sw/4.png",
+        "library/estuary-captain/idle-sw/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "talk",
+      "frames": [
+        "library/estuary-captain/talk/0.png",
+        "library/estuary-captain/talk/1.png",
+        "library/estuary-captain/talk/2.png",
+        "library/estuary-captain/talk/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": true
+    },
+    {
+      "name": "sit",
+      "frames": [
+        "library/estuary-captain/sit/0.png",
+        "library/estuary-captain/sit/1.png",
+        "library/estuary-captain/sit/2.png",
+        "library/estuary-captain/sit/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": false
+    },
+    {
+      "name": "wave",
+      "frames": [
+        "library/estuary-captain/wave/0.png",
+        "library/estuary-captain/wave/1.png",
+        "library/estuary-captain/wave/2.png",
+        "library/estuary-captain/wave/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": false
+    },
+    {
+      "name": "carry",
+      "frames": [
+        "library/estuary-captain/carry/0.png",
+        "library/estuary-captain/carry/1.png",
+        "library/estuary-captain/carry/2.png",
+        "library/estuary-captain/carry/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": false
+    },
+    {
+      "name": "steer",
+      "frames": [
+        "library/estuary-captain/steer/0.png",
+        "library/estuary-captain/steer/1.png",
+        "library/estuary-captain/steer/2.png",
+        "library/estuary-captain/steer/3.png"
+      ],
+      "durationsMs": [
+        190,
+        160,
+        210,
+        190
+      ],
+      "loop": false
+    }
+  ],
+  "variants": [
+    "library/estuary-captain/facing/se.png",
+    "library/estuary-captain/facing/e.png",
+    "library/estuary-captain/facing/ne.png",
+    "library/estuary-captain/facing/n.png",
+    "library/estuary-captain/facing/nw.png",
+    "library/estuary-captain/facing/w.png",
+    "library/estuary-captain/facing/sw.png"
+  ],
+  "editable": [
+    "library/estuary-captain/source/far-arm.png",
+    "library/estuary-captain/source/far-leg.png",
+    "library/estuary-captain/source/near-leg.png",
+    "library/estuary-captain/source/coat.png",
+    "library/estuary-captain/source/near-arm.png",
+    "library/estuary-captain/source/head.png",
+    "library/estuary-captain/source/facing-hair-and-headwear.png",
+    "library/estuary-captain/source/facing-face.png",
+    "library/estuary-captain/source/facing-upper-garment.png",
+    "library/estuary-captain/source/facing-sleeves-and-hands.png",
+    "library/estuary-captain/source/facing-lower-garment.png",
+    "library/estuary-captain/source/facing-footwear.png",
+    "library/estuary-captain/source/idle-poses.png",
+    "library/estuary-captain/source/gesture-talk.png",
+    "library/estuary-captain/source/gesture-sit.png",
+    "library/estuary-captain/source/gesture-wave.png",
+    "library/estuary-captain/source/gesture-carry.png",
+    "library/estuary-captain/source/social-contour.png",
+    "library/estuary-captain/source/social-material.png",
+    "library/estuary-captain/source/social-light.png",
+    "library/estuary-captain/source/job-contour.png",
+    "library/estuary-captain/source/job-material.png",
+    "library/estuary-captain/source/job-light.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "facing": {
+    "s": "library/estuary-captain/facing/s.png",
+    "se": "library/estuary-captain/facing/se.png",
+    "e": "library/estuary-captain/facing/e.png",
+    "ne": "library/estuary-captain/facing/ne.png",
+    "n": "library/estuary-captain/facing/n.png",
+    "nw": "library/estuary-captain/facing/nw.png",
+    "w": "library/estuary-captain/facing/w.png",
+    "sw": "library/estuary-captain/facing/sw.png"
+  },
+  "walkDirections": [
+    "s",
+    "se",
+    "e",
+    "ne",
+    "n",
+    "nw",
+    "w",
+    "sw"
+  ],
+  "walkFrameCount": 8,
+  "stridePixels": 28,
+  "walkSheet": "library/estuary-captain/walk-sheet.png",
+  "directionalIdle": {
+    "s": "idle",
+    "se": "idle-se",
+    "e": "idle-e",
+    "ne": "idle-ne",
+    "n": "idle-n",
+    "nw": "idle-nw",
+    "w": "idle-w",
+    "sw": "idle-sw"
+  },
+  "roleAction": "steer",
+  "collisionRectRelativeToPivot": [
+    -5,
+    -5,
+    10,
+    6
+  ],
+  "method": "Original costume turnaround, segmented native joint poses and occupational key cels",
+  "playable": false,
+  "rig": {
+    "frameSize": [
+      64,
+      64
+    ],
+    "pivot": [
+      32,
+      61
+    ],
+    "directionOrder": [
+      "s",
+      "se",
+      "e",
+      "ne",
+      "n",
+      "nw",
+      "w",
+      "sw"
+    ],
+    "walkFrames": 8,
+    "contacts": [
+      0,
+      4
+    ],
+    "walkingLayerOrder": [
+      "far-arm",
+      "far-leg",
+      "near-leg",
+      "coat",
+      "near-arm",
+      "head"
+    ],
+    "idleColumns": 6,
+    "facingColumns": 8,
+    "heightPx": 55,
+    "bodyType": "tall",
+    "authoredFacingCount": 8,
+    "socialRows": [
+      "talk",
+      "sit",
+      "wave",
+      "carry"
+    ],
+    "socialFrameCount": 4
+  },
+  "shadow": "library/estuary-captain/shadow.png",
+  "sourceModel": "library/estuary-captain/source/model.json",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

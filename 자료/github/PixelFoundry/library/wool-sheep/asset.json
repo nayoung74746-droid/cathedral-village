@@ -1,0 +1,127 @@
+{
+  "id": "wool-sheep",
+  "planId": "planned-animals-011",
+  "nameKo": "양",
+  "nameEn": "Wool Sheep",
+  "category": "animals",
+  "regions": [
+    "farm"
+  ],
+  "image": "library/wool-sheep/base.png",
+  "width": 68,
+  "height": 55,
+  "pivot": [
+    34,
+    53
+  ],
+  "animations": [
+    {
+      "name": "walk",
+      "frames": [
+        "library/wool-sheep/walk/0.png",
+        "library/wool-sheep/walk/1.png",
+        "library/wool-sheep/walk/2.png",
+        "library/wool-sheep/walk/3.png",
+        "library/wool-sheep/walk/4.png",
+        "library/wool-sheep/walk/5.png",
+        "library/wool-sheep/walk/6.png",
+        "library/wool-sheep/walk/7.png",
+        "library/wool-sheep/walk/8.png",
+        "library/wool-sheep/walk/9.png",
+        "library/wool-sheep/walk/10.png",
+        "library/wool-sheep/walk/11.png"
+      ],
+      "durationsMs": [
+        79,
+        79,
+        79,
+        79,
+        79,
+        80,
+        79,
+        79,
+        79,
+        79,
+        79,
+        80
+      ],
+      "loop": true
+    },
+    {
+      "name": "chew",
+      "frames": [
+        "library/wool-sheep/chew/0.png",
+        "library/wool-sheep/chew/1.png",
+        "library/wool-sheep/chew/2.png",
+        "library/wool-sheep/chew/3.png",
+        "library/wool-sheep/chew/4.png",
+        "library/wool-sheep/chew/5.png",
+        "library/wool-sheep/chew/6.png",
+        "library/wool-sheep/chew/7.png"
+      ],
+      "durationsMs": [
+        135,
+        100,
+        80,
+        125,
+        90,
+        95,
+        135,
+        120
+      ],
+      "loop": false
+    }
+  ],
+  "variants": [],
+  "editable": [
+    "library/wool-sheep/source/ink-shadows.png",
+    "library/wool-sheep/source/local-material.png",
+    "library/wool-sheep/source/key-light.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "sheet": "library/wool-sheep/sheet.png",
+  "behavior": "chew",
+  "locomotion": "walk",
+  "movable": true,
+  "collisionRectRelativeToPivot": [
+    -9,
+    -5,
+    18,
+    6
+  ],
+  "method": "Four limb chains with planted contact intervals, rigid coat markings and native pixel joints",
+  "shadow": "library/wool-sheep/shadow.png",
+  "sourceModel": "library/wool-sheep/source/model.json",
+  "motionProfile": {
+    "facing": "e",
+    "stridePixels": 21,
+    "grounded": true,
+    "contacts": [
+      {
+        "leg": "far hind",
+        "startsAt": 0.0,
+        "stanceFraction": 0.63
+      },
+      {
+        "leg": "far fore",
+        "startsAt": 0.31,
+        "stanceFraction": 0.63
+      },
+      {
+        "leg": "near hind",
+        "startsAt": 0.5,
+        "stanceFraction": 0.63
+      },
+      {
+        "leg": "near fore",
+        "startsAt": 0.81,
+        "stanceFraction": 0.63
+      }
+    ],
+    "restClip": null,
+    "restImage": "library/wool-sheep/base.png"
+  },
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

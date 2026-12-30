@@ -1,0 +1,99 @@
+{
+  "id": "river-shingle",
+  "planId": "planned-terrain-002",
+  "nameKo": "강자갈 길",
+  "nameEn": "River Shingle",
+  "category": "terrain",
+  "regions": [
+    "forest",
+    "harbor"
+  ],
+  "width": 32,
+  "height": 32,
+  "pivot": [
+    0,
+    0
+  ],
+  "image": "library/river-shingle/base.png",
+  "animations": [],
+  "variants": [
+    "library/river-shingle/cells/0-0.png",
+    "library/river-shingle/cells/2-1.png",
+    "library/river-shingle/cells/1-2.png"
+  ],
+  "transitions": [
+    "library/river-shingle/edges/00.png",
+    "library/river-shingle/edges/01.png",
+    "library/river-shingle/edges/02.png",
+    "library/river-shingle/edges/03.png",
+    "library/river-shingle/edges/04.png",
+    "library/river-shingle/edges/05.png",
+    "library/river-shingle/edges/06.png",
+    "library/river-shingle/edges/07.png",
+    "library/river-shingle/edges/08.png",
+    "library/river-shingle/edges/09.png",
+    "library/river-shingle/edges/10.png",
+    "library/river-shingle/edges/11.png",
+    "library/river-shingle/edges/12.png",
+    "library/river-shingle/edges/13.png",
+    "library/river-shingle/edges/14.png",
+    "library/river-shingle/edges/15.png",
+    "library/river-shingle/edges/inside-nw.png",
+    "library/river-shingle/edges/inside-ne.png",
+    "library/river-shingle/edges/inside-se.png",
+    "library/river-shingle/edges/inside-sw.png"
+  ],
+  "editable": [
+    "library/river-shingle/source/bed.png",
+    "library/river-shingle/source/finish.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "macroSize": 3,
+  "macroTiles": {
+    "0,0": "library/river-shingle/cells/0-0.png",
+    "1,0": "library/river-shingle/cells/1-0.png",
+    "2,0": "library/river-shingle/cells/2-0.png",
+    "0,1": "library/river-shingle/cells/0-1.png",
+    "1,1": "library/river-shingle/cells/1-1.png",
+    "2,1": "library/river-shingle/cells/2-1.png",
+    "0,2": "library/river-shingle/cells/0-2.png",
+    "1,2": "library/river-shingle/cells/1-2.png",
+    "2,2": "library/river-shingle/cells/2-2.png"
+  },
+  "tileSize": 32,
+  "macroSource": "library/river-shingle/source/material-field.png",
+  "transitionBitmask": {
+    "north": 1,
+    "east": 2,
+    "south": 4,
+    "west": 8
+  },
+  "cardinalMasks": {
+    "0": "library/river-shingle/edges/00.png",
+    "1": "library/river-shingle/edges/01.png",
+    "2": "library/river-shingle/edges/02.png",
+    "3": "library/river-shingle/edges/03.png",
+    "4": "library/river-shingle/edges/04.png",
+    "5": "library/river-shingle/edges/05.png",
+    "6": "library/river-shingle/edges/06.png",
+    "7": "library/river-shingle/edges/07.png",
+    "8": "library/river-shingle/edges/08.png",
+    "9": "library/river-shingle/edges/09.png",
+    "10": "library/river-shingle/edges/10.png",
+    "11": "library/river-shingle/edges/11.png",
+    "12": "library/river-shingle/edges/12.png",
+    "13": "library/river-shingle/edges/13.png",
+    "14": "library/river-shingle/edges/14.png",
+    "15": "library/river-shingle/edges/15.png"
+  },
+  "innerCorners": {
+    "nw": "library/river-shingle/edges/inside-nw.png",
+    "ne": "library/river-shingle/edges/inside-ne.png",
+    "se": "library/river-shingle/edges/inside-se.png",
+    "sw": "library/river-shingle/edges/inside-sw.png"
+  },
+  "method": "Material study and discrete source-cell registration, minimum-error periodic joins, region-specific native detail and shared surface phases",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "field-windmill",
+  "planId": "planned-buildings-017",
+  "nameKo": "풍차",
+  "nameEn": "Field Windmill",
+  "category": "buildings",
+  "regions": [
+    "farm"
+  ],
+  "image": "library/field-windmill/base.png",
+  "width": 172,
+  "height": 215,
+  "pivot": [
+    86,
+    213
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/field-windmill/source/shadow-ink.png",
+    "library/field-windmill/source/body-color.png",
+    "library/field-windmill/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -65,
+    -29,
+    128,
+    29
+  ],
+  "shadow": "library/field-windmill/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

@@ -1,0 +1,20 @@
+{
+  "size": [
+    128,
+    128
+  ],
+  "expressions": {
+    "base": [
+      "welcome-face-and-hands.png",
+      "welcome-wardrobe.png",
+      "welcome-spectacles.png",
+      "welcome-hair.png"
+    ],
+    "thoughtful": [
+      "considering-face-and-hands.png",
+      "considering-wardrobe.png",
+      "considering-spectacles.png",
+      "considering-hair.png"
+    ]
+  }
+}

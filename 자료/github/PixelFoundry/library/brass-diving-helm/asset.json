@@ -1,0 +1,37 @@
+{
+  "id": "brass-diving-helm",
+  "planId": "planned-items-007",
+  "nameKo": "잠수 투구",
+  "nameEn": "Brass Diving Helm",
+  "category": "items",
+  "regions": [
+    "workshop"
+  ],
+  "image": "library/brass-diving-helm/base.png",
+  "animations": [],
+  "variants": [],
+  "licenseStatus": "CC0-1.0",
+  "width": 48,
+  "height": 48,
+  "pivot": [
+    24,
+    24
+  ],
+  "editable": [
+    "library/brass-diving-helm/source/deep.png",
+    "library/brass-diving-helm/source/material.png",
+    "library/brass-diving-helm/source/light.png"
+  ],
+  "method": "Occupied native cells, material-specific indexed palette and editable light planes",
+  "equipped": {
+    "image": "library/brass-diving-helm/equipped.png",
+    "grip": [
+      7,
+      13
+    ],
+    "slot": "head"
+  },
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "blanket-chest",
+  "planId": "planned-furniture-034",
+  "nameKo": "이불 수납 궤",
+  "nameEn": "Blanket Chest",
+  "category": "furniture",
+  "regions": [
+    "residential"
+  ],
+  "image": "library/blanket-chest/base.png",
+  "width": 73,
+  "height": 48,
+  "pivot": [
+    36,
+    46
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/blanket-chest/source/shadow-ink.png",
+    "library/blanket-chest/source/body-color.png",
+    "library/blanket-chest/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -33,
+    -6,
+    67,
+    6
+  ],
+  "shadow": "library/blanket-chest/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

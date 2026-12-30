@@ -1,0 +1,33 @@
+{
+  "name": "harvest",
+  "facing": "se",
+  "frameSize": [
+    64,
+    64
+  ],
+  "pivot": [
+    32,
+    61
+  ],
+  "layers": [
+    "back-leg",
+    "front-leg",
+    "back-arm",
+    "coat",
+    "equipment",
+    "front-arm",
+    "head",
+    "effects"
+  ],
+  "durationsMs": [
+    100,
+    95,
+    120,
+    155,
+    135,
+    110,
+    105,
+    130
+  ],
+  "loop": false
+}

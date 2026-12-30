@@ -1,0 +1,578 @@
+{
+  "id": "village-doctor",
+  "planId": "planned-characters-018",
+  "nameKo": "마을 의사",
+  "nameEn": "Village Doctor",
+  "category": "characters",
+  "regions": [
+    "village"
+  ],
+  "image": "library/village-doctor/base.png",
+  "width": 64,
+  "height": 64,
+  "pivot": [
+    32,
+    61
+  ],
+  "animations": [
+    {
+      "name": "walk-s",
+      "frames": [
+        "library/village-doctor/walk-s/0.png",
+        "library/village-doctor/walk-s/1.png",
+        "library/village-doctor/walk-s/2.png",
+        "library/village-doctor/walk-s/3.png",
+        "library/village-doctor/walk-s/4.png",
+        "library/village-doctor/walk-s/5.png",
+        "library/village-doctor/walk-s/6.png",
+        "library/village-doctor/walk-s/7.png"
+      ],
+      "durationsMs": [
+        76,
+        76,
+        76,
+        76,
+        76,
+        76,
+        76,
+        76
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle",
+      "frames": [
+        "library/village-doctor/idle/0.png",
+        "library/village-doctor/idle/1.png",
+        "library/village-doctor/idle/2.png",
+        "library/village-doctor/idle/3.png",
+        "library/village-doctor/idle/4.png",
+        "library/village-doctor/idle/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-se",
+      "frames": [
+        "library/village-doctor/walk-se/0.png",
+        "library/village-doctor/walk-se/1.png",
+        "library/village-doctor/walk-se/2.png",
+        "library/village-doctor/walk-se/3.png",
+        "library/village-doctor/walk-se/4.png",
+        "library/village-doctor/walk-se/5.png",
+        "library/village-doctor/walk-se/6.png",
+        "library/village-doctor/walk-se/7.png"
+      ],
+      "durationsMs": [
+        76,
+        76,
+        76,
+        76,
+        76,
+        76,
+        76,
+        76
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-se",
+      "frames": [
+        "library/village-doctor/idle-se/0.png",
+        "library/village-doctor/idle-se/1.png",
+        "library/village-doctor/idle-se/2.png",
+        "library/village-doctor/idle-se/3.png",
+        "library/village-doctor/idle-se/4.png",
+        "library/village-doctor/idle-se/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-e",
+      "frames": [
+        "library/village-doctor/walk-e/0.png",
+        "library/village-doctor/walk-e/1.png",
+        "library/village-doctor/walk-e/2.png",
+        "library/village-doctor/walk-e/3.png",
+        "library/village-doctor/walk-e/4.png",
+        "library/village-doctor/walk-e/5.png",
+        "library/village-doctor/walk-e/6.png",
+        "library/village-doctor/walk-e/7.png"
+      ],
+      "durationsMs": [
+        76,
+        76,
+        76,
+        76,
+        76,
+        76,
+        76,
+        76
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-e",
+      "frames": [
+        "library/village-doctor/idle-e/0.png",
+        "library/village-doctor/idle-e/1.png",
+        "library/village-doctor/idle-e/2.png",
+        "library/village-doctor/idle-e/3.png",
+        "library/village-doctor/idle-e/4.png",
+        "library/village-doctor/idle-e/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-ne",
+      "frames": [
+        "library/village-doctor/walk-ne/0.png",
+        "library/village-doctor/walk-ne/1.png",
+        "library/village-doctor/walk-ne/2.png",
+        "library/village-doctor/walk-ne/3.png",
+        "library/village-doctor/walk-ne/4.png",
+        "library/village-doctor/walk-ne/5.png",
+        "library/village-doctor/walk-ne/6.png",
+        "library/village-doctor/walk-ne/7.png"
+      ],
+      "durationsMs": [
+        76,
+        76,
+        76,
+        76,
+        76,
+        76,
+        76,
+        76
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-ne",
+      "frames": [
+        "library/village-doctor/idle-ne/0.png",
+        "library/village-doctor/idle-ne/1.png",
+        "library/village-doctor/idle-ne/2.png",
+        "library/village-doctor/idle-ne/3.png",
+        "library/village-doctor/idle-ne/4.png",
+        "library/village-doctor/idle-ne/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-n",
+      "frames": [
+        "library/village-doctor/walk-n/0.png",
+        "library/village-doctor/walk-n/1.png",
+        "library/village-doctor/walk-n/2.png",
+        "library/village-doctor/walk-n/3.png",
+        "library/village-doctor/walk-n/4.png",
+        "library/village-doctor/walk-n/5.png",
+        "library/village-doctor/walk-n/6.png",
+        "library/village-doctor/walk-n/7.png"
+      ],
+      "durationsMs": [
+        76,
+        76,
+        76,
+        76,
+        76,
+        76,
+        76,
+        76
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-n",
+      "frames": [
+        "library/village-doctor/idle-n/0.png",
+        "library/village-doctor/idle-n/1.png",
+        "library/village-doctor/idle-n/2.png",
+        "library/village-doctor/idle-n/3.png",
+        "library/village-doctor/idle-n/4.png",
+        "library/village-doctor/idle-n/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-nw",
+      "frames": [
+        "library/village-doctor/walk-nw/0.png",
+        "library/village-doctor/walk-nw/1.png",
+        "library/village-doctor/walk-nw/2.png",
+        "library/village-doctor/walk-nw/3.png",
+        "library/village-doctor/walk-nw/4.png",
+        "library/village-doctor/walk-nw/5.png",
+        "library/village-doctor/walk-nw/6.png",
+        "library/village-doctor/walk-nw/7.png"
+      ],
+      "durationsMs": [
+        76,
+        76,
+        76,
+        76,
+        76,
+        76,
+        76,
+        76
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-nw",
+      "frames": [
+        "library/village-doctor/idle-nw/0.png",
+        "library/village-doctor/idle-nw/1.png",
+        "library/village-doctor/idle-nw/2.png",
+        "library/village-doctor/idle-nw/3.png",
+        "library/village-doctor/idle-nw/4.png",
+        "library/village-doctor/idle-nw/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-w",
+      "frames": [
+        "library/village-doctor/walk-w/0.png",
+        "library/village-doctor/walk-w/1.png",
+        "library/village-doctor/walk-w/2.png",
+        "library/village-doctor/walk-w/3.png",
+        "library/village-doctor/walk-w/4.png",
+        "library/village-doctor/walk-w/5.png",
+        "library/village-doctor/walk-w/6.png",
+        "library/village-doctor/walk-w/7.png"
+      ],
+      "durationsMs": [
+        76,
+        76,
+        76,
+        76,
+        76,
+        76,
+        76,
+        76
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-w",
+      "frames": [
+        "library/village-doctor/idle-w/0.png",
+        "library/village-doctor/idle-w/1.png",
+        "library/village-doctor/idle-w/2.png",
+        "library/village-doctor/idle-w/3.png",
+        "library/village-doctor/idle-w/4.png",
+        "library/village-doctor/idle-w/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-sw",
+      "frames": [
+        "library/village-doctor/walk-sw/0.png",
+        "library/village-doctor/walk-sw/1.png",
+        "library/village-doctor/walk-sw/2.png",
+        "library/village-doctor/walk-sw/3.png",
+        "library/village-doctor/walk-sw/4.png",
+        "library/village-doctor/walk-sw/5.png",
+        "library/village-doctor/walk-sw/6.png",
+        "library/village-doctor/walk-sw/7.png"
+      ],
+      "durationsMs": [
+        76,
+        76,
+        76,
+        76,
+        76,
+        76,
+        76,
+        76
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-sw",
+      "frames": [
+        "library/village-doctor/idle-sw/0.png",
+        "library/village-doctor/idle-sw/1.png",
+        "library/village-doctor/idle-sw/2.png",
+        "library/village-doctor/idle-sw/3.png",
+        "library/village-doctor/idle-sw/4.png",
+        "library/village-doctor/idle-sw/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "talk",
+      "frames": [
+        "library/village-doctor/talk/0.png",
+        "library/village-doctor/talk/1.png",
+        "library/village-doctor/talk/2.png",
+        "library/village-doctor/talk/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": true
+    },
+    {
+      "name": "sit",
+      "frames": [
+        "library/village-doctor/sit/0.png",
+        "library/village-doctor/sit/1.png",
+        "library/village-doctor/sit/2.png",
+        "library/village-doctor/sit/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": false
+    },
+    {
+      "name": "wave",
+      "frames": [
+        "library/village-doctor/wave/0.png",
+        "library/village-doctor/wave/1.png",
+        "library/village-doctor/wave/2.png",
+        "library/village-doctor/wave/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": false
+    },
+    {
+      "name": "carry",
+      "frames": [
+        "library/village-doctor/carry/0.png",
+        "library/village-doctor/carry/1.png",
+        "library/village-doctor/carry/2.png",
+        "library/village-doctor/carry/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": false
+    },
+    {
+      "name": "examine",
+      "frames": [
+        "library/village-doctor/examine/0.png",
+        "library/village-doctor/examine/1.png",
+        "library/village-doctor/examine/2.png",
+        "library/village-doctor/examine/3.png"
+      ],
+      "durationsMs": [
+        190,
+        160,
+        210,
+        190
+      ],
+      "loop": false
+    }
+  ],
+  "variants": [
+    "library/village-doctor/facing/se.png",
+    "library/village-doctor/facing/e.png",
+    "library/village-doctor/facing/ne.png",
+    "library/village-doctor/facing/n.png",
+    "library/village-doctor/facing/nw.png",
+    "library/village-doctor/facing/w.png",
+    "library/village-doctor/facing/sw.png"
+  ],
+  "editable": [
+    "library/village-doctor/source/far-arm.png",
+    "library/village-doctor/source/far-leg.png",
+    "library/village-doctor/source/near-leg.png",
+    "library/village-doctor/source/coat.png",
+    "library/village-doctor/source/near-arm.png",
+    "library/village-doctor/source/head.png",
+    "library/village-doctor/source/facing-hair-and-headwear.png",
+    "library/village-doctor/source/facing-face.png",
+    "library/village-doctor/source/facing-upper-garment.png",
+    "library/village-doctor/source/facing-sleeves-and-hands.png",
+    "library/village-doctor/source/facing-lower-garment.png",
+    "library/village-doctor/source/facing-footwear.png",
+    "library/village-doctor/source/idle-poses.png",
+    "library/village-doctor/source/gesture-talk.png",
+    "library/village-doctor/source/gesture-sit.png",
+    "library/village-doctor/source/gesture-wave.png",
+    "library/village-doctor/source/gesture-carry.png",
+    "library/village-doctor/source/social-contour.png",
+    "library/village-doctor/source/social-material.png",
+    "library/village-doctor/source/social-light.png",
+    "library/village-doctor/source/job-contour.png",
+    "library/village-doctor/source/job-material.png",
+    "library/village-doctor/source/job-light.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "facing": {
+    "s": "library/village-doctor/facing/s.png",
+    "se": "library/village-doctor/facing/se.png",
+    "e": "library/village-doctor/facing/e.png",
+    "ne": "library/village-doctor/facing/ne.png",
+    "n": "library/village-doctor/facing/n.png",
+    "nw": "library/village-doctor/facing/nw.png",
+    "w": "library/village-doctor/facing/w.png",
+    "sw": "library/village-doctor/facing/sw.png"
+  },
+  "walkDirections": [
+    "s",
+    "se",
+    "e",
+    "ne",
+    "n",
+    "nw",
+    "w",
+    "sw"
+  ],
+  "walkFrameCount": 8,
+  "stridePixels": 28,
+  "walkSheet": "library/village-doctor/walk-sheet.png",
+  "directionalIdle": {
+    "s": "idle",
+    "se": "idle-se",
+    "e": "idle-e",
+    "ne": "idle-ne",
+    "n": "idle-n",
+    "nw": "idle-nw",
+    "w": "idle-w",
+    "sw": "idle-sw"
+  },
+  "roleAction": "examine",
+  "collisionRectRelativeToPivot": [
+    -5,
+    -5,
+    10,
+    6
+  ],
+  "method": "Original costume turnaround, segmented native joint poses and occupational key cels",
+  "playable": false,
+  "rig": {
+    "frameSize": [
+      64,
+      64
+    ],
+    "pivot": [
+      32,
+      61
+    ],
+    "directionOrder": [
+      "s",
+      "se",
+      "e",
+      "ne",
+      "n",
+      "nw",
+      "w",
+      "sw"
+    ],
+    "walkFrames": 8,
+    "contacts": [
+      0,
+      4
+    ],
+    "walkingLayerOrder": [
+      "far-arm",
+      "far-leg",
+      "near-leg",
+      "coat",
+      "near-arm",
+      "head"
+    ],
+    "idleColumns": 6,
+    "facingColumns": 8,
+    "heightPx": 47,
+    "bodyType": "compact",
+    "authoredFacingCount": 8,
+    "socialRows": [
+      "talk",
+      "sit",
+      "wave",
+      "carry"
+    ],
+    "socialFrameCount": 4
+  },
+  "shadow": "library/village-doctor/shadow.png",
+  "sourceModel": "library/village-doctor/source/model.json",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

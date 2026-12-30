@@ -1,0 +1,50 @@
+{
+  "id": "brick-hearth",
+  "nameKo": "약탕 화덕",
+  "nameEn": "Tea Hearth",
+  "category": "furniture",
+  "regions": [
+    "workshop"
+  ],
+  "image": "library/brick-hearth/base.png",
+  "width": 64,
+  "height": 73,
+  "pivot": [
+    32,
+    72
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/brick-hearth/source/rear-top.png",
+    "library/brick-hearth/source/front-elevation.png",
+    "library/brick-hearth/source/fittings.png"
+  ],
+  "method": "Front elevation, horizontal top plane and removable fittings registered from original pixel-art material studies onto a common native grid",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -20,
+    -9,
+    40,
+    9
+  ],
+  "shadow": "library/brick-hearth/shadow.png",
+  "projection": {
+    "type": "orthographic",
+    "cameraYawDegrees": 0,
+    "cameraDepressionDegrees": 32,
+    "front": "south",
+    "screenEast": [
+      1,
+      0
+    ],
+    "screenNorth": [
+      0,
+      -1
+    ],
+    "topDepthPixels": 11
+  },
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

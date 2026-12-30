@@ -1,0 +1,37 @@
+{
+  "id": "linden-shield",
+  "planId": "planned-items-005",
+  "nameKo": "나무 방패",
+  "nameEn": "Linden Shield",
+  "category": "items",
+  "regions": [
+    "workshop"
+  ],
+  "image": "library/linden-shield/base.png",
+  "animations": [],
+  "variants": [],
+  "licenseStatus": "CC0-1.0",
+  "width": 48,
+  "height": 48,
+  "pivot": [
+    24,
+    24
+  ],
+  "editable": [
+    "library/linden-shield/source/deep.png",
+    "library/linden-shield/source/material.png",
+    "library/linden-shield/source/light.png"
+  ],
+  "method": "Occupied native cells, material-specific indexed palette and editable light planes",
+  "equipped": {
+    "image": "library/linden-shield/equipped.png",
+    "grip": [
+      11,
+      12
+    ],
+    "slot": "offhand"
+  },
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

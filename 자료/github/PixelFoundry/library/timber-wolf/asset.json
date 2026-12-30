@@ -1,0 +1,131 @@
+{
+  "id": "timber-wolf",
+  "planId": "planned-animals-007",
+  "nameKo": "늑대",
+  "nameEn": "Timber Wolf",
+  "category": "animals",
+  "regions": [
+    "mountain"
+  ],
+  "image": "library/timber-wolf/base.png",
+  "width": 78,
+  "height": 58,
+  "pivot": [
+    39,
+    56
+  ],
+  "animations": [
+    {
+      "name": "lope",
+      "frames": [
+        "library/timber-wolf/lope/0.png",
+        "library/timber-wolf/lope/1.png",
+        "library/timber-wolf/lope/2.png",
+        "library/timber-wolf/lope/3.png",
+        "library/timber-wolf/lope/4.png",
+        "library/timber-wolf/lope/5.png",
+        "library/timber-wolf/lope/6.png",
+        "library/timber-wolf/lope/7.png",
+        "library/timber-wolf/lope/8.png",
+        "library/timber-wolf/lope/9.png",
+        "library/timber-wolf/lope/10.png",
+        "library/timber-wolf/lope/11.png"
+      ],
+      "durationsMs": [
+        58,
+        58,
+        59,
+        58,
+        58,
+        59,
+        58,
+        58,
+        59,
+        58,
+        58,
+        59
+      ],
+      "loop": true
+    },
+    {
+      "name": "howl",
+      "frames": [
+        "library/timber-wolf/howl/0.png",
+        "library/timber-wolf/howl/1.png",
+        "library/timber-wolf/howl/2.png",
+        "library/timber-wolf/howl/3.png",
+        "library/timber-wolf/howl/4.png",
+        "library/timber-wolf/howl/5.png",
+        "library/timber-wolf/howl/6.png",
+        "library/timber-wolf/howl/7.png",
+        "library/timber-wolf/howl/8.png",
+        "library/timber-wolf/howl/9.png"
+      ],
+      "durationsMs": [
+        100,
+        95,
+        120,
+        135,
+        145,
+        180,
+        340,
+        130,
+        135,
+        145
+      ],
+      "loop": false
+    }
+  ],
+  "variants": [],
+  "editable": [
+    "library/timber-wolf/source/ink-shadows.png",
+    "library/timber-wolf/source/local-material.png",
+    "library/timber-wolf/source/key-light.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "sheet": "library/timber-wolf/sheet.png",
+  "behavior": "howl",
+  "locomotion": "lope",
+  "movable": true,
+  "collisionRectRelativeToPivot": [
+    -11,
+    -5,
+    22,
+    6
+  ],
+  "method": "Four limb chains with planted contact intervals, rigid coat markings and native pixel joints",
+  "shadow": "library/timber-wolf/shadow.png",
+  "sourceModel": "library/timber-wolf/source/model.json",
+  "motionProfile": {
+    "facing": "e",
+    "stridePixels": 34,
+    "grounded": true,
+    "contacts": [
+      {
+        "leg": "far hind",
+        "startsAt": 0.98,
+        "stanceFraction": 0.47
+      },
+      {
+        "leg": "far fore",
+        "startsAt": 0.47,
+        "stanceFraction": 0.47
+      },
+      {
+        "leg": "near hind",
+        "startsAt": 0.84,
+        "stanceFraction": 0.47
+      },
+      {
+        "leg": "near fore",
+        "startsAt": 0.33,
+        "stanceFraction": 0.47
+      }
+    ],
+    "restClip": null,
+    "restImage": "library/timber-wolf/base.png"
+  },
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

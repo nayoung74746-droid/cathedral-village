@@ -1,0 +1,133 @@
+{
+  "id": "quest-ledger",
+  "planId": "planned-ui-011",
+  "nameKo": "의뢰 수첩",
+  "nameEn": "Quest Ledger",
+  "category": "ui",
+  "regions": [
+    "village",
+    "residential"
+  ],
+  "width": 130,
+  "height": 98,
+  "pivot": [
+    0,
+    0
+  ],
+  "image": "library/quest-ledger/base.png",
+  "animations": [],
+  "variants": [
+    "library/quest-ledger/states/focused.png",
+    "library/quest-ledger/states/disabled.png"
+  ],
+  "transitions": [],
+  "editable": [
+    "library/quest-ledger/source/backplate.png",
+    "library/quest-ledger/source/controls.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "components": {
+    "binding": {
+      "image": "library/quest-ledger/parts/binding.png",
+      "width": 22,
+      "height": 19,
+      "positions": [
+        [
+          10,
+          7
+        ]
+      ]
+    },
+    "seal-well": {
+      "image": "library/quest-ledger/parts/seal-well.png",
+      "width": 12,
+      "height": 12,
+      "positions": [
+        [
+          10,
+          31
+        ],
+        [
+          10,
+          50
+        ],
+        [
+          10,
+          69
+        ]
+      ]
+    },
+    "marked": {
+      "image": "library/quest-ledger/parts/marked.png",
+      "width": 9,
+      "height": 6,
+      "positions": [
+        [
+          12,
+          33
+        ]
+      ]
+    },
+    "note": {
+      "image": "library/quest-ledger/parts/note.png",
+      "width": 8,
+      "height": 7,
+      "positions": [
+        [
+          12,
+          52
+        ],
+        [
+          12,
+          71
+        ]
+      ]
+    }
+  },
+  "textAreas": {
+    "journal-title": [
+      39,
+      11,
+      73,
+      8
+    ],
+    "quest-0": [
+      31,
+      32,
+      80,
+      9
+    ],
+    "quest-1": [
+      31,
+      51,
+      80,
+      9
+    ],
+    "quest-2": [
+      31,
+      70,
+      80,
+      9
+    ]
+  },
+  "slots": {},
+  "scalableFrame": {
+    "image": "library/quest-ledger/parts/scalable-frame.png",
+    "nineSlice": {
+      "left": 7,
+      "top": 7,
+      "right": 7,
+      "bottom": 7
+    },
+    "tileCenter": true
+  },
+  "states": {
+    "normal": "library/quest-ledger/base.png",
+    "focused": "library/quest-ledger/states/focused.png",
+    "disabled": "library/quest-ledger/states/disabled.png"
+  },
+  "method": "Native nine-slice materials and silhouettes, individually registered ornaments, separately addressable controls and localized text bounds",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

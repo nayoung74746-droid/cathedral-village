@@ -1,0 +1,87 @@
+{
+  "id": "bamboo-thicket",
+  "planId": "planned-nature-006",
+  "nameKo": "대나무 군락",
+  "nameEn": "Bamboo Thicket",
+  "category": "nature",
+  "regions": [
+    "forest"
+  ],
+  "image": "library/bamboo-thicket/base.png",
+  "width": 105,
+  "height": 130,
+  "pivot": [
+    52,
+    125
+  ],
+  "animations": [
+    {
+      "name": "wind",
+      "frames": [
+        "library/bamboo-thicket/wind/0.png",
+        "library/bamboo-thicket/wind/1.png",
+        "library/bamboo-thicket/wind/2.png",
+        "library/bamboo-thicket/wind/3.png",
+        "library/bamboo-thicket/wind/4.png",
+        "library/bamboo-thicket/wind/5.png",
+        "library/bamboo-thicket/wind/6.png",
+        "library/bamboo-thicket/wind/7.png",
+        "library/bamboo-thicket/wind/8.png",
+        "library/bamboo-thicket/wind/9.png",
+        "library/bamboo-thicket/wind/10.png",
+        "library/bamboo-thicket/wind/11.png",
+        "library/bamboo-thicket/wind/12.png",
+        "library/bamboo-thicket/wind/13.png",
+        "library/bamboo-thicket/wind/14.png",
+        "library/bamboo-thicket/wind/15.png",
+        "library/bamboo-thicket/wind/16.png",
+        "library/bamboo-thicket/wind/17.png",
+        "library/bamboo-thicket/wind/18.png",
+        "library/bamboo-thicket/wind/19.png"
+      ],
+      "durationsMs": [
+        462,
+        121,
+        182,
+        234,
+        244,
+        243,
+        243,
+        244,
+        243,
+        244,
+        243,
+        243,
+        244,
+        243,
+        243,
+        244,
+        243,
+        234,
+        182,
+        121
+      ],
+      "loop": true,
+      "sheet": "library/bamboo-thicket/wind-sheet.png",
+      "rig": "library/bamboo-thicket/source/wind-rig.json"
+    }
+  ],
+  "variants": [],
+  "editable": [
+    "library/bamboo-thicket/source/shadow-ink.png",
+    "library/bamboo-thicket/source/body-color.png",
+    "library/bamboo-thicket/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -19,
+    -12,
+    42,
+    12
+  ],
+  "shadow": "library/bamboo-thicket/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

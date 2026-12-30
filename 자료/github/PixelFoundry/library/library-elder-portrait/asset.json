@@ -1,0 +1,41 @@
+{
+  "id": "library-elder-portrait",
+  "planId": "planned-portraits-009",
+  "nameKo": "도서관장 표정",
+  "nameEn": "Library Elder Expressions",
+  "category": "portraits",
+  "regions": [
+    "residential"
+  ],
+  "image": "library/library-elder-portrait/base.png",
+  "width": 128,
+  "height": 128,
+  "pivot": [
+    64,
+    125
+  ],
+  "animations": [],
+  "variants": [
+    "library/library-elder-portrait/laughing.png",
+    "library/library-elder-portrait/determined.png",
+    "library/library-elder-portrait/embarrassed.png"
+  ],
+  "editable": [
+    "library/library-elder-portrait/source/collar-and-costume.png",
+    "library/library-elder-portrait/source/head-and-face.png",
+    "library/library-elder-portrait/source/lit-details.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "subjectId": "library-elder",
+  "expressions": {
+    "base": "library/library-elder-portrait/base.png",
+    "laughing": "library/library-elder-portrait/laughing.png",
+    "determined": "library/library-elder-portrait/determined.png",
+    "embarrassed": "library/library-elder-portrait/embarrassed.png"
+  },
+  "method": "Four separate bust expressions, registered to a shared native pixel palette",
+  "sourceModel": "library/library-elder-portrait/source/model.json",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

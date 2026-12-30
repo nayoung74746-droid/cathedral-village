@@ -1,0 +1,106 @@
+{
+  "id": "linen-bed",
+  "nameKo": "리넨 침대",
+  "nameEn": "Linen Cot",
+  "category": "furniture",
+  "regions": [
+    "workshop"
+  ],
+  "image": "library/linen-bed/base.png",
+  "width": 52,
+  "height": 69,
+  "pivot": [
+    26,
+    68
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/linen-bed/source/frame.png",
+    "library/linen-bed/source/ticking.png",
+    "library/linen-bed/source/quilt.png"
+  ],
+  "method": "Plane-registered pixel art with separate walnut frame, pillow ticking and embroidered quilt cels",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -21,
+    -35,
+    42,
+    36
+  ],
+  "shadow": "library/linen-bed/shadow.png",
+  "projection": {
+    "type": "orthographic",
+    "cameraYawDegrees": 0,
+    "cameraDepressionDegrees": 32,
+    "front": "south",
+    "screenEast": [
+      1,
+      0
+    ],
+    "screenNorth": [
+      0,
+      -1
+    ],
+    "landmarks": {
+      "headboardEnds": [
+        [
+          3,
+          12
+        ],
+        [
+          48,
+          12
+        ]
+      ],
+      "footboardEnds": [
+        [
+          3,
+          59
+        ],
+        [
+          48,
+          59
+        ]
+      ],
+      "leftRail": [
+        [
+          3,
+          14
+        ],
+        [
+          3,
+          47
+        ]
+      ],
+      "rightRail": [
+        [
+          48,
+          14
+        ],
+        [
+          48,
+          47
+        ]
+      ],
+      "frontSoles": [
+        [
+          5,
+          67
+        ],
+        [
+          46,
+          67
+        ]
+      ]
+    },
+    "layerOrder": [
+      "library/linen-bed/source/frame.png",
+      "library/linen-bed/source/ticking.png",
+      "library/linen-bed/source/quilt.png"
+    ]
+  },
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "woven-rug",
+  "nameKo": "쪽빛 직조 러그",
+  "nameEn": "Indigo Woven Rug",
+  "category": "furniture",
+  "regions": [
+    "workshop"
+  ],
+  "image": "library/woven-rug/base.png",
+  "width": 93,
+  "height": 43,
+  "pivot": [
+    46,
+    42
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/woven-rug/source/deep.png",
+    "library/woven-rug/source/material.png",
+    "library/woven-rug/source/light.png"
+  ],
+  "method": "Pixel-art master, occupied-cell reconstruction, indexed material and lighting cels",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -29,
+    -6,
+    58,
+    6
+  ],
+  "shadow": "library/woven-rug/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

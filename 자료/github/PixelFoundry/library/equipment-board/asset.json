@@ -1,0 +1,194 @@
+{
+  "id": "equipment-board",
+  "planId": "planned-ui-004",
+  "nameKo": "장비 창",
+  "nameEn": "Equipment Board",
+  "category": "ui",
+  "regions": [
+    "workshop",
+    "farm"
+  ],
+  "width": 116,
+  "height": 96,
+  "pivot": [
+    0,
+    0
+  ],
+  "image": "library/equipment-board/base.png",
+  "animations": [],
+  "variants": [
+    "library/equipment-board/states/focused.png",
+    "library/equipment-board/states/disabled.png"
+  ],
+  "transitions": [],
+  "editable": [
+    "library/equipment-board/source/backplate.png",
+    "library/equipment-board/source/controls.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "components": {
+    "satchel-tab": {
+      "image": "library/equipment-board/parts/satchel-tab.png",
+      "width": 15,
+      "height": 13,
+      "positions": [
+        [
+          8,
+          6
+        ]
+      ]
+    },
+    "paper-doll": {
+      "image": "library/equipment-board/parts/paper-doll.png",
+      "width": 24,
+      "height": 53,
+      "positions": [
+        [
+          44,
+          28
+        ]
+      ]
+    },
+    "socket-0": {
+      "image": "library/equipment-board/parts/socket-0.png",
+      "width": 22,
+      "height": 22,
+      "positions": [
+        [
+          10,
+          29
+        ]
+      ]
+    },
+    "gear-0": {
+      "image": "library/equipment-board/parts/gear-0.png",
+      "width": 14,
+      "height": 11,
+      "positions": [
+        [
+          14,
+          33
+        ]
+      ]
+    },
+    "socket-1": {
+      "image": "library/equipment-board/parts/socket-1.png",
+      "width": 22,
+      "height": 22,
+      "positions": [
+        [
+          10,
+          56
+        ]
+      ]
+    },
+    "gear-1": {
+      "image": "library/equipment-board/parts/gear-1.png",
+      "width": 14,
+      "height": 13,
+      "positions": [
+        [
+          14,
+          60
+        ]
+      ]
+    },
+    "socket-2": {
+      "image": "library/equipment-board/parts/socket-2.png",
+      "width": 22,
+      "height": 22,
+      "positions": [
+        [
+          84,
+          29
+        ]
+      ]
+    },
+    "gear-2": {
+      "image": "library/equipment-board/parts/gear-2.png",
+      "width": 14,
+      "height": 11,
+      "positions": [
+        [
+          88,
+          33
+        ]
+      ]
+    },
+    "socket-3": {
+      "image": "library/equipment-board/parts/socket-3.png",
+      "width": 22,
+      "height": 22,
+      "positions": [
+        [
+          84,
+          56
+        ]
+      ]
+    },
+    "gear-3": {
+      "image": "library/equipment-board/parts/gear-3.png",
+      "width": 11,
+      "height": 14,
+      "positions": [
+        [
+          88,
+          60
+        ]
+      ]
+    }
+  },
+  "textAreas": {
+    "heading": [
+      30,
+      8,
+      74,
+      10
+    ]
+  },
+  "slots": {
+    "socket-0": [
+      13,
+      32,
+      16,
+      16
+    ],
+    "socket-1": [
+      13,
+      59,
+      16,
+      16
+    ],
+    "socket-2": [
+      87,
+      32,
+      16,
+      16
+    ],
+    "socket-3": [
+      87,
+      59,
+      16,
+      16
+    ]
+  },
+  "scalableFrame": {
+    "image": "library/equipment-board/parts/scalable-frame.png",
+    "nineSlice": {
+      "left": 7,
+      "top": 7,
+      "right": 7,
+      "bottom": 7
+    },
+    "tileCenter": true
+  },
+  "states": {
+    "normal": "library/equipment-board/base.png",
+    "focused": "library/equipment-board/states/focused.png",
+    "disabled": "library/equipment-board/states/disabled.png"
+  },
+  "method": "Native nine-slice materials and silhouettes, individually registered ornaments, separately addressable controls and localized text bounds",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

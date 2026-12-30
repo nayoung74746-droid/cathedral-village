@@ -1,0 +1,166 @@
+{
+  "id": "settings-folio",
+  "planId": "planned-ui-003",
+  "nameKo": "설정 창",
+  "nameEn": "Settings Folio",
+  "category": "ui",
+  "regions": [
+    "workshop",
+    "village"
+  ],
+  "width": 124,
+  "height": 88,
+  "pivot": [
+    0,
+    0
+  ],
+  "image": "library/settings-folio/base.png",
+  "animations": [],
+  "variants": [
+    "library/settings-folio/states/focused.png",
+    "library/settings-folio/states/disabled.png"
+  ],
+  "transitions": [],
+  "editable": [
+    "library/settings-folio/source/backplate.png",
+    "library/settings-folio/source/controls.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "components": {
+    "book-tab": {
+      "image": "library/settings-folio/parts/book-tab.png",
+      "width": 16,
+      "height": 14,
+      "positions": [
+        [
+          8,
+          6
+        ]
+      ]
+    },
+    "sound-glyph": {
+      "image": "library/settings-folio/parts/sound-glyph.png",
+      "width": 9,
+      "height": 8,
+      "positions": [
+        [
+          12,
+          34
+        ]
+      ]
+    },
+    "sound-track": {
+      "image": "library/settings-folio/parts/sound-track.png",
+      "width": 73,
+      "height": 10,
+      "positions": [
+        [
+          33,
+          34
+        ]
+      ]
+    },
+    "sound-thumb": {
+      "image": "library/settings-folio/parts/sound-thumb.png",
+      "width": 6,
+      "height": 14,
+      "positions": [
+        [
+          79,
+          32
+        ]
+      ]
+    },
+    "brightness-glyph": {
+      "image": "library/settings-folio/parts/brightness-glyph.png",
+      "width": 7,
+      "height": 7,
+      "positions": [
+        [
+          12,
+          55
+        ]
+      ]
+    },
+    "brightness-track": {
+      "image": "library/settings-folio/parts/brightness-track.png",
+      "width": 73,
+      "height": 10,
+      "positions": [
+        [
+          33,
+          55
+        ]
+      ]
+    },
+    "brightness-thumb": {
+      "image": "library/settings-folio/parts/brightness-thumb.png",
+      "width": 6,
+      "height": 14,
+      "positions": [
+        [
+          61,
+          53
+        ]
+      ]
+    }
+  },
+  "textAreas": {
+    "heading": [
+      33,
+      7,
+      78,
+      9
+    ],
+    "footer": [
+      18,
+      73,
+      88,
+      7
+    ]
+  },
+  "slots": {},
+  "scalableFrame": {
+    "image": "library/settings-folio/parts/scalable-frame.png",
+    "nineSlice": {
+      "left": 7,
+      "top": 7,
+      "right": 7,
+      "bottom": 7
+    },
+    "tileCenter": true
+  },
+  "meters": {
+    "sound": {
+      "track": "sound-track",
+      "fill": "library/settings-folio/parts/sound-fill.png",
+      "rect": [
+        36,
+        36,
+        67,
+        5
+      ],
+      "axis": "x"
+    },
+    "brightness": {
+      "track": "brightness-track",
+      "fill": "library/settings-folio/parts/brightness-fill.png",
+      "rect": [
+        36,
+        57,
+        67,
+        5
+      ],
+      "axis": "x"
+    }
+  },
+  "states": {
+    "normal": "library/settings-folio/base.png",
+    "focused": "library/settings-folio/states/focused.png",
+    "disabled": "library/settings-folio/states/disabled.png"
+  },
+  "method": "Native nine-slice materials and silhouettes, individually registered ornaments, separately addressable controls and localized text bounds",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

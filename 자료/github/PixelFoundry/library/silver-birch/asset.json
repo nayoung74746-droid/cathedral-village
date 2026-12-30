@@ -1,0 +1,87 @@
+{
+  "id": "silver-birch",
+  "planId": "planned-nature-001",
+  "nameKo": "은백 자작나무",
+  "nameEn": "Silver Birch",
+  "category": "nature",
+  "regions": [
+    "forest"
+  ],
+  "image": "library/silver-birch/base.png",
+  "width": 112,
+  "height": 160,
+  "pivot": [
+    56,
+    155
+  ],
+  "animations": [
+    {
+      "name": "wind",
+      "frames": [
+        "library/silver-birch/wind/0.png",
+        "library/silver-birch/wind/1.png",
+        "library/silver-birch/wind/2.png",
+        "library/silver-birch/wind/3.png",
+        "library/silver-birch/wind/4.png",
+        "library/silver-birch/wind/5.png",
+        "library/silver-birch/wind/6.png",
+        "library/silver-birch/wind/7.png",
+        "library/silver-birch/wind/8.png",
+        "library/silver-birch/wind/9.png",
+        "library/silver-birch/wind/10.png",
+        "library/silver-birch/wind/11.png",
+        "library/silver-birch/wind/12.png",
+        "library/silver-birch/wind/13.png",
+        "library/silver-birch/wind/14.png",
+        "library/silver-birch/wind/15.png",
+        "library/silver-birch/wind/16.png",
+        "library/silver-birch/wind/17.png",
+        "library/silver-birch/wind/18.png",
+        "library/silver-birch/wind/19.png"
+      ],
+      "durationsMs": [
+        487,
+        127,
+        192,
+        247,
+        256,
+        256,
+        257,
+        256,
+        256,
+        257,
+        256,
+        256,
+        256,
+        257,
+        256,
+        256,
+        257,
+        246,
+        192,
+        127
+      ],
+      "loop": true,
+      "sheet": "library/silver-birch/wind-sheet.png",
+      "rig": "library/silver-birch/source/wind-rig.json"
+    }
+  ],
+  "variants": [],
+  "editable": [
+    "library/silver-birch/source/shadow-ink.png",
+    "library/silver-birch/source/body-color.png",
+    "library/silver-birch/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -23,
+    -15,
+    28,
+    15
+  ],
+  "shadow": "library/silver-birch/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

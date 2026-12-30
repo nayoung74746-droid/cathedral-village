@@ -1,0 +1,164 @@
+{
+  "schema": "PixelFoundry branch rig 1",
+  "imageSize": [
+    97,
+    110
+  ],
+  "medium": "current",
+  "cycleMs": 5250,
+  "exposures": 24,
+  "pins": [
+    {
+      "path": [
+        [
+          19,
+          103
+        ],
+        [
+          22,
+          96
+        ],
+        [
+          22,
+          87
+        ]
+      ],
+      "radius": 3.0
+    },
+    {
+      "path": [
+        [
+          29,
+          101
+        ],
+        [
+          31,
+          94
+        ]
+      ],
+      "radius": 3.0
+    }
+  ],
+  "branches": [
+    {
+      "name": "rear narrow blade",
+      "path": [
+        [
+          21,
+          88
+        ],
+        [
+          10,
+          54
+        ],
+        [
+          21,
+          23
+        ]
+      ],
+      "radius": 8.0,
+      "degrees": 3.8,
+      "lag": 0.03
+    },
+    {
+      "name": " broad golden blade",
+      "path": [
+        [
+          22,
+          88
+        ],
+        [
+          18,
+          34
+        ],
+        [
+          44,
+          6
+        ]
+      ],
+      "radius": 12.0,
+      "degrees": 4.0,
+      "lag": 0.038
+    },
+    {
+      "name": " upper flowing tip",
+      "path": [
+        [
+          24,
+          53
+        ],
+        [
+          46,
+          22
+        ],
+        [
+          73,
+          8
+        ]
+      ],
+      "radius": 10.0,
+      "degrees": 4.6,
+      "lag": 0.109
+    },
+    {
+      "name": " mid canopy ribbons",
+      "path": [
+        [
+          23,
+          68
+        ],
+        [
+          51,
+          43
+        ],
+        [
+          87,
+          20
+        ]
+      ],
+      "radius": 10.0,
+      "degrees": 4.7,
+      "lag": 0.105
+    },
+    {
+      "name": " eastern blade",
+      "path": [
+        [
+          31,
+          89
+        ],
+        [
+          49,
+          63
+        ],
+        [
+          81,
+          46
+        ]
+      ],
+      "radius": 10.0,
+      "degrees": 4.8,
+      "lag": 0.114
+    },
+    {
+      "name": " low east ribbon",
+      "path": [
+        [
+          31,
+          92
+        ],
+        [
+          44,
+          75
+        ],
+        [
+          61,
+          72
+        ]
+      ],
+      "radius": 8.0,
+      "degrees": 5.7,
+      "lag": 0.079
+    }
+  ]
+}

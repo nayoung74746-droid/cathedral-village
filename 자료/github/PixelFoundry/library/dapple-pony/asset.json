@@ -1,0 +1,131 @@
+{
+  "id": "dapple-pony",
+  "planId": "planned-animals-012",
+  "nameKo": "조랑말",
+  "nameEn": "Dapple Pony",
+  "category": "animals",
+  "regions": [
+    "farm"
+  ],
+  "image": "library/dapple-pony/base.png",
+  "width": 88,
+  "height": 71,
+  "pivot": [
+    44,
+    69
+  ],
+  "animations": [
+    {
+      "name": "trot",
+      "frames": [
+        "library/dapple-pony/trot/0.png",
+        "library/dapple-pony/trot/1.png",
+        "library/dapple-pony/trot/2.png",
+        "library/dapple-pony/trot/3.png",
+        "library/dapple-pony/trot/4.png",
+        "library/dapple-pony/trot/5.png",
+        "library/dapple-pony/trot/6.png",
+        "library/dapple-pony/trot/7.png",
+        "library/dapple-pony/trot/8.png",
+        "library/dapple-pony/trot/9.png",
+        "library/dapple-pony/trot/10.png",
+        "library/dapple-pony/trot/11.png"
+      ],
+      "durationsMs": [
+        60,
+        61,
+        61,
+        61,
+        61,
+        61,
+        60,
+        61,
+        61,
+        61,
+        61,
+        61
+      ],
+      "loop": true
+    },
+    {
+      "name": "paw-earth",
+      "frames": [
+        "library/dapple-pony/paw-earth/0.png",
+        "library/dapple-pony/paw-earth/1.png",
+        "library/dapple-pony/paw-earth/2.png",
+        "library/dapple-pony/paw-earth/3.png",
+        "library/dapple-pony/paw-earth/4.png",
+        "library/dapple-pony/paw-earth/5.png",
+        "library/dapple-pony/paw-earth/6.png",
+        "library/dapple-pony/paw-earth/7.png",
+        "library/dapple-pony/paw-earth/8.png",
+        "library/dapple-pony/paw-earth/9.png"
+      ],
+      "durationsMs": [
+        105,
+        75,
+        80,
+        105,
+        60,
+        65,
+        120,
+        130,
+        95,
+        125
+      ],
+      "loop": false
+    }
+  ],
+  "variants": [],
+  "editable": [
+    "library/dapple-pony/source/ink-shadows.png",
+    "library/dapple-pony/source/local-material.png",
+    "library/dapple-pony/source/key-light.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "sheet": "library/dapple-pony/sheet.png",
+  "behavior": "paw-earth",
+  "locomotion": "trot",
+  "movable": true,
+  "collisionRectRelativeToPivot": [
+    -12,
+    -5,
+    24,
+    6
+  ],
+  "method": "Four limb chains with planted contact intervals, rigid coat markings and native pixel joints",
+  "shadow": "library/dapple-pony/shadow.png",
+  "sourceModel": "library/dapple-pony/source/model.json",
+  "motionProfile": {
+    "facing": "e",
+    "stridePixels": 34,
+    "grounded": true,
+    "contacts": [
+      {
+        "leg": "far hind",
+        "startsAt": 0.5,
+        "stanceFraction": 0.49
+      },
+      {
+        "leg": "far fore",
+        "startsAt": 0.0,
+        "stanceFraction": 0.49
+      },
+      {
+        "leg": "near hind",
+        "startsAt": 0.0,
+        "stanceFraction": 0.49
+      },
+      {
+        "leg": "near fore",
+        "startsAt": 0.5,
+        "stanceFraction": 0.49
+      }
+    ],
+    "restClip": null,
+    "restImage": "library/dapple-pony/base.png"
+  },
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

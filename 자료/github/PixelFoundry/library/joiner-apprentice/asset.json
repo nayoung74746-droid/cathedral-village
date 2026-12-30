@@ -1,0 +1,1027 @@
+{
+  "id": "joiner-apprentice",
+  "planId": "planned-characters-005",
+  "nameKo": "견습 목수",
+  "nameEn": "Joiner's Apprentice",
+  "category": "characters",
+  "regions": [
+    "workshop"
+  ],
+  "image": "library/joiner-apprentice/base.png",
+  "width": 64,
+  "height": 64,
+  "pivot": [
+    32,
+    61
+  ],
+  "animations": [
+    {
+      "name": "walk-s",
+      "frames": [
+        "library/joiner-apprentice/walk-s/0.png",
+        "library/joiner-apprentice/walk-s/1.png",
+        "library/joiner-apprentice/walk-s/2.png",
+        "library/joiner-apprentice/walk-s/3.png",
+        "library/joiner-apprentice/walk-s/4.png",
+        "library/joiner-apprentice/walk-s/5.png",
+        "library/joiner-apprentice/walk-s/6.png",
+        "library/joiner-apprentice/walk-s/7.png"
+      ],
+      "durationsMs": [
+        66,
+        66,
+        66,
+        66,
+        66,
+        66,
+        66,
+        66
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle",
+      "frames": [
+        "library/joiner-apprentice/idle/0.png",
+        "library/joiner-apprentice/idle/1.png",
+        "library/joiner-apprentice/idle/2.png",
+        "library/joiner-apprentice/idle/3.png",
+        "library/joiner-apprentice/idle/4.png",
+        "library/joiner-apprentice/idle/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "run-s",
+      "frames": [
+        "library/joiner-apprentice/run-s/0.png",
+        "library/joiner-apprentice/run-s/1.png",
+        "library/joiner-apprentice/run-s/2.png",
+        "library/joiner-apprentice/run-s/3.png",
+        "library/joiner-apprentice/run-s/4.png",
+        "library/joiner-apprentice/run-s/5.png",
+        "library/joiner-apprentice/run-s/6.png",
+        "library/joiner-apprentice/run-s/7.png"
+      ],
+      "durationsMs": [
+        52,
+        52,
+        52,
+        52,
+        52,
+        52,
+        52,
+        52
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-se",
+      "frames": [
+        "library/joiner-apprentice/walk-se/0.png",
+        "library/joiner-apprentice/walk-se/1.png",
+        "library/joiner-apprentice/walk-se/2.png",
+        "library/joiner-apprentice/walk-se/3.png",
+        "library/joiner-apprentice/walk-se/4.png",
+        "library/joiner-apprentice/walk-se/5.png",
+        "library/joiner-apprentice/walk-se/6.png",
+        "library/joiner-apprentice/walk-se/7.png"
+      ],
+      "durationsMs": [
+        66,
+        66,
+        66,
+        66,
+        66,
+        66,
+        66,
+        66
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-se",
+      "frames": [
+        "library/joiner-apprentice/idle-se/0.png",
+        "library/joiner-apprentice/idle-se/1.png",
+        "library/joiner-apprentice/idle-se/2.png",
+        "library/joiner-apprentice/idle-se/3.png",
+        "library/joiner-apprentice/idle-se/4.png",
+        "library/joiner-apprentice/idle-se/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "run-se",
+      "frames": [
+        "library/joiner-apprentice/run-se/0.png",
+        "library/joiner-apprentice/run-se/1.png",
+        "library/joiner-apprentice/run-se/2.png",
+        "library/joiner-apprentice/run-se/3.png",
+        "library/joiner-apprentice/run-se/4.png",
+        "library/joiner-apprentice/run-se/5.png",
+        "library/joiner-apprentice/run-se/6.png",
+        "library/joiner-apprentice/run-se/7.png"
+      ],
+      "durationsMs": [
+        52,
+        52,
+        52,
+        52,
+        52,
+        52,
+        52,
+        52
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-e",
+      "frames": [
+        "library/joiner-apprentice/walk-e/0.png",
+        "library/joiner-apprentice/walk-e/1.png",
+        "library/joiner-apprentice/walk-e/2.png",
+        "library/joiner-apprentice/walk-e/3.png",
+        "library/joiner-apprentice/walk-e/4.png",
+        "library/joiner-apprentice/walk-e/5.png",
+        "library/joiner-apprentice/walk-e/6.png",
+        "library/joiner-apprentice/walk-e/7.png"
+      ],
+      "durationsMs": [
+        66,
+        66,
+        66,
+        66,
+        66,
+        66,
+        66,
+        66
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-e",
+      "frames": [
+        "library/joiner-apprentice/idle-e/0.png",
+        "library/joiner-apprentice/idle-e/1.png",
+        "library/joiner-apprentice/idle-e/2.png",
+        "library/joiner-apprentice/idle-e/3.png",
+        "library/joiner-apprentice/idle-e/4.png",
+        "library/joiner-apprentice/idle-e/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "run-e",
+      "frames": [
+        "library/joiner-apprentice/run-e/0.png",
+        "library/joiner-apprentice/run-e/1.png",
+        "library/joiner-apprentice/run-e/2.png",
+        "library/joiner-apprentice/run-e/3.png",
+        "library/joiner-apprentice/run-e/4.png",
+        "library/joiner-apprentice/run-e/5.png",
+        "library/joiner-apprentice/run-e/6.png",
+        "library/joiner-apprentice/run-e/7.png"
+      ],
+      "durationsMs": [
+        52,
+        52,
+        52,
+        52,
+        52,
+        52,
+        52,
+        52
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-ne",
+      "frames": [
+        "library/joiner-apprentice/walk-ne/0.png",
+        "library/joiner-apprentice/walk-ne/1.png",
+        "library/joiner-apprentice/walk-ne/2.png",
+        "library/joiner-apprentice/walk-ne/3.png",
+        "library/joiner-apprentice/walk-ne/4.png",
+        "library/joiner-apprentice/walk-ne/5.png",
+        "library/joiner-apprentice/walk-ne/6.png",
+        "library/joiner-apprentice/walk-ne/7.png"
+      ],
+      "durationsMs": [
+        66,
+        66,
+        66,
+        66,
+        66,
+        66,
+        66,
+        66
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-ne",
+      "frames": [
+        "library/joiner-apprentice/idle-ne/0.png",
+        "library/joiner-apprentice/idle-ne/1.png",
+        "library/joiner-apprentice/idle-ne/2.png",
+        "library/joiner-apprentice/idle-ne/3.png",
+        "library/joiner-apprentice/idle-ne/4.png",
+        "library/joiner-apprentice/idle-ne/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "run-ne",
+      "frames": [
+        "library/joiner-apprentice/run-ne/0.png",
+        "library/joiner-apprentice/run-ne/1.png",
+        "library/joiner-apprentice/run-ne/2.png",
+        "library/joiner-apprentice/run-ne/3.png",
+        "library/joiner-apprentice/run-ne/4.png",
+        "library/joiner-apprentice/run-ne/5.png",
+        "library/joiner-apprentice/run-ne/6.png",
+        "library/joiner-apprentice/run-ne/7.png"
+      ],
+      "durationsMs": [
+        52,
+        52,
+        52,
+        52,
+        52,
+        52,
+        52,
+        52
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-n",
+      "frames": [
+        "library/joiner-apprentice/walk-n/0.png",
+        "library/joiner-apprentice/walk-n/1.png",
+        "library/joiner-apprentice/walk-n/2.png",
+        "library/joiner-apprentice/walk-n/3.png",
+        "library/joiner-apprentice/walk-n/4.png",
+        "library/joiner-apprentice/walk-n/5.png",
+        "library/joiner-apprentice/walk-n/6.png",
+        "library/joiner-apprentice/walk-n/7.png"
+      ],
+      "durationsMs": [
+        66,
+        66,
+        66,
+        66,
+        66,
+        66,
+        66,
+        66
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-n",
+      "frames": [
+        "library/joiner-apprentice/idle-n/0.png",
+        "library/joiner-apprentice/idle-n/1.png",
+        "library/joiner-apprentice/idle-n/2.png",
+        "library/joiner-apprentice/idle-n/3.png",
+        "library/joiner-apprentice/idle-n/4.png",
+        "library/joiner-apprentice/idle-n/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "run-n",
+      "frames": [
+        "library/joiner-apprentice/run-n/0.png",
+        "library/joiner-apprentice/run-n/1.png",
+        "library/joiner-apprentice/run-n/2.png",
+        "library/joiner-apprentice/run-n/3.png",
+        "library/joiner-apprentice/run-n/4.png",
+        "library/joiner-apprentice/run-n/5.png",
+        "library/joiner-apprentice/run-n/6.png",
+        "library/joiner-apprentice/run-n/7.png"
+      ],
+      "durationsMs": [
+        52,
+        52,
+        52,
+        52,
+        52,
+        52,
+        52,
+        52
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-nw",
+      "frames": [
+        "library/joiner-apprentice/walk-nw/0.png",
+        "library/joiner-apprentice/walk-nw/1.png",
+        "library/joiner-apprentice/walk-nw/2.png",
+        "library/joiner-apprentice/walk-nw/3.png",
+        "library/joiner-apprentice/walk-nw/4.png",
+        "library/joiner-apprentice/walk-nw/5.png",
+        "library/joiner-apprentice/walk-nw/6.png",
+        "library/joiner-apprentice/walk-nw/7.png"
+      ],
+      "durationsMs": [
+        66,
+        66,
+        66,
+        66,
+        66,
+        66,
+        66,
+        66
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-nw",
+      "frames": [
+        "library/joiner-apprentice/idle-nw/0.png",
+        "library/joiner-apprentice/idle-nw/1.png",
+        "library/joiner-apprentice/idle-nw/2.png",
+        "library/joiner-apprentice/idle-nw/3.png",
+        "library/joiner-apprentice/idle-nw/4.png",
+        "library/joiner-apprentice/idle-nw/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "run-nw",
+      "frames": [
+        "library/joiner-apprentice/run-nw/0.png",
+        "library/joiner-apprentice/run-nw/1.png",
+        "library/joiner-apprentice/run-nw/2.png",
+        "library/joiner-apprentice/run-nw/3.png",
+        "library/joiner-apprentice/run-nw/4.png",
+        "library/joiner-apprentice/run-nw/5.png",
+        "library/joiner-apprentice/run-nw/6.png",
+        "library/joiner-apprentice/run-nw/7.png"
+      ],
+      "durationsMs": [
+        52,
+        52,
+        52,
+        52,
+        52,
+        52,
+        52,
+        52
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-w",
+      "frames": [
+        "library/joiner-apprentice/walk-w/0.png",
+        "library/joiner-apprentice/walk-w/1.png",
+        "library/joiner-apprentice/walk-w/2.png",
+        "library/joiner-apprentice/walk-w/3.png",
+        "library/joiner-apprentice/walk-w/4.png",
+        "library/joiner-apprentice/walk-w/5.png",
+        "library/joiner-apprentice/walk-w/6.png",
+        "library/joiner-apprentice/walk-w/7.png"
+      ],
+      "durationsMs": [
+        66,
+        66,
+        66,
+        66,
+        66,
+        66,
+        66,
+        66
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-w",
+      "frames": [
+        "library/joiner-apprentice/idle-w/0.png",
+        "library/joiner-apprentice/idle-w/1.png",
+        "library/joiner-apprentice/idle-w/2.png",
+        "library/joiner-apprentice/idle-w/3.png",
+        "library/joiner-apprentice/idle-w/4.png",
+        "library/joiner-apprentice/idle-w/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "run-w",
+      "frames": [
+        "library/joiner-apprentice/run-w/0.png",
+        "library/joiner-apprentice/run-w/1.png",
+        "library/joiner-apprentice/run-w/2.png",
+        "library/joiner-apprentice/run-w/3.png",
+        "library/joiner-apprentice/run-w/4.png",
+        "library/joiner-apprentice/run-w/5.png",
+        "library/joiner-apprentice/run-w/6.png",
+        "library/joiner-apprentice/run-w/7.png"
+      ],
+      "durationsMs": [
+        52,
+        52,
+        52,
+        52,
+        52,
+        52,
+        52,
+        52
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-sw",
+      "frames": [
+        "library/joiner-apprentice/walk-sw/0.png",
+        "library/joiner-apprentice/walk-sw/1.png",
+        "library/joiner-apprentice/walk-sw/2.png",
+        "library/joiner-apprentice/walk-sw/3.png",
+        "library/joiner-apprentice/walk-sw/4.png",
+        "library/joiner-apprentice/walk-sw/5.png",
+        "library/joiner-apprentice/walk-sw/6.png",
+        "library/joiner-apprentice/walk-sw/7.png"
+      ],
+      "durationsMs": [
+        66,
+        66,
+        66,
+        66,
+        66,
+        66,
+        66,
+        66
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-sw",
+      "frames": [
+        "library/joiner-apprentice/idle-sw/0.png",
+        "library/joiner-apprentice/idle-sw/1.png",
+        "library/joiner-apprentice/idle-sw/2.png",
+        "library/joiner-apprentice/idle-sw/3.png",
+        "library/joiner-apprentice/idle-sw/4.png",
+        "library/joiner-apprentice/idle-sw/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "run-sw",
+      "frames": [
+        "library/joiner-apprentice/run-sw/0.png",
+        "library/joiner-apprentice/run-sw/1.png",
+        "library/joiner-apprentice/run-sw/2.png",
+        "library/joiner-apprentice/run-sw/3.png",
+        "library/joiner-apprentice/run-sw/4.png",
+        "library/joiner-apprentice/run-sw/5.png",
+        "library/joiner-apprentice/run-sw/6.png",
+        "library/joiner-apprentice/run-sw/7.png"
+      ],
+      "durationsMs": [
+        52,
+        52,
+        52,
+        52,
+        52,
+        52,
+        52,
+        52
+      ],
+      "loop": true
+    },
+    {
+      "name": "talk",
+      "frames": [
+        "library/joiner-apprentice/talk/0.png",
+        "library/joiner-apprentice/talk/1.png",
+        "library/joiner-apprentice/talk/2.png",
+        "library/joiner-apprentice/talk/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": true
+    },
+    {
+      "name": "sit",
+      "frames": [
+        "library/joiner-apprentice/sit/0.png",
+        "library/joiner-apprentice/sit/1.png",
+        "library/joiner-apprentice/sit/2.png",
+        "library/joiner-apprentice/sit/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": false
+    },
+    {
+      "name": "wave",
+      "frames": [
+        "library/joiner-apprentice/wave/0.png",
+        "library/joiner-apprentice/wave/1.png",
+        "library/joiner-apprentice/wave/2.png",
+        "library/joiner-apprentice/wave/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": false
+    },
+    {
+      "name": "plane",
+      "frames": [
+        "library/joiner-apprentice/plane/0.png",
+        "library/joiner-apprentice/plane/1.png",
+        "library/joiner-apprentice/plane/2.png",
+        "library/joiner-apprentice/plane/3.png"
+      ],
+      "durationsMs": [
+        190,
+        160,
+        210,
+        190
+      ],
+      "loop": false
+    },
+    {
+      "name": "sword-attack",
+      "frames": [
+        "library/joiner-apprentice/sword-attack/0.png",
+        "library/joiner-apprentice/sword-attack/1.png",
+        "library/joiner-apprentice/sword-attack/2.png",
+        "library/joiner-apprentice/sword-attack/3.png"
+      ],
+      "durationsMs": [
+        110,
+        85,
+        90,
+        165
+      ],
+      "loop": false
+    },
+    {
+      "name": "guard",
+      "frames": [
+        "library/joiner-apprentice/guard/0.png",
+        "library/joiner-apprentice/guard/1.png",
+        "library/joiner-apprentice/guard/2.png",
+        "library/joiner-apprentice/guard/3.png"
+      ],
+      "durationsMs": [
+        150,
+        140,
+        185,
+        180
+      ],
+      "loop": true
+    },
+    {
+      "name": "roll",
+      "frames": [
+        "library/joiner-apprentice/roll/0.png",
+        "library/joiner-apprentice/roll/1.png",
+        "library/joiner-apprentice/roll/2.png",
+        "library/joiner-apprentice/roll/3.png"
+      ],
+      "durationsMs": [
+        110,
+        85,
+        90,
+        165
+      ],
+      "loop": false
+    },
+    {
+      "name": "hurt",
+      "frames": [
+        "library/joiner-apprentice/hurt/0.png",
+        "library/joiner-apprentice/hurt/1.png",
+        "library/joiner-apprentice/hurt/2.png",
+        "library/joiner-apprentice/hurt/3.png"
+      ],
+      "durationsMs": [
+        110,
+        85,
+        90,
+        165
+      ],
+      "loop": false
+    },
+    {
+      "name": "chop",
+      "frames": [
+        "library/joiner-apprentice/chop/0.png",
+        "library/joiner-apprentice/chop/1.png",
+        "library/joiner-apprentice/chop/2.png",
+        "library/joiner-apprentice/chop/3.png"
+      ],
+      "durationsMs": [
+        150,
+        140,
+        185,
+        180
+      ],
+      "loop": false
+    },
+    {
+      "name": "mine",
+      "frames": [
+        "library/joiner-apprentice/mine/0.png",
+        "library/joiner-apprentice/mine/1.png",
+        "library/joiner-apprentice/mine/2.png",
+        "library/joiner-apprentice/mine/3.png"
+      ],
+      "durationsMs": [
+        150,
+        140,
+        185,
+        180
+      ],
+      "loop": false
+    },
+    {
+      "name": "hoe",
+      "frames": [
+        "library/joiner-apprentice/hoe/0.png",
+        "library/joiner-apprentice/hoe/1.png",
+        "library/joiner-apprentice/hoe/2.png",
+        "library/joiner-apprentice/hoe/3.png"
+      ],
+      "durationsMs": [
+        150,
+        140,
+        185,
+        180
+      ],
+      "loop": false
+    },
+    {
+      "name": "water",
+      "frames": [
+        "library/joiner-apprentice/water/0.png",
+        "library/joiner-apprentice/water/1.png",
+        "library/joiner-apprentice/water/2.png",
+        "library/joiner-apprentice/water/3.png"
+      ],
+      "durationsMs": [
+        150,
+        140,
+        185,
+        180
+      ],
+      "loop": false
+    },
+    {
+      "name": "cast",
+      "frames": [
+        "library/joiner-apprentice/cast/0.png",
+        "library/joiner-apprentice/cast/1.png",
+        "library/joiner-apprentice/cast/2.png",
+        "library/joiner-apprentice/cast/3.png"
+      ],
+      "durationsMs": [
+        150,
+        140,
+        185,
+        180
+      ],
+      "loop": false
+    },
+    {
+      "name": "harvest",
+      "frames": [
+        "library/joiner-apprentice/harvest/0.png",
+        "library/joiner-apprentice/harvest/1.png",
+        "library/joiner-apprentice/harvest/2.png",
+        "library/joiner-apprentice/harvest/3.png"
+      ],
+      "durationsMs": [
+        150,
+        140,
+        185,
+        180
+      ],
+      "loop": false
+    },
+    {
+      "name": "pick-up",
+      "frames": [
+        "library/joiner-apprentice/pick-up/0.png",
+        "library/joiner-apprentice/pick-up/1.png",
+        "library/joiner-apprentice/pick-up/2.png",
+        "library/joiner-apprentice/pick-up/3.png"
+      ],
+      "durationsMs": [
+        150,
+        140,
+        185,
+        180
+      ],
+      "loop": false
+    },
+    {
+      "name": "carry",
+      "frames": [
+        "library/joiner-apprentice/carry/0.png",
+        "library/joiner-apprentice/carry/1.png",
+        "library/joiner-apprentice/carry/2.png",
+        "library/joiner-apprentice/carry/3.png"
+      ],
+      "durationsMs": [
+        150,
+        140,
+        185,
+        180
+      ],
+      "loop": true
+    },
+    {
+      "name": "swim",
+      "frames": [
+        "library/joiner-apprentice/swim/0.png",
+        "library/joiner-apprentice/swim/1.png",
+        "library/joiner-apprentice/swim/2.png",
+        "library/joiner-apprentice/swim/3.png"
+      ],
+      "durationsMs": [
+        150,
+        140,
+        185,
+        180
+      ],
+      "loop": true
+    },
+    {
+      "name": "dive",
+      "frames": [
+        "library/joiner-apprentice/dive/0.png",
+        "library/joiner-apprentice/dive/1.png",
+        "library/joiner-apprentice/dive/2.png",
+        "library/joiner-apprentice/dive/3.png"
+      ],
+      "durationsMs": [
+        150,
+        140,
+        185,
+        180
+      ],
+      "loop": false
+    },
+    {
+      "name": "use-item",
+      "frames": [
+        "library/joiner-apprentice/use-item/0.png",
+        "library/joiner-apprentice/use-item/1.png",
+        "library/joiner-apprentice/use-item/2.png",
+        "library/joiner-apprentice/use-item/3.png"
+      ],
+      "durationsMs": [
+        150,
+        140,
+        185,
+        180
+      ],
+      "loop": false
+    },
+    {
+      "name": "fall",
+      "frames": [
+        "library/joiner-apprentice/fall/0.png",
+        "library/joiner-apprentice/fall/1.png",
+        "library/joiner-apprentice/fall/2.png",
+        "library/joiner-apprentice/fall/3.png"
+      ],
+      "durationsMs": [
+        150,
+        140,
+        185,
+        180
+      ],
+      "loop": false
+    }
+  ],
+  "variants": [
+    "library/joiner-apprentice/facing/se.png",
+    "library/joiner-apprentice/facing/e.png",
+    "library/joiner-apprentice/facing/ne.png",
+    "library/joiner-apprentice/facing/n.png",
+    "library/joiner-apprentice/facing/nw.png",
+    "library/joiner-apprentice/facing/w.png",
+    "library/joiner-apprentice/facing/sw.png"
+  ],
+  "editable": [
+    "library/joiner-apprentice/source/far-arm.png",
+    "library/joiner-apprentice/source/far-leg.png",
+    "library/joiner-apprentice/source/near-leg.png",
+    "library/joiner-apprentice/source/coat.png",
+    "library/joiner-apprentice/source/near-arm.png",
+    "library/joiner-apprentice/source/head.png",
+    "library/joiner-apprentice/source/facing-hair-and-headwear.png",
+    "library/joiner-apprentice/source/facing-face.png",
+    "library/joiner-apprentice/source/facing-upper-garment.png",
+    "library/joiner-apprentice/source/facing-sleeves-and-hands.png",
+    "library/joiner-apprentice/source/facing-lower-garment.png",
+    "library/joiner-apprentice/source/facing-footwear.png",
+    "library/joiner-apprentice/source/idle-poses.png",
+    "library/joiner-apprentice/source/gesture-talk.png",
+    "library/joiner-apprentice/source/gesture-sit.png",
+    "library/joiner-apprentice/source/gesture-wave.png",
+    "library/joiner-apprentice/source/social-contour.png",
+    "library/joiner-apprentice/source/social-material.png",
+    "library/joiner-apprentice/source/social-light.png",
+    "library/joiner-apprentice/source/job-contour.png",
+    "library/joiner-apprentice/source/job-material.png",
+    "library/joiner-apprentice/source/job-light.png",
+    "library/joiner-apprentice/source/player-combat-contour.png",
+    "library/joiner-apprentice/source/player-combat-material.png",
+    "library/joiner-apprentice/source/player-combat-light.png",
+    "library/joiner-apprentice/source/player-field-contour.png",
+    "library/joiner-apprentice/source/player-field-material.png",
+    "library/joiner-apprentice/source/player-field-light.png",
+    "library/joiner-apprentice/source/player-life-contour.png",
+    "library/joiner-apprentice/source/player-life-material.png",
+    "library/joiner-apprentice/source/player-life-light.png",
+    "library/joiner-apprentice/source/player-water-contour.png",
+    "library/joiner-apprentice/source/player-water-material.png",
+    "library/joiner-apprentice/source/player-water-light.png",
+    "library/joiner-apprentice/source/run-far-arm.png",
+    "library/joiner-apprentice/source/run-far-leg.png",
+    "library/joiner-apprentice/source/run-near-leg.png",
+    "library/joiner-apprentice/source/run-coat.png",
+    "library/joiner-apprentice/source/run-near-arm.png",
+    "library/joiner-apprentice/source/run-head.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "facing": {
+    "s": "library/joiner-apprentice/facing/s.png",
+    "se": "library/joiner-apprentice/facing/se.png",
+    "e": "library/joiner-apprentice/facing/e.png",
+    "ne": "library/joiner-apprentice/facing/ne.png",
+    "n": "library/joiner-apprentice/facing/n.png",
+    "nw": "library/joiner-apprentice/facing/nw.png",
+    "w": "library/joiner-apprentice/facing/w.png",
+    "sw": "library/joiner-apprentice/facing/sw.png"
+  },
+  "walkDirections": [
+    "s",
+    "se",
+    "e",
+    "ne",
+    "n",
+    "nw",
+    "w",
+    "sw"
+  ],
+  "walkFrameCount": 8,
+  "stridePixels": 28,
+  "walkSheet": "library/joiner-apprentice/walk-sheet.png",
+  "directionalIdle": {
+    "s": "idle",
+    "se": "idle-se",
+    "e": "idle-e",
+    "ne": "idle-ne",
+    "n": "idle-n",
+    "nw": "idle-nw",
+    "w": "idle-w",
+    "sw": "idle-sw"
+  },
+  "roleAction": "plane",
+  "collisionRectRelativeToPivot": [
+    -5,
+    -5,
+    10,
+    6
+  ],
+  "method": "Original costume turnaround, segmented native joint poses and occupational key cels",
+  "playable": true,
+  "rig": {
+    "frameSize": [
+      64,
+      64
+    ],
+    "pivot": [
+      32,
+      61
+    ],
+    "directionOrder": [
+      "s",
+      "se",
+      "e",
+      "ne",
+      "n",
+      "nw",
+      "w",
+      "sw"
+    ],
+    "walkFrames": 8,
+    "contacts": [
+      0,
+      4
+    ],
+    "walkingLayerOrder": [
+      "far-arm",
+      "far-leg",
+      "near-leg",
+      "coat",
+      "near-arm",
+      "head"
+    ],
+    "idleColumns": 6,
+    "facingColumns": 8,
+    "heightPx": 51,
+    "bodyType": "regular",
+    "authoredFacingCount": 8,
+    "socialRows": [
+      "talk",
+      "sit",
+      "wave",
+      "carry"
+    ],
+    "socialFrameCount": 4
+  },
+  "shadow": "library/joiner-apprentice/shadow.png",
+  "sourceModel": "library/joiner-apprentice/source/model.json",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

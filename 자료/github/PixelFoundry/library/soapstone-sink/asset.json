@@ -1,0 +1,36 @@
+{
+  "id": "soapstone-sink",
+  "planId": "planned-furniture-009",
+  "nameKo": "돌 싱크대",
+  "nameEn": "Soapstone Sink",
+  "category": "furniture",
+  "regions": [
+    "workshop"
+  ],
+  "image": "library/soapstone-sink/base.png",
+  "width": 69,
+  "height": 64,
+  "pivot": [
+    34,
+    62
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/soapstone-sink/source/shadow-ink.png",
+    "library/soapstone-sink/source/body-color.png",
+    "library/soapstone-sink/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -29,
+    -9,
+    59,
+    9
+  ],
+  "shadow": "library/soapstone-sink/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

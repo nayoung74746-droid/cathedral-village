@@ -1,0 +1,29 @@
+{
+  "id": "gateward-key",
+  "planId": "planned-items-059",
+  "nameKo": "성문 열쇠",
+  "nameEn": "Gateward Key",
+  "category": "items",
+  "regions": [
+    "ruins"
+  ],
+  "image": "library/gateward-key/base.png",
+  "animations": [],
+  "variants": [],
+  "licenseStatus": "CC0-1.0",
+  "width": 40,
+  "height": 40,
+  "pivot": [
+    20,
+    20
+  ],
+  "editable": [
+    "library/gateward-key/source/deep.png",
+    "library/gateward-key/source/material.png",
+    "library/gateward-key/source/light.png"
+  ],
+  "method": "Occupied native cells, material-specific indexed palette and editable light planes",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

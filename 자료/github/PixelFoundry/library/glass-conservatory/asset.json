@@ -1,0 +1,36 @@
+{
+  "id": "glass-conservatory",
+  "planId": "planned-buildings-015",
+  "nameKo": "유리 온실",
+  "nameEn": "Glass Conservatory",
+  "category": "buildings",
+  "regions": [
+    "farm"
+  ],
+  "image": "library/glass-conservatory/base.png",
+  "width": 198,
+  "height": 122,
+  "pivot": [
+    99,
+    120
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/glass-conservatory/source/shadow-ink.png",
+    "library/glass-conservatory/source/body-color.png",
+    "library/glass-conservatory/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -88,
+    -16,
+    175,
+    16
+  ],
+  "shadow": "library/glass-conservatory/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

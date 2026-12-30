@@ -1,0 +1,131 @@
+{
+  "id": "dairy-cow",
+  "planId": "planned-animals-009",
+  "nameKo": "젖소",
+  "nameEn": "Dairy Cow",
+  "category": "animals",
+  "regions": [
+    "farm"
+  ],
+  "image": "library/dairy-cow/base.png",
+  "width": 97,
+  "height": 72,
+  "pivot": [
+    48,
+    70
+  ],
+  "animations": [
+    {
+      "name": "walk",
+      "frames": [
+        "library/dairy-cow/walk/0.png",
+        "library/dairy-cow/walk/1.png",
+        "library/dairy-cow/walk/2.png",
+        "library/dairy-cow/walk/3.png",
+        "library/dairy-cow/walk/4.png",
+        "library/dairy-cow/walk/5.png",
+        "library/dairy-cow/walk/6.png",
+        "library/dairy-cow/walk/7.png",
+        "library/dairy-cow/walk/8.png",
+        "library/dairy-cow/walk/9.png",
+        "library/dairy-cow/walk/10.png",
+        "library/dairy-cow/walk/11.png"
+      ],
+      "durationsMs": [
+        93,
+        93,
+        94,
+        93,
+        93,
+        94,
+        93,
+        93,
+        94,
+        93,
+        93,
+        94
+      ],
+      "loop": true
+    },
+    {
+      "name": "graze",
+      "frames": [
+        "library/dairy-cow/graze/0.png",
+        "library/dairy-cow/graze/1.png",
+        "library/dairy-cow/graze/2.png",
+        "library/dairy-cow/graze/3.png",
+        "library/dairy-cow/graze/4.png",
+        "library/dairy-cow/graze/5.png",
+        "library/dairy-cow/graze/6.png",
+        "library/dairy-cow/graze/7.png",
+        "library/dairy-cow/graze/8.png",
+        "library/dairy-cow/graze/9.png"
+      ],
+      "durationsMs": [
+        95,
+        95,
+        105,
+        95,
+        120,
+        150,
+        240,
+        130,
+        100,
+        130
+      ],
+      "loop": false
+    }
+  ],
+  "variants": [],
+  "editable": [
+    "library/dairy-cow/source/ink-shadows.png",
+    "library/dairy-cow/source/local-material.png",
+    "library/dairy-cow/source/key-light.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "sheet": "library/dairy-cow/sheet.png",
+  "behavior": "graze",
+  "locomotion": "walk",
+  "movable": true,
+  "collisionRectRelativeToPivot": [
+    -13,
+    -5,
+    26,
+    6
+  ],
+  "method": "Four limb chains with planted contact intervals, rigid coat markings and native pixel joints",
+  "shadow": "library/dairy-cow/shadow.png",
+  "sourceModel": "library/dairy-cow/source/model.json",
+  "motionProfile": {
+    "facing": "e",
+    "stridePixels": 28,
+    "grounded": true,
+    "contacts": [
+      {
+        "leg": "far hind",
+        "startsAt": 0.0,
+        "stanceFraction": 0.66
+      },
+      {
+        "leg": "far fore",
+        "startsAt": 0.31,
+        "stanceFraction": 0.66
+      },
+      {
+        "leg": "near hind",
+        "startsAt": 0.5,
+        "stanceFraction": 0.66
+      },
+      {
+        "leg": "near fore",
+        "startsAt": 0.81,
+        "stanceFraction": 0.66
+      }
+    ],
+    "restClip": null,
+    "restImage": "library/dairy-cow/base.png"
+  },
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

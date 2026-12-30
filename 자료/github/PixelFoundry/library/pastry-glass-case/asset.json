@@ -1,0 +1,36 @@
+{
+  "id": "pastry-glass-case",
+  "planId": "planned-furniture-015",
+  "nameKo": "유리 제과 진열대",
+  "nameEn": "Pastry Glass Case",
+  "category": "furniture",
+  "regions": [
+    "village"
+  ],
+  "image": "library/pastry-glass-case/base.png",
+  "width": 98,
+  "height": 63,
+  "pivot": [
+    49,
+    61
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/pastry-glass-case/source/shadow-ink.png",
+    "library/pastry-glass-case/source/body-color.png",
+    "library/pastry-glass-case/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -45,
+    -9,
+    89,
+    9
+  ],
+  "shadow": "library/pastry-glass-case/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "reeved-rope-block",
+  "planId": "planned-furniture-044",
+  "nameKo": "도르래 밧줄 걸이",
+  "nameEn": "Reeved Rope Block",
+  "category": "furniture",
+  "regions": [
+    "harbor"
+  ],
+  "image": "library/reeved-rope-block/base.png",
+  "width": 34,
+  "height": 69,
+  "pivot": [
+    17,
+    67
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/reeved-rope-block/source/shadow-ink.png",
+    "library/reeved-rope-block/source/body-color.png",
+    "library/reeved-rope-block/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

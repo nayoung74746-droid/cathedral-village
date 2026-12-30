@@ -1,0 +1,29 @@
+{
+  "id": "survey-writ",
+  "planId": "planned-items-061",
+  "nameKo": "조사 의뢰서",
+  "nameEn": "Survey Writ",
+  "category": "items",
+  "regions": [
+    "ruins"
+  ],
+  "image": "library/survey-writ/base.png",
+  "animations": [],
+  "variants": [],
+  "licenseStatus": "CC0-1.0",
+  "width": 40,
+  "height": 40,
+  "pivot": [
+    20,
+    20
+  ],
+  "editable": [
+    "library/survey-writ/source/deep.png",
+    "library/survey-writ/source/material.png",
+    "library/survey-writ/source/light.png"
+  ],
+  "method": "Occupied native cells, material-specific indexed palette and editable light planes",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

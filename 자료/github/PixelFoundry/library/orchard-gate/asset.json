@@ -1,0 +1,36 @@
+{
+  "id": "orchard-gate",
+  "planId": "planned-buildings-030",
+  "nameKo": "정원 대문",
+  "nameEn": "Orchard Gate",
+  "category": "buildings",
+  "regions": [
+    "farm"
+  ],
+  "image": "library/orchard-gate/base.png",
+  "width": 114,
+  "height": 82,
+  "pivot": [
+    57,
+    80
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/orchard-gate/source/shadow-ink.png",
+    "library/orchard-gate/source/body-color.png",
+    "library/orchard-gate/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -51,
+    -11,
+    102,
+    11
+  ],
+  "shadow": "library/orchard-gate/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

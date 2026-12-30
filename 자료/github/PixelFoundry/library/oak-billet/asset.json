@@ -1,0 +1,29 @@
+{
+  "id": "oak-billet",
+  "planId": "planned-items-045",
+  "nameKo": "참나무 목재",
+  "nameEn": "Oak Billet",
+  "category": "items",
+  "regions": [
+    "village"
+  ],
+  "image": "library/oak-billet/base.png",
+  "animations": [],
+  "variants": [],
+  "licenseStatus": "CC0-1.0",
+  "width": 40,
+  "height": 40,
+  "pivot": [
+    20,
+    20
+  ],
+  "editable": [
+    "library/oak-billet/source/deep.png",
+    "library/oak-billet/source/material.png",
+    "library/oak-billet/source/light.png"
+  ],
+  "method": "Occupied native cells, material-specific indexed palette and editable light planes",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

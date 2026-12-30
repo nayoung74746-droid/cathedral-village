@@ -1,0 +1,44 @@
+{
+  "frameSize": [
+    43,
+    36
+  ],
+  "pivot": [
+    21,
+    34
+  ],
+  "compositing": "source-over",
+  "layerOrder": "back-to-front",
+  "groups": [
+    {
+      "id": "motion",
+      "rows": [
+        "leap",
+        "call"
+      ],
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "rowFrameCounts": [
+        12,
+        10
+      ],
+      "layers": [
+        "ink-shadows.png",
+        "local-material.png",
+        "key-light.png"
+      ]
+    }
+  ]
+}

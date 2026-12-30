@@ -1,0 +1,63 @@
+{
+  "id": "brewing-steam",
+  "planId": "planned-effects-023",
+  "nameKo": "탕약 증기",
+  "nameEn": "Brewing Steam",
+  "category": "effects",
+  "regions": [
+    "workshop"
+  ],
+  "width": 38,
+  "height": 64,
+  "pivot": [
+    19,
+    61
+  ],
+  "image": "library/brewing-steam/base.png",
+  "animations": [
+    {
+      "name": "cycle",
+      "frames": [
+        "library/brewing-steam/frames/00.png",
+        "library/brewing-steam/frames/01.png",
+        "library/brewing-steam/frames/02.png",
+        "library/brewing-steam/frames/03.png",
+        "library/brewing-steam/frames/04.png",
+        "library/brewing-steam/frames/05.png",
+        "library/brewing-steam/frames/06.png",
+        "library/brewing-steam/frames/07.png",
+        "library/brewing-steam/frames/08.png",
+        "library/brewing-steam/frames/09.png",
+        "library/brewing-steam/frames/10.png",
+        "library/brewing-steam/frames/11.png"
+      ],
+      "durationsMs": [
+        130,
+        120,
+        110,
+        100,
+        110,
+        120,
+        130,
+        120,
+        110,
+        100,
+        110,
+        120
+      ],
+      "loop": true,
+      "sheet": "library/brewing-steam/sheets/cycle.png"
+    }
+  ],
+  "variants": [],
+  "transitions": [],
+  "editable": [
+    "library/brewing-steam/source/key-cel.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "blendMode": "alpha",
+  "method": "Original material-key cell, native clustered pigments and exposure chart with directional and component-specific animation",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

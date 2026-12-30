@@ -1,0 +1,36 @@
+{
+  "id": "treadle-sewing-machine",
+  "planId": "planned-furniture-022",
+  "nameKo": "재봉틀",
+  "nameEn": "Treadle Sewing Machine",
+  "category": "furniture",
+  "regions": [
+    "workshop"
+  ],
+  "image": "library/treadle-sewing-machine/base.png",
+  "width": 70,
+  "height": 76,
+  "pivot": [
+    35,
+    74
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/treadle-sewing-machine/source/shadow-ink.png",
+    "library/treadle-sewing-machine/source/body-color.png",
+    "library/treadle-sewing-machine/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -24,
+    -10,
+    48,
+    10
+  ],
+  "shadow": "library/treadle-sewing-machine/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

@@ -1,0 +1,130 @@
+{
+  "frameSize": [
+    64,
+    64
+  ],
+  "pivot": [
+    32,
+    61
+  ],
+  "compositing": "source-over",
+  "layerOrder": "back-to-front",
+  "groups": [
+    {
+      "id": "facing",
+      "rows": [
+        "rest"
+      ],
+      "columns": [
+        "s",
+        "se",
+        "e",
+        "ne",
+        "n",
+        "nw",
+        "w",
+        "sw"
+      ],
+      "layers": [
+        "facing-hair-and-headwear.png",
+        "facing-face.png",
+        "facing-upper-garment.png",
+        "facing-sleeves-and-hands.png",
+        "facing-lower-garment.png",
+        "facing-footwear.png"
+      ]
+    },
+    {
+      "id": "walk",
+      "rows": [
+        "s",
+        "se",
+        "e",
+        "ne",
+        "n",
+        "nw",
+        "w",
+        "sw"
+      ],
+      "columns": [
+        "contact",
+        "down",
+        "passing",
+        "up",
+        "contact",
+        "down",
+        "passing",
+        "up"
+      ],
+      "layers": [
+        "far-arm.png",
+        "far-leg.png",
+        "near-leg.png",
+        "coat.png",
+        "near-arm.png",
+        "head.png"
+      ]
+    },
+    {
+      "id": "idle",
+      "rows": [
+        "s",
+        "se",
+        "e",
+        "ne",
+        "n",
+        "nw",
+        "w",
+        "sw"
+      ],
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "layers": [
+        "idle-poses.png"
+      ]
+    },
+    {
+      "id": "social",
+      "rows": [
+        "talk",
+        "sit",
+        "wave",
+        "carry"
+      ],
+      "columns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "layers": [
+        "social-contour.png",
+        "social-material.png",
+        "social-light.png"
+      ]
+    },
+    {
+      "id": "occupation",
+      "rows": [
+        "survey"
+      ],
+      "columns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "layers": [
+        "job-contour.png",
+        "job-material.png",
+        "job-light.png"
+      ]
+    }
+  ]
+}

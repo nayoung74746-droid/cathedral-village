@@ -1,0 +1,85 @@
+{
+  "id": "field-minimap",
+  "planId": "planned-ui-013",
+  "nameKo": "미니맵",
+  "nameEn": "Field Minimap",
+  "category": "ui",
+  "regions": [
+    "farm",
+    "forest"
+  ],
+  "width": 68,
+  "height": 64,
+  "pivot": [
+    0,
+    0
+  ],
+  "image": "library/field-minimap/base.png",
+  "animations": [],
+  "variants": [
+    "library/field-minimap/states/focused.png",
+    "library/field-minimap/states/disabled.png"
+  ],
+  "transitions": [],
+  "editable": [
+    "library/field-minimap/source/backplate.png",
+    "library/field-minimap/source/controls.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "components": {
+    "local-chart": {
+      "image": "library/field-minimap/parts/local-chart.png",
+      "width": 56,
+      "height": 52,
+      "positions": [
+        [
+          6,
+          6
+        ]
+      ]
+    },
+    "player-bearing": {
+      "image": "library/field-minimap/parts/player-bearing.png",
+      "width": 7,
+      "height": 7,
+      "positions": [
+        [
+          31,
+          29
+        ]
+      ]
+    },
+    "waypoint": {
+      "image": "library/field-minimap/parts/waypoint.png",
+      "width": 7,
+      "height": 6,
+      "positions": [
+        [
+          45,
+          18
+        ]
+      ]
+    }
+  },
+  "textAreas": {},
+  "slots": {},
+  "scalableFrame": {
+    "image": "library/field-minimap/parts/scalable-frame.png",
+    "nineSlice": {
+      "left": 7,
+      "top": 7,
+      "right": 7,
+      "bottom": 7
+    },
+    "tileCenter": true
+  },
+  "states": {
+    "normal": "library/field-minimap/base.png",
+    "focused": "library/field-minimap/states/focused.png",
+    "disabled": "library/field-minimap/states/disabled.png"
+  },
+  "method": "Native nine-slice materials and silhouettes, individually registered ornaments, separately addressable controls and localized text bounds",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

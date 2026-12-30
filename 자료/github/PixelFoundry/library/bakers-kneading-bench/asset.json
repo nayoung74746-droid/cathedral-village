@@ -1,0 +1,36 @@
+{
+  "id": "bakers-kneading-bench",
+  "planId": "planned-furniture-010",
+  "nameKo": "빵 반죽 조리대",
+  "nameEn": "Bakers Kneading Bench",
+  "category": "furniture",
+  "regions": [
+    "workshop"
+  ],
+  "image": "library/bakers-kneading-bench/base.png",
+  "width": 102,
+  "height": 60,
+  "pivot": [
+    51,
+    58
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/bakers-kneading-bench/source/shadow-ink.png",
+    "library/bakers-kneading-bench/source/body-color.png",
+    "library/bakers-kneading-bench/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -44,
+    -8,
+    88,
+    8
+  ],
+  "shadow": "library/bakers-kneading-bench/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

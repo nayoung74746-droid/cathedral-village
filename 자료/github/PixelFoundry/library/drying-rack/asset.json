@@ -1,0 +1,28 @@
+{
+  "id": "drying-rack",
+  "nameKo": "약초 건조걸이",
+  "nameEn": "Herb Drying Rail",
+  "category": "furniture",
+  "regions": [
+    "workshop"
+  ],
+  "image": "library/drying-rack/base.png",
+  "width": 64,
+  "height": 43,
+  "pivot": [
+    32,
+    42
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/drying-rack/source/deep.png",
+    "library/drying-rack/source/material.png",
+    "library/drying-rack/source/light.png"
+  ],
+  "method": "Pixel-art master, occupied-cell reconstruction, indexed material and lighting cels",
+  "licenseStatus": "CC0-1.0",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

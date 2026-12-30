@@ -1,0 +1,33 @@
+{
+  "name": "cast",
+  "facing": "e",
+  "frameSize": [
+    64,
+    64
+  ],
+  "pivot": [
+    32,
+    61
+  ],
+  "layers": [
+    "back-leg",
+    "front-leg",
+    "back-arm",
+    "coat",
+    "equipment",
+    "front-arm",
+    "head",
+    "effects"
+  ],
+  "durationsMs": [
+    125,
+    115,
+    140,
+    70,
+    85,
+    150,
+    155,
+    160
+  ],
+  "loop": false
+}

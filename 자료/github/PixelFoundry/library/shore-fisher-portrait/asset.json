@@ -1,0 +1,41 @@
+{
+  "id": "shore-fisher-portrait",
+  "planId": "planned-portraits-007",
+  "nameKo": "어부 표정",
+  "nameEn": "Shore Fisher Expressions",
+  "category": "portraits",
+  "regions": [
+    "harbor"
+  ],
+  "image": "library/shore-fisher-portrait/base.png",
+  "width": 128,
+  "height": 128,
+  "pivot": [
+    64,
+    125
+  ],
+  "animations": [],
+  "variants": [
+    "library/shore-fisher-portrait/delighted.png",
+    "library/shore-fisher-portrait/worried.png",
+    "library/shore-fisher-portrait/startled.png"
+  ],
+  "editable": [
+    "library/shore-fisher-portrait/source/collar-and-costume.png",
+    "library/shore-fisher-portrait/source/head-and-face.png",
+    "library/shore-fisher-portrait/source/lit-details.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "subjectId": "shore-fisher",
+  "expressions": {
+    "base": "library/shore-fisher-portrait/base.png",
+    "delighted": "library/shore-fisher-portrait/delighted.png",
+    "worried": "library/shore-fisher-portrait/worried.png",
+    "startled": "library/shore-fisher-portrait/startled.png"
+  },
+  "method": "Four separate bust expressions, registered to a shared native pixel palette",
+  "sourceModel": "library/shore-fisher-portrait/source/model.json",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

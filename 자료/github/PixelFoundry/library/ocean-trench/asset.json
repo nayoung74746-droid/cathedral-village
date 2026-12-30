@@ -1,0 +1,105 @@
+{
+  "id": "ocean-trench",
+  "planId": "planned-terrain-022",
+  "nameKo": "수중 해구",
+  "nameEn": "Ocean Trench",
+  "category": "terrain",
+  "regions": [
+    "underwater"
+  ],
+  "width": 32,
+  "height": 32,
+  "pivot": [
+    0,
+    0
+  ],
+  "image": "library/ocean-trench/base.png",
+  "animations": [],
+  "variants": [
+    "library/ocean-trench/cells/0-0.png",
+    "library/ocean-trench/cells/2-1.png",
+    "library/ocean-trench/cells/1-2.png",
+    "library/ocean-trench/courses/crest.png",
+    "library/ocean-trench/courses/foot.png"
+  ],
+  "transitions": [
+    "library/ocean-trench/edges/00.png",
+    "library/ocean-trench/edges/01.png",
+    "library/ocean-trench/edges/02.png",
+    "library/ocean-trench/edges/03.png",
+    "library/ocean-trench/edges/04.png",
+    "library/ocean-trench/edges/05.png",
+    "library/ocean-trench/edges/06.png",
+    "library/ocean-trench/edges/07.png",
+    "library/ocean-trench/edges/08.png",
+    "library/ocean-trench/edges/09.png",
+    "library/ocean-trench/edges/10.png",
+    "library/ocean-trench/edges/11.png",
+    "library/ocean-trench/edges/12.png",
+    "library/ocean-trench/edges/13.png",
+    "library/ocean-trench/edges/14.png",
+    "library/ocean-trench/edges/15.png",
+    "library/ocean-trench/edges/inside-nw.png",
+    "library/ocean-trench/edges/inside-ne.png",
+    "library/ocean-trench/edges/inside-se.png",
+    "library/ocean-trench/edges/inside-sw.png"
+  ],
+  "editable": [
+    "library/ocean-trench/source/bed.png",
+    "library/ocean-trench/source/finish.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "macroSize": 3,
+  "macroTiles": {
+    "0,0": "library/ocean-trench/cells/0-0.png",
+    "1,0": "library/ocean-trench/cells/1-0.png",
+    "2,0": "library/ocean-trench/cells/2-0.png",
+    "0,1": "library/ocean-trench/cells/0-1.png",
+    "1,1": "library/ocean-trench/cells/1-1.png",
+    "2,1": "library/ocean-trench/cells/2-1.png",
+    "0,2": "library/ocean-trench/cells/0-2.png",
+    "1,2": "library/ocean-trench/cells/1-2.png",
+    "2,2": "library/ocean-trench/cells/2-2.png"
+  },
+  "tileSize": 32,
+  "courses": {
+    "crest": "library/ocean-trench/courses/crest.png",
+    "face": "library/ocean-trench/cells/2-1.png",
+    "foot": "library/ocean-trench/courses/foot.png"
+  },
+  "macroSource": "library/ocean-trench/source/material-field.png",
+  "transitionBitmask": {
+    "north": 1,
+    "east": 2,
+    "south": 4,
+    "west": 8
+  },
+  "cardinalMasks": {
+    "0": "library/ocean-trench/edges/00.png",
+    "1": "library/ocean-trench/edges/01.png",
+    "2": "library/ocean-trench/edges/02.png",
+    "3": "library/ocean-trench/edges/03.png",
+    "4": "library/ocean-trench/edges/04.png",
+    "5": "library/ocean-trench/edges/05.png",
+    "6": "library/ocean-trench/edges/06.png",
+    "7": "library/ocean-trench/edges/07.png",
+    "8": "library/ocean-trench/edges/08.png",
+    "9": "library/ocean-trench/edges/09.png",
+    "10": "library/ocean-trench/edges/10.png",
+    "11": "library/ocean-trench/edges/11.png",
+    "12": "library/ocean-trench/edges/12.png",
+    "13": "library/ocean-trench/edges/13.png",
+    "14": "library/ocean-trench/edges/14.png",
+    "15": "library/ocean-trench/edges/15.png"
+  },
+  "innerCorners": {
+    "nw": "library/ocean-trench/edges/inside-nw.png",
+    "ne": "library/ocean-trench/edges/inside-ne.png",
+    "se": "library/ocean-trench/edges/inside-se.png",
+    "sw": "library/ocean-trench/edges/inside-sw.png"
+  },
+  "method": "Material study and discrete source-cell registration, minimum-error periodic joins, region-specific native detail and shared surface phases",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

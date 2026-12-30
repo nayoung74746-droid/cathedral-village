@@ -1,0 +1,61 @@
+{
+  "id": "forked-lightning",
+  "planId": "planned-effects-006",
+  "nameKo": "번개 줄기",
+  "nameEn": "Forked Lightning",
+  "category": "effects",
+  "regions": [
+    "mountain",
+    "harbor"
+  ],
+  "width": 60,
+  "height": 88,
+  "pivot": [
+    30,
+    85
+  ],
+  "image": "library/forked-lightning/base.png",
+  "animations": [
+    {
+      "name": "release",
+      "frames": [
+        "library/forked-lightning/frames/00.png",
+        "library/forked-lightning/frames/01.png",
+        "library/forked-lightning/frames/02.png",
+        "library/forked-lightning/frames/03.png",
+        "library/forked-lightning/frames/04.png",
+        "library/forked-lightning/frames/05.png",
+        "library/forked-lightning/frames/06.png",
+        "library/forked-lightning/frames/07.png",
+        "library/forked-lightning/frames/08.png",
+        "library/forked-lightning/frames/09.png"
+      ],
+      "durationsMs": [
+        38,
+        42,
+        48,
+        55,
+        65,
+        74,
+        86,
+        92,
+        104,
+        112
+      ],
+      "loop": false,
+      "sheet": "library/forked-lightning/sheets/release.png"
+    }
+  ],
+  "variants": [],
+  "transitions": [],
+  "editable": [
+    "library/forked-lightning/source/key-cel.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "lightMask": "library/forked-lightning/source/light-mask.png",
+  "blendMode": "screen",
+  "method": "Original material-key cell, native clustered pigments and exposure chart with directional and component-specific animation",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

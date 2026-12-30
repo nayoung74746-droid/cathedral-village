@@ -1,0 +1,196 @@
+{
+  "schema": "PixelFoundry branch rig 1",
+  "imageSize": [
+    130,
+    141
+  ],
+  "medium": "breeze",
+  "cycleMs": 4950,
+  "exposures": 24,
+  "pins": [
+    {
+      "path": [
+        [
+          54,
+          136
+        ],
+        [
+          60,
+          123
+        ],
+        [
+          67,
+          114
+        ],
+        [
+          65,
+          103
+        ],
+        [
+          62,
+          91
+        ]
+      ],
+      "radius": 4.0
+    },
+    {
+      "path": [
+        [
+          65,
+          107
+        ],
+        [
+          76,
+          94
+        ],
+        [
+          80,
+          84
+        ]
+      ],
+      "radius": 2.0
+    }
+  ],
+  "branches": [
+    {
+      "name": "upper leader",
+      "path": [
+        [
+          66,
+          95
+        ],
+        [
+          83,
+          62
+        ],
+        [
+          90,
+          14
+        ]
+      ],
+      "radius": 22.0,
+      "degrees": 2.8,
+      "lag": 0.02
+    },
+    {
+      "name": " upper west bloom",
+      "path": [
+        [
+          70,
+          82
+        ],
+        [
+          62,
+          48
+        ],
+        [
+          55,
+          35
+        ]
+      ],
+      "radius": 20.0,
+      "degrees": -4.2,
+      "lag": 0.045
+    },
+    {
+      "name": " western high bough",
+      "path": [
+        [
+          59,
+          91
+        ],
+        [
+          36,
+          67
+        ],
+        [
+          19,
+          66
+        ]
+      ],
+      "radius": 18.0,
+      "degrees": -4.9,
+      "lag": 0.064
+    },
+    {
+      "name": " lower west bough",
+      "path": [
+        [
+          61,
+          99
+        ],
+        [
+          37,
+          92
+        ],
+        [
+          10,
+          90
+        ]
+      ],
+      "radius": 16.0,
+      "degrees": -5.1,
+      "lag": 0.081
+    },
+    {
+      "name": " top east crown",
+      "path": [
+        [
+          83,
+          62
+        ],
+        [
+          98,
+          37
+        ],
+        [
+          119,
+          29
+        ]
+      ],
+      "radius": 21.0,
+      "degrees": 4.8,
+      "lag": 0.063
+    },
+    {
+      "name": " middle east crown",
+      "path": [
+        [
+          80,
+          80
+        ],
+        [
+          101,
+          63
+        ],
+        [
+          120,
+          68
+        ]
+      ],
+      "radius": 18.0,
+      "degrees": 4.5,
+      "lag": 0.094
+    },
+    {
+      "name": " low east crown",
+      "path": [
+        [
+          72,
+          96
+        ],
+        [
+          95,
+          89
+        ],
+        [
+          111,
+          95
+        ]
+      ],
+      "radius": 16.0,
+      "degrees": 5.3,
+      "lag": 0.112
+    }
+  ]
+}

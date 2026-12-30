@@ -1,0 +1,36 @@
+{
+  "id": "fallen-ruin-gateway",
+  "planId": "planned-buildings-033",
+  "nameKo": "유적 관문",
+  "nameEn": "Fallen Ruin Gateway",
+  "category": "buildings",
+  "regions": [
+    "ruins"
+  ],
+  "image": "library/fallen-ruin-gateway/base.png",
+  "width": 172,
+  "height": 152,
+  "pivot": [
+    86,
+    150
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/fallen-ruin-gateway/source/shadow-ink.png",
+    "library/fallen-ruin-gateway/source/body-color.png",
+    "library/fallen-ruin-gateway/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -81,
+    -21,
+    160,
+    21
+  ],
+  "shadow": "library/fallen-ruin-gateway/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

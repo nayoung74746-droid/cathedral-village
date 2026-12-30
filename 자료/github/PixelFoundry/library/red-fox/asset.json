@@ -1,0 +1,131 @@
+{
+  "id": "red-fox",
+  "planId": "planned-animals-006",
+  "nameKo": "붉은여우",
+  "nameEn": "Red Fox",
+  "category": "animals",
+  "regions": [
+    "forest"
+  ],
+  "image": "library/red-fox/base.png",
+  "width": 69,
+  "height": 49,
+  "pivot": [
+    34,
+    47
+  ],
+  "animations": [
+    {
+      "name": "trot",
+      "frames": [
+        "library/red-fox/trot/0.png",
+        "library/red-fox/trot/1.png",
+        "library/red-fox/trot/2.png",
+        "library/red-fox/trot/3.png",
+        "library/red-fox/trot/4.png",
+        "library/red-fox/trot/5.png",
+        "library/red-fox/trot/6.png",
+        "library/red-fox/trot/7.png",
+        "library/red-fox/trot/8.png",
+        "library/red-fox/trot/9.png",
+        "library/red-fox/trot/10.png",
+        "library/red-fox/trot/11.png"
+      ],
+      "durationsMs": [
+        57,
+        58,
+        57,
+        58,
+        57,
+        58,
+        57,
+        58,
+        57,
+        58,
+        57,
+        58
+      ],
+      "loop": true
+    },
+    {
+      "name": "pounce",
+      "frames": [
+        "library/red-fox/pounce/0.png",
+        "library/red-fox/pounce/1.png",
+        "library/red-fox/pounce/2.png",
+        "library/red-fox/pounce/3.png",
+        "library/red-fox/pounce/4.png",
+        "library/red-fox/pounce/5.png",
+        "library/red-fox/pounce/6.png",
+        "library/red-fox/pounce/7.png",
+        "library/red-fox/pounce/8.png",
+        "library/red-fox/pounce/9.png"
+      ],
+      "durationsMs": [
+        115,
+        95,
+        85,
+        155,
+        65,
+        55,
+        90,
+        70,
+        90,
+        115
+      ],
+      "loop": false
+    }
+  ],
+  "variants": [],
+  "editable": [
+    "library/red-fox/source/ink-shadows.png",
+    "library/red-fox/source/local-material.png",
+    "library/red-fox/source/key-light.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "sheet": "library/red-fox/sheet.png",
+  "behavior": "pounce",
+  "locomotion": "trot",
+  "movable": true,
+  "collisionRectRelativeToPivot": [
+    -9,
+    -5,
+    18,
+    6
+  ],
+  "method": "Four limb chains with planted contact intervals, rigid coat markings and native pixel joints",
+  "shadow": "library/red-fox/shadow.png",
+  "sourceModel": "library/red-fox/source/model.json",
+  "motionProfile": {
+    "facing": "e",
+    "stridePixels": 31,
+    "grounded": true,
+    "contacts": [
+      {
+        "leg": "far hind",
+        "startsAt": 0.5,
+        "stanceFraction": 0.48
+      },
+      {
+        "leg": "far fore",
+        "startsAt": 0.0,
+        "stanceFraction": 0.48
+      },
+      {
+        "leg": "near hind",
+        "startsAt": 0.0,
+        "stanceFraction": 0.48
+      },
+      {
+        "leg": "near fore",
+        "startsAt": 0.5,
+        "stanceFraction": 0.48
+      }
+    ],
+    "restClip": null,
+    "restImage": "library/red-fox/base.png"
+  },
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

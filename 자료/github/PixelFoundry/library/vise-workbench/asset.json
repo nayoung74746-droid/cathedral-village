@@ -1,0 +1,36 @@
+{
+  "id": "vise-workbench",
+  "planId": "planned-furniture-020",
+  "nameKo": "목공 바이스 작업대",
+  "nameEn": "Vise Workbench",
+  "category": "furniture",
+  "regions": [
+    "workshop"
+  ],
+  "image": "library/vise-workbench/base.png",
+  "width": 110,
+  "height": 65,
+  "pivot": [
+    55,
+    63
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/vise-workbench/source/shadow-ink.png",
+    "library/vise-workbench/source/body-color.png",
+    "library/vise-workbench/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -46,
+    -9,
+    88,
+    9
+  ],
+  "shadow": "library/vise-workbench/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

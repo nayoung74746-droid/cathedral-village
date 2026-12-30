@@ -1,0 +1,41 @@
+{
+  "id": "travelling-lutenist-portrait",
+  "planId": "planned-portraits-019",
+  "nameKo": "여행 연주자 표정",
+  "nameEn": "Travelling Lutenist Expressions",
+  "category": "portraits",
+  "regions": [
+    "residential"
+  ],
+  "image": "library/travelling-lutenist-portrait/base.png",
+  "width": 128,
+  "height": 128,
+  "pivot": [
+    64,
+    125
+  ],
+  "animations": [],
+  "variants": [
+    "library/travelling-lutenist-portrait/delighted.png",
+    "library/travelling-lutenist-portrait/worried.png",
+    "library/travelling-lutenist-portrait/startled.png"
+  ],
+  "editable": [
+    "library/travelling-lutenist-portrait/source/collar-and-costume.png",
+    "library/travelling-lutenist-portrait/source/head-and-face.png",
+    "library/travelling-lutenist-portrait/source/lit-details.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "subjectId": "travelling-lutenist",
+  "expressions": {
+    "base": "library/travelling-lutenist-portrait/base.png",
+    "delighted": "library/travelling-lutenist-portrait/delighted.png",
+    "worried": "library/travelling-lutenist-portrait/worried.png",
+    "startled": "library/travelling-lutenist-portrait/startled.png"
+  },
+  "method": "Four separate bust expressions, registered to a shared native pixel palette",
+  "sourceModel": "library/travelling-lutenist-portrait/source/model.json",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

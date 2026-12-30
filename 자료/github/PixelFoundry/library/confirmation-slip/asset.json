@@ -1,0 +1,128 @@
+{
+  "id": "confirmation-slip",
+  "planId": "planned-ui-021",
+  "nameKo": "확인 팝업",
+  "nameEn": "Confirmation Slip",
+  "category": "ui",
+  "regions": [
+    "workshop",
+    "village"
+  ],
+  "width": 122,
+  "height": 66,
+  "pivot": [
+    0,
+    0
+  ],
+  "image": "library/confirmation-slip/base.png",
+  "animations": [],
+  "variants": [
+    "library/confirmation-slip/states/focused.png",
+    "library/confirmation-slip/states/pressed.png",
+    "library/confirmation-slip/states/disabled.png"
+  ],
+  "transitions": [],
+  "editable": [
+    "library/confirmation-slip/source/backplate.png",
+    "library/confirmation-slip/source/controls.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "components": {
+    "wax-seal": {
+      "image": "library/confirmation-slip/parts/wax-seal.png",
+      "width": 21,
+      "height": 21,
+      "positions": [
+        [
+          9,
+          9
+        ]
+      ]
+    },
+    "answer-0": {
+      "image": "library/confirmation-slip/parts/answer-0.png",
+      "width": 44,
+      "height": 16,
+      "positions": [
+        [
+          13,
+          40
+        ]
+      ]
+    },
+    "answer-glyph-0": {
+      "image": "library/confirmation-slip/parts/answer-glyph-0.png",
+      "width": 9,
+      "height": 6,
+      "positions": [
+        [
+          17,
+          44
+        ]
+      ]
+    },
+    "answer-1": {
+      "image": "library/confirmation-slip/parts/answer-1.png",
+      "width": 44,
+      "height": 16,
+      "positions": [
+        [
+          63,
+          40
+        ]
+      ]
+    },
+    "answer-glyph-1": {
+      "image": "library/confirmation-slip/parts/answer-glyph-1.png",
+      "width": 7,
+      "height": 6,
+      "positions": [
+        [
+          67,
+          44
+        ]
+      ]
+    }
+  },
+  "textAreas": {
+    "question": [
+      36,
+      11,
+      76,
+      20
+    ],
+    "answer-0": [
+      28,
+      44,
+      24,
+      7
+    ],
+    "answer-1": [
+      78,
+      44,
+      24,
+      7
+    ]
+  },
+  "slots": {},
+  "scalableFrame": {
+    "image": "library/confirmation-slip/parts/scalable-frame.png",
+    "nineSlice": {
+      "left": 7,
+      "top": 7,
+      "right": 7,
+      "bottom": 7
+    },
+    "tileCenter": true
+  },
+  "states": {
+    "normal": "library/confirmation-slip/base.png",
+    "focused": "library/confirmation-slip/states/focused.png",
+    "pressed": "library/confirmation-slip/states/pressed.png",
+    "disabled": "library/confirmation-slip/states/disabled.png"
+  },
+  "method": "Native nine-slice materials and silhouettes, individually registered ornaments, separately addressable controls and localized text bounds",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

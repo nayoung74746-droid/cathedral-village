@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PixelFoundry · PNG 플레이어</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#19251e;color:#f0ecdb;font:16px/1.5 system-ui,sans-serif}main{max-width:800px;margin:6vh auto;padding:20px}h1{font-size:clamp(28px,5vw,46px);margin:0 0 6px}p{color:#c1cfba;margin:0 0 20px}.tools{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0}label{font-size:14px}select,button{font:inherit;padding:6px 9px;color:#223023;background:#e9ead9;border:0;border-radius:3px}label select{display:block;margin-top:3px}.stage{overflow:auto;min-height:280px;display:grid;place-items:center;border:1px solid #51604e;background:repeating-conic-gradient(#bfc5ae 0% 25%,#ccd0ba 0% 50%) 50% / 24px 24px}canvas{image-rendering:pixelated}output{display:block;color:#cddabf;font-variant-numeric:tabular-nums;margin-top:8px}a{color:#e0eabe}
+</style><main>
+<h1>PNG 플레이어</h1><p>기본 Canvas API로 원본 PNG와 프레임별 재생 시간을 읽는 예제입니다.</p>
+<div class="tools"><label>에셋<select id="unit"></select></label><label>동작<select id="clip"></select></label><label>배율<select id="zoom"><option>1</option><option selected>2</option><option>4</option></select></label><button type="button" id="play">재생</button></div>
+<div class="stage"><canvas aria-label="선택한 게임용 PNG" id="screen"></canvas></div>
+<output id="status"></output><a id="download" download>이 프레임의 PNG</a>
+</main><script src="units.js"></script><script src="player.js"></script></html>

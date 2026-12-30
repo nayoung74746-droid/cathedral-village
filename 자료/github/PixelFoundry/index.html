@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#24382d">
+  <title>PixelFoundry · 살구빛 마을 에셋 도감</title>
+  <link rel="stylesheet" href="gallery.css">
+  <script defer src="metadata/catalog.js"></script>
+  <script defer src="metadata/world.js"></script>
+  <script defer src="metadata/library.js"></script>
+  <script defer src="metadata/regions.js"></script>
+  <script defer src="world-player.js"></script>
+  <script defer src="gallery-bench.js"></script>
+  <script defer src="gallery.js"></script>
+</head>
+<body>
+  <a class="skip" href="#library" data-en="Skip to the library">도감으로 건너뛰기</a>
+  <header class="mast"><div class="wrap mast-inner">
+    <a class="brand" href="#scene"><span class="brand-mark" aria-hidden="true"></span>PixelFoundry</a>
+    <nav aria-label="주요 메뉴" data-en-aria="Navigation">
+      <a href="#library" data-en="Library">에셋 도감</a><a href="#bench" data-en="Workbench">제작대</a><a href="#captures" data-en="Godot scenes">엔진 캡처</a>
+    </nav>
+    <button id="language" class="lang" aria-label="Switch to English">EN</button>
+  </div></header>
+  <main>
+    <section class="stage" id="scene">
+      <div class="wrap hero">
+        <div class="intro">
+          <h1><span data-en="Apricot Village">살구빛 마을</span><br><span class="second" data-en="Pixel art library">에셋 도감</span></h1>
+          <p data-en="Walk from the village to the farm, workshop and woodland. Inspect the same sprites, tiles and animations in the library below.">마을과 농가, 공방, 숲을 직접 걸어보세요. 아래 도감에서 장면에 쓰인 스프라이트와 타일, 애니메이션을 원본 픽셀로 살펴볼 수 있습니다.</p>
+          <div class="zones" role="group" aria-label="플레이 지역" data-en-aria="Playable regions">
+            <button type="button" data-zone="farm" aria-pressed="true"><span class="region-chip farm" aria-hidden="true"></span><span data-en="Apricot farm">살구빛 농가</span><span class="arrow" aria-hidden="true">↗</span></button>
+            <button type="button" data-zone="workshop" aria-pressed="false"><span class="region-chip shop" aria-hidden="true"></span><span data-en="Herbalist’s workshop">약초사의 공방</span><span class="arrow" aria-hidden="true">↗</span></button>
+            <button type="button" data-zone="forest" aria-pressed="false"><span class="region-chip forest" aria-hidden="true"></span><span data-en="Woodland pool">숲속 연못</span><span class="arrow" aria-hidden="true">↗</span></button>
+            <button type="button" data-zone="village" aria-pressed="false"><span class="region-chip village" aria-hidden="true"></span><span data-en="Village square">마을 광장</span><span class="arrow" aria-hidden="true">↗</span></button>
+          </div>
+          <label class="world-select"><span data-en="Travel to a location">지역 이동</span> <select id="world-location" aria-label="지역 이동" data-en-aria="Travel to a location"></select></label>
+        </div>
+        <div class="play-shell">
+          <div class="play-head"><div><span class="led" aria-hidden="true"></span><b id="region-label" data-en="Apricot farm">살구빛 농가</b></div><button id="tour" type="button" aria-pressed="true">자동 보행 멈춤</button></div>
+          <div id="world-window"><canvas id="world" width="480" height="256" tabindex="0" aria-label="플레이 가능한 게임 장면" data-en-aria="Playable game scene">실제 PNG로 구성된 게임 장면</canvas></div>
+          <div class="game-tools">
+            <div class="keys"><kbd>WASD</kbd><span data-en="move">이동</span><kbd>E</kbd><span data-en="tend, fish or talk">경작·낚시·대화</span><kbd>Q</kbd><span data-en="equip">장비 교체</span><kbd>I</kbd><span data-en="bag">가방</span><kbd>Space</kbd><span data-en="tour">자동 보행</span></div>
+            <div class="game-buttons">
+              <button type="button" id="close-view" aria-pressed="false" data-en="Close up">가까이</button><button type="button" id="night-view" aria-pressed="false" data-en="Night">밤</button><button type="button" id="rain-view" aria-pressed="false" data-en="Rain">비</button><button type="button" id="environment-motion" aria-pressed="false" hidden>환경 움직임 재생</button><button type="button" id="equip-view" data-en="Equip">장비 교체</button><button type="button" id="bag-view" aria-pressed="false" data-en="Bag">가방</button><button type="button" id="interact" data-en="Use / talk">도구 사용·대화</button><button type="button" id="field-action" data-en="Strike / dive (F)" hidden>공격·잠수 (F)</button>
+            </div>
+            <div class="touch-pad" role="group" aria-label="터치 이동" data-en-aria="Touch movement">
+              <button type="button" data-key="ArrowLeft" aria-label="왼쪽" data-en-aria="Left">←</button><button type="button" data-key="ArrowUp" aria-label="위" data-en-aria="Up">↑</button><button type="button" data-key="ArrowDown" aria-label="아래" data-en-aria="Down">↓</button><button type="button" data-key="ArrowRight" aria-label="오른쪽" data-en-aria="Right">→</button>
+            </div>
+            <p id="scene-message" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap content-section" id="library">
+      <div class="section-top"><div><h2 data-en="Asset library">에셋 도감</h2><p data-en="Browse game-ready PNGs by category and region.">카테고리와 지역별로 실제 게임용 PNG를 찾아보세요.</p></div>
+        <div class="pack-links"><a class="primary-link" href="downloads/assets.zip" download data-en="Portable PNG + JSON pack ↓">범용 PNG·JSON 팩 ↓</a><a href="examples/web/index.html" data-en="PNG player ↗">PNG 플레이어 ↗</a><a href="downloads/editable.zip" download data-en="Editable source ↓">편집 원본 ↓</a></div>
+      </div>
+      <div id="stats" class="stats"></div>
+      <div class="catalog-mode" role="group" aria-label="도감 범위" data-en-aria="Catalog scope">
+        <button id="main-mode" type="button" aria-pressed="true" data-en="Apricot collection">살구빛 마을 전체</button><button id="pilot-mode" type="button" aria-pressed="false" data-en="Three-style comparison">세 가지 시범 스타일 비교</button>
+      </div>
+      <div class="filters">
+        <label class="search"><span class="magnify" aria-hidden="true"></span><input id="search" type="search" placeholder="에셋 이름·태그 검색" data-en-placeholder="Search names or tags" aria-label="에셋 검색" data-en-aria="Search assets"></label>
+        <label><span data-en="Category">분류</span><select id="category-filter"></select></label>
+        <label><span data-en="Region">지역</span><select id="region-filter"></select></label>
+        <label><span data-en="Motion">동작</span><select id="motion-filter"><option value="all" data-en="All">전체</option><option value="animated" data-en="Animated">애니메이션</option><option value="static" data-en="Static">정적</option></select></label>
+        <output id="results" aria-live="polite"></output>
+      </div>
+      <div class="view-tools">
+        <div class="labeled"><span data-en="Zoom">배율</span><div class="seg" id="zoom" role="group" aria-label="배율" data-en-aria="Zoom"></div></div>
+        <div class="labeled"><span data-en="Backdrop">배경</span><div id="backdrops" class="backs" role="group" aria-label="미리보기 배경" data-en-aria="Preview background"></div></div>
+        <label><span data-en="View">보기</span><select id="revision"><option value="final" data-en="Game PNG">게임 PNG</option><option value="pair" data-en="Before / after">개선 전후</option></select></label>
+        <a id="category-pack" download hidden></a>
+      </div>
+      <div id="pilot-tabs" hidden class="pilot-tools"><div id="kinds" role="group" aria-label="비교할 소재" data-en-aria="Subject to compare"></div><div id="pilot-scenes"></div></div>
+      <div id="cards" class="cards"></div><p id="no-results" hidden></p>
+      <nav class="collection-pages" id="collection-pages" aria-label="도감 페이지" data-en-aria="Asset library pages" hidden><button id="previous-page" type="button" data-en="Previous">이전</button><output id="page-ordinal"></output><button id="next-page" type="button" data-en="Next">다음</button></nav>
+      <noscript>도감 검색과 게임 장면 재생에는 JavaScript가 필요합니다.</noscript>
+    </section>
+
+    <section id="bench" class="bench-section"><div class="wrap">
+      <div class="section-top"><div><h2 data-en="Pixel workbench">픽셀 제작대</h2><p data-en="Change actual game layers and join terrain tiles edge to edge.">인물과 건물의 실제 레이어를 조합하고 지형의 연결 상태를 확인하세요.</p></div></div>
+      <div id="bench-tabs" class="catalog-mode" role="group" aria-label="제작대 도구" data-en-aria="Workbench tools"></div>
+      <div id="bench-body" class="bench-body"></div>
+      <details id="methods"><summary data-en="Compare both meadow production methods">초지 타일 제작 방식 비교</summary><div class="method-grid">
+        <figure><div data-tile="review/methods/meadow-generated.png"></div><figcaption><span data-en="Generated meadow">이미지 생성 초지</span><a href="review/methods/meadow-generated.png" download>PNG ↓</a></figcaption></figure>
+        <figure><div data-tile="assets/A/terrain/base.png"></div><figcaption><span data-en="Native-grid meadow">픽셀 격자 초지</span><a href="assets/A/terrain/base.png" download>PNG ↓</a></figcaption></figure>
+      </div></details>
+    </div></section>
+
+    <section class="wrap content-section" id="captures"><div class="section-top"><div><h2 data-en="Godot scene captures">Godot 장면 캡처</h2><p data-en="Open a native engine capture to inspect the scene at full size.">실제 엔진에서 캡처한 화면을 눌러 원본 크기로 확인하세요.</p></div></div>
+      <div class="captures">
+        <a href="gallery-media/farm.png"><img src="gallery-media/farm.png" loading="lazy" alt="농가의 Godot 화면" data-en-alt="Farm in Godot"><span data-en="Apricot farm ↗">살구빛 농가 ↗</span></a>
+        <a href="gallery-media/workshop.png"><img src="gallery-media/workshop.png" loading="lazy" alt="공방의 Godot 화면" data-en-alt="Workshop in Godot"><span data-en="Herbalist’s workshop ↗">약초사의 공방 ↗</span></a>
+        <a href="gallery-media/forest.png"><img src="gallery-media/forest.png" loading="lazy" alt="숲속 연못의 Godot 화면" data-en-alt="Woodland pool in Godot"><span data-en="Woodland pool ↗">숲속 연못 ↗</span></a>
+        <a href="gallery-media/village.png"><img src="gallery-media/village.png" loading="lazy" alt="마을 광장의 Godot 화면" data-en-alt="Village square in Godot"><span data-en="Village square ↗">마을 광장 ↗</span></a>
+      </div>
+      <details id="packages"><summary data-en="Download by category">카테고리별 다운로드</summary><div id="package-list"></div></details>
+    </section>
+  </main>
+  <footer><div class="wrap"><strong>PixelFoundry 1.0.0</strong><a href="LICENSE" id="license-status">그림·에셋 데이터 CC0 1.0 · 코드 MIT</a><a href="metadata/manifest.json" data-en="Style trial metadata · JSON">시범 스타일 메타데이터 · JSON</a></div></footer>
+</body></html>
+

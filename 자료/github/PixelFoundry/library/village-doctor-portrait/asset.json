@@ -1,0 +1,41 @@
+{
+  "id": "village-doctor-portrait",
+  "planId": "planned-portraits-015",
+  "nameKo": "의사 표정",
+  "nameEn": "Village Doctor Expressions",
+  "category": "portraits",
+  "regions": [
+    "village"
+  ],
+  "image": "library/village-doctor-portrait/base.png",
+  "width": 128,
+  "height": 128,
+  "pivot": [
+    64,
+    125
+  ],
+  "animations": [],
+  "variants": [
+    "library/village-doctor-portrait/laughing.png",
+    "library/village-doctor-portrait/determined.png",
+    "library/village-doctor-portrait/embarrassed.png"
+  ],
+  "editable": [
+    "library/village-doctor-portrait/source/collar-and-costume.png",
+    "library/village-doctor-portrait/source/head-and-face.png",
+    "library/village-doctor-portrait/source/lit-details.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "subjectId": "village-doctor",
+  "expressions": {
+    "base": "library/village-doctor-portrait/base.png",
+    "laughing": "library/village-doctor-portrait/laughing.png",
+    "determined": "library/village-doctor-portrait/determined.png",
+    "embarrassed": "library/village-doctor-portrait/embarrassed.png"
+  },
+  "method": "Four separate bust expressions, registered to a shared native pixel palette",
+  "sourceModel": "library/village-doctor-portrait/source/model.json",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

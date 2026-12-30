@@ -1,0 +1,60 @@
+{
+  "id": "ward-dome",
+  "planId": "planned-effects-011",
+  "nameKo": "원형 보호막",
+  "nameEn": "Ward Dome",
+  "category": "effects",
+  "regions": [
+    "ruins",
+    "cavern"
+  ],
+  "width": 80,
+  "height": 60,
+  "pivot": [
+    40,
+    30
+  ],
+  "image": "library/ward-dome/base.png",
+  "animations": [
+    {
+      "name": "release",
+      "frames": [
+        "library/ward-dome/frames/00.png",
+        "library/ward-dome/frames/01.png",
+        "library/ward-dome/frames/02.png",
+        "library/ward-dome/frames/03.png",
+        "library/ward-dome/frames/04.png",
+        "library/ward-dome/frames/05.png",
+        "library/ward-dome/frames/06.png",
+        "library/ward-dome/frames/07.png",
+        "library/ward-dome/frames/08.png",
+        "library/ward-dome/frames/09.png"
+      ],
+      "durationsMs": [
+        38,
+        42,
+        48,
+        55,
+        65,
+        74,
+        86,
+        92,
+        104,
+        112
+      ],
+      "loop": false,
+      "sheet": "library/ward-dome/sheets/release.png"
+    }
+  ],
+  "variants": [],
+  "transitions": [],
+  "editable": [
+    "library/ward-dome/source/key-cel.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "blendMode": "alpha",
+  "method": "Original material-key cell, native clustered pigments and exposure chart with directional and component-specific animation",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

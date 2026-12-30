@@ -1,0 +1,29 @@
+{
+  "id": "garlic-head",
+  "planId": "planned-items-030",
+  "nameKo": "마늘",
+  "nameEn": "Garlic Head",
+  "category": "items",
+  "regions": [
+    "farm"
+  ],
+  "image": "library/garlic-head/base.png",
+  "animations": [],
+  "variants": [],
+  "licenseStatus": "CC0-1.0",
+  "width": 40,
+  "height": 40,
+  "pivot": [
+    20,
+    20
+  ],
+  "editable": [
+    "library/garlic-head/source/deep.png",
+    "library/garlic-head/source/material.png",
+    "library/garlic-head/source/light.png"
+  ],
+  "method": "Occupied native cells, material-specific indexed palette and editable light planes",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

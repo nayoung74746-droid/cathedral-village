@@ -1,0 +1,61 @@
+{
+  "id": "torch-flame",
+  "planId": "planned-effects-024",
+  "nameKo": "횃불 불꽃",
+  "nameEn": "Torch Flame",
+  "category": "effects",
+  "regions": [
+    "ruins",
+    "cavern"
+  ],
+  "width": 38,
+  "height": 56,
+  "pivot": [
+    19,
+    53
+  ],
+  "image": "library/torch-flame/base.png",
+  "animations": [
+    {
+      "name": "cycle",
+      "frames": [
+        "library/torch-flame/frames/00.png",
+        "library/torch-flame/frames/01.png",
+        "library/torch-flame/frames/02.png",
+        "library/torch-flame/frames/03.png",
+        "library/torch-flame/frames/04.png",
+        "library/torch-flame/frames/05.png",
+        "library/torch-flame/frames/06.png",
+        "library/torch-flame/frames/07.png",
+        "library/torch-flame/frames/08.png",
+        "library/torch-flame/frames/09.png"
+      ],
+      "durationsMs": [
+        105,
+        100,
+        100,
+        90,
+        95,
+        95,
+        100,
+        105,
+        105,
+        110
+      ],
+      "loop": true,
+      "sheet": "library/torch-flame/sheets/cycle.png"
+    }
+  ],
+  "variants": [],
+  "transitions": [],
+  "editable": [
+    "library/torch-flame/source/key-cel.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "lightMask": "library/torch-flame/source/light-mask.png",
+  "blendMode": "alpha",
+  "method": "Original material-key cell, native clustered pigments and exposure chart with directional and component-specific animation",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

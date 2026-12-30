@@ -1,0 +1,78 @@
+{
+  "id": "wild-zinnias",
+  "planId": "planned-nature-012",
+  "nameKo": "야생 백일홍",
+  "nameEn": "Wild Zinnias",
+  "category": "nature",
+  "regions": [
+    "forest"
+  ],
+  "image": "library/wild-zinnias/base.png",
+  "width": 60,
+  "height": 57,
+  "pivot": [
+    30,
+    52
+  ],
+  "animations": [
+    {
+      "name": "wind",
+      "frames": [
+        "library/wild-zinnias/wind/0.png",
+        "library/wild-zinnias/wind/1.png",
+        "library/wild-zinnias/wind/2.png",
+        "library/wild-zinnias/wind/3.png",
+        "library/wild-zinnias/wind/4.png",
+        "library/wild-zinnias/wind/5.png",
+        "library/wild-zinnias/wind/6.png",
+        "library/wild-zinnias/wind/7.png",
+        "library/wild-zinnias/wind/8.png",
+        "library/wild-zinnias/wind/9.png",
+        "library/wild-zinnias/wind/10.png",
+        "library/wild-zinnias/wind/11.png",
+        "library/wild-zinnias/wind/12.png",
+        "library/wild-zinnias/wind/13.png",
+        "library/wild-zinnias/wind/14.png",
+        "library/wild-zinnias/wind/15.png",
+        "library/wild-zinnias/wind/16.png",
+        "library/wild-zinnias/wind/17.png",
+        "library/wild-zinnias/wind/18.png"
+      ],
+      "durationsMs": [
+        497,
+        131,
+        185,
+        212,
+        212,
+        213,
+        212,
+        212,
+        212,
+        213,
+        212,
+        212,
+        213,
+        212,
+        212,
+        212,
+        213,
+        185,
+        130
+      ],
+      "loop": true,
+      "sheet": "library/wild-zinnias/wind-sheet.png",
+      "rig": "library/wild-zinnias/source/wind-rig.json"
+    }
+  ],
+  "variants": [],
+  "editable": [
+    "library/wild-zinnias/source/shadow-ink.png",
+    "library/wild-zinnias/source/body-color.png",
+    "library/wild-zinnias/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

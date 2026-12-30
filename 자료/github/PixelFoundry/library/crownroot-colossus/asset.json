@@ -1,0 +1,109 @@
+{
+  "id": "crownroot-colossus",
+  "planId": "planned-animals-034",
+  "nameKo": "왕관 뿌리 보스",
+  "nameEn": "Crownroot Colossus",
+  "category": "animals",
+  "regions": [
+    "ruins"
+  ],
+  "image": "library/crownroot-colossus/base.png",
+  "width": 126,
+  "height": 132,
+  "pivot": [
+    63,
+    130
+  ],
+  "animations": [
+    {
+      "name": "stride",
+      "frames": [
+        "library/crownroot-colossus/stride/0.png",
+        "library/crownroot-colossus/stride/1.png",
+        "library/crownroot-colossus/stride/2.png",
+        "library/crownroot-colossus/stride/3.png",
+        "library/crownroot-colossus/stride/4.png",
+        "library/crownroot-colossus/stride/5.png",
+        "library/crownroot-colossus/stride/6.png",
+        "library/crownroot-colossus/stride/7.png",
+        "library/crownroot-colossus/stride/8.png",
+        "library/crownroot-colossus/stride/9.png",
+        "library/crownroot-colossus/stride/10.png",
+        "library/crownroot-colossus/stride/11.png"
+      ],
+      "durationsMs": [
+        121,
+        121,
+        120,
+        121,
+        121,
+        121,
+        121,
+        121,
+        121,
+        120,
+        121,
+        121
+      ],
+      "loop": true
+    },
+    {
+      "name": "crown-strike",
+      "frames": [
+        "library/crownroot-colossus/crown-strike/0.png",
+        "library/crownroot-colossus/crown-strike/1.png",
+        "library/crownroot-colossus/crown-strike/2.png",
+        "library/crownroot-colossus/crown-strike/3.png",
+        "library/crownroot-colossus/crown-strike/4.png",
+        "library/crownroot-colossus/crown-strike/5.png",
+        "library/crownroot-colossus/crown-strike/6.png",
+        "library/crownroot-colossus/crown-strike/7.png",
+        "library/crownroot-colossus/crown-strike/8.png",
+        "library/crownroot-colossus/crown-strike/9.png"
+      ],
+      "durationsMs": [
+        140,
+        120,
+        130,
+        210,
+        95,
+        55,
+        190,
+        115,
+        145,
+        160
+      ],
+      "loop": false
+    }
+  ],
+  "variants": [],
+  "editable": [
+    "library/crownroot-colossus/source/ink-shadows.png",
+    "library/crownroot-colossus/source/local-material.png",
+    "library/crownroot-colossus/source/key-light.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "sheet": "library/crownroot-colossus/sheet.png",
+  "behavior": "crown-strike",
+  "locomotion": "stride",
+  "movable": true,
+  "collisionRectRelativeToPivot": [
+    -18,
+    -5,
+    36,
+    6
+  ],
+  "method": "Native-grid poses with individually registered anatomical landmarks and timed follow-through",
+  "shadow": "library/crownroot-colossus/shadow.png",
+  "sourceModel": "library/crownroot-colossus/source/model.json",
+  "motionProfile": {
+    "facing": "e",
+    "stridePixels": 38,
+    "grounded": true,
+    "contacts": [],
+    "restImage": "library/crownroot-colossus/base.png"
+  },
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

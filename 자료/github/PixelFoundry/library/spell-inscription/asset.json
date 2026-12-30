@@ -1,0 +1,60 @@
+{
+  "id": "spell-inscription",
+  "planId": "planned-effects-008",
+  "nameKo": "주문 각인",
+  "nameEn": "Spell Inscription",
+  "category": "effects",
+  "regions": [
+    "ruins",
+    "cavern"
+  ],
+  "width": 80,
+  "height": 52,
+  "pivot": [
+    40,
+    26
+  ],
+  "image": "library/spell-inscription/base.png",
+  "animations": [
+    {
+      "name": "release",
+      "frames": [
+        "library/spell-inscription/frames/00.png",
+        "library/spell-inscription/frames/01.png",
+        "library/spell-inscription/frames/02.png",
+        "library/spell-inscription/frames/03.png",
+        "library/spell-inscription/frames/04.png",
+        "library/spell-inscription/frames/05.png",
+        "library/spell-inscription/frames/06.png",
+        "library/spell-inscription/frames/07.png",
+        "library/spell-inscription/frames/08.png",
+        "library/spell-inscription/frames/09.png"
+      ],
+      "durationsMs": [
+        38,
+        42,
+        48,
+        55,
+        65,
+        74,
+        86,
+        92,
+        104,
+        112
+      ],
+      "loop": false,
+      "sheet": "library/spell-inscription/sheets/release.png"
+    }
+  ],
+  "variants": [],
+  "transitions": [],
+  "editable": [
+    "library/spell-inscription/source/key-cel.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "blendMode": "alpha",
+  "method": "Original material-key cell, native clustered pigments and exposure chart with directional and component-specific animation",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

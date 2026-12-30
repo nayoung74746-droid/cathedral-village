@@ -1,0 +1,99 @@
+{
+  "id": "loft-joists",
+  "planId": "planned-terrain-033",
+  "nameKo": "장선 다락바닥",
+  "nameEn": "Loft Joists",
+  "category": "terrain",
+  "regions": [
+    "residential",
+    "workshop"
+  ],
+  "width": 32,
+  "height": 32,
+  "pivot": [
+    0,
+    0
+  ],
+  "image": "library/loft-joists/base.png",
+  "animations": [],
+  "variants": [
+    "library/loft-joists/cells/0-0.png",
+    "library/loft-joists/cells/2-1.png",
+    "library/loft-joists/cells/1-2.png"
+  ],
+  "transitions": [
+    "library/loft-joists/edges/00.png",
+    "library/loft-joists/edges/01.png",
+    "library/loft-joists/edges/02.png",
+    "library/loft-joists/edges/03.png",
+    "library/loft-joists/edges/04.png",
+    "library/loft-joists/edges/05.png",
+    "library/loft-joists/edges/06.png",
+    "library/loft-joists/edges/07.png",
+    "library/loft-joists/edges/08.png",
+    "library/loft-joists/edges/09.png",
+    "library/loft-joists/edges/10.png",
+    "library/loft-joists/edges/11.png",
+    "library/loft-joists/edges/12.png",
+    "library/loft-joists/edges/13.png",
+    "library/loft-joists/edges/14.png",
+    "library/loft-joists/edges/15.png",
+    "library/loft-joists/edges/inside-nw.png",
+    "library/loft-joists/edges/inside-ne.png",
+    "library/loft-joists/edges/inside-se.png",
+    "library/loft-joists/edges/inside-sw.png"
+  ],
+  "editable": [
+    "library/loft-joists/source/bed.png",
+    "library/loft-joists/source/finish.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "macroSize": 3,
+  "macroTiles": {
+    "0,0": "library/loft-joists/cells/0-0.png",
+    "1,0": "library/loft-joists/cells/1-0.png",
+    "2,0": "library/loft-joists/cells/2-0.png",
+    "0,1": "library/loft-joists/cells/0-1.png",
+    "1,1": "library/loft-joists/cells/1-1.png",
+    "2,1": "library/loft-joists/cells/2-1.png",
+    "0,2": "library/loft-joists/cells/0-2.png",
+    "1,2": "library/loft-joists/cells/1-2.png",
+    "2,2": "library/loft-joists/cells/2-2.png"
+  },
+  "tileSize": 32,
+  "macroSource": "library/loft-joists/source/material-field.png",
+  "transitionBitmask": {
+    "north": 1,
+    "east": 2,
+    "south": 4,
+    "west": 8
+  },
+  "cardinalMasks": {
+    "0": "library/loft-joists/edges/00.png",
+    "1": "library/loft-joists/edges/01.png",
+    "2": "library/loft-joists/edges/02.png",
+    "3": "library/loft-joists/edges/03.png",
+    "4": "library/loft-joists/edges/04.png",
+    "5": "library/loft-joists/edges/05.png",
+    "6": "library/loft-joists/edges/06.png",
+    "7": "library/loft-joists/edges/07.png",
+    "8": "library/loft-joists/edges/08.png",
+    "9": "library/loft-joists/edges/09.png",
+    "10": "library/loft-joists/edges/10.png",
+    "11": "library/loft-joists/edges/11.png",
+    "12": "library/loft-joists/edges/12.png",
+    "13": "library/loft-joists/edges/13.png",
+    "14": "library/loft-joists/edges/14.png",
+    "15": "library/loft-joists/edges/15.png"
+  },
+  "innerCorners": {
+    "nw": "library/loft-joists/edges/inside-nw.png",
+    "ne": "library/loft-joists/edges/inside-ne.png",
+    "se": "library/loft-joists/edges/inside-se.png",
+    "sw": "library/loft-joists/edges/inside-sw.png"
+  },
+  "method": "Material study and discrete source-cell registration, minimum-error periodic joins, region-specific native detail and shared surface phases",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

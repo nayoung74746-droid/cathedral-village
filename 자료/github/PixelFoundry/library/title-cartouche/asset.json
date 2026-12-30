@@ -1,0 +1,87 @@
+{
+  "id": "title-cartouche",
+  "planId": "planned-ui-001",
+  "nameKo": "타이틀 테두리",
+  "nameEn": "Title Cartouche",
+  "category": "ui",
+  "regions": [
+    "village",
+    "farm"
+  ],
+  "width": 152,
+  "height": 72,
+  "pivot": [
+    0,
+    0
+  ],
+  "image": "library/title-cartouche/base.png",
+  "animations": [],
+  "variants": [
+    "library/title-cartouche/states/focused.png",
+    "library/title-cartouche/states/disabled.png"
+  ],
+  "transitions": [],
+  "editable": [
+    "library/title-cartouche/source/backplate.png",
+    "library/title-cartouche/source/controls.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "components": {
+    "copper-botanical-crown": {
+      "image": "library/title-cartouche/parts/copper-botanical-crown.png",
+      "width": 43,
+      "height": 25,
+      "positions": [
+        [
+          55,
+          4
+        ]
+      ]
+    },
+    "title-ribbon": {
+      "image": "library/title-cartouche/parts/title-ribbon.png",
+      "width": 116,
+      "height": 21,
+      "positions": [
+        [
+          18,
+          35
+        ]
+      ]
+    }
+  },
+  "textAreas": {
+    "title": [
+      27,
+      39,
+      98,
+      11
+    ],
+    "subtitle": [
+      37,
+      57,
+      78,
+      7
+    ]
+  },
+  "slots": {},
+  "scalableFrame": {
+    "image": "library/title-cartouche/parts/scalable-frame.png",
+    "nineSlice": {
+      "left": 7,
+      "top": 7,
+      "right": 7,
+      "bottom": 7
+    },
+    "tileCenter": true
+  },
+  "states": {
+    "normal": "library/title-cartouche/base.png",
+    "focused": "library/title-cartouche/states/focused.png",
+    "disabled": "library/title-cartouche/states/disabled.png"
+  },
+  "method": "Native nine-slice materials and silhouettes, individually registered ornaments, separately addressable controls and localized text bounds",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "bleached-driftwood",
+  "planId": "planned-nature-036",
+  "nameKo": "해변 유목",
+  "nameEn": "Bleached Driftwood",
+  "category": "nature",
+  "regions": [
+    "harbor"
+  ],
+  "image": "library/bleached-driftwood/base.png",
+  "width": 107,
+  "height": 50,
+  "pivot": [
+    53,
+    45
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/bleached-driftwood/source/shadow-ink.png",
+    "library/bleached-driftwood/source/body-color.png",
+    "library/bleached-driftwood/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -26,
+    -5,
+    66,
+    5
+  ],
+  "shadow": "library/bleached-driftwood/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "channel-fountain",
+  "planId": "planned-buildings-036",
+  "nameKo": "거리 수로 분수",
+  "nameEn": "Channel Fountain",
+  "category": "buildings",
+  "regions": [
+    "village"
+  ],
+  "image": "library/channel-fountain/base.png",
+  "width": 117,
+  "height": 108,
+  "pivot": [
+    58,
+    106
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/channel-fountain/source/shadow-ink.png",
+    "library/channel-fountain/source/body-color.png",
+    "library/channel-fountain/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -44,
+    -15,
+    88,
+    15
+  ],
+  "shadow": "library/channel-fountain/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

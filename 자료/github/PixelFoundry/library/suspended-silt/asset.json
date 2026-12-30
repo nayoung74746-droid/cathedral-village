@@ -1,0 +1,64 @@
+{
+  "id": "suspended-silt",
+  "planId": "planned-effects-028",
+  "nameKo": "부유 침전물",
+  "nameEn": "Suspended Silt",
+  "category": "effects",
+  "regions": [
+    "underwater"
+  ],
+  "width": 64,
+  "height": 64,
+  "pivot": [
+    32,
+    32
+  ],
+  "image": "library/suspended-silt/base.png",
+  "animations": [
+    {
+      "name": "cycle",
+      "frames": [
+        "library/suspended-silt/frames/00.png",
+        "library/suspended-silt/frames/01.png",
+        "library/suspended-silt/frames/02.png",
+        "library/suspended-silt/frames/03.png",
+        "library/suspended-silt/frames/04.png",
+        "library/suspended-silt/frames/05.png",
+        "library/suspended-silt/frames/06.png",
+        "library/suspended-silt/frames/07.png",
+        "library/suspended-silt/frames/08.png",
+        "library/suspended-silt/frames/09.png",
+        "library/suspended-silt/frames/10.png",
+        "library/suspended-silt/frames/11.png"
+      ],
+      "durationsMs": [
+        130,
+        120,
+        110,
+        100,
+        110,
+        120,
+        130,
+        120,
+        110,
+        100,
+        110,
+        120
+      ],
+      "loop": true,
+      "sheet": "library/suspended-silt/sheets/cycle.png"
+    }
+  ],
+  "variants": [],
+  "transitions": [],
+  "editable": [
+    "library/suspended-silt/source/key-cel.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "particleTexture": "library/suspended-silt/source/emitter-particle.png",
+  "blendMode": "alpha",
+  "method": "Original material-key cell, native clustered pigments and exposure chart with directional and component-specific animation",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "weathered-packing-crate",
+  "planId": "planned-furniture-025",
+  "nameKo": "낡은 포장 상자",
+  "nameEn": "Weathered Packing Crate",
+  "category": "furniture",
+  "regions": [
+    "harbor"
+  ],
+  "image": "library/weathered-packing-crate/base.png",
+  "width": 64,
+  "height": 46,
+  "pivot": [
+    32,
+    44
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/weathered-packing-crate/source/shadow-ink.png",
+    "library/weathered-packing-crate/source/body-color.png",
+    "library/weathered-packing-crate/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -28,
+    -6,
+    55,
+    6
+  ],
+  "shadow": "library/weathered-packing-crate/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

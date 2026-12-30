@@ -1,0 +1,88 @@
+{
+  "id": "sea-fan",
+  "planId": "planned-nature-034",
+  "nameKo": "부채산호",
+  "nameEn": "Sea Fan",
+  "category": "nature",
+  "regions": [
+    "underwater"
+  ],
+  "image": "library/sea-fan/base.png",
+  "width": 85,
+  "height": 80,
+  "pivot": [
+    42,
+    75
+  ],
+  "animations": [
+    {
+      "name": "wind",
+      "frames": [
+        "library/sea-fan/wind/0.png",
+        "library/sea-fan/wind/1.png",
+        "library/sea-fan/wind/2.png",
+        "library/sea-fan/wind/3.png",
+        "library/sea-fan/wind/4.png",
+        "library/sea-fan/wind/5.png",
+        "library/sea-fan/wind/6.png",
+        "library/sea-fan/wind/7.png",
+        "library/sea-fan/wind/8.png",
+        "library/sea-fan/wind/9.png",
+        "library/sea-fan/wind/10.png",
+        "library/sea-fan/wind/11.png",
+        "library/sea-fan/wind/12.png",
+        "library/sea-fan/wind/13.png",
+        "library/sea-fan/wind/14.png",
+        "library/sea-fan/wind/15.png",
+        "library/sea-fan/wind/16.png",
+        "library/sea-fan/wind/17.png",
+        "library/sea-fan/wind/18.png",
+        "library/sea-fan/wind/19.png",
+        "library/sea-fan/wind/20.png",
+        "library/sea-fan/wind/21.png",
+        "library/sea-fan/wind/22.png",
+        "library/sea-fan/wind/23.png"
+      ],
+      "durationsMs": [
+        229,
+        229,
+        230,
+        229,
+        229,
+        229,
+        229,
+        229,
+        229,
+        230,
+        229,
+        229,
+        229,
+        229,
+        230,
+        229,
+        229,
+        229,
+        229,
+        229,
+        229,
+        230,
+        229,
+        229
+      ],
+      "loop": true,
+      "sheet": "library/sea-fan/wind-sheet.png",
+      "rig": "library/sea-fan/source/wind-rig.json"
+    }
+  ],
+  "variants": [],
+  "editable": [
+    "library/sea-fan/source/shadow-ink.png",
+    "library/sea-fan/source/body-color.png",
+    "library/sea-fan/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

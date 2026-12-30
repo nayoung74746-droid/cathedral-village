@@ -1,0 +1,36 @@
+{
+  "id": "redbrick-school",
+  "planId": "planned-buildings-013",
+  "nameKo": "벽돌 학교",
+  "nameEn": "Redbrick School",
+  "category": "buildings",
+  "regions": [
+    "residential"
+  ],
+  "image": "library/redbrick-school/base.png",
+  "width": 195,
+  "height": 163,
+  "pivot": [
+    97,
+    161
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/redbrick-school/source/shadow-ink.png",
+    "library/redbrick-school/source/body-color.png",
+    "library/redbrick-school/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -86,
+    -22,
+    173,
+    22
+  ],
+  "shadow": "library/redbrick-school/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

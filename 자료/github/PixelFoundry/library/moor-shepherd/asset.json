@@ -1,0 +1,578 @@
+{
+  "id": "moor-shepherd",
+  "planId": "planned-characters-013",
+  "nameKo": "초원 양치기",
+  "nameEn": "Moor Shepherd",
+  "category": "characters",
+  "regions": [
+    "mountain"
+  ],
+  "image": "library/moor-shepherd/base.png",
+  "width": 64,
+  "height": 64,
+  "pivot": [
+    32,
+    61
+  ],
+  "animations": [
+    {
+      "name": "walk-s",
+      "frames": [
+        "library/moor-shepherd/walk-s/0.png",
+        "library/moor-shepherd/walk-s/1.png",
+        "library/moor-shepherd/walk-s/2.png",
+        "library/moor-shepherd/walk-s/3.png",
+        "library/moor-shepherd/walk-s/4.png",
+        "library/moor-shepherd/walk-s/5.png",
+        "library/moor-shepherd/walk-s/6.png",
+        "library/moor-shepherd/walk-s/7.png"
+      ],
+      "durationsMs": [
+        85,
+        85,
+        85,
+        85,
+        85,
+        85,
+        85,
+        85
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle",
+      "frames": [
+        "library/moor-shepherd/idle/0.png",
+        "library/moor-shepherd/idle/1.png",
+        "library/moor-shepherd/idle/2.png",
+        "library/moor-shepherd/idle/3.png",
+        "library/moor-shepherd/idle/4.png",
+        "library/moor-shepherd/idle/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-se",
+      "frames": [
+        "library/moor-shepherd/walk-se/0.png",
+        "library/moor-shepherd/walk-se/1.png",
+        "library/moor-shepherd/walk-se/2.png",
+        "library/moor-shepherd/walk-se/3.png",
+        "library/moor-shepherd/walk-se/4.png",
+        "library/moor-shepherd/walk-se/5.png",
+        "library/moor-shepherd/walk-se/6.png",
+        "library/moor-shepherd/walk-se/7.png"
+      ],
+      "durationsMs": [
+        85,
+        85,
+        85,
+        85,
+        85,
+        85,
+        85,
+        85
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-se",
+      "frames": [
+        "library/moor-shepherd/idle-se/0.png",
+        "library/moor-shepherd/idle-se/1.png",
+        "library/moor-shepherd/idle-se/2.png",
+        "library/moor-shepherd/idle-se/3.png",
+        "library/moor-shepherd/idle-se/4.png",
+        "library/moor-shepherd/idle-se/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-e",
+      "frames": [
+        "library/moor-shepherd/walk-e/0.png",
+        "library/moor-shepherd/walk-e/1.png",
+        "library/moor-shepherd/walk-e/2.png",
+        "library/moor-shepherd/walk-e/3.png",
+        "library/moor-shepherd/walk-e/4.png",
+        "library/moor-shepherd/walk-e/5.png",
+        "library/moor-shepherd/walk-e/6.png",
+        "library/moor-shepherd/walk-e/7.png"
+      ],
+      "durationsMs": [
+        85,
+        85,
+        85,
+        85,
+        85,
+        85,
+        85,
+        85
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-e",
+      "frames": [
+        "library/moor-shepherd/idle-e/0.png",
+        "library/moor-shepherd/idle-e/1.png",
+        "library/moor-shepherd/idle-e/2.png",
+        "library/moor-shepherd/idle-e/3.png",
+        "library/moor-shepherd/idle-e/4.png",
+        "library/moor-shepherd/idle-e/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-ne",
+      "frames": [
+        "library/moor-shepherd/walk-ne/0.png",
+        "library/moor-shepherd/walk-ne/1.png",
+        "library/moor-shepherd/walk-ne/2.png",
+        "library/moor-shepherd/walk-ne/3.png",
+        "library/moor-shepherd/walk-ne/4.png",
+        "library/moor-shepherd/walk-ne/5.png",
+        "library/moor-shepherd/walk-ne/6.png",
+        "library/moor-shepherd/walk-ne/7.png"
+      ],
+      "durationsMs": [
+        85,
+        85,
+        85,
+        85,
+        85,
+        85,
+        85,
+        85
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-ne",
+      "frames": [
+        "library/moor-shepherd/idle-ne/0.png",
+        "library/moor-shepherd/idle-ne/1.png",
+        "library/moor-shepherd/idle-ne/2.png",
+        "library/moor-shepherd/idle-ne/3.png",
+        "library/moor-shepherd/idle-ne/4.png",
+        "library/moor-shepherd/idle-ne/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-n",
+      "frames": [
+        "library/moor-shepherd/walk-n/0.png",
+        "library/moor-shepherd/walk-n/1.png",
+        "library/moor-shepherd/walk-n/2.png",
+        "library/moor-shepherd/walk-n/3.png",
+        "library/moor-shepherd/walk-n/4.png",
+        "library/moor-shepherd/walk-n/5.png",
+        "library/moor-shepherd/walk-n/6.png",
+        "library/moor-shepherd/walk-n/7.png"
+      ],
+      "durationsMs": [
+        85,
+        85,
+        85,
+        85,
+        85,
+        85,
+        85,
+        85
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-n",
+      "frames": [
+        "library/moor-shepherd/idle-n/0.png",
+        "library/moor-shepherd/idle-n/1.png",
+        "library/moor-shepherd/idle-n/2.png",
+        "library/moor-shepherd/idle-n/3.png",
+        "library/moor-shepherd/idle-n/4.png",
+        "library/moor-shepherd/idle-n/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-nw",
+      "frames": [
+        "library/moor-shepherd/walk-nw/0.png",
+        "library/moor-shepherd/walk-nw/1.png",
+        "library/moor-shepherd/walk-nw/2.png",
+        "library/moor-shepherd/walk-nw/3.png",
+        "library/moor-shepherd/walk-nw/4.png",
+        "library/moor-shepherd/walk-nw/5.png",
+        "library/moor-shepherd/walk-nw/6.png",
+        "library/moor-shepherd/walk-nw/7.png"
+      ],
+      "durationsMs": [
+        85,
+        85,
+        85,
+        85,
+        85,
+        85,
+        85,
+        85
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-nw",
+      "frames": [
+        "library/moor-shepherd/idle-nw/0.png",
+        "library/moor-shepherd/idle-nw/1.png",
+        "library/moor-shepherd/idle-nw/2.png",
+        "library/moor-shepherd/idle-nw/3.png",
+        "library/moor-shepherd/idle-nw/4.png",
+        "library/moor-shepherd/idle-nw/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-w",
+      "frames": [
+        "library/moor-shepherd/walk-w/0.png",
+        "library/moor-shepherd/walk-w/1.png",
+        "library/moor-shepherd/walk-w/2.png",
+        "library/moor-shepherd/walk-w/3.png",
+        "library/moor-shepherd/walk-w/4.png",
+        "library/moor-shepherd/walk-w/5.png",
+        "library/moor-shepherd/walk-w/6.png",
+        "library/moor-shepherd/walk-w/7.png"
+      ],
+      "durationsMs": [
+        85,
+        85,
+        85,
+        85,
+        85,
+        85,
+        85,
+        85
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-w",
+      "frames": [
+        "library/moor-shepherd/idle-w/0.png",
+        "library/moor-shepherd/idle-w/1.png",
+        "library/moor-shepherd/idle-w/2.png",
+        "library/moor-shepherd/idle-w/3.png",
+        "library/moor-shepherd/idle-w/4.png",
+        "library/moor-shepherd/idle-w/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-sw",
+      "frames": [
+        "library/moor-shepherd/walk-sw/0.png",
+        "library/moor-shepherd/walk-sw/1.png",
+        "library/moor-shepherd/walk-sw/2.png",
+        "library/moor-shepherd/walk-sw/3.png",
+        "library/moor-shepherd/walk-sw/4.png",
+        "library/moor-shepherd/walk-sw/5.png",
+        "library/moor-shepherd/walk-sw/6.png",
+        "library/moor-shepherd/walk-sw/7.png"
+      ],
+      "durationsMs": [
+        85,
+        85,
+        85,
+        85,
+        85,
+        85,
+        85,
+        85
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-sw",
+      "frames": [
+        "library/moor-shepherd/idle-sw/0.png",
+        "library/moor-shepherd/idle-sw/1.png",
+        "library/moor-shepherd/idle-sw/2.png",
+        "library/moor-shepherd/idle-sw/3.png",
+        "library/moor-shepherd/idle-sw/4.png",
+        "library/moor-shepherd/idle-sw/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "talk",
+      "frames": [
+        "library/moor-shepherd/talk/0.png",
+        "library/moor-shepherd/talk/1.png",
+        "library/moor-shepherd/talk/2.png",
+        "library/moor-shepherd/talk/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": true
+    },
+    {
+      "name": "sit",
+      "frames": [
+        "library/moor-shepherd/sit/0.png",
+        "library/moor-shepherd/sit/1.png",
+        "library/moor-shepherd/sit/2.png",
+        "library/moor-shepherd/sit/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": false
+    },
+    {
+      "name": "wave",
+      "frames": [
+        "library/moor-shepherd/wave/0.png",
+        "library/moor-shepherd/wave/1.png",
+        "library/moor-shepherd/wave/2.png",
+        "library/moor-shepherd/wave/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": false
+    },
+    {
+      "name": "carry",
+      "frames": [
+        "library/moor-shepherd/carry/0.png",
+        "library/moor-shepherd/carry/1.png",
+        "library/moor-shepherd/carry/2.png",
+        "library/moor-shepherd/carry/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": false
+    },
+    {
+      "name": "whistle",
+      "frames": [
+        "library/moor-shepherd/whistle/0.png",
+        "library/moor-shepherd/whistle/1.png",
+        "library/moor-shepherd/whistle/2.png",
+        "library/moor-shepherd/whistle/3.png"
+      ],
+      "durationsMs": [
+        190,
+        160,
+        210,
+        190
+      ],
+      "loop": false
+    }
+  ],
+  "variants": [
+    "library/moor-shepherd/facing/se.png",
+    "library/moor-shepherd/facing/e.png",
+    "library/moor-shepherd/facing/ne.png",
+    "library/moor-shepherd/facing/n.png",
+    "library/moor-shepherd/facing/nw.png",
+    "library/moor-shepherd/facing/w.png",
+    "library/moor-shepherd/facing/sw.png"
+  ],
+  "editable": [
+    "library/moor-shepherd/source/far-arm.png",
+    "library/moor-shepherd/source/far-leg.png",
+    "library/moor-shepherd/source/near-leg.png",
+    "library/moor-shepherd/source/coat.png",
+    "library/moor-shepherd/source/near-arm.png",
+    "library/moor-shepherd/source/head.png",
+    "library/moor-shepherd/source/facing-hair-and-headwear.png",
+    "library/moor-shepherd/source/facing-face.png",
+    "library/moor-shepherd/source/facing-upper-garment.png",
+    "library/moor-shepherd/source/facing-sleeves-and-hands.png",
+    "library/moor-shepherd/source/facing-lower-garment.png",
+    "library/moor-shepherd/source/facing-footwear.png",
+    "library/moor-shepherd/source/idle-poses.png",
+    "library/moor-shepherd/source/gesture-talk.png",
+    "library/moor-shepherd/source/gesture-sit.png",
+    "library/moor-shepherd/source/gesture-wave.png",
+    "library/moor-shepherd/source/gesture-carry.png",
+    "library/moor-shepherd/source/social-contour.png",
+    "library/moor-shepherd/source/social-material.png",
+    "library/moor-shepherd/source/social-light.png",
+    "library/moor-shepherd/source/job-contour.png",
+    "library/moor-shepherd/source/job-material.png",
+    "library/moor-shepherd/source/job-light.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "facing": {
+    "s": "library/moor-shepherd/facing/s.png",
+    "se": "library/moor-shepherd/facing/se.png",
+    "e": "library/moor-shepherd/facing/e.png",
+    "ne": "library/moor-shepherd/facing/ne.png",
+    "n": "library/moor-shepherd/facing/n.png",
+    "nw": "library/moor-shepherd/facing/nw.png",
+    "w": "library/moor-shepherd/facing/w.png",
+    "sw": "library/moor-shepherd/facing/sw.png"
+  },
+  "walkDirections": [
+    "s",
+    "se",
+    "e",
+    "ne",
+    "n",
+    "nw",
+    "w",
+    "sw"
+  ],
+  "walkFrameCount": 8,
+  "stridePixels": 28,
+  "walkSheet": "library/moor-shepherd/walk-sheet.png",
+  "directionalIdle": {
+    "s": "idle",
+    "se": "idle-se",
+    "e": "idle-e",
+    "ne": "idle-ne",
+    "n": "idle-n",
+    "nw": "idle-nw",
+    "w": "idle-w",
+    "sw": "idle-sw"
+  },
+  "roleAction": "whistle",
+  "collisionRectRelativeToPivot": [
+    -5,
+    -5,
+    10,
+    6
+  ],
+  "method": "Original costume turnaround, segmented native joint poses and occupational key cels",
+  "playable": false,
+  "rig": {
+    "frameSize": [
+      64,
+      64
+    ],
+    "pivot": [
+      32,
+      61
+    ],
+    "directionOrder": [
+      "s",
+      "se",
+      "e",
+      "ne",
+      "n",
+      "nw",
+      "w",
+      "sw"
+    ],
+    "walkFrames": 8,
+    "contacts": [
+      0,
+      4
+    ],
+    "walkingLayerOrder": [
+      "far-arm",
+      "far-leg",
+      "near-leg",
+      "coat",
+      "near-arm",
+      "head"
+    ],
+    "idleColumns": 6,
+    "facingColumns": 8,
+    "heightPx": 54,
+    "bodyType": "tall",
+    "authoredFacingCount": 8,
+    "socialRows": [
+      "talk",
+      "sit",
+      "wave",
+      "carry"
+    ],
+    "socialFrameCount": 4
+  },
+  "shadow": "library/moor-shepherd/shadow.png",
+  "sourceModel": "library/moor-shepherd/source/model.json",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

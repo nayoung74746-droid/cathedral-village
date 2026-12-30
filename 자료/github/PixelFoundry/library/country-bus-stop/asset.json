@@ -1,0 +1,36 @@
+{
+  "id": "country-bus-stop",
+  "planId": "planned-buildings-039",
+  "nameKo": "시골 버스 정류소",
+  "nameEn": "Country Bus Stop",
+  "category": "buildings",
+  "regions": [
+    "residential"
+  ],
+  "image": "library/country-bus-stop/base.png",
+  "width": 139,
+  "height": 103,
+  "pivot": [
+    69,
+    101
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/country-bus-stop/source/shadow-ink.png",
+    "library/country-bus-stop/source/body-color.png",
+    "library/country-bus-stop/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -56,
+    -14,
+    109,
+    14
+  ],
+  "shadow": "library/country-bus-stop/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

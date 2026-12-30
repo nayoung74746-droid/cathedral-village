@@ -1,0 +1,29 @@
+{
+  "id": "native-copper",
+  "planId": "planned-items-051",
+  "nameKo": "구리 원석",
+  "nameEn": "Native Copper",
+  "category": "items",
+  "regions": [
+    "cavern"
+  ],
+  "image": "library/native-copper/base.png",
+  "animations": [],
+  "variants": [],
+  "licenseStatus": "CC0-1.0",
+  "width": 40,
+  "height": 40,
+  "pivot": [
+    20,
+    20
+  ],
+  "editable": [
+    "library/native-copper/source/deep.png",
+    "library/native-copper/source/material.png",
+    "library/native-copper/source/light.png"
+  ],
+  "method": "Occupied native cells, material-specific indexed palette and editable light planes",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

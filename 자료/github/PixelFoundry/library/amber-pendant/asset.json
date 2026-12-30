@@ -1,0 +1,29 @@
+{
+  "id": "amber-pendant",
+  "planId": "planned-items-063",
+  "nameKo": "호박 목걸이",
+  "nameEn": "Amber Pendant",
+  "category": "items",
+  "regions": [
+    "ruins"
+  ],
+  "image": "library/amber-pendant/base.png",
+  "animations": [],
+  "variants": [],
+  "licenseStatus": "CC0-1.0",
+  "width": 40,
+  "height": 40,
+  "pivot": [
+    20,
+    20
+  ],
+  "editable": [
+    "library/amber-pendant/source/deep.png",
+    "library/amber-pendant/source/material.png",
+    "library/amber-pendant/source/light.png"
+  ],
+  "method": "Occupied native cells, material-specific indexed palette and editable light planes",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

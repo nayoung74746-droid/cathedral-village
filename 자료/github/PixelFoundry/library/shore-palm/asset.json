@@ -1,0 +1,87 @@
+{
+  "id": "shore-palm",
+  "planId": "planned-nature-005",
+  "nameKo": "야자수",
+  "nameEn": "Shore Palm",
+  "category": "nature",
+  "regions": [
+    "harbor"
+  ],
+  "image": "library/shore-palm/base.png",
+  "width": 118,
+  "height": 146,
+  "pivot": [
+    59,
+    141
+  ],
+  "animations": [
+    {
+      "name": "wind",
+      "frames": [
+        "library/shore-palm/wind/0.png",
+        "library/shore-palm/wind/1.png",
+        "library/shore-palm/wind/2.png",
+        "library/shore-palm/wind/3.png",
+        "library/shore-palm/wind/4.png",
+        "library/shore-palm/wind/5.png",
+        "library/shore-palm/wind/6.png",
+        "library/shore-palm/wind/7.png",
+        "library/shore-palm/wind/8.png",
+        "library/shore-palm/wind/9.png",
+        "library/shore-palm/wind/10.png",
+        "library/shore-palm/wind/11.png",
+        "library/shore-palm/wind/12.png",
+        "library/shore-palm/wind/13.png",
+        "library/shore-palm/wind/14.png",
+        "library/shore-palm/wind/15.png",
+        "library/shore-palm/wind/16.png",
+        "library/shore-palm/wind/17.png",
+        "library/shore-palm/wind/18.png",
+        "library/shore-palm/wind/19.png"
+      ],
+      "durationsMs": [
+        482,
+        126,
+        190,
+        244,
+        254,
+        253,
+        254,
+        254,
+        254,
+        253,
+        254,
+        254,
+        253,
+        254,
+        254,
+        254,
+        253,
+        245,
+        189,
+        126
+      ],
+      "loop": true,
+      "sheet": "library/shore-palm/wind-sheet.png",
+      "rig": "library/shore-palm/source/wind-rig.json"
+    }
+  ],
+  "variants": [],
+  "editable": [
+    "library/shore-palm/source/shadow-ink.png",
+    "library/shore-palm/source/body-color.png",
+    "library/shore-palm/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -44,
+    -13,
+    20,
+    13
+  ],
+  "shadow": "library/shore-palm/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "coach-inn",
+  "planId": "planned-buildings-006",
+  "nameKo": "여관",
+  "nameEn": "Coach Inn",
+  "category": "buildings",
+  "regions": [
+    "village"
+  ],
+  "image": "library/coach-inn/base.png",
+  "width": 223,
+  "height": 180,
+  "pivot": [
+    111,
+    178
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/coach-inn/source/shadow-ink.png",
+    "library/coach-inn/source/body-color.png",
+    "library/coach-inn/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -81,
+    -24,
+    183,
+    24
+  ],
+  "shadow": "library/coach-inn/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

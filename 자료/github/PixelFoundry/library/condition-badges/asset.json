@@ -1,0 +1,118 @@
+{
+  "id": "condition-badges",
+  "planId": "planned-ui-019",
+  "nameKo": "상태 이상",
+  "nameEn": "Condition Badges",
+  "category": "ui",
+  "regions": [
+    "cavern",
+    "snowfield"
+  ],
+  "width": 88,
+  "height": 36,
+  "pivot": [
+    0,
+    0
+  ],
+  "image": "library/condition-badges/base.png",
+  "animations": [],
+  "variants": [
+    "library/condition-badges/states/focused.png",
+    "library/condition-badges/states/disabled.png"
+  ],
+  "transitions": [],
+  "editable": [
+    "library/condition-badges/source/backplate.png",
+    "library/condition-badges/source/controls.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "components": {
+    "socket-0": {
+      "image": "library/condition-badges/parts/socket-0.png",
+      "width": 21,
+      "height": 22,
+      "positions": [
+        [
+          8,
+          7
+        ]
+      ]
+    },
+    "condition-0": {
+      "image": "library/condition-badges/parts/condition-0.png",
+      "width": 13,
+      "height": 15,
+      "positions": [
+        [
+          12,
+          10
+        ]
+      ]
+    },
+    "socket-1": {
+      "image": "library/condition-badges/parts/socket-1.png",
+      "width": 21,
+      "height": 22,
+      "positions": [
+        [
+          33,
+          7
+        ]
+      ]
+    },
+    "condition-1": {
+      "image": "library/condition-badges/parts/condition-1.png",
+      "width": 13,
+      "height": 11,
+      "positions": [
+        [
+          37,
+          10
+        ]
+      ]
+    },
+    "socket-2": {
+      "image": "library/condition-badges/parts/socket-2.png",
+      "width": 21,
+      "height": 22,
+      "positions": [
+        [
+          58,
+          7
+        ]
+      ]
+    },
+    "condition-2": {
+      "image": "library/condition-badges/parts/condition-2.png",
+      "width": 12,
+      "height": 15,
+      "positions": [
+        [
+          62,
+          10
+        ]
+      ]
+    }
+  },
+  "textAreas": {},
+  "slots": {},
+  "scalableFrame": {
+    "image": "library/condition-badges/parts/scalable-frame.png",
+    "nineSlice": {
+      "left": 7,
+      "top": 7,
+      "right": 7,
+      "bottom": 7
+    },
+    "tileCenter": true
+  },
+  "states": {
+    "normal": "library/condition-badges/base.png",
+    "focused": "library/condition-badges/states/focused.png",
+    "disabled": "library/condition-badges/states/disabled.png"
+  },
+  "method": "Native nine-slice materials and silhouettes, individually registered ornaments, separately addressable controls and localized text bounds",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

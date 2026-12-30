@@ -1,0 +1,36 @@
+{
+  "id": "guild-village-hall",
+  "planId": "planned-buildings-011",
+  "nameKo": "마을회관",
+  "nameEn": "Guild Village Hall",
+  "category": "buildings",
+  "regions": [
+    "village"
+  ],
+  "image": "library/guild-village-hall/base.png",
+  "width": 226,
+  "height": 180,
+  "pivot": [
+    113,
+    178
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/guild-village-hall/source/shadow-ink.png",
+    "library/guild-village-hall/source/body-color.png",
+    "library/guild-village-hall/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -93,
+    -24,
+    186,
+    24
+  ],
+  "shadow": "library/guild-village-hall/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "coin-purse",
+  "planId": "planned-items-058",
+  "nameKo": "주화 주머니",
+  "nameEn": "Coin Purse",
+  "category": "items",
+  "regions": [
+    "cavern"
+  ],
+  "image": "library/coin-purse/base.png",
+  "animations": [],
+  "variants": [],
+  "licenseStatus": "CC0-1.0",
+  "width": 40,
+  "height": 40,
+  "pivot": [
+    20,
+    20
+  ],
+  "editable": [
+    "library/coin-purse/source/deep.png",
+    "library/coin-purse/source/material.png",
+    "library/coin-purse/source/light.png"
+  ],
+  "method": "Occupied native cells, material-specific indexed palette and editable light planes",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

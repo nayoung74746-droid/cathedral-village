@@ -1,0 +1,41 @@
+{
+  "id": "lightkeeper-portrait",
+  "planId": "planned-portraits-014",
+  "nameKo": "등대지기 표정",
+  "nameEn": "Lightkeeper Expressions",
+  "category": "portraits",
+  "regions": [
+    "harbor"
+  ],
+  "image": "library/lightkeeper-portrait/base.png",
+  "width": 128,
+  "height": 128,
+  "pivot": [
+    64,
+    125
+  ],
+  "animations": [],
+  "variants": [
+    "library/lightkeeper-portrait/amused.png",
+    "library/lightkeeper-portrait/angry.png",
+    "library/lightkeeper-portrait/sorrowful.png"
+  ],
+  "editable": [
+    "library/lightkeeper-portrait/source/collar-and-costume.png",
+    "library/lightkeeper-portrait/source/head-and-face.png",
+    "library/lightkeeper-portrait/source/lit-details.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "subjectId": "lightkeeper",
+  "expressions": {
+    "base": "library/lightkeeper-portrait/base.png",
+    "amused": "library/lightkeeper-portrait/amused.png",
+    "angry": "library/lightkeeper-portrait/angry.png",
+    "sorrowful": "library/lightkeeper-portrait/sorrowful.png"
+  },
+  "method": "Four separate bust expressions, registered to a shared native pixel palette",
+  "sourceModel": "library/lightkeeper-portrait/source/model.json",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

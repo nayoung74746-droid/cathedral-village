@@ -1,0 +1,28 @@
+{
+  "id": "brook-trout",
+  "nameKo": "개울 송어",
+  "nameEn": "Brook Trout",
+  "category": "items",
+  "regions": [
+    "forest"
+  ],
+  "image": "library/brook-trout/base.png",
+  "width": 32,
+  "height": 32,
+  "pivot": [
+    16,
+    31
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/brook-trout/source/deep.png",
+    "library/brook-trout/source/material.png",
+    "library/brook-trout/source/light.png"
+  ],
+  "method": "Pixel-art master, occupied-cell reconstruction, indexed material and lighting cels",
+  "licenseStatus": "CC0-1.0",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

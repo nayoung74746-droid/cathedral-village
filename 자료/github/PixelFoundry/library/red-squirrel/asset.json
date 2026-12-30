@@ -1,0 +1,109 @@
+{
+  "id": "red-squirrel",
+  "planId": "planned-animals-005",
+  "nameKo": "다람쥐",
+  "nameEn": "Red Squirrel",
+  "category": "animals",
+  "regions": [
+    "forest"
+  ],
+  "image": "library/red-squirrel/base.png",
+  "width": 46,
+  "height": 46,
+  "pivot": [
+    23,
+    44
+  ],
+  "animations": [
+    {
+      "name": "bound",
+      "frames": [
+        "library/red-squirrel/bound/0.png",
+        "library/red-squirrel/bound/1.png",
+        "library/red-squirrel/bound/2.png",
+        "library/red-squirrel/bound/3.png",
+        "library/red-squirrel/bound/4.png",
+        "library/red-squirrel/bound/5.png",
+        "library/red-squirrel/bound/6.png",
+        "library/red-squirrel/bound/7.png",
+        "library/red-squirrel/bound/8.png",
+        "library/red-squirrel/bound/9.png",
+        "library/red-squirrel/bound/10.png",
+        "library/red-squirrel/bound/11.png"
+      ],
+      "durationsMs": [
+        54,
+        54,
+        54,
+        55,
+        54,
+        54,
+        54,
+        54,
+        55,
+        54,
+        54,
+        54
+      ],
+      "loop": true
+    },
+    {
+      "name": "nibble",
+      "frames": [
+        "library/red-squirrel/nibble/0.png",
+        "library/red-squirrel/nibble/1.png",
+        "library/red-squirrel/nibble/2.png",
+        "library/red-squirrel/nibble/3.png",
+        "library/red-squirrel/nibble/4.png",
+        "library/red-squirrel/nibble/5.png",
+        "library/red-squirrel/nibble/6.png",
+        "library/red-squirrel/nibble/7.png",
+        "library/red-squirrel/nibble/8.png",
+        "library/red-squirrel/nibble/9.png"
+      ],
+      "durationsMs": [
+        100,
+        60,
+        70,
+        85,
+        60,
+        75,
+        110,
+        75,
+        80,
+        105
+      ],
+      "loop": false
+    }
+  ],
+  "variants": [],
+  "editable": [
+    "library/red-squirrel/source/ink-shadows.png",
+    "library/red-squirrel/source/local-material.png",
+    "library/red-squirrel/source/key-light.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "sheet": "library/red-squirrel/sheet.png",
+  "behavior": "nibble",
+  "locomotion": "bound",
+  "movable": true,
+  "collisionRectRelativeToPivot": [
+    -6,
+    -5,
+    12,
+    6
+  ],
+  "method": "Native-grid poses with individually registered anatomical landmarks and timed follow-through",
+  "shadow": "library/red-squirrel/shadow.png",
+  "sourceModel": "library/red-squirrel/source/model.json",
+  "motionProfile": {
+    "facing": "e",
+    "stridePixels": 25,
+    "grounded": true,
+    "contacts": [],
+    "restImage": "library/red-squirrel/base.png"
+  },
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

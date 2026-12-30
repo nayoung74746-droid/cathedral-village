@@ -1,0 +1,35 @@
+{
+  "id": "wheelbarrow",
+  "nameKo": "외바퀴 수레",
+  "nameEn": "Garden Wheelbarrow",
+  "category": "buildings",
+  "regions": [
+    "farm"
+  ],
+  "image": "library/wheelbarrow/base.png",
+  "width": 61,
+  "height": 43,
+  "pivot": [
+    30,
+    42
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/wheelbarrow/source/deep.png",
+    "library/wheelbarrow/source/material.png",
+    "library/wheelbarrow/source/light.png"
+  ],
+  "method": "Pixel-art master, occupied-cell reconstruction, indexed material and lighting cels",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -19,
+    -6,
+    38,
+    6
+  ],
+  "shadow": "library/wheelbarrow/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

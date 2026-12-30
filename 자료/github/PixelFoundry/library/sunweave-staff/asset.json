@@ -1,0 +1,37 @@
+{
+  "id": "sunweave-staff",
+  "planId": "planned-items-004",
+  "nameKo": "빛결 지팡이",
+  "nameEn": "Sunweave Staff",
+  "category": "items",
+  "regions": [
+    "workshop"
+  ],
+  "image": "library/sunweave-staff/base.png",
+  "animations": [],
+  "variants": [],
+  "licenseStatus": "CC0-1.0",
+  "width": 48,
+  "height": 48,
+  "pivot": [
+    24,
+    24
+  ],
+  "editable": [
+    "library/sunweave-staff/source/deep.png",
+    "library/sunweave-staff/source/material.png",
+    "library/sunweave-staff/source/light.png"
+  ],
+  "method": "Occupied native cells, material-specific indexed palette and editable light planes",
+  "equipped": {
+    "image": "library/sunweave-staff/equipped.png",
+    "grip": [
+      6,
+      23
+    ],
+    "slot": "hand"
+  },
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

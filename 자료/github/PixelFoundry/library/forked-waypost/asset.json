@@ -1,0 +1,36 @@
+{
+  "id": "forked-waypost",
+  "planId": "planned-buildings-028",
+  "nameKo": "이정표",
+  "nameEn": "Forked Waypost",
+  "category": "buildings",
+  "regions": [
+    "forest"
+  ],
+  "image": "library/forked-waypost/base.png",
+  "width": 52,
+  "height": 80,
+  "pivot": [
+    26,
+    78
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/forked-waypost/source/shadow-ink.png",
+    "library/forked-waypost/source/body-color.png",
+    "library/forked-waypost/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -7,
+    -11,
+    9,
+    11
+  ],
+  "shadow": "library/forked-waypost/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

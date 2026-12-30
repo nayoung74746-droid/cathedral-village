@@ -1,0 +1,41 @@
+{
+  "id": "joiner-apprentice-portrait",
+  "planId": "planned-portraits-005",
+  "nameKo": "목수 표정",
+  "nameEn": "Joiner's Apprentice Expressions",
+  "category": "portraits",
+  "regions": [
+    "workshop"
+  ],
+  "image": "library/joiner-apprentice-portrait/base.png",
+  "width": 128,
+  "height": 128,
+  "pivot": [
+    64,
+    125
+  ],
+  "animations": [],
+  "variants": [
+    "library/joiner-apprentice-portrait/amused.png",
+    "library/joiner-apprentice-portrait/angry.png",
+    "library/joiner-apprentice-portrait/sorrowful.png"
+  ],
+  "editable": [
+    "library/joiner-apprentice-portrait/source/collar-and-costume.png",
+    "library/joiner-apprentice-portrait/source/head-and-face.png",
+    "library/joiner-apprentice-portrait/source/lit-details.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "subjectId": "joiner-apprentice",
+  "expressions": {
+    "base": "library/joiner-apprentice-portrait/base.png",
+    "amused": "library/joiner-apprentice-portrait/amused.png",
+    "angry": "library/joiner-apprentice-portrait/angry.png",
+    "sorrowful": "library/joiner-apprentice-portrait/sorrowful.png"
+  },
+  "method": "Four separate bust expressions, registered to a shared native pixel palette",
+  "sourceModel": "library/joiner-apprentice-portrait/source/model.json",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

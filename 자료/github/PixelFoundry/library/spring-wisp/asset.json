@@ -1,0 +1,96 @@
+{
+  "id": "spring-wisp",
+  "planId": "planned-animals-031",
+  "nameKo": "샘물 정령",
+  "nameEn": "Spring Wisp",
+  "category": "animals",
+  "regions": [
+    "forest"
+  ],
+  "image": "library/spring-wisp/base.png",
+  "width": 62,
+  "height": 66,
+  "pivot": [
+    31,
+    33
+  ],
+  "animations": [
+    {
+      "name": "drift",
+      "frames": [
+        "library/spring-wisp/drift/0.png",
+        "library/spring-wisp/drift/1.png",
+        "library/spring-wisp/drift/2.png",
+        "library/spring-wisp/drift/3.png",
+        "library/spring-wisp/drift/4.png",
+        "library/spring-wisp/drift/5.png",
+        "library/spring-wisp/drift/6.png",
+        "library/spring-wisp/drift/7.png",
+        "library/spring-wisp/drift/8.png",
+        "library/spring-wisp/drift/9.png",
+        "library/spring-wisp/drift/10.png",
+        "library/spring-wisp/drift/11.png"
+      ],
+      "durationsMs": [
+        124,
+        124,
+        124,
+        125,
+        124,
+        124,
+        124,
+        124,
+        125,
+        124,
+        124,
+        124
+      ],
+      "loop": true
+    },
+    {
+      "name": "splash",
+      "frames": [
+        "library/spring-wisp/splash/0.png",
+        "library/spring-wisp/splash/1.png",
+        "library/spring-wisp/splash/2.png",
+        "library/spring-wisp/splash/3.png"
+      ],
+      "durationsMs": [
+        145,
+        100,
+        130,
+        165
+      ],
+      "loop": false
+    }
+  ],
+  "variants": [],
+  "editable": [
+    "library/spring-wisp/source/ink-shadows.png",
+    "library/spring-wisp/source/local-material.png",
+    "library/spring-wisp/source/key-light.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "sheet": "library/spring-wisp/sheet.png",
+  "behavior": "splash",
+  "locomotion": "drift",
+  "movable": true,
+  "collisionRectRelativeToPivot": [
+    -8,
+    -5,
+    16,
+    6
+  ],
+  "method": "Native-grid poses with individually registered anatomical landmarks and timed follow-through",
+  "sourceModel": "library/spring-wisp/source/model.json",
+  "motionProfile": {
+    "facing": "e",
+    "stridePixels": 23,
+    "grounded": false,
+    "contacts": [],
+    "restImage": "library/spring-wisp/base.png"
+  },
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

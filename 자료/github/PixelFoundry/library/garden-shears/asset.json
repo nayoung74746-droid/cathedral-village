@@ -1,0 +1,37 @@
+{
+  "id": "garden-shears",
+  "planId": "planned-items-013",
+  "nameKo": "정원 가위",
+  "nameEn": "Garden Shears",
+  "category": "items",
+  "regions": [
+    "workshop"
+  ],
+  "image": "library/garden-shears/base.png",
+  "animations": [],
+  "variants": [],
+  "licenseStatus": "CC0-1.0",
+  "width": 48,
+  "height": 48,
+  "pivot": [
+    24,
+    24
+  ],
+  "editable": [
+    "library/garden-shears/source/deep.png",
+    "library/garden-shears/source/material.png",
+    "library/garden-shears/source/light.png"
+  ],
+  "method": "Occupied native cells, material-specific indexed palette and editable light planes",
+  "equipped": {
+    "image": "library/garden-shears/equipped.png",
+    "grip": [
+      5,
+      12
+    ],
+    "slot": "hand"
+  },
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

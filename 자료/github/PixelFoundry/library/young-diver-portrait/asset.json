@@ -1,0 +1,41 @@
+{
+  "id": "young-diver-portrait",
+  "planId": "planned-portraits-013",
+  "nameKo": "잠수부 표정",
+  "nameEn": "Young Diver Expressions",
+  "category": "portraits",
+  "regions": [
+    "underwater"
+  ],
+  "image": "library/young-diver-portrait/base.png",
+  "width": 128,
+  "height": 128,
+  "pivot": [
+    64,
+    125
+  ],
+  "animations": [],
+  "variants": [
+    "library/young-diver-portrait/delighted.png",
+    "library/young-diver-portrait/worried.png",
+    "library/young-diver-portrait/startled.png"
+  ],
+  "editable": [
+    "library/young-diver-portrait/source/collar-and-costume.png",
+    "library/young-diver-portrait/source/head-and-face.png",
+    "library/young-diver-portrait/source/lit-details.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "subjectId": "young-diver",
+  "expressions": {
+    "base": "library/young-diver-portrait/base.png",
+    "delighted": "library/young-diver-portrait/delighted.png",
+    "worried": "library/young-diver-portrait/worried.png",
+    "startled": "library/young-diver-portrait/startled.png"
+  },
+  "method": "Four separate bust expressions, registered to a shared native pixel palette",
+  "sourceModel": "library/young-diver-portrait/source/model.json",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

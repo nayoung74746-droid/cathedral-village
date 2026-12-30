@@ -1,0 +1,65 @@
+{
+  "id": "orchard-petals",
+  "planId": "planned-effects-025",
+  "nameKo": "봄꽃 꽃잎",
+  "nameEn": "Orchard Petals",
+  "category": "effects",
+  "regions": [
+    "farm",
+    "residential"
+  ],
+  "width": 72,
+  "height": 72,
+  "pivot": [
+    36,
+    36
+  ],
+  "image": "library/orchard-petals/base.png",
+  "animations": [
+    {
+      "name": "cycle",
+      "frames": [
+        "library/orchard-petals/frames/00.png",
+        "library/orchard-petals/frames/01.png",
+        "library/orchard-petals/frames/02.png",
+        "library/orchard-petals/frames/03.png",
+        "library/orchard-petals/frames/04.png",
+        "library/orchard-petals/frames/05.png",
+        "library/orchard-petals/frames/06.png",
+        "library/orchard-petals/frames/07.png",
+        "library/orchard-petals/frames/08.png",
+        "library/orchard-petals/frames/09.png",
+        "library/orchard-petals/frames/10.png",
+        "library/orchard-petals/frames/11.png"
+      ],
+      "durationsMs": [
+        130,
+        120,
+        110,
+        100,
+        110,
+        120,
+        130,
+        120,
+        110,
+        100,
+        110,
+        120
+      ],
+      "loop": true,
+      "sheet": "library/orchard-petals/sheets/cycle.png"
+    }
+  ],
+  "variants": [],
+  "transitions": [],
+  "editable": [
+    "library/orchard-petals/source/key-cel.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "particleTexture": "library/orchard-petals/source/emitter-particle.png",
+  "blendMode": "alpha",
+  "method": "Original material-key cell, native clustered pigments and exposure chart with directional and component-specific animation",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

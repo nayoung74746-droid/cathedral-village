@@ -1,0 +1,36 @@
+{
+  "id": "moss-linen-sofa",
+  "planId": "planned-furniture-001",
+  "nameKo": "패브릭 소파",
+  "nameEn": "Moss Linen Sofa",
+  "category": "furniture",
+  "regions": [
+    "residential"
+  ],
+  "image": "library/moss-linen-sofa/base.png",
+  "width": 93,
+  "height": 63,
+  "pivot": [
+    46,
+    61
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/moss-linen-sofa/source/shadow-ink.png",
+    "library/moss-linen-sofa/source/body-color.png",
+    "library/moss-linen-sofa/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -39,
+    -9,
+    79,
+    9
+  ],
+  "shadow": "library/moss-linen-sofa/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

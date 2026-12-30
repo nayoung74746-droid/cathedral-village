@@ -1,0 +1,92 @@
+{
+  "id": "day-clock",
+  "planId": "planned-ui-015",
+  "nameKo": "시각 표시계",
+  "nameEn": "Day Clock",
+  "category": "ui",
+  "regions": [
+    "farm",
+    "village"
+  ],
+  "width": 102,
+  "height": 42,
+  "pivot": [
+    0,
+    0
+  ],
+  "image": "library/day-clock/base.png",
+  "animations": [],
+  "variants": [
+    "library/day-clock/states/focused.png",
+    "library/day-clock/states/disabled.png"
+  ],
+  "transitions": [],
+  "editable": [
+    "library/day-clock/source/backplate.png",
+    "library/day-clock/source/controls.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "components": {
+    "sun-dial": {
+      "image": "library/day-clock/parts/sun-dial.png",
+      "width": 34,
+      "height": 32,
+      "positions": [
+        [
+          7,
+          3
+        ]
+      ]
+    },
+    "day": {
+      "image": "library/day-clock/parts/day.png",
+      "width": 7,
+      "height": 7,
+      "positions": [
+        [
+          48,
+          8
+        ]
+      ]
+    },
+    "sample-time": {
+      "image": "library/day-clock/parts/sample-time.png",
+      "width": 34,
+      "height": 10,
+      "positions": [
+        [
+          49,
+          21
+        ]
+      ]
+    }
+  },
+  "textAreas": {
+    "clock": [
+      46,
+      18,
+      48,
+      14
+    ]
+  },
+  "slots": {},
+  "scalableFrame": {
+    "image": "library/day-clock/parts/scalable-frame.png",
+    "nineSlice": {
+      "left": 7,
+      "top": 7,
+      "right": 7,
+      "bottom": 7
+    },
+    "tileCenter": true
+  },
+  "states": {
+    "normal": "library/day-clock/base.png",
+    "focused": "library/day-clock/states/focused.png",
+    "disabled": "library/day-clock/states/disabled.png"
+  },
+  "method": "Native nine-slice materials and silhouettes, individually registered ornaments, separately addressable controls and localized text bounds",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

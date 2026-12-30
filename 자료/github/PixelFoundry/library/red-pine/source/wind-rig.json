@@ -1,0 +1,147 @@
+{
+  "schema": "PixelFoundry branch rig 1",
+  "imageSize": [
+    96,
+    165
+  ],
+  "medium": "breeze",
+  "cycleMs": 4950,
+  "exposures": 24,
+  "pins": [
+    {
+      "path": [
+        [
+          43,
+          159
+        ],
+        [
+          41,
+          140
+        ],
+        [
+          42,
+          112
+        ],
+        [
+          44,
+          85
+        ],
+        [
+          43,
+          60
+        ],
+        [
+          42,
+          37
+        ],
+        [
+          43,
+          16
+        ]
+      ],
+      "radius": 2.0
+    }
+  ],
+  "branches": [
+    {
+      "name": "top needle pad",
+      "path": [
+        [
+          43,
+          22
+        ],
+        [
+          56,
+          11
+        ],
+        [
+          87,
+          12
+        ]
+      ],
+      "radius": 9.0,
+      "degrees": 5.2,
+      "lag": 0.039
+    },
+    {
+      "name": " second tier west",
+      "path": [
+        [
+          43,
+          47
+        ],
+        [
+          29,
+          40
+        ],
+        [
+          8,
+          43
+        ]
+      ],
+      "radius": 8.0,
+      "degrees": -6.3,
+      "lag": 0.062
+    },
+    {
+      "name": " third tier east",
+      "path": [
+        [
+          44,
+          65
+        ],
+        [
+          60,
+          62
+        ],
+        [
+          82,
+          65
+        ]
+      ],
+      "radius": 8.0,
+      "degrees": 6.2,
+      "lag": 0.08
+    },
+    {
+      "name": " fourth tier west",
+      "path": [
+        [
+          44,
+          85
+        ],
+        [
+          28,
+          79
+        ],
+        [
+          7,
+          83
+        ]
+      ],
+      "radius": 9.0,
+      "degrees": -6.1,
+      "lag": 0.091
+    },
+    {
+      "name": " lowest east tuft",
+      "path": [
+        [
+          43,
+          106
+        ],
+        [
+          54,
+          101
+        ],
+        [
+          69,
+          101
+        ]
+      ],
+      "radius": 7.0,
+      "degrees": 6.6,
+      "lag": 0.104
+    }
+  ]
+}

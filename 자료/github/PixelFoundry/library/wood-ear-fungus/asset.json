@@ -1,0 +1,29 @@
+{
+  "id": "wood-ear-fungus",
+  "planId": "planned-nature-023",
+  "nameKo": "나무귀버섯",
+  "nameEn": "Wood Ear Fungus",
+  "category": "nature",
+  "regions": [
+    "forest"
+  ],
+  "image": "library/wood-ear-fungus/base.png",
+  "width": 64,
+  "height": 41,
+  "pivot": [
+    32,
+    36
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/wood-ear-fungus/source/shadow-ink.png",
+    "library/wood-ear-fungus/source/body-color.png",
+    "library/wood-ear-fungus/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

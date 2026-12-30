@@ -1,0 +1,29 @@
+{
+  "id": "citrine",
+  "planId": "planned-items-056",
+  "nameKo": "황수정",
+  "nameEn": "Citrine",
+  "category": "items",
+  "regions": [
+    "cavern"
+  ],
+  "image": "library/citrine/base.png",
+  "animations": [],
+  "variants": [],
+  "licenseStatus": "CC0-1.0",
+  "width": 40,
+  "height": 40,
+  "pivot": [
+    20,
+    20
+  ],
+  "editable": [
+    "library/citrine/source/deep.png",
+    "library/citrine/source/material.png",
+    "library/citrine/source/light.png"
+  ],
+  "method": "Occupied native cells, material-specific indexed palette and editable light planes",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

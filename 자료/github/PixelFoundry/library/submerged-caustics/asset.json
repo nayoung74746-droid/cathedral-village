@@ -1,0 +1,65 @@
+{
+  "id": "submerged-caustics",
+  "planId": "planned-effects-029",
+  "nameKo": "수중 굴절",
+  "nameEn": "Submerged Caustics",
+  "category": "effects",
+  "regions": [
+    "underwater"
+  ],
+  "width": 72,
+  "height": 72,
+  "pivot": [
+    36,
+    36
+  ],
+  "image": "library/submerged-caustics/base.png",
+  "animations": [
+    {
+      "name": "cycle",
+      "frames": [
+        "library/submerged-caustics/frames/00.png",
+        "library/submerged-caustics/frames/01.png",
+        "library/submerged-caustics/frames/02.png",
+        "library/submerged-caustics/frames/03.png",
+        "library/submerged-caustics/frames/04.png",
+        "library/submerged-caustics/frames/05.png",
+        "library/submerged-caustics/frames/06.png",
+        "library/submerged-caustics/frames/07.png",
+        "library/submerged-caustics/frames/08.png",
+        "library/submerged-caustics/frames/09.png"
+      ],
+      "durationsMs": [
+        105,
+        100,
+        100,
+        90,
+        95,
+        95,
+        100,
+        105,
+        105,
+        110
+      ],
+      "loop": true,
+      "sheet": "library/submerged-caustics/sheets/cycle.png"
+    }
+  ],
+  "variants": [],
+  "transitions": [],
+  "editable": [
+    "library/submerged-caustics/source/key-cel.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "lightMask": "library/submerged-caustics/source/light-mask.png",
+  "blendMode": "screen",
+  "shaderExample": "library/submerged-caustics/source/caustics.gdshader",
+  "method": "Original material-key cell, native clustered pigments and exposure chart with directional and component-specific animation",
+  "shaderExamples": {
+    "glslEs300": "library/submerged-caustics/source/layer.frag",
+    "godot": "library/submerged-caustics/source/caustics.gdshader"
+  },
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

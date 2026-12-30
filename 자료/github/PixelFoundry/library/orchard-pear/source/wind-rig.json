@@ -1,0 +1,181 @@
+{
+  "schema": "PixelFoundry branch rig 1",
+  "imageSize": [
+    116,
+    121
+  ],
+  "medium": "breeze",
+  "cycleMs": 4750,
+  "exposures": 24,
+  "pins": [
+    {
+      "path": [
+        [
+          57,
+          115
+        ],
+        [
+          55,
+          101
+        ],
+        [
+          55,
+          89
+        ],
+        [
+          55,
+          76
+        ]
+      ],
+      "radius": 4.0
+    },
+    {
+      "path": [
+        [
+          55,
+          89
+        ],
+        [
+          42,
+          79
+        ]
+      ],
+      "radius": 2.0
+    },
+    {
+      "path": [
+        [
+          57,
+          86
+        ],
+        [
+          67,
+          70
+        ]
+      ],
+      "radius": 2.0
+    }
+  ],
+  "branches": [
+    {
+      "name": "top shoot",
+      "path": [
+        [
+          56,
+          78
+        ],
+        [
+          54,
+          42
+        ],
+        [
+          53,
+          7
+        ]
+      ],
+      "radius": 14.0,
+      "degrees": 3.0,
+      "lag": 0.019
+    },
+    {
+      "name": " high west fruit",
+      "path": [
+        [
+          49,
+          66
+        ],
+        [
+          36,
+          39
+        ],
+        [
+          31,
+          23
+        ]
+      ],
+      "radius": 17.0,
+      "degrees": -4.6,
+      "lag": 0.049
+    },
+    {
+      "name": " lower west fruit",
+      "path": [
+        [
+          48,
+          79
+        ],
+        [
+          28,
+          65
+        ],
+        [
+          11,
+          68
+        ]
+      ],
+      "radius": 16.0,
+      "degrees": -5.0,
+      "lag": 0.071
+    },
+    {
+      "name": " upper east bough",
+      "path": [
+        [
+          57,
+          68
+        ],
+        [
+          71,
+          45
+        ],
+        [
+          82,
+          30
+        ]
+      ],
+      "radius": 16.0,
+      "degrees": 4.5,
+      "lag": 0.056
+    },
+    {
+      "name": " east low bough",
+      "path": [
+        [
+          61,
+          84
+        ],
+        [
+          84,
+          75
+        ],
+        [
+          104,
+          74
+        ]
+      ],
+      "radius": 14.0,
+      "degrees": 4.8,
+      "lag": 0.085
+    },
+    {
+      "name": " pear pendant",
+      "path": [
+        [
+          76,
+          66
+        ],
+        [
+          85,
+          78
+        ],
+        [
+          88,
+          89
+        ]
+      ],
+      "radius": 11.0,
+      "degrees": -6.2,
+      "lag": 0.119
+    }
+  ]
+}

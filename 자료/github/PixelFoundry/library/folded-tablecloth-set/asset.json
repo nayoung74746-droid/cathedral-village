@@ -1,0 +1,29 @@
+{
+  "id": "folded-tablecloth-set",
+  "planId": "planned-furniture-040",
+  "nameKo": "한 벌 식탁보",
+  "nameEn": "Folded Tablecloth Set",
+  "category": "furniture",
+  "regions": [
+    "residential"
+  ],
+  "image": "library/folded-tablecloth-set/base.png",
+  "width": 55,
+  "height": 31,
+  "pivot": [
+    27,
+    29
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/folded-tablecloth-set/source/shadow-ink.png",
+    "library/folded-tablecloth-set/source/body-color.png",
+    "library/folded-tablecloth-set/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

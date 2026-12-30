@@ -1,0 +1,82 @@
+{
+  "id": "marsh-reed",
+  "planId": "planned-nature-014",
+  "nameKo": "갈대",
+  "nameEn": "Marsh Reed",
+  "category": "nature",
+  "regions": [
+    "forest"
+  ],
+  "image": "library/marsh-reed/base.png",
+  "width": 66,
+  "height": 80,
+  "pivot": [
+    33,
+    75
+  ],
+  "animations": [
+    {
+      "name": "wind",
+      "frames": [
+        "library/marsh-reed/wind/0.png",
+        "library/marsh-reed/wind/1.png",
+        "library/marsh-reed/wind/2.png",
+        "library/marsh-reed/wind/3.png",
+        "library/marsh-reed/wind/4.png",
+        "library/marsh-reed/wind/5.png",
+        "library/marsh-reed/wind/6.png",
+        "library/marsh-reed/wind/7.png",
+        "library/marsh-reed/wind/8.png",
+        "library/marsh-reed/wind/9.png",
+        "library/marsh-reed/wind/10.png",
+        "library/marsh-reed/wind/11.png",
+        "library/marsh-reed/wind/12.png",
+        "library/marsh-reed/wind/13.png",
+        "library/marsh-reed/wind/14.png",
+        "library/marsh-reed/wind/15.png",
+        "library/marsh-reed/wind/16.png",
+        "library/marsh-reed/wind/17.png",
+        "library/marsh-reed/wind/18.png",
+        "library/marsh-reed/wind/19.png",
+        "library/marsh-reed/wind/20.png"
+      ],
+      "durationsMs": [
+        318,
+        86,
+        129,
+        183,
+        210,
+        210,
+        209,
+        210,
+        210,
+        209,
+        210,
+        210,
+        209,
+        210,
+        210,
+        209,
+        210,
+        210,
+        183,
+        129,
+        86
+      ],
+      "loop": true,
+      "sheet": "library/marsh-reed/wind-sheet.png",
+      "rig": "library/marsh-reed/source/wind-rig.json"
+    }
+  ],
+  "variants": [],
+  "editable": [
+    "library/marsh-reed/source/shadow-ink.png",
+    "library/marsh-reed/source/body-color.png",
+    "library/marsh-reed/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

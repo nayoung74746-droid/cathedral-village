@@ -1,0 +1,29 @@
+{
+  "id": "chisel-file-rack",
+  "planId": "planned-furniture-021",
+  "nameKo": "정과 줄걸이",
+  "nameEn": "Chisel File Rack",
+  "category": "furniture",
+  "regions": [
+    "workshop"
+  ],
+  "image": "library/chisel-file-rack/base.png",
+  "width": 68,
+  "height": 47,
+  "pivot": [
+    34,
+    45
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/chisel-file-rack/source/shadow-ink.png",
+    "library/chisel-file-rack/source/body-color.png",
+    "library/chisel-file-rack/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

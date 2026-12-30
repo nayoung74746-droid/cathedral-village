@@ -1,0 +1,15 @@
+{
+  "categories": {
+    "terrain": 45,
+    "nature": 45,
+    "buildings": 50,
+    "furniture": 55,
+    "characters": 30,
+    "animals": 35,
+    "items": 70,
+    "effects": 35,
+    "ui": 25,
+    "portraits": 20,
+    "backgrounds": 10
+  }
+}

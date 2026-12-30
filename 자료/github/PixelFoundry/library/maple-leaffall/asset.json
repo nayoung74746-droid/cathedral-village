@@ -1,0 +1,65 @@
+{
+  "id": "maple-leaffall",
+  "planId": "planned-effects-020",
+  "nameKo": "단풍 낙엽",
+  "nameEn": "Maple Leaffall",
+  "category": "effects",
+  "regions": [
+    "forest",
+    "residential"
+  ],
+  "width": 72,
+  "height": 76,
+  "pivot": [
+    36,
+    38
+  ],
+  "image": "library/maple-leaffall/base.png",
+  "animations": [
+    {
+      "name": "cycle",
+      "frames": [
+        "library/maple-leaffall/frames/00.png",
+        "library/maple-leaffall/frames/01.png",
+        "library/maple-leaffall/frames/02.png",
+        "library/maple-leaffall/frames/03.png",
+        "library/maple-leaffall/frames/04.png",
+        "library/maple-leaffall/frames/05.png",
+        "library/maple-leaffall/frames/06.png",
+        "library/maple-leaffall/frames/07.png",
+        "library/maple-leaffall/frames/08.png",
+        "library/maple-leaffall/frames/09.png",
+        "library/maple-leaffall/frames/10.png",
+        "library/maple-leaffall/frames/11.png"
+      ],
+      "durationsMs": [
+        130,
+        120,
+        110,
+        100,
+        110,
+        120,
+        130,
+        120,
+        110,
+        100,
+        110,
+        120
+      ],
+      "loop": true,
+      "sheet": "library/maple-leaffall/sheets/cycle.png"
+    }
+  ],
+  "variants": [],
+  "transitions": [],
+  "editable": [
+    "library/maple-leaffall/source/key-cel.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "particleTexture": "library/maple-leaffall/source/emitter-particle.png",
+  "blendMode": "alpha",
+  "method": "Original material-key cell, native clustered pigments and exposure chart with directional and component-specific animation",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "herbal-alembic",
+  "planId": "planned-furniture-036",
+  "nameKo": "증류기",
+  "nameEn": "Herbal Alembic",
+  "category": "furniture",
+  "regions": [
+    "workshop"
+  ],
+  "image": "library/herbal-alembic/base.png",
+  "width": 65,
+  "height": 69,
+  "pivot": [
+    32,
+    67
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/herbal-alembic/source/shadow-ink.png",
+    "library/herbal-alembic/source/body-color.png",
+    "library/herbal-alembic/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -27,
+    -9,
+    57,
+    9
+  ],
+  "shadow": "library/herbal-alembic/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

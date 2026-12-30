@@ -1,0 +1,35 @@
+{
+  "id": "copper-can",
+  "nameKo": "구리 물뿌리개",
+  "nameEn": "Copper Watering Can",
+  "category": "items",
+  "regions": [
+    "farm"
+  ],
+  "image": "library/copper-can/base.png",
+  "width": 32,
+  "height": 32,
+  "pivot": [
+    16,
+    31
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/copper-can/source/deep.png",
+    "library/copper-can/source/material.png",
+    "library/copper-can/source/light.png"
+  ],
+  "method": "Pixel-art master, occupied-cell reconstruction, indexed material and lighting cels",
+  "licenseStatus": "CC0-1.0",
+  "equipped": {
+    "image": "library/copper-can/equipped.png",
+    "grip": [
+      5,
+      1
+    ]
+  },
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

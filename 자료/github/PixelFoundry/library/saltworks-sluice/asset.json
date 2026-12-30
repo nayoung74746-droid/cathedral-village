@@ -1,0 +1,36 @@
+{
+  "id": "saltworks-sluice",
+  "planId": "planned-buildings-021",
+  "nameKo": "염전 수문",
+  "nameEn": "Saltworks Sluice",
+  "category": "buildings",
+  "regions": [
+    "harbor"
+  ],
+  "image": "library/saltworks-sluice/base.png",
+  "width": 130,
+  "height": 101,
+  "pivot": [
+    65,
+    99
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/saltworks-sluice/source/shadow-ink.png",
+    "library/saltworks-sluice/source/body-color.png",
+    "library/saltworks-sluice/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -58,
+    -14,
+    115,
+    14
+  ],
+  "shadow": "library/saltworks-sluice/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

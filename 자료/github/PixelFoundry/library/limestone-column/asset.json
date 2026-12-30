@@ -1,0 +1,36 @@
+{
+  "id": "limestone-column",
+  "planId": "planned-nature-027",
+  "nameKo": "석회석 기둥",
+  "nameEn": "Limestone Column",
+  "category": "nature",
+  "regions": [
+    "cavern"
+  ],
+  "image": "library/limestone-column/base.png",
+  "width": 66,
+  "height": 115,
+  "pivot": [
+    33,
+    110
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/limestone-column/source/shadow-ink.png",
+    "library/limestone-column/source/body-color.png",
+    "library/limestone-column/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -22,
+    -11,
+    46,
+    11
+  ],
+  "shadow": "library/limestone-column/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

@@ -1,0 +1,140 @@
+{
+  "schema": "PixelFoundry branch rig 1",
+  "imageSize": [
+    60,
+    57
+  ],
+  "medium": "breeze",
+  "cycleMs": 4100,
+  "exposures": 24,
+  "pins": [
+    {
+      "path": [
+        [
+          27,
+          51
+        ],
+        [
+          27,
+          45
+        ]
+      ],
+      "radius": 3.0
+    },
+    {
+      "path": [
+        [
+          35,
+          51
+        ],
+        [
+          33,
+          46
+        ]
+      ],
+      "radius": 2.0
+    }
+  ],
+  "branches": [
+    {
+      "name": "upper scarlet head",
+      "path": [
+        [
+          27,
+          44
+        ],
+        [
+          25,
+          26
+        ],
+        [
+          21,
+          8
+        ]
+      ],
+      "radius": 10.0,
+      "degrees": 5.0,
+      "lag": 0.036
+    },
+    {
+      "name": " west orange head",
+      "path": [
+        [
+          26,
+          45
+        ],
+        [
+          16,
+          33
+        ],
+        [
+          10,
+          26
+        ]
+      ],
+      "radius": 8.0,
+      "degrees": -6.5,
+      "lag": 0.06
+    },
+    {
+      "name": " east saffron head",
+      "path": [
+        [
+          33,
+          45
+        ],
+        [
+          40,
+          28
+        ],
+        [
+          48,
+          20
+        ]
+      ],
+      "radius": 9.0,
+      "degrees": 6.3,
+      "lag": 0.076
+    },
+    {
+      "name": " low crimson flower",
+      "path": [
+        [
+          33,
+          46
+        ],
+        [
+          34,
+          37
+        ],
+        [
+          37,
+          34
+        ]
+      ],
+      "radius": 8.0,
+      "degrees": 7.4,
+      "lag": 0.105
+    },
+    {
+      "name": " basal yellow flower",
+      "path": [
+        [
+          24,
+          46
+        ],
+        [
+          20,
+          40
+        ],
+        [
+          15,
+          42
+        ]
+      ],
+      "radius": 6.0,
+      "degrees": -8.0,
+      "lag": 0.125
+    }
+  ]
+}

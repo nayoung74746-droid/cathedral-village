@@ -1,0 +1,36 @@
+{
+  "id": "stepped-goods-rack",
+  "planId": "planned-furniture-017",
+  "nameKo": "계단식 상품 진열장",
+  "nameEn": "Stepped Goods Rack",
+  "category": "furniture",
+  "regions": [
+    "village"
+  ],
+  "image": "library/stepped-goods-rack/base.png",
+  "width": 91,
+  "height": 73,
+  "pivot": [
+    45,
+    71
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/stepped-goods-rack/source/shadow-ink.png",
+    "library/stepped-goods-rack/source/body-color.png",
+    "library/stepped-goods-rack/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -41,
+    -10,
+    83,
+    10
+  ],
+  "shadow": "library/stepped-goods-rack/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

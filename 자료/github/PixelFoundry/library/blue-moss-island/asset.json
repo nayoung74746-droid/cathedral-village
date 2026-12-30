@@ -1,0 +1,29 @@
+{
+  "id": "blue-moss-island",
+  "planId": "planned-nature-024",
+  "nameKo": "청록 이끼섬",
+  "nameEn": "Blue Moss Island",
+  "category": "nature",
+  "regions": [
+    "cavern"
+  ],
+  "image": "library/blue-moss-island/base.png",
+  "width": 67,
+  "height": 45,
+  "pivot": [
+    33,
+    40
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/blue-moss-island/source/shadow-ink.png",
+    "library/blue-moss-island/source/body-color.png",
+    "library/blue-moss-island/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "street-postbox",
+  "planId": "planned-buildings-027",
+  "nameKo": "가로 우체통",
+  "nameEn": "Street Postbox",
+  "category": "buildings",
+  "regions": [
+    "residential"
+  ],
+  "image": "library/street-postbox/base.png",
+  "width": 31,
+  "height": 68,
+  "pivot": [
+    15,
+    66
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/street-postbox/source/shadow-ink.png",
+    "library/street-postbox/source/body-color.png",
+    "library/street-postbox/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -13,
+    -9,
+    27,
+    9
+  ],
+  "shadow": "library/street-postbox/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

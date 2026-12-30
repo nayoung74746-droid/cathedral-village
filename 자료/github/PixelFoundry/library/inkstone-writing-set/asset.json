@@ -1,0 +1,29 @@
+{
+  "id": "inkstone-writing-set",
+  "planId": "planned-furniture-035",
+  "nameKo": "벼루 세트",
+  "nameEn": "Inkstone Writing Set",
+  "category": "furniture",
+  "regions": [
+    "workshop"
+  ],
+  "image": "library/inkstone-writing-set/base.png",
+  "width": 47,
+  "height": 29,
+  "pivot": [
+    23,
+    27
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/inkstone-writing-set/source/shadow-ink.png",
+    "library/inkstone-writing-set/source/body-color.png",
+    "library/inkstone-writing-set/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

@@ -1,0 +1,65 @@
+{
+  "id": "blizzard-flakes",
+  "planId": "planned-effects-017",
+  "nameKo": "폭설 눈송이",
+  "nameEn": "Blizzard Flakes",
+  "category": "effects",
+  "regions": [
+    "snowfield",
+    "mountain"
+  ],
+  "width": 72,
+  "height": 72,
+  "pivot": [
+    36,
+    36
+  ],
+  "image": "library/blizzard-flakes/base.png",
+  "animations": [
+    {
+      "name": "cycle",
+      "frames": [
+        "library/blizzard-flakes/frames/00.png",
+        "library/blizzard-flakes/frames/01.png",
+        "library/blizzard-flakes/frames/02.png",
+        "library/blizzard-flakes/frames/03.png",
+        "library/blizzard-flakes/frames/04.png",
+        "library/blizzard-flakes/frames/05.png",
+        "library/blizzard-flakes/frames/06.png",
+        "library/blizzard-flakes/frames/07.png",
+        "library/blizzard-flakes/frames/08.png",
+        "library/blizzard-flakes/frames/09.png",
+        "library/blizzard-flakes/frames/10.png",
+        "library/blizzard-flakes/frames/11.png"
+      ],
+      "durationsMs": [
+        130,
+        120,
+        110,
+        100,
+        110,
+        120,
+        130,
+        120,
+        110,
+        100,
+        110,
+        120
+      ],
+      "loop": true,
+      "sheet": "library/blizzard-flakes/sheets/cycle.png"
+    }
+  ],
+  "variants": [],
+  "transitions": [],
+  "editable": [
+    "library/blizzard-flakes/source/key-cel.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "particleTexture": "library/blizzard-flakes/source/emitter-particle.png",
+  "blendMode": "alpha",
+  "method": "Original material-key cell, native clustered pigments and exposure chart with directional and component-specific animation",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

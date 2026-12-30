@@ -1,0 +1,43 @@
+{
+  "id": "elmwood-distance",
+  "planId": "planned-backgrounds-002",
+  "nameKo": "느릅나무 숲 원경",
+  "nameEn": "Elmwood Distance",
+  "category": "backgrounds",
+  "regions": [
+    "forest"
+  ],
+  "image": "library/elmwood-distance/base.png",
+  "animations": [],
+  "variants": [],
+  "licenseStatus": "CC0-1.0",
+  "width": 480,
+  "height": 240,
+  "pivot": [
+    0,
+    0
+  ],
+  "editable": [
+    "library/elmwood-distance/source/distance.png",
+    "library/elmwood-distance/source/midground.png",
+    "library/elmwood-distance/source/foreground.png"
+  ],
+  "parallax": [
+    {
+      "image": "library/elmwood-distance/source/distance.png",
+      "scrollFactor": 0.14
+    },
+    {
+      "image": "library/elmwood-distance/source/midground.png",
+      "scrollFactor": 0.36
+    },
+    {
+      "image": "library/elmwood-distance/source/foreground.png",
+      "scrollFactor": 0.68
+    }
+  ],
+  "method": "Native cluster sampling, indexed color art, contrast-traced depth masks with occlusion extension",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

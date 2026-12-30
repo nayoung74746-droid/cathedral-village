@@ -1,0 +1,80 @@
+{
+  "id": "mountain-fern",
+  "planId": "planned-nature-021",
+  "nameKo": "산양치",
+  "nameEn": "Mountain Fern",
+  "category": "nature",
+  "regions": [
+    "mountain"
+  ],
+  "image": "library/mountain-fern/base.png",
+  "width": 66,
+  "height": 53,
+  "pivot": [
+    33,
+    48
+  ],
+  "animations": [
+    {
+      "name": "wind",
+      "frames": [
+        "library/mountain-fern/wind/0.png",
+        "library/mountain-fern/wind/1.png",
+        "library/mountain-fern/wind/2.png",
+        "library/mountain-fern/wind/3.png",
+        "library/mountain-fern/wind/4.png",
+        "library/mountain-fern/wind/5.png",
+        "library/mountain-fern/wind/6.png",
+        "library/mountain-fern/wind/7.png",
+        "library/mountain-fern/wind/8.png",
+        "library/mountain-fern/wind/9.png",
+        "library/mountain-fern/wind/10.png",
+        "library/mountain-fern/wind/11.png",
+        "library/mountain-fern/wind/12.png",
+        "library/mountain-fern/wind/13.png",
+        "library/mountain-fern/wind/14.png",
+        "library/mountain-fern/wind/15.png",
+        "library/mountain-fern/wind/16.png",
+        "library/mountain-fern/wind/17.png",
+        "library/mountain-fern/wind/18.png",
+        "library/mountain-fern/wind/19.png"
+      ],
+      "durationsMs": [
+        408,
+        106,
+        161,
+        207,
+        215,
+        215,
+        215,
+        215,
+        215,
+        214,
+        215,
+        215,
+        215,
+        215,
+        215,
+        215,
+        215,
+        206,
+        161,
+        107
+      ],
+      "loop": true,
+      "sheet": "library/mountain-fern/wind-sheet.png",
+      "rig": "library/mountain-fern/source/wind-rig.json"
+    }
+  ],
+  "variants": [],
+  "editable": [
+    "library/mountain-fern/source/shadow-ink.png",
+    "library/mountain-fern/source/body-color.png",
+    "library/mountain-fern/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

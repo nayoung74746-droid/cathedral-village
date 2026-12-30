@@ -1,0 +1,164 @@
+{
+  "schema": "PixelFoundry branch rig 1",
+  "imageSize": [
+    79,
+    69
+  ],
+  "medium": "breeze",
+  "cycleMs": 4200,
+  "exposures": 24,
+  "pins": [
+    {
+      "path": [
+        [
+          34,
+          64
+        ],
+        [
+          35,
+          55
+        ],
+        [
+          31,
+          42
+        ]
+      ],
+      "radius": 3.0
+    },
+    {
+      "path": [
+        [
+          32,
+          61
+        ],
+        [
+          29,
+          49
+        ]
+      ],
+      "radius": 2.0
+    }
+  ],
+  "branches": [
+    {
+      "name": "left high boll",
+      "path": [
+        [
+          32,
+          43
+        ],
+        [
+          24,
+          27
+        ],
+        [
+          17,
+          8
+        ]
+      ],
+      "radius": 11.0,
+      "degrees": 4.0,
+      "lag": 0.024
+    },
+    {
+      "name": " tall green bud",
+      "path": [
+        [
+          31,
+          37
+        ],
+        [
+          32,
+          19
+        ],
+        [
+          35,
+          6
+        ]
+      ],
+      "radius": 6.0,
+      "degrees": 5.7,
+      "lag": 0.055
+    },
+    {
+      "name": " middle boll",
+      "path": [
+        [
+          31,
+          47
+        ],
+        [
+          31,
+          35
+        ],
+        [
+          32,
+          28
+        ]
+      ],
+      "radius": 9.0,
+      "degrees": 7.2,
+      "lag": 0.062
+    },
+    {
+      "name": " upright ivory boll",
+      "path": [
+        [
+          36,
+          50
+        ],
+        [
+          46,
+          35
+        ],
+        [
+          50,
+          18
+        ]
+      ],
+      "radius": 11.0,
+      "degrees": 5.1,
+      "lag": 0.036
+    },
+    {
+      "name": " outside boll",
+      "path": [
+        [
+          39,
+          51
+        ],
+        [
+          56,
+          38
+        ],
+        [
+          67,
+          35
+        ]
+      ],
+      "radius": 10.0,
+      "degrees": 6.9,
+      "lag": 0.084
+    },
+    {
+      "name": " low left boll",
+      "path": [
+        [
+          31,
+          57
+        ],
+        [
+          23,
+          53
+        ],
+        [
+          16,
+          51
+        ]
+      ],
+      "radius": 8.0,
+      "degrees": -7.1,
+      "lag": 0.081
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "seed-packet",
+  "nameKo": "크로커스 구근 봉투",
+  "nameEn": "Crocus Bulb Packet",
+  "category": "items",
+  "regions": [
+    "farm"
+  ],
+  "image": "library/seed-packet/base.png",
+  "width": 32,
+  "height": 32,
+  "pivot": [
+    16,
+    31
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/seed-packet/source/deep.png",
+    "library/seed-packet/source/material.png",
+    "library/seed-packet/source/light.png"
+  ],
+  "method": "Pixel-art master, occupied-cell reconstruction, indexed material and lighting cels",
+  "licenseStatus": "CC0-1.0",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

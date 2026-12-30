@@ -1,0 +1,131 @@
+{
+  "id": "small-sheepdog",
+  "planId": "planned-animals-001",
+  "nameKo": "작은 목양견",
+  "nameEn": "Small Sheepdog",
+  "category": "animals",
+  "regions": [
+    "farm"
+  ],
+  "image": "library/small-sheepdog/base.png",
+  "width": 54,
+  "height": 46,
+  "pivot": [
+    27,
+    44
+  ],
+  "animations": [
+    {
+      "name": "trot",
+      "frames": [
+        "library/small-sheepdog/trot/0.png",
+        "library/small-sheepdog/trot/1.png",
+        "library/small-sheepdog/trot/2.png",
+        "library/small-sheepdog/trot/3.png",
+        "library/small-sheepdog/trot/4.png",
+        "library/small-sheepdog/trot/5.png",
+        "library/small-sheepdog/trot/6.png",
+        "library/small-sheepdog/trot/7.png",
+        "library/small-sheepdog/trot/8.png",
+        "library/small-sheepdog/trot/9.png",
+        "library/small-sheepdog/trot/10.png",
+        "library/small-sheepdog/trot/11.png"
+      ],
+      "durationsMs": [
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50
+      ],
+      "loop": true
+    },
+    {
+      "name": "offer-paw",
+      "frames": [
+        "library/small-sheepdog/offer-paw/0.png",
+        "library/small-sheepdog/offer-paw/1.png",
+        "library/small-sheepdog/offer-paw/2.png",
+        "library/small-sheepdog/offer-paw/3.png",
+        "library/small-sheepdog/offer-paw/4.png",
+        "library/small-sheepdog/offer-paw/5.png",
+        "library/small-sheepdog/offer-paw/6.png",
+        "library/small-sheepdog/offer-paw/7.png",
+        "library/small-sheepdog/offer-paw/8.png",
+        "library/small-sheepdog/offer-paw/9.png"
+      ],
+      "durationsMs": [
+        90,
+        75,
+        85,
+        105,
+        95,
+        120,
+        200,
+        90,
+        80,
+        95
+      ],
+      "loop": false
+    }
+  ],
+  "variants": [],
+  "editable": [
+    "library/small-sheepdog/source/ink-shadows.png",
+    "library/small-sheepdog/source/local-material.png",
+    "library/small-sheepdog/source/key-light.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "sheet": "library/small-sheepdog/sheet.png",
+  "behavior": "offer-paw",
+  "locomotion": "trot",
+  "movable": true,
+  "collisionRectRelativeToPivot": [
+    -7,
+    -5,
+    14,
+    6
+  ],
+  "method": "Four limb chains with planted contact intervals, rigid coat markings and native pixel joints",
+  "shadow": "library/small-sheepdog/shadow.png",
+  "sourceModel": "library/small-sheepdog/source/model.json",
+  "motionProfile": {
+    "facing": "e",
+    "stridePixels": 27,
+    "grounded": true,
+    "contacts": [
+      {
+        "leg": "far hind",
+        "startsAt": 0.5,
+        "stanceFraction": 0.49
+      },
+      {
+        "leg": "far fore",
+        "startsAt": 0.0,
+        "stanceFraction": 0.49
+      },
+      {
+        "leg": "near hind",
+        "startsAt": 0.0,
+        "stanceFraction": 0.49
+      },
+      {
+        "leg": "near fore",
+        "startsAt": 0.5,
+        "stanceFraction": 0.49
+      }
+    ],
+    "restClip": null,
+    "restImage": "library/small-sheepdog/base.png"
+  },
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

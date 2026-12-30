@@ -1,0 +1,60 @@
+{
+  "id": "sand-whirl",
+  "planId": "planned-effects-021",
+  "nameKo": "모래 돌풍",
+  "nameEn": "Sand Whirl",
+  "category": "effects",
+  "regions": [
+    "harbor",
+    "mountain"
+  ],
+  "width": 58,
+  "height": 80,
+  "pivot": [
+    29,
+    77
+  ],
+  "image": "library/sand-whirl/base.png",
+  "animations": [
+    {
+      "name": "cycle",
+      "frames": [
+        "library/sand-whirl/frames/00.png",
+        "library/sand-whirl/frames/01.png",
+        "library/sand-whirl/frames/02.png",
+        "library/sand-whirl/frames/03.png",
+        "library/sand-whirl/frames/04.png",
+        "library/sand-whirl/frames/05.png",
+        "library/sand-whirl/frames/06.png",
+        "library/sand-whirl/frames/07.png",
+        "library/sand-whirl/frames/08.png",
+        "library/sand-whirl/frames/09.png"
+      ],
+      "durationsMs": [
+        105,
+        100,
+        100,
+        90,
+        95,
+        95,
+        100,
+        105,
+        105,
+        110
+      ],
+      "loop": true,
+      "sheet": "library/sand-whirl/sheets/cycle.png"
+    }
+  ],
+  "variants": [],
+  "transitions": [],
+  "editable": [
+    "library/sand-whirl/source/key-cel.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "blendMode": "alpha",
+  "method": "Original material-key cell, native clustered pigments and exposure chart with directional and component-specific animation",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

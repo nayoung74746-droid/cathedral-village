@@ -1,0 +1,160 @@
+{
+  "schema": "PixelFoundry branch rig 1",
+  "imageSize": [
+    58,
+    40
+  ],
+  "medium": "breeze",
+  "cycleMs": 3950,
+  "exposures": 24,
+  "pins": [
+    {
+      "path": [
+        [
+          24,
+          32
+        ],
+        [
+          26,
+          27
+        ]
+      ],
+      "radius": 3.0
+    },
+    {
+      "path": [
+        [
+          30,
+          31
+        ],
+        [
+          31,
+          27
+        ]
+      ],
+      "radius": 2.0
+    }
+  ],
+  "branches": [
+    {
+      "name": "seed spike left",
+      "path": [
+        [
+          25,
+          28
+        ],
+        [
+          20,
+          16
+        ],
+        [
+          16,
+          4
+        ]
+      ],
+      "radius": 4.0,
+      "degrees": 7.1,
+      "lag": 0.037
+    },
+    {
+      "name": " seed spike right",
+      "path": [
+        [
+          28,
+          28
+        ],
+        [
+          34,
+          15
+        ],
+        [
+          40,
+          6
+        ]
+      ],
+      "radius": 4.0,
+      "degrees": 6.6,
+      "lag": 0.054
+    },
+    {
+      "name": " west leaf",
+      "path": [
+        [
+          25,
+          26
+        ],
+        [
+          18,
+          20
+        ],
+        [
+          7,
+          18
+        ]
+      ],
+      "radius": 6.0,
+      "degrees": -7.3,
+      "lag": 0.07
+    },
+    {
+      "name": " low leaf",
+      "path": [
+        [
+          26,
+          27
+        ],
+        [
+          17,
+          28
+        ],
+        [
+          9,
+          31
+        ]
+      ],
+      "radius": 6.0,
+      "degrees": -8.5,
+      "lag": 0.089
+    },
+    {
+      "name": " north east leaf",
+      "path": [
+        [
+          27,
+          25
+        ],
+        [
+          33,
+          16
+        ],
+        [
+          45,
+          13
+        ]
+      ],
+      "radius": 7.0,
+      "degrees": 8.2,
+      "lag": 0.064
+    },
+    {
+      "name": " outstretched leaf",
+      "path": [
+        [
+          31,
+          26
+        ],
+        [
+          41,
+          21
+        ],
+        [
+          51,
+          23
+        ]
+      ],
+      "radius": 6.0,
+      "degrees": 7.1,
+      "lag": 0.094
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "boss-shockwave",
+  "planId": "planned-effects-013",
+  "nameKo": "보스 충격파",
+  "nameEn": "Boss Shockwave",
+  "category": "effects",
+  "regions": [
+    "cavern",
+    "ruins"
+  ],
+  "width": 90,
+  "height": 62,
+  "pivot": [
+    45,
+    31
+  ],
+  "image": "library/boss-shockwave/base.png",
+  "animations": [
+    {
+      "name": "release",
+      "frames": [
+        "library/boss-shockwave/frames/00.png",
+        "library/boss-shockwave/frames/01.png",
+        "library/boss-shockwave/frames/02.png",
+        "library/boss-shockwave/frames/03.png",
+        "library/boss-shockwave/frames/04.png",
+        "library/boss-shockwave/frames/05.png",
+        "library/boss-shockwave/frames/06.png",
+        "library/boss-shockwave/frames/07.png",
+        "library/boss-shockwave/frames/08.png",
+        "library/boss-shockwave/frames/09.png"
+      ],
+      "durationsMs": [
+        38,
+        42,
+        48,
+        55,
+        65,
+        74,
+        86,
+        92,
+        104,
+        112
+      ],
+      "loop": false,
+      "sheet": "library/boss-shockwave/sheets/release.png"
+    }
+  ],
+  "variants": [],
+  "transitions": [],
+  "editable": [
+    "library/boss-shockwave/source/key-cel.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "blendMode": "alpha",
+  "method": "Original material-key cell, native clustered pigments and exposure chart with directional and component-specific animation",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

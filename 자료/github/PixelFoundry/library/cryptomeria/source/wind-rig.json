@@ -1,0 +1,219 @@
+{
+  "schema": "PixelFoundry branch rig 1",
+  "imageSize": [
+    91,
+    163
+  ],
+  "medium": "breeze",
+  "cycleMs": 5050,
+  "exposures": 24,
+  "pins": [
+    {
+      "path": [
+        [
+          44,
+          158
+        ],
+        [
+          45,
+          130
+        ],
+        [
+          45,
+          107
+        ],
+        [
+          43,
+          79
+        ],
+        [
+          43,
+          48
+        ]
+      ],
+      "radius": 3.0
+    }
+  ],
+  "branches": [
+    {
+      "name": "leader",
+      "path": [
+        [
+          44,
+          53
+        ],
+        [
+          43,
+          31
+        ],
+        [
+          43,
+          6
+        ]
+      ],
+      "radius": 12.0,
+      "degrees": 2.8,
+      "lag": 0.03
+    },
+    {
+      "name": " upper west",
+      "path": [
+        [
+          44,
+          43
+        ],
+        [
+          38,
+          36
+        ],
+        [
+          25,
+          39
+        ]
+      ],
+      "radius": 10.0,
+      "degrees": -5.5,
+      "lag": 0.05
+    },
+    {
+      "name": " upper east",
+      "path": [
+        [
+          44,
+          47
+        ],
+        [
+          52,
+          40
+        ],
+        [
+          61,
+          46
+        ]
+      ],
+      "radius": 10.0,
+      "degrees": 5.9,
+      "lag": 0.065
+    },
+    {
+      "name": " middle west",
+      "path": [
+        [
+          44,
+          68
+        ],
+        [
+          30,
+          62
+        ],
+        [
+          14,
+          73
+        ]
+      ],
+      "radius": 13.0,
+      "degrees": -5.2,
+      "lag": 0.076
+    },
+    {
+      "name": " middle east",
+      "path": [
+        [
+          45,
+          75
+        ],
+        [
+          60,
+          69
+        ],
+        [
+          76,
+          81
+        ]
+      ],
+      "radius": 14.0,
+      "degrees": 5.1,
+      "lag": 0.09
+    },
+    {
+      "name": " lower west",
+      "path": [
+        [
+          45,
+          92
+        ],
+        [
+          26,
+          90
+        ],
+        [
+          7,
+          106
+        ]
+      ],
+      "radius": 16.0,
+      "degrees": -5.8,
+      "lag": 0.075
+    },
+    {
+      "name": " lower east",
+      "path": [
+        [
+          45,
+          98
+        ],
+        [
+          64,
+          97
+        ],
+        [
+          82,
+          109
+        ]
+      ],
+      "radius": 16.0,
+      "degrees": 5.3,
+      "lag": 0.101
+    },
+    {
+      "name": " bole skirt west",
+      "path": [
+        [
+          45,
+          111
+        ],
+        [
+          30,
+          117
+        ],
+        [
+          16,
+          135
+        ]
+      ],
+      "radius": 13.0,
+      "degrees": -6.0,
+      "lag": 0.117
+    },
+    {
+      "name": " bole skirt east",
+      "path": [
+        [
+          45,
+          110
+        ],
+        [
+          56,
+          115
+        ],
+        [
+          67,
+          132
+        ]
+      ],
+      "radius": 12.0,
+      "degrees": 5.6,
+      "lag": 0.109
+    }
+  ]
+}

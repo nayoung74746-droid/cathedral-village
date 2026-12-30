@@ -1,0 +1,41 @@
+{
+  "id": "dialogue-panel",
+  "nameKo": "아마포 대화창",
+  "nameEn": "Linen Dialogue Panel",
+  "category": "ui",
+  "regions": [
+    "farm",
+    "forest",
+    "workshop"
+  ],
+  "image": "library/dialogue-panel/base.png",
+  "width": 64,
+  "height": 48,
+  "pivot": [
+    0,
+    0
+  ],
+  "animations": [],
+  "variants": [],
+  "transitions": [],
+  "editable": [
+    "library/dialogue-panel/source/linen.png",
+    "library/dialogue-panel/source/copper-binding.png"
+  ],
+  "nineSlice": {
+    "left": 12,
+    "top": 12,
+    "right": 12,
+    "bottom": 12
+  },
+  "contentPadding": [
+    14,
+    10,
+    14,
+    10
+  ],
+  "licenseStatus": "CC0-1.0",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

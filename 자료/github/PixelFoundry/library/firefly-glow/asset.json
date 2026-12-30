@@ -1,0 +1,60 @@
+{
+  "id": "firefly-glow",
+  "nameKo": "반딧불 반짝임",
+  "nameEn": "Firefly Glimmer",
+  "category": "effects",
+  "regions": [
+    "forest",
+    "farm"
+  ],
+  "image": "library/firefly-glow/base.png",
+  "width": 24,
+  "height": 24,
+  "pivot": [
+    12,
+    13
+  ],
+  "animations": [
+    {
+      "name": "pulse",
+      "frames": [
+        "library/firefly-glow/frames/pulse/0.png",
+        "library/firefly-glow/frames/pulse/1.png",
+        "library/firefly-glow/frames/pulse/2.png",
+        "library/firefly-glow/frames/pulse/3.png",
+        "library/firefly-glow/frames/pulse/4.png",
+        "library/firefly-glow/frames/pulse/5.png",
+        "library/firefly-glow/frames/pulse/6.png",
+        "library/firefly-glow/frames/pulse/7.png"
+      ],
+      "durationsMs": [
+        210,
+        160,
+        130,
+        110,
+        190,
+        160,
+        180,
+        240
+      ],
+      "loop": true,
+      "sheet": "library/firefly-glow/sheets/pulse.png"
+    }
+  ],
+  "variants": [],
+  "transitions": [],
+  "editable": [
+    "library/firefly-glow/frames/pulse/0.png",
+    "library/firefly-glow/frames/pulse/1.png",
+    "library/firefly-glow/frames/pulse/2.png",
+    "library/firefly-glow/frames/pulse/3.png",
+    "library/firefly-glow/frames/pulse/4.png",
+    "library/firefly-glow/frames/pulse/5.png",
+    "library/firefly-glow/frames/pulse/6.png",
+    "library/firefly-glow/frames/pulse/7.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

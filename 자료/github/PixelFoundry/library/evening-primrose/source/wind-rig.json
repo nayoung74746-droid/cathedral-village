@@ -1,0 +1,131 @@
+{
+  "schema": "PixelFoundry branch rig 1",
+  "imageSize": [
+    55,
+    70
+  ],
+  "medium": "breeze",
+  "cycleMs": 4100,
+  "exposures": 24,
+  "pins": [
+    {
+      "path": [
+        [
+          27,
+          64
+        ],
+        [
+          27,
+          56
+        ],
+        [
+          25,
+          47
+        ]
+      ],
+      "radius": 2.0
+    }
+  ],
+  "branches": [
+    {
+      "name": "high flower",
+      "path": [
+        [
+          25,
+          50
+        ],
+        [
+          24,
+          27
+        ],
+        [
+          25,
+          8
+        ]
+      ],
+      "radius": 9.0,
+      "degrees": 4.6,
+      "lag": 0.025
+    },
+    {
+      "name": " west cup",
+      "path": [
+        [
+          25,
+          47
+        ],
+        [
+          17,
+          34
+        ],
+        [
+          12,
+          26
+        ]
+      ],
+      "radius": 7.0,
+      "degrees": -7.2,
+      "lag": 0.068
+    },
+    {
+      "name": " east cup",
+      "path": [
+        [
+          28,
+          50
+        ],
+        [
+          37,
+          37
+        ],
+        [
+          44,
+          31
+        ]
+      ],
+      "radius": 8.0,
+      "degrees": 7.4,
+      "lag": 0.09
+    },
+    {
+      "name": " tall bud",
+      "path": [
+        [
+          27,
+          44
+        ],
+        [
+          30,
+          27
+        ],
+        [
+          34,
+          15
+        ]
+      ],
+      "radius": 7.0,
+      "degrees": 6.0,
+      "lag": 0.06
+    },
+    {
+      "name": " basal leaves",
+      "path": [
+        [
+          25,
+          57
+        ],
+        [
+          19,
+          52
+        ],
+        [
+          11,
+          50
+        ]
+      ],
+      "radius": 5.0,
+      "degrees": -8.4,
+      "lag": 0.097
+    }
+  ]
+}

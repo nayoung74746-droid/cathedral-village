@@ -1,0 +1,36 @@
+{
+  "id": "fisher-gable",
+  "planId": "planned-buildings-001",
+  "nameKo": "어부의 맞배집",
+  "nameEn": "Fisher Gable",
+  "category": "buildings",
+  "regions": [
+    "harbor"
+  ],
+  "image": "library/fisher-gable/base.png",
+  "width": 155,
+  "height": 148,
+  "pivot": [
+    77,
+    146
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/fisher-gable/source/shadow-ink.png",
+    "library/fisher-gable/source/body-color.png",
+    "library/fisher-gable/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -68,
+    -20,
+    131,
+    20
+  ],
+  "shadow": "library/fisher-gable/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

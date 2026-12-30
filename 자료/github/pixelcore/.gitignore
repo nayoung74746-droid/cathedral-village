@@ -1,0 +1,16 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+
+# dependencies (none are used, but keep them out if a tool adds them)
+node_modules/
+
+# test and tool outputs
+*.log
+.tmp/
+tmp/
+out/
+shots/
+clips/
+dist/

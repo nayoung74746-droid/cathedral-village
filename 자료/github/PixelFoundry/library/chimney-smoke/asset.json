@@ -1,0 +1,65 @@
+{
+  "id": "chimney-smoke",
+  "planId": "planned-effects-022",
+  "nameKo": "굴뚝 연기",
+  "nameEn": "Chimney Smoke",
+  "category": "effects",
+  "regions": [
+    "workshop",
+    "village",
+    "residential"
+  ],
+  "width": 60,
+  "height": 84,
+  "pivot": [
+    30,
+    81
+  ],
+  "image": "library/chimney-smoke/base.png",
+  "animations": [
+    {
+      "name": "cycle",
+      "frames": [
+        "library/chimney-smoke/frames/00.png",
+        "library/chimney-smoke/frames/01.png",
+        "library/chimney-smoke/frames/02.png",
+        "library/chimney-smoke/frames/03.png",
+        "library/chimney-smoke/frames/04.png",
+        "library/chimney-smoke/frames/05.png",
+        "library/chimney-smoke/frames/06.png",
+        "library/chimney-smoke/frames/07.png",
+        "library/chimney-smoke/frames/08.png",
+        "library/chimney-smoke/frames/09.png",
+        "library/chimney-smoke/frames/10.png",
+        "library/chimney-smoke/frames/11.png"
+      ],
+      "durationsMs": [
+        130,
+        120,
+        110,
+        100,
+        110,
+        120,
+        130,
+        120,
+        110,
+        100,
+        110,
+        120
+      ],
+      "loop": true,
+      "sheet": "library/chimney-smoke/sheets/cycle.png"
+    }
+  ],
+  "variants": [],
+  "transitions": [],
+  "editable": [
+    "library/chimney-smoke/source/key-cel.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "blendMode": "alpha",
+  "method": "Original material-key cell, native clustered pigments and exposure chart with directional and component-specific animation",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

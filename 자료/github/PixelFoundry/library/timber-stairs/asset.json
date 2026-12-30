@@ -1,0 +1,99 @@
+{
+  "id": "timber-stairs",
+  "planId": "planned-terrain-038",
+  "nameKo": "목제 층계",
+  "nameEn": "Timber Stairs",
+  "category": "terrain",
+  "regions": [
+    "residential",
+    "workshop"
+  ],
+  "width": 32,
+  "height": 32,
+  "pivot": [
+    0,
+    0
+  ],
+  "image": "library/timber-stairs/base.png",
+  "animations": [],
+  "variants": [
+    "library/timber-stairs/cells/0-0.png",
+    "library/timber-stairs/cells/2-1.png",
+    "library/timber-stairs/cells/1-2.png"
+  ],
+  "transitions": [
+    "library/timber-stairs/edges/00.png",
+    "library/timber-stairs/edges/01.png",
+    "library/timber-stairs/edges/02.png",
+    "library/timber-stairs/edges/03.png",
+    "library/timber-stairs/edges/04.png",
+    "library/timber-stairs/edges/05.png",
+    "library/timber-stairs/edges/06.png",
+    "library/timber-stairs/edges/07.png",
+    "library/timber-stairs/edges/08.png",
+    "library/timber-stairs/edges/09.png",
+    "library/timber-stairs/edges/10.png",
+    "library/timber-stairs/edges/11.png",
+    "library/timber-stairs/edges/12.png",
+    "library/timber-stairs/edges/13.png",
+    "library/timber-stairs/edges/14.png",
+    "library/timber-stairs/edges/15.png",
+    "library/timber-stairs/edges/inside-nw.png",
+    "library/timber-stairs/edges/inside-ne.png",
+    "library/timber-stairs/edges/inside-se.png",
+    "library/timber-stairs/edges/inside-sw.png"
+  ],
+  "editable": [
+    "library/timber-stairs/source/bed.png",
+    "library/timber-stairs/source/finish.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "macroSize": 3,
+  "macroTiles": {
+    "0,0": "library/timber-stairs/cells/0-0.png",
+    "1,0": "library/timber-stairs/cells/1-0.png",
+    "2,0": "library/timber-stairs/cells/2-0.png",
+    "0,1": "library/timber-stairs/cells/0-1.png",
+    "1,1": "library/timber-stairs/cells/1-1.png",
+    "2,1": "library/timber-stairs/cells/2-1.png",
+    "0,2": "library/timber-stairs/cells/0-2.png",
+    "1,2": "library/timber-stairs/cells/1-2.png",
+    "2,2": "library/timber-stairs/cells/2-2.png"
+  },
+  "tileSize": 32,
+  "macroSource": "library/timber-stairs/source/material-field.png",
+  "transitionBitmask": {
+    "north": 1,
+    "east": 2,
+    "south": 4,
+    "west": 8
+  },
+  "cardinalMasks": {
+    "0": "library/timber-stairs/edges/00.png",
+    "1": "library/timber-stairs/edges/01.png",
+    "2": "library/timber-stairs/edges/02.png",
+    "3": "library/timber-stairs/edges/03.png",
+    "4": "library/timber-stairs/edges/04.png",
+    "5": "library/timber-stairs/edges/05.png",
+    "6": "library/timber-stairs/edges/06.png",
+    "7": "library/timber-stairs/edges/07.png",
+    "8": "library/timber-stairs/edges/08.png",
+    "9": "library/timber-stairs/edges/09.png",
+    "10": "library/timber-stairs/edges/10.png",
+    "11": "library/timber-stairs/edges/11.png",
+    "12": "library/timber-stairs/edges/12.png",
+    "13": "library/timber-stairs/edges/13.png",
+    "14": "library/timber-stairs/edges/14.png",
+    "15": "library/timber-stairs/edges/15.png"
+  },
+  "innerCorners": {
+    "nw": "library/timber-stairs/edges/inside-nw.png",
+    "ne": "library/timber-stairs/edges/inside-ne.png",
+    "se": "library/timber-stairs/edges/inside-se.png",
+    "sw": "library/timber-stairs/edges/inside-sw.png"
+  },
+  "method": "Material study and discrete source-cell registration, minimum-error periodic joins, region-specific native detail and shared surface phases",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

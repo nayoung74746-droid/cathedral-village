@@ -1,0 +1,35 @@
+{
+  "id": "coastal-lugger",
+  "planId": "planned-buildings-023",
+  "nameKo": "연안 돛배",
+  "nameEn": "Coastal Lugger",
+  "category": "buildings",
+  "regions": [
+    "harbor"
+  ],
+  "image": "library/coastal-lugger/base.png",
+  "width": 176,
+  "height": 180,
+  "pivot": [
+    88,
+    178
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/coastal-lugger/source/shadow-ink.png",
+    "library/coastal-lugger/source/body-color.png",
+    "library/coastal-lugger/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -68,
+    -24,
+    147,
+    24
+  ],
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

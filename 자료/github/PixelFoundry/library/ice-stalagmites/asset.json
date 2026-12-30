@@ -1,0 +1,36 @@
+{
+  "id": "ice-stalagmites",
+  "planId": "planned-nature-037",
+  "nameKo": "빙주 군집",
+  "nameEn": "Ice Stalagmites",
+  "category": "nature",
+  "regions": [
+    "snowfield"
+  ],
+  "image": "library/ice-stalagmites/base.png",
+  "width": 63,
+  "height": 92,
+  "pivot": [
+    31,
+    87
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/ice-stalagmites/source/shadow-ink.png",
+    "library/ice-stalagmites/source/body-color.png",
+    "library/ice-stalagmites/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -17,
+    -8,
+    32,
+    8
+  ],
+  "shadow": "library/ice-stalagmites/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

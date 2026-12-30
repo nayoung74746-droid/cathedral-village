@@ -1,0 +1,78 @@
+{
+  "id": "wisteria-vine",
+  "planId": "planned-nature-018",
+  "nameKo": "등나무 덩굴",
+  "nameEn": "Wisteria Vine",
+  "category": "nature",
+  "regions": [
+    "residential"
+  ],
+  "image": "library/wisteria-vine/base.png",
+  "width": 83,
+  "height": 92,
+  "pivot": [
+    41,
+    87
+  ],
+  "animations": [
+    {
+      "name": "wind",
+      "frames": [
+        "library/wisteria-vine/wind/0.png",
+        "library/wisteria-vine/wind/1.png",
+        "library/wisteria-vine/wind/2.png",
+        "library/wisteria-vine/wind/3.png",
+        "library/wisteria-vine/wind/4.png",
+        "library/wisteria-vine/wind/5.png",
+        "library/wisteria-vine/wind/6.png",
+        "library/wisteria-vine/wind/7.png",
+        "library/wisteria-vine/wind/8.png",
+        "library/wisteria-vine/wind/9.png",
+        "library/wisteria-vine/wind/10.png",
+        "library/wisteria-vine/wind/11.png",
+        "library/wisteria-vine/wind/12.png",
+        "library/wisteria-vine/wind/13.png",
+        "library/wisteria-vine/wind/14.png",
+        "library/wisteria-vine/wind/15.png",
+        "library/wisteria-vine/wind/16.png",
+        "library/wisteria-vine/wind/17.png",
+        "library/wisteria-vine/wind/18.png"
+      ],
+      "durationsMs": [
+        599,
+        158,
+        223,
+        257,
+        256,
+        256,
+        257,
+        256,
+        256,
+        256,
+        257,
+        256,
+        256,
+        257,
+        256,
+        256,
+        256,
+        224,
+        158
+      ],
+      "loop": true,
+      "sheet": "library/wisteria-vine/wind-sheet.png",
+      "rig": "library/wisteria-vine/source/wind-rig.json"
+    }
+  ],
+  "variants": [],
+  "editable": [
+    "library/wisteria-vine/source/shadow-ink.png",
+    "library/wisteria-vine/source/body-color.png",
+    "library/wisteria-vine/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

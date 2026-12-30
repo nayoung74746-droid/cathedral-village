@@ -1,0 +1,80 @@
+{
+  "id": "thorn-raspberry",
+  "planId": "planned-nature-019",
+  "nameKo": "가시 산딸기",
+  "nameEn": "Thorn Raspberry",
+  "category": "nature",
+  "regions": [
+    "forest"
+  ],
+  "image": "library/thorn-raspberry/base.png",
+  "width": 75,
+  "height": 54,
+  "pivot": [
+    37,
+    49
+  ],
+  "animations": [
+    {
+      "name": "wind",
+      "frames": [
+        "library/thorn-raspberry/wind/0.png",
+        "library/thorn-raspberry/wind/1.png",
+        "library/thorn-raspberry/wind/2.png",
+        "library/thorn-raspberry/wind/3.png",
+        "library/thorn-raspberry/wind/4.png",
+        "library/thorn-raspberry/wind/5.png",
+        "library/thorn-raspberry/wind/6.png",
+        "library/thorn-raspberry/wind/7.png",
+        "library/thorn-raspberry/wind/8.png",
+        "library/thorn-raspberry/wind/9.png",
+        "library/thorn-raspberry/wind/10.png",
+        "library/thorn-raspberry/wind/11.png",
+        "library/thorn-raspberry/wind/12.png",
+        "library/thorn-raspberry/wind/13.png",
+        "library/thorn-raspberry/wind/14.png",
+        "library/thorn-raspberry/wind/15.png",
+        "library/thorn-raspberry/wind/16.png",
+        "library/thorn-raspberry/wind/17.png",
+        "library/thorn-raspberry/wind/18.png",
+        "library/thorn-raspberry/wind/19.png"
+      ],
+      "durationsMs": [
+        423,
+        110,
+        167,
+        214,
+        223,
+        222,
+        223,
+        223,
+        222,
+        223,
+        223,
+        222,
+        223,
+        223,
+        222,
+        223,
+        222,
+        215,
+        166,
+        111
+      ],
+      "loop": true,
+      "sheet": "library/thorn-raspberry/wind-sheet.png",
+      "rig": "library/thorn-raspberry/source/wind-rig.json"
+    }
+  ],
+  "variants": [],
+  "editable": [
+    "library/thorn-raspberry/source/shadow-ink.png",
+    "library/thorn-raspberry/source/body-color.png",
+    "library/thorn-raspberry/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

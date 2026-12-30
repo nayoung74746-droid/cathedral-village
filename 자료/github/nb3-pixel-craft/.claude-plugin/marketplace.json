@@ -1,0 +1,37 @@
+{
+  "name": "nb3-pixel-craft",
+  "owner": {
+    "name": "cayden970207",
+    "url": "https://github.com/cayden970207"
+  },
+  "description": "Pixel-art skills for AI agents: characters and pets, whole living isometric scenes, props / plants / small animals, and paper-doll clothes. Take all four or one.",
+  "plugins": [
+    {
+      "name": "nb3-pixel-character-craft",
+      "description": "ALL FOUR skills: characters and pets as game-ready sprite sheets, with scenes, props and paper dolls next door. 四个像素技能一次装齐。",
+      "source": "./",
+      "keywords": ["pixel-art", "character", "sprite-sheet", "walk-cycle", "nano-banana"]
+    },
+    {
+      "name": "nb3-pixel-scene-craft",
+      "description": "Only scenes: whole isometric places from a 3D model built in code to living pixel art. Morning, sunset and night really relit, moving water, ground to walk on; plus the painted 5.25x tile road. 只装像素场景。",
+      "source": "./skills/nb3-pixel-scene-craft",
+      "homepage": "https://github.com/cayden970207/nb3-pixel-craft/tree/main/skills/nb3-pixel-scene-craft",
+      "keywords": ["pixel-art", "isometric", "scene", "blender", "day-night"]
+    },
+    {
+      "name": "nb3-pixel-prop-craft",
+      "description": "Only single things: props, furniture, plants, birds and fish, built in Blender or painted and brought back to the pixel grid, with checks for size, rims and loops. 只装道具、植物、小动物。",
+      "source": "./skills/nb3-pixel-prop-craft",
+      "homepage": "https://github.com/cayden970207/nb3-pixel-craft/tree/main/skills/nb3-pixel-prop-craft",
+      "keywords": ["pixel-art", "props", "furniture", "animals", "blender"]
+    },
+    {
+      "name": "nb3-pixel-paperdoll-craft",
+      "description": "Only the paper doll: one body for a whole cast, with clothes, hair and hats as layers that walk, sit and work in every pose. 只装纸娃娃换装。",
+      "source": "./skills/nb3-pixel-paperdoll-craft",
+      "homepage": "https://github.com/cayden970207/nb3-pixel-craft/tree/main/skills/nb3-pixel-paperdoll-craft",
+      "keywords": ["pixel-art", "paper-doll", "outfit", "character", "layers"]
+    }
+  ]
+}

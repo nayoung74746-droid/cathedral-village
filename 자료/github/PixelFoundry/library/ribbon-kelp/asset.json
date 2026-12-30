@@ -1,0 +1,29 @@
+{
+  "id": "ribbon-kelp",
+  "planId": "planned-items-034",
+  "nameKo": "다시마",
+  "nameEn": "Ribbon Kelp",
+  "category": "items",
+  "regions": [
+    "harbor"
+  ],
+  "image": "library/ribbon-kelp/base.png",
+  "animations": [],
+  "variants": [],
+  "licenseStatus": "CC0-1.0",
+  "width": 40,
+  "height": 40,
+  "pivot": [
+    20,
+    20
+  ],
+  "editable": [
+    "library/ribbon-kelp/source/deep.png",
+    "library/ribbon-kelp/source/material.png",
+    "library/ribbon-kelp/source/light.png"
+  ],
+  "method": "Occupied native cells, material-specific indexed palette and editable light planes",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

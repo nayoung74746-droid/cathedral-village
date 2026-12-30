@@ -1,0 +1,97 @@
+{
+  "id": "cap-guardian",
+  "planId": "planned-animals-027",
+  "nameKo": "버섯 수호자",
+  "nameEn": "Cap Guardian",
+  "category": "animals",
+  "regions": [
+    "forest"
+  ],
+  "image": "library/cap-guardian/base.png",
+  "width": 65,
+  "height": 68,
+  "pivot": [
+    32,
+    66
+  ],
+  "animations": [
+    {
+      "name": "walk",
+      "frames": [
+        "library/cap-guardian/walk/0.png",
+        "library/cap-guardian/walk/1.png",
+        "library/cap-guardian/walk/2.png",
+        "library/cap-guardian/walk/3.png",
+        "library/cap-guardian/walk/4.png",
+        "library/cap-guardian/walk/5.png",
+        "library/cap-guardian/walk/6.png",
+        "library/cap-guardian/walk/7.png",
+        "library/cap-guardian/walk/8.png",
+        "library/cap-guardian/walk/9.png",
+        "library/cap-guardian/walk/10.png",
+        "library/cap-guardian/walk/11.png"
+      ],
+      "durationsMs": [
+        78,
+        79,
+        78,
+        78,
+        79,
+        78,
+        78,
+        79,
+        78,
+        78,
+        79,
+        78
+      ],
+      "loop": true
+    },
+    {
+      "name": "spore-cloud",
+      "frames": [
+        "library/cap-guardian/spore-cloud/0.png",
+        "library/cap-guardian/spore-cloud/1.png",
+        "library/cap-guardian/spore-cloud/2.png",
+        "library/cap-guardian/spore-cloud/3.png"
+      ],
+      "durationsMs": [
+        135,
+        95,
+        180,
+        145
+      ],
+      "loop": false
+    }
+  ],
+  "variants": [],
+  "editable": [
+    "library/cap-guardian/source/ink-shadows.png",
+    "library/cap-guardian/source/local-material.png",
+    "library/cap-guardian/source/key-light.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "sheet": "library/cap-guardian/sheet.png",
+  "behavior": "spore-cloud",
+  "locomotion": "walk",
+  "movable": true,
+  "collisionRectRelativeToPivot": [
+    -9,
+    -5,
+    18,
+    6
+  ],
+  "method": "Native-grid poses with individually registered anatomical landmarks and timed follow-through",
+  "shadow": "library/cap-guardian/shadow.png",
+  "sourceModel": "library/cap-guardian/source/model.json",
+  "motionProfile": {
+    "facing": "e",
+    "stridePixels": 21,
+    "grounded": true,
+    "contacts": [],
+    "restImage": "library/cap-guardian/base.png"
+  },
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

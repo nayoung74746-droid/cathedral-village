@@ -1,0 +1,109 @@
+{
+  "id": "burrow-goblin",
+  "planId": "planned-animals-030",
+  "nameKo": "굴 고블린",
+  "nameEn": "Burrow Goblin",
+  "category": "animals",
+  "regions": [
+    "cavern"
+  ],
+  "image": "library/burrow-goblin/base.png",
+  "width": 58,
+  "height": 59,
+  "pivot": [
+    29,
+    57
+  ],
+  "animations": [
+    {
+      "name": "scamper",
+      "frames": [
+        "library/burrow-goblin/scamper/0.png",
+        "library/burrow-goblin/scamper/1.png",
+        "library/burrow-goblin/scamper/2.png",
+        "library/burrow-goblin/scamper/3.png",
+        "library/burrow-goblin/scamper/4.png",
+        "library/burrow-goblin/scamper/5.png",
+        "library/burrow-goblin/scamper/6.png",
+        "library/burrow-goblin/scamper/7.png",
+        "library/burrow-goblin/scamper/8.png",
+        "library/burrow-goblin/scamper/9.png",
+        "library/burrow-goblin/scamper/10.png",
+        "library/burrow-goblin/scamper/11.png"
+      ],
+      "durationsMs": [
+        58,
+        57,
+        57,
+        58,
+        58,
+        57,
+        57,
+        58,
+        58,
+        57,
+        57,
+        58
+      ],
+      "loop": true
+    },
+    {
+      "name": "pick-strike",
+      "frames": [
+        "library/burrow-goblin/pick-strike/0.png",
+        "library/burrow-goblin/pick-strike/1.png",
+        "library/burrow-goblin/pick-strike/2.png",
+        "library/burrow-goblin/pick-strike/3.png",
+        "library/burrow-goblin/pick-strike/4.png",
+        "library/burrow-goblin/pick-strike/5.png",
+        "library/burrow-goblin/pick-strike/6.png",
+        "library/burrow-goblin/pick-strike/7.png",
+        "library/burrow-goblin/pick-strike/8.png",
+        "library/burrow-goblin/pick-strike/9.png"
+      ],
+      "durationsMs": [
+        90,
+        70,
+        75,
+        140,
+        65,
+        50,
+        90,
+        100,
+        95,
+        115
+      ],
+      "loop": false
+    }
+  ],
+  "variants": [],
+  "editable": [
+    "library/burrow-goblin/source/ink-shadows.png",
+    "library/burrow-goblin/source/local-material.png",
+    "library/burrow-goblin/source/key-light.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "sheet": "library/burrow-goblin/sheet.png",
+  "behavior": "pick-strike",
+  "locomotion": "scamper",
+  "movable": true,
+  "collisionRectRelativeToPivot": [
+    -8,
+    -5,
+    16,
+    6
+  ],
+  "method": "Native-grid poses with individually registered anatomical landmarks and timed follow-through",
+  "shadow": "library/burrow-goblin/shadow.png",
+  "sourceModel": "library/burrow-goblin/source/model.json",
+  "motionProfile": {
+    "facing": "e",
+    "stridePixels": 25,
+    "grounded": true,
+    "contacts": [],
+    "restImage": "library/burrow-goblin/base.png"
+  },
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

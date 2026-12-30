@@ -1,0 +1,131 @@
+{
+  "id": "spotted-doe",
+  "planId": "planned-animals-008",
+  "nameKo": "꽃사슴",
+  "nameEn": "Spotted Doe",
+  "category": "animals",
+  "regions": [
+    "forest"
+  ],
+  "image": "library/spotted-doe/base.png",
+  "width": 83,
+  "height": 73,
+  "pivot": [
+    41,
+    71
+  ],
+  "animations": [
+    {
+      "name": "trot",
+      "frames": [
+        "library/spotted-doe/trot/0.png",
+        "library/spotted-doe/trot/1.png",
+        "library/spotted-doe/trot/2.png",
+        "library/spotted-doe/trot/3.png",
+        "library/spotted-doe/trot/4.png",
+        "library/spotted-doe/trot/5.png",
+        "library/spotted-doe/trot/6.png",
+        "library/spotted-doe/trot/7.png",
+        "library/spotted-doe/trot/8.png",
+        "library/spotted-doe/trot/9.png",
+        "library/spotted-doe/trot/10.png",
+        "library/spotted-doe/trot/11.png"
+      ],
+      "durationsMs": [
+        65,
+        66,
+        66,
+        66,
+        66,
+        66,
+        65,
+        66,
+        66,
+        66,
+        66,
+        66
+      ],
+      "loop": true
+    },
+    {
+      "name": "browse",
+      "frames": [
+        "library/spotted-doe/browse/0.png",
+        "library/spotted-doe/browse/1.png",
+        "library/spotted-doe/browse/2.png",
+        "library/spotted-doe/browse/3.png",
+        "library/spotted-doe/browse/4.png",
+        "library/spotted-doe/browse/5.png",
+        "library/spotted-doe/browse/6.png",
+        "library/spotted-doe/browse/7.png",
+        "library/spotted-doe/browse/8.png",
+        "library/spotted-doe/browse/9.png"
+      ],
+      "durationsMs": [
+        110,
+        95,
+        95,
+        110,
+        120,
+        140,
+        210,
+        135,
+        125,
+        135
+      ],
+      "loop": false
+    }
+  ],
+  "variants": [],
+  "editable": [
+    "library/spotted-doe/source/ink-shadows.png",
+    "library/spotted-doe/source/local-material.png",
+    "library/spotted-doe/source/key-light.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "sheet": "library/spotted-doe/sheet.png",
+  "behavior": "browse",
+  "locomotion": "trot",
+  "movable": true,
+  "collisionRectRelativeToPivot": [
+    -11,
+    -5,
+    22,
+    6
+  ],
+  "method": "Four limb chains with planted contact intervals, rigid coat markings and native pixel joints",
+  "shadow": "library/spotted-doe/shadow.png",
+  "sourceModel": "library/spotted-doe/source/model.json",
+  "motionProfile": {
+    "facing": "e",
+    "stridePixels": 36,
+    "grounded": true,
+    "contacts": [
+      {
+        "leg": "far hind",
+        "startsAt": 0.5,
+        "stanceFraction": 0.5
+      },
+      {
+        "leg": "far fore",
+        "startsAt": 0.0,
+        "stanceFraction": 0.5
+      },
+      {
+        "leg": "near hind",
+        "startsAt": 0.0,
+        "stanceFraction": 0.5
+      },
+      {
+        "leg": "near fore",
+        "startsAt": 0.5,
+        "stanceFraction": 0.5
+      }
+    ],
+    "restClip": null,
+    "restImage": "library/spotted-doe/base.png"
+  },
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

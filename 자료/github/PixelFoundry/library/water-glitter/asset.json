@@ -1,0 +1,61 @@
+{
+  "id": "water-glitter",
+  "planId": "planned-effects-026",
+  "nameKo": "수면 반사광",
+  "nameEn": "Water Glitter",
+  "category": "effects",
+  "regions": [
+    "harbor",
+    "forest"
+  ],
+  "width": 72,
+  "height": 46,
+  "pivot": [
+    36,
+    23
+  ],
+  "image": "library/water-glitter/base.png",
+  "animations": [
+    {
+      "name": "cycle",
+      "frames": [
+        "library/water-glitter/frames/00.png",
+        "library/water-glitter/frames/01.png",
+        "library/water-glitter/frames/02.png",
+        "library/water-glitter/frames/03.png",
+        "library/water-glitter/frames/04.png",
+        "library/water-glitter/frames/05.png",
+        "library/water-glitter/frames/06.png",
+        "library/water-glitter/frames/07.png",
+        "library/water-glitter/frames/08.png",
+        "library/water-glitter/frames/09.png"
+      ],
+      "durationsMs": [
+        105,
+        100,
+        100,
+        90,
+        95,
+        95,
+        100,
+        105,
+        105,
+        110
+      ],
+      "loop": true,
+      "sheet": "library/water-glitter/sheets/cycle.png"
+    }
+  ],
+  "variants": [],
+  "transitions": [],
+  "editable": [
+    "library/water-glitter/source/key-cel.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "lightMask": "library/water-glitter/source/light-mask.png",
+  "blendMode": "screen",
+  "method": "Original material-key cell, native clustered pigments and exposure chart with directional and component-specific animation",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

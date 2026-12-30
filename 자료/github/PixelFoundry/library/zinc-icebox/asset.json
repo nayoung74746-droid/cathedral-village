@@ -1,0 +1,36 @@
+{
+  "id": "zinc-icebox",
+  "planId": "planned-furniture-011",
+  "nameKo": "냉장 상자",
+  "nameEn": "Zinc Icebox",
+  "category": "furniture",
+  "regions": [
+    "residential"
+  ],
+  "image": "library/zinc-icebox/base.png",
+  "width": 62,
+  "height": 78,
+  "pivot": [
+    31,
+    76
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/zinc-icebox/source/shadow-ink.png",
+    "library/zinc-icebox/source/body-color.png",
+    "library/zinc-icebox/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -28,
+    -11,
+    56,
+    11
+  ],
+  "shadow": "library/zinc-icebox/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

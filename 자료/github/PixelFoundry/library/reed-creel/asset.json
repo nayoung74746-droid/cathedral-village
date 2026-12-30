@@ -1,0 +1,35 @@
+{
+  "id": "reed-creel",
+  "nameKo": "갈대 물고기 바구니",
+  "nameEn": "Reed Fishing Creel",
+  "category": "furniture",
+  "regions": [
+    "forest"
+  ],
+  "image": "library/reed-creel/base.png",
+  "width": 38,
+  "height": 34,
+  "pivot": [
+    19,
+    33
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/reed-creel/source/deep.png",
+    "library/reed-creel/source/material.png",
+    "library/reed-creel/source/light.png"
+  ],
+  "method": "Pixel-art master, occupied-cell reconstruction, indexed material and lighting cels",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -12,
+    -4,
+    24,
+    4
+  ],
+  "shadow": "library/reed-creel/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

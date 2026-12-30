@@ -1,0 +1,578 @@
+{
+  "id": "rural-postwoman",
+  "planId": "planned-characters-012",
+  "nameKo": "우편 배달부",
+  "nameEn": "Rural Postwoman",
+  "category": "characters",
+  "regions": [
+    "village"
+  ],
+  "image": "library/rural-postwoman/base.png",
+  "width": 64,
+  "height": 64,
+  "pivot": [
+    32,
+    61
+  ],
+  "animations": [
+    {
+      "name": "walk-s",
+      "frames": [
+        "library/rural-postwoman/walk-s/0.png",
+        "library/rural-postwoman/walk-s/1.png",
+        "library/rural-postwoman/walk-s/2.png",
+        "library/rural-postwoman/walk-s/3.png",
+        "library/rural-postwoman/walk-s/4.png",
+        "library/rural-postwoman/walk-s/5.png",
+        "library/rural-postwoman/walk-s/6.png",
+        "library/rural-postwoman/walk-s/7.png"
+      ],
+      "durationsMs": [
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle",
+      "frames": [
+        "library/rural-postwoman/idle/0.png",
+        "library/rural-postwoman/idle/1.png",
+        "library/rural-postwoman/idle/2.png",
+        "library/rural-postwoman/idle/3.png",
+        "library/rural-postwoman/idle/4.png",
+        "library/rural-postwoman/idle/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-se",
+      "frames": [
+        "library/rural-postwoman/walk-se/0.png",
+        "library/rural-postwoman/walk-se/1.png",
+        "library/rural-postwoman/walk-se/2.png",
+        "library/rural-postwoman/walk-se/3.png",
+        "library/rural-postwoman/walk-se/4.png",
+        "library/rural-postwoman/walk-se/5.png",
+        "library/rural-postwoman/walk-se/6.png",
+        "library/rural-postwoman/walk-se/7.png"
+      ],
+      "durationsMs": [
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-se",
+      "frames": [
+        "library/rural-postwoman/idle-se/0.png",
+        "library/rural-postwoman/idle-se/1.png",
+        "library/rural-postwoman/idle-se/2.png",
+        "library/rural-postwoman/idle-se/3.png",
+        "library/rural-postwoman/idle-se/4.png",
+        "library/rural-postwoman/idle-se/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-e",
+      "frames": [
+        "library/rural-postwoman/walk-e/0.png",
+        "library/rural-postwoman/walk-e/1.png",
+        "library/rural-postwoman/walk-e/2.png",
+        "library/rural-postwoman/walk-e/3.png",
+        "library/rural-postwoman/walk-e/4.png",
+        "library/rural-postwoman/walk-e/5.png",
+        "library/rural-postwoman/walk-e/6.png",
+        "library/rural-postwoman/walk-e/7.png"
+      ],
+      "durationsMs": [
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-e",
+      "frames": [
+        "library/rural-postwoman/idle-e/0.png",
+        "library/rural-postwoman/idle-e/1.png",
+        "library/rural-postwoman/idle-e/2.png",
+        "library/rural-postwoman/idle-e/3.png",
+        "library/rural-postwoman/idle-e/4.png",
+        "library/rural-postwoman/idle-e/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-ne",
+      "frames": [
+        "library/rural-postwoman/walk-ne/0.png",
+        "library/rural-postwoman/walk-ne/1.png",
+        "library/rural-postwoman/walk-ne/2.png",
+        "library/rural-postwoman/walk-ne/3.png",
+        "library/rural-postwoman/walk-ne/4.png",
+        "library/rural-postwoman/walk-ne/5.png",
+        "library/rural-postwoman/walk-ne/6.png",
+        "library/rural-postwoman/walk-ne/7.png"
+      ],
+      "durationsMs": [
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-ne",
+      "frames": [
+        "library/rural-postwoman/idle-ne/0.png",
+        "library/rural-postwoman/idle-ne/1.png",
+        "library/rural-postwoman/idle-ne/2.png",
+        "library/rural-postwoman/idle-ne/3.png",
+        "library/rural-postwoman/idle-ne/4.png",
+        "library/rural-postwoman/idle-ne/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-n",
+      "frames": [
+        "library/rural-postwoman/walk-n/0.png",
+        "library/rural-postwoman/walk-n/1.png",
+        "library/rural-postwoman/walk-n/2.png",
+        "library/rural-postwoman/walk-n/3.png",
+        "library/rural-postwoman/walk-n/4.png",
+        "library/rural-postwoman/walk-n/5.png",
+        "library/rural-postwoman/walk-n/6.png",
+        "library/rural-postwoman/walk-n/7.png"
+      ],
+      "durationsMs": [
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-n",
+      "frames": [
+        "library/rural-postwoman/idle-n/0.png",
+        "library/rural-postwoman/idle-n/1.png",
+        "library/rural-postwoman/idle-n/2.png",
+        "library/rural-postwoman/idle-n/3.png",
+        "library/rural-postwoman/idle-n/4.png",
+        "library/rural-postwoman/idle-n/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-nw",
+      "frames": [
+        "library/rural-postwoman/walk-nw/0.png",
+        "library/rural-postwoman/walk-nw/1.png",
+        "library/rural-postwoman/walk-nw/2.png",
+        "library/rural-postwoman/walk-nw/3.png",
+        "library/rural-postwoman/walk-nw/4.png",
+        "library/rural-postwoman/walk-nw/5.png",
+        "library/rural-postwoman/walk-nw/6.png",
+        "library/rural-postwoman/walk-nw/7.png"
+      ],
+      "durationsMs": [
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-nw",
+      "frames": [
+        "library/rural-postwoman/idle-nw/0.png",
+        "library/rural-postwoman/idle-nw/1.png",
+        "library/rural-postwoman/idle-nw/2.png",
+        "library/rural-postwoman/idle-nw/3.png",
+        "library/rural-postwoman/idle-nw/4.png",
+        "library/rural-postwoman/idle-nw/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-w",
+      "frames": [
+        "library/rural-postwoman/walk-w/0.png",
+        "library/rural-postwoman/walk-w/1.png",
+        "library/rural-postwoman/walk-w/2.png",
+        "library/rural-postwoman/walk-w/3.png",
+        "library/rural-postwoman/walk-w/4.png",
+        "library/rural-postwoman/walk-w/5.png",
+        "library/rural-postwoman/walk-w/6.png",
+        "library/rural-postwoman/walk-w/7.png"
+      ],
+      "durationsMs": [
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-w",
+      "frames": [
+        "library/rural-postwoman/idle-w/0.png",
+        "library/rural-postwoman/idle-w/1.png",
+        "library/rural-postwoman/idle-w/2.png",
+        "library/rural-postwoman/idle-w/3.png",
+        "library/rural-postwoman/idle-w/4.png",
+        "library/rural-postwoman/idle-w/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-sw",
+      "frames": [
+        "library/rural-postwoman/walk-sw/0.png",
+        "library/rural-postwoman/walk-sw/1.png",
+        "library/rural-postwoman/walk-sw/2.png",
+        "library/rural-postwoman/walk-sw/3.png",
+        "library/rural-postwoman/walk-sw/4.png",
+        "library/rural-postwoman/walk-sw/5.png",
+        "library/rural-postwoman/walk-sw/6.png",
+        "library/rural-postwoman/walk-sw/7.png"
+      ],
+      "durationsMs": [
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-sw",
+      "frames": [
+        "library/rural-postwoman/idle-sw/0.png",
+        "library/rural-postwoman/idle-sw/1.png",
+        "library/rural-postwoman/idle-sw/2.png",
+        "library/rural-postwoman/idle-sw/3.png",
+        "library/rural-postwoman/idle-sw/4.png",
+        "library/rural-postwoman/idle-sw/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "talk",
+      "frames": [
+        "library/rural-postwoman/talk/0.png",
+        "library/rural-postwoman/talk/1.png",
+        "library/rural-postwoman/talk/2.png",
+        "library/rural-postwoman/talk/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": true
+    },
+    {
+      "name": "sit",
+      "frames": [
+        "library/rural-postwoman/sit/0.png",
+        "library/rural-postwoman/sit/1.png",
+        "library/rural-postwoman/sit/2.png",
+        "library/rural-postwoman/sit/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": false
+    },
+    {
+      "name": "wave",
+      "frames": [
+        "library/rural-postwoman/wave/0.png",
+        "library/rural-postwoman/wave/1.png",
+        "library/rural-postwoman/wave/2.png",
+        "library/rural-postwoman/wave/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": false
+    },
+    {
+      "name": "carry",
+      "frames": [
+        "library/rural-postwoman/carry/0.png",
+        "library/rural-postwoman/carry/1.png",
+        "library/rural-postwoman/carry/2.png",
+        "library/rural-postwoman/carry/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": false
+    },
+    {
+      "name": "post",
+      "frames": [
+        "library/rural-postwoman/post/0.png",
+        "library/rural-postwoman/post/1.png",
+        "library/rural-postwoman/post/2.png",
+        "library/rural-postwoman/post/3.png"
+      ],
+      "durationsMs": [
+        190,
+        160,
+        210,
+        190
+      ],
+      "loop": false
+    }
+  ],
+  "variants": [
+    "library/rural-postwoman/facing/se.png",
+    "library/rural-postwoman/facing/e.png",
+    "library/rural-postwoman/facing/ne.png",
+    "library/rural-postwoman/facing/n.png",
+    "library/rural-postwoman/facing/nw.png",
+    "library/rural-postwoman/facing/w.png",
+    "library/rural-postwoman/facing/sw.png"
+  ],
+  "editable": [
+    "library/rural-postwoman/source/far-arm.png",
+    "library/rural-postwoman/source/far-leg.png",
+    "library/rural-postwoman/source/near-leg.png",
+    "library/rural-postwoman/source/coat.png",
+    "library/rural-postwoman/source/near-arm.png",
+    "library/rural-postwoman/source/head.png",
+    "library/rural-postwoman/source/facing-hair-and-headwear.png",
+    "library/rural-postwoman/source/facing-face.png",
+    "library/rural-postwoman/source/facing-upper-garment.png",
+    "library/rural-postwoman/source/facing-sleeves-and-hands.png",
+    "library/rural-postwoman/source/facing-lower-garment.png",
+    "library/rural-postwoman/source/facing-footwear.png",
+    "library/rural-postwoman/source/idle-poses.png",
+    "library/rural-postwoman/source/gesture-talk.png",
+    "library/rural-postwoman/source/gesture-sit.png",
+    "library/rural-postwoman/source/gesture-wave.png",
+    "library/rural-postwoman/source/gesture-carry.png",
+    "library/rural-postwoman/source/social-contour.png",
+    "library/rural-postwoman/source/social-material.png",
+    "library/rural-postwoman/source/social-light.png",
+    "library/rural-postwoman/source/job-contour.png",
+    "library/rural-postwoman/source/job-material.png",
+    "library/rural-postwoman/source/job-light.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "facing": {
+    "s": "library/rural-postwoman/facing/s.png",
+    "se": "library/rural-postwoman/facing/se.png",
+    "e": "library/rural-postwoman/facing/e.png",
+    "ne": "library/rural-postwoman/facing/ne.png",
+    "n": "library/rural-postwoman/facing/n.png",
+    "nw": "library/rural-postwoman/facing/nw.png",
+    "w": "library/rural-postwoman/facing/w.png",
+    "sw": "library/rural-postwoman/facing/sw.png"
+  },
+  "walkDirections": [
+    "s",
+    "se",
+    "e",
+    "ne",
+    "n",
+    "nw",
+    "w",
+    "sw"
+  ],
+  "walkFrameCount": 8,
+  "stridePixels": 28,
+  "walkSheet": "library/rural-postwoman/walk-sheet.png",
+  "directionalIdle": {
+    "s": "idle",
+    "se": "idle-se",
+    "e": "idle-e",
+    "ne": "idle-ne",
+    "n": "idle-n",
+    "nw": "idle-nw",
+    "w": "idle-w",
+    "sw": "idle-sw"
+  },
+  "roleAction": "post",
+  "collisionRectRelativeToPivot": [
+    -5,
+    -5,
+    10,
+    6
+  ],
+  "method": "Original costume turnaround, segmented native joint poses and occupational key cels",
+  "playable": false,
+  "rig": {
+    "frameSize": [
+      64,
+      64
+    ],
+    "pivot": [
+      32,
+      61
+    ],
+    "directionOrder": [
+      "s",
+      "se",
+      "e",
+      "ne",
+      "n",
+      "nw",
+      "w",
+      "sw"
+    ],
+    "walkFrames": 8,
+    "contacts": [
+      0,
+      4
+    ],
+    "walkingLayerOrder": [
+      "far-arm",
+      "far-leg",
+      "near-leg",
+      "coat",
+      "near-arm",
+      "head"
+    ],
+    "idleColumns": 6,
+    "facingColumns": 8,
+    "heightPx": 49,
+    "bodyType": "compact",
+    "authoredFacingCount": 8,
+    "socialRows": [
+      "talk",
+      "sit",
+      "wave",
+      "carry"
+    ],
+    "socialFrameCount": 4
+  },
+  "shadow": "library/rural-postwoman/shadow.png",
+  "sourceModel": "library/rural-postwoman/source/model.json",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

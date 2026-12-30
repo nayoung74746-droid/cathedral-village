@@ -1,0 +1,36 @@
+{
+  "id": "lunar-observatory",
+  "planId": "planned-buildings-037",
+  "nameKo": "달 관측소",
+  "nameEn": "Lunar Observatory",
+  "category": "buildings",
+  "regions": [
+    "mountain"
+  ],
+  "image": "library/lunar-observatory/base.png",
+  "width": 161,
+  "height": 173,
+  "pivot": [
+    80,
+    171
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/lunar-observatory/source/shadow-ink.png",
+    "library/lunar-observatory/source/body-color.png",
+    "library/lunar-observatory/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -59,
+    -23,
+    122,
+    23
+  ],
+  "shadow": "library/lunar-observatory/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

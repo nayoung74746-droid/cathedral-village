@@ -1,0 +1,13 @@
+{
+  "id": "restyle_case_cyberpunk",
+  "title": "实战案例：东京都市少女母版 ➜ 一句话改赛博霓虹黑客少女 ➜ 8帧 V4 IK 流畅行走",
+  "starter": "starters/studio_64/jp_urban_starter.png",
+  "starterCard": "starters/studio_64/jp_urban_nb3_card.png",
+  "ref1": "samples/restyle_case_cyberpunk/cyber_hacker_ref1.png",
+  "ref1Card": "samples/restyle_case_cyberpunk/cyber_hacker_nb3_card.png",
+  "strip8": "samples/restyle_case_cyberpunk/cyber_hacker_walk_SE_8f.png",
+  "mannequin": "mannequins/studio_64/iso8/walk.png",
+  "totalCalls": 3,
+  "ref1LeakPct": 0.1,
+  "h0LeakPct": 0.04
+}

@@ -1,0 +1,55 @@
+{
+  "id": "garden-peas",
+  "planId": "planned-items-024",
+  "nameKo": "완두 꼬투리",
+  "nameEn": "Garden Peas",
+  "category": "items",
+  "regions": [
+    "farm"
+  ],
+  "image": "library/garden-peas/base.png",
+  "animations": [],
+  "variants": [],
+  "licenseStatus": "CC0-1.0",
+  "width": 40,
+  "height": 40,
+  "pivot": [
+    20,
+    20
+  ],
+  "editable": [
+    "library/garden-peas/source/deep.png",
+    "library/garden-peas/source/material.png",
+    "library/garden-peas/source/light.png"
+  ],
+  "method": "Occupied native cells, material-specific indexed palette and editable light planes",
+  "fieldCrop": {
+    "seed": "pea-seed",
+    "harvest": "garden-peas",
+    "stages": [
+      "library/garden-peas/growth/0.png",
+      "library/garden-peas/growth/1.png",
+      "library/garden-peas/growth/2.png",
+      "library/garden-peas/growth/3.png",
+      "library/garden-peas/growth/4.png"
+    ],
+    "labels": [
+      "sown",
+      "sprout",
+      "growing",
+      "ripe",
+      "harvested"
+    ],
+    "size": [
+      32,
+      40
+    ],
+    "pivot": [
+      16,
+      37
+    ]
+  },
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "prospector-sieve",
+  "planId": "planned-items-016",
+  "nameKo": "광물 체",
+  "nameEn": "Ore Sieve",
+  "category": "items",
+  "regions": [
+    "workshop"
+  ],
+  "image": "library/prospector-sieve/base.png",
+  "animations": [],
+  "variants": [],
+  "licenseStatus": "CC0-1.0",
+  "width": 48,
+  "height": 48,
+  "pivot": [
+    24,
+    24
+  ],
+  "editable": [
+    "library/prospector-sieve/source/deep.png",
+    "library/prospector-sieve/source/material.png",
+    "library/prospector-sieve/source/light.png"
+  ],
+  "method": "Occupied native cells, material-specific indexed palette and editable light planes",
+  "equipped": {
+    "image": "library/prospector-sieve/equipped.png",
+    "grip": [
+      15,
+      11
+    ],
+    "slot": "hand"
+  },
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

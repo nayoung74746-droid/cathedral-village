@@ -1,0 +1,29 @@
+{
+  "id": "terracotta-planter",
+  "planId": "planned-furniture-030",
+  "nameKo": "테라코타 화분",
+  "nameEn": "Terracotta Planter",
+  "category": "furniture",
+  "regions": [
+    "residential"
+  ],
+  "image": "library/terracotta-planter/base.png",
+  "width": 44,
+  "height": 45,
+  "pivot": [
+    22,
+    43
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/terracotta-planter/source/shadow-ink.png",
+    "library/terracotta-planter/source/body-color.png",
+    "library/terracotta-planter/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

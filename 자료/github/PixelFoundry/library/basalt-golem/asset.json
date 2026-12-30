@@ -1,0 +1,109 @@
+{
+  "id": "basalt-golem",
+  "planId": "planned-animals-032",
+  "nameKo": "현무암 골렘",
+  "nameEn": "Basalt Golem",
+  "category": "animals",
+  "regions": [
+    "cavern"
+  ],
+  "image": "library/basalt-golem/base.png",
+  "width": 98,
+  "height": 99,
+  "pivot": [
+    49,
+    97
+  ],
+  "animations": [
+    {
+      "name": "stomp",
+      "frames": [
+        "library/basalt-golem/stomp/0.png",
+        "library/basalt-golem/stomp/1.png",
+        "library/basalt-golem/stomp/2.png",
+        "library/basalt-golem/stomp/3.png",
+        "library/basalt-golem/stomp/4.png",
+        "library/basalt-golem/stomp/5.png",
+        "library/basalt-golem/stomp/6.png",
+        "library/basalt-golem/stomp/7.png",
+        "library/basalt-golem/stomp/8.png",
+        "library/basalt-golem/stomp/9.png",
+        "library/basalt-golem/stomp/10.png",
+        "library/basalt-golem/stomp/11.png"
+      ],
+      "durationsMs": [
+        103,
+        104,
+        103,
+        103,
+        104,
+        103,
+        103,
+        104,
+        103,
+        103,
+        104,
+        103
+      ],
+      "loop": true
+    },
+    {
+      "name": "fist-slam",
+      "frames": [
+        "library/basalt-golem/fist-slam/0.png",
+        "library/basalt-golem/fist-slam/1.png",
+        "library/basalt-golem/fist-slam/2.png",
+        "library/basalt-golem/fist-slam/3.png",
+        "library/basalt-golem/fist-slam/4.png",
+        "library/basalt-golem/fist-slam/5.png",
+        "library/basalt-golem/fist-slam/6.png",
+        "library/basalt-golem/fist-slam/7.png",
+        "library/basalt-golem/fist-slam/8.png",
+        "library/basalt-golem/fist-slam/9.png"
+      ],
+      "durationsMs": [
+        105,
+        85,
+        85,
+        110,
+        195,
+        60,
+        150,
+        90,
+        100,
+        125
+      ],
+      "loop": false
+    }
+  ],
+  "variants": [],
+  "editable": [
+    "library/basalt-golem/source/ink-shadows.png",
+    "library/basalt-golem/source/local-material.png",
+    "library/basalt-golem/source/key-light.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "sheet": "library/basalt-golem/sheet.png",
+  "behavior": "fist-slam",
+  "locomotion": "stomp",
+  "movable": true,
+  "collisionRectRelativeToPivot": [
+    -14,
+    -5,
+    28,
+    6
+  ],
+  "method": "Native-grid poses with individually registered anatomical landmarks and timed follow-through",
+  "shadow": "library/basalt-golem/shadow.png",
+  "sourceModel": "library/basalt-golem/source/model.json",
+  "motionProfile": {
+    "facing": "e",
+    "stridePixels": 31,
+    "grounded": true,
+    "contacts": [],
+    "restImage": "library/basalt-golem/base.png"
+  },
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

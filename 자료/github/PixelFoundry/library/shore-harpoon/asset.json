@@ -1,0 +1,37 @@
+{
+  "id": "shore-harpoon",
+  "planId": "planned-items-002",
+  "nameKo": "해안 작살",
+  "nameEn": "Harbor Harpoon",
+  "category": "items",
+  "regions": [
+    "workshop"
+  ],
+  "image": "library/shore-harpoon/base.png",
+  "animations": [],
+  "variants": [],
+  "licenseStatus": "CC0-1.0",
+  "width": 48,
+  "height": 48,
+  "pivot": [
+    24,
+    24
+  ],
+  "editable": [
+    "library/shore-harpoon/source/deep.png",
+    "library/shore-harpoon/source/material.png",
+    "library/shore-harpoon/source/light.png"
+  ],
+  "method": "Occupied native cells, material-specific indexed palette and editable light planes",
+  "equipped": {
+    "image": "library/shore-harpoon/equipped.png",
+    "grip": [
+      7,
+      27
+    ],
+    "slot": "hand"
+  },
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

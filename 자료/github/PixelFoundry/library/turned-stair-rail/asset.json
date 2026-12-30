@@ -1,0 +1,36 @@
+{
+  "id": "turned-stair-rail",
+  "planId": "planned-furniture-042",
+  "nameKo": "계단 난간",
+  "nameEn": "Turned Stair Rail",
+  "category": "furniture",
+  "regions": [
+    "residential"
+  ],
+  "image": "library/turned-stair-rail/base.png",
+  "width": 88,
+  "height": 72,
+  "pivot": [
+    44,
+    70
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/turned-stair-rail/source/shadow-ink.png",
+    "library/turned-stair-rail/source/body-color.png",
+    "library/turned-stair-rail/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -40,
+    -10,
+    81,
+    10
+  ],
+  "shadow": "library/turned-stair-rail/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

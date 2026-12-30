@@ -1,0 +1,99 @@
+{
+  "id": "reed-marsh",
+  "planId": "planned-terrain-006",
+  "nameKo": "갈대늪",
+  "nameEn": "Reed Marsh",
+  "category": "terrain",
+  "regions": [
+    "forest",
+    "harbor"
+  ],
+  "width": 32,
+  "height": 32,
+  "pivot": [
+    0,
+    0
+  ],
+  "image": "library/reed-marsh/base.png",
+  "animations": [],
+  "variants": [
+    "library/reed-marsh/cells/0-0.png",
+    "library/reed-marsh/cells/2-1.png",
+    "library/reed-marsh/cells/1-2.png"
+  ],
+  "transitions": [
+    "library/reed-marsh/edges/00.png",
+    "library/reed-marsh/edges/01.png",
+    "library/reed-marsh/edges/02.png",
+    "library/reed-marsh/edges/03.png",
+    "library/reed-marsh/edges/04.png",
+    "library/reed-marsh/edges/05.png",
+    "library/reed-marsh/edges/06.png",
+    "library/reed-marsh/edges/07.png",
+    "library/reed-marsh/edges/08.png",
+    "library/reed-marsh/edges/09.png",
+    "library/reed-marsh/edges/10.png",
+    "library/reed-marsh/edges/11.png",
+    "library/reed-marsh/edges/12.png",
+    "library/reed-marsh/edges/13.png",
+    "library/reed-marsh/edges/14.png",
+    "library/reed-marsh/edges/15.png",
+    "library/reed-marsh/edges/inside-nw.png",
+    "library/reed-marsh/edges/inside-ne.png",
+    "library/reed-marsh/edges/inside-se.png",
+    "library/reed-marsh/edges/inside-sw.png"
+  ],
+  "editable": [
+    "library/reed-marsh/source/bed.png",
+    "library/reed-marsh/source/finish.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "macroSize": 3,
+  "macroTiles": {
+    "0,0": "library/reed-marsh/cells/0-0.png",
+    "1,0": "library/reed-marsh/cells/1-0.png",
+    "2,0": "library/reed-marsh/cells/2-0.png",
+    "0,1": "library/reed-marsh/cells/0-1.png",
+    "1,1": "library/reed-marsh/cells/1-1.png",
+    "2,1": "library/reed-marsh/cells/2-1.png",
+    "0,2": "library/reed-marsh/cells/0-2.png",
+    "1,2": "library/reed-marsh/cells/1-2.png",
+    "2,2": "library/reed-marsh/cells/2-2.png"
+  },
+  "tileSize": 32,
+  "macroSource": "library/reed-marsh/source/material-field.png",
+  "transitionBitmask": {
+    "north": 1,
+    "east": 2,
+    "south": 4,
+    "west": 8
+  },
+  "cardinalMasks": {
+    "0": "library/reed-marsh/edges/00.png",
+    "1": "library/reed-marsh/edges/01.png",
+    "2": "library/reed-marsh/edges/02.png",
+    "3": "library/reed-marsh/edges/03.png",
+    "4": "library/reed-marsh/edges/04.png",
+    "5": "library/reed-marsh/edges/05.png",
+    "6": "library/reed-marsh/edges/06.png",
+    "7": "library/reed-marsh/edges/07.png",
+    "8": "library/reed-marsh/edges/08.png",
+    "9": "library/reed-marsh/edges/09.png",
+    "10": "library/reed-marsh/edges/10.png",
+    "11": "library/reed-marsh/edges/11.png",
+    "12": "library/reed-marsh/edges/12.png",
+    "13": "library/reed-marsh/edges/13.png",
+    "14": "library/reed-marsh/edges/14.png",
+    "15": "library/reed-marsh/edges/15.png"
+  },
+  "innerCorners": {
+    "nw": "library/reed-marsh/edges/inside-nw.png",
+    "ne": "library/reed-marsh/edges/inside-ne.png",
+    "se": "library/reed-marsh/edges/inside-se.png",
+    "sw": "library/reed-marsh/edges/inside-sw.png"
+  },
+  "method": "Material study and discrete source-cell registration, minimum-error periodic joins, region-specific native detail and shared surface phases",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

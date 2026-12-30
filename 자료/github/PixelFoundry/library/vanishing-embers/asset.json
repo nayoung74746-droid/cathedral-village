@@ -1,0 +1,60 @@
+{
+  "id": "vanishing-embers",
+  "planId": "planned-effects-012",
+  "nameKo": "몬스터 소멸",
+  "nameEn": "Vanishing Embers",
+  "category": "effects",
+  "regions": [
+    "cavern",
+    "ruins"
+  ],
+  "width": 64,
+  "height": 72,
+  "pivot": [
+    32,
+    69
+  ],
+  "image": "library/vanishing-embers/base.png",
+  "animations": [
+    {
+      "name": "release",
+      "frames": [
+        "library/vanishing-embers/frames/00.png",
+        "library/vanishing-embers/frames/01.png",
+        "library/vanishing-embers/frames/02.png",
+        "library/vanishing-embers/frames/03.png",
+        "library/vanishing-embers/frames/04.png",
+        "library/vanishing-embers/frames/05.png",
+        "library/vanishing-embers/frames/06.png",
+        "library/vanishing-embers/frames/07.png",
+        "library/vanishing-embers/frames/08.png",
+        "library/vanishing-embers/frames/09.png"
+      ],
+      "durationsMs": [
+        38,
+        42,
+        48,
+        55,
+        65,
+        74,
+        86,
+        92,
+        104,
+        112
+      ],
+      "loop": false,
+      "sheet": "library/vanishing-embers/sheets/release.png"
+    }
+  ],
+  "variants": [],
+  "transitions": [],
+  "editable": [
+    "library/vanishing-embers/source/key-cel.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "blendMode": "alpha",
+  "method": "Original material-key cell, native clustered pigments and exposure chart with directional and component-specific animation",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

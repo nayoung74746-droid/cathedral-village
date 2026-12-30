@@ -1,0 +1,109 @@
+{
+  "id": "field-hare",
+  "planId": "planned-animals-004",
+  "nameKo": "들토끼",
+  "nameEn": "Field Hare",
+  "category": "animals",
+  "regions": [
+    "farm"
+  ],
+  "image": "library/field-hare/base.png",
+  "width": 49,
+  "height": 45,
+  "pivot": [
+    24,
+    43
+  ],
+  "animations": [
+    {
+      "name": "hop",
+      "frames": [
+        "library/field-hare/hop/0.png",
+        "library/field-hare/hop/1.png",
+        "library/field-hare/hop/2.png",
+        "library/field-hare/hop/3.png",
+        "library/field-hare/hop/4.png",
+        "library/field-hare/hop/5.png",
+        "library/field-hare/hop/6.png",
+        "library/field-hare/hop/7.png",
+        "library/field-hare/hop/8.png",
+        "library/field-hare/hop/9.png",
+        "library/field-hare/hop/10.png",
+        "library/field-hare/hop/11.png"
+      ],
+      "durationsMs": [
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60
+      ],
+      "loop": true
+    },
+    {
+      "name": "groom",
+      "frames": [
+        "library/field-hare/groom/0.png",
+        "library/field-hare/groom/1.png",
+        "library/field-hare/groom/2.png",
+        "library/field-hare/groom/3.png",
+        "library/field-hare/groom/4.png",
+        "library/field-hare/groom/5.png",
+        "library/field-hare/groom/6.png",
+        "library/field-hare/groom/7.png",
+        "library/field-hare/groom/8.png",
+        "library/field-hare/groom/9.png"
+      ],
+      "durationsMs": [
+        160,
+        85,
+        95,
+        130,
+        95,
+        105,
+        160,
+        95,
+        110,
+        155
+      ],
+      "loop": false
+    }
+  ],
+  "variants": [],
+  "editable": [
+    "library/field-hare/source/ink-shadows.png",
+    "library/field-hare/source/local-material.png",
+    "library/field-hare/source/key-light.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "sheet": "library/field-hare/sheet.png",
+  "behavior": "groom",
+  "locomotion": "hop",
+  "movable": true,
+  "collisionRectRelativeToPivot": [
+    -7,
+    -5,
+    14,
+    6
+  ],
+  "method": "Native-grid poses with individually registered anatomical landmarks and timed follow-through",
+  "shadow": "library/field-hare/shadow.png",
+  "sourceModel": "library/field-hare/source/model.json",
+  "motionProfile": {
+    "facing": "e",
+    "stridePixels": 29,
+    "grounded": true,
+    "contacts": [],
+    "restImage": "library/field-hare/base.png"
+  },
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

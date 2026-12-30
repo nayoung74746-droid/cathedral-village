@@ -1,0 +1,131 @@
+{
+  "id": "marsh-hound",
+  "planId": "planned-animals-028",
+  "nameKo": "늪지 들개",
+  "nameEn": "Marsh Hound",
+  "category": "animals",
+  "regions": [
+    "forest"
+  ],
+  "image": "library/marsh-hound/base.png",
+  "width": 79,
+  "height": 54,
+  "pivot": [
+    39,
+    52
+  ],
+  "animations": [
+    {
+      "name": "lope",
+      "frames": [
+        "library/marsh-hound/lope/0.png",
+        "library/marsh-hound/lope/1.png",
+        "library/marsh-hound/lope/2.png",
+        "library/marsh-hound/lope/3.png",
+        "library/marsh-hound/lope/4.png",
+        "library/marsh-hound/lope/5.png",
+        "library/marsh-hound/lope/6.png",
+        "library/marsh-hound/lope/7.png",
+        "library/marsh-hound/lope/8.png",
+        "library/marsh-hound/lope/9.png",
+        "library/marsh-hound/lope/10.png",
+        "library/marsh-hound/lope/11.png"
+      ],
+      "durationsMs": [
+        61,
+        61,
+        61,
+        62,
+        61,
+        61,
+        61,
+        62,
+        61,
+        61,
+        61,
+        62
+      ],
+      "loop": true
+    },
+    {
+      "name": "lunge",
+      "frames": [
+        "library/marsh-hound/lunge/0.png",
+        "library/marsh-hound/lunge/1.png",
+        "library/marsh-hound/lunge/2.png",
+        "library/marsh-hound/lunge/3.png",
+        "library/marsh-hound/lunge/4.png",
+        "library/marsh-hound/lunge/5.png",
+        "library/marsh-hound/lunge/6.png",
+        "library/marsh-hound/lunge/7.png",
+        "library/marsh-hound/lunge/8.png",
+        "library/marsh-hound/lunge/9.png"
+      ],
+      "durationsMs": [
+        115,
+        75,
+        65,
+        120,
+        60,
+        45,
+        85,
+        60,
+        65,
+        115
+      ],
+      "loop": false
+    }
+  ],
+  "variants": [],
+  "editable": [
+    "library/marsh-hound/source/ink-shadows.png",
+    "library/marsh-hound/source/local-material.png",
+    "library/marsh-hound/source/key-light.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "sheet": "library/marsh-hound/sheet.png",
+  "behavior": "lunge",
+  "locomotion": "lope",
+  "movable": true,
+  "collisionRectRelativeToPivot": [
+    -11,
+    -5,
+    22,
+    6
+  ],
+  "method": "Four limb chains with planted contact intervals, rigid coat markings and native pixel joints",
+  "shadow": "library/marsh-hound/shadow.png",
+  "sourceModel": "library/marsh-hound/source/model.json",
+  "motionProfile": {
+    "facing": "e",
+    "stridePixels": 36,
+    "grounded": true,
+    "contacts": [
+      {
+        "leg": "far hind",
+        "startsAt": 0.98,
+        "stanceFraction": 0.46
+      },
+      {
+        "leg": "far fore",
+        "startsAt": 0.47,
+        "stanceFraction": 0.46
+      },
+      {
+        "leg": "near hind",
+        "startsAt": 0.84,
+        "stanceFraction": 0.46
+      },
+      {
+        "leg": "near fore",
+        "startsAt": 0.33,
+        "stanceFraction": 0.46
+      }
+    ],
+    "restClip": null,
+    "restImage": "library/marsh-hound/base.png"
+  },
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

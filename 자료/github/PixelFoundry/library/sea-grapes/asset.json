@@ -1,0 +1,88 @@
+{
+  "id": "sea-grapes",
+  "planId": "planned-nature-031",
+  "nameKo": "바다포도",
+  "nameEn": "Sea Grapes",
+  "category": "nature",
+  "regions": [
+    "underwater"
+  ],
+  "image": "library/sea-grapes/base.png",
+  "width": 58,
+  "height": 57,
+  "pivot": [
+    29,
+    52
+  ],
+  "animations": [
+    {
+      "name": "wind",
+      "frames": [
+        "library/sea-grapes/wind/0.png",
+        "library/sea-grapes/wind/1.png",
+        "library/sea-grapes/wind/2.png",
+        "library/sea-grapes/wind/3.png",
+        "library/sea-grapes/wind/4.png",
+        "library/sea-grapes/wind/5.png",
+        "library/sea-grapes/wind/6.png",
+        "library/sea-grapes/wind/7.png",
+        "library/sea-grapes/wind/8.png",
+        "library/sea-grapes/wind/9.png",
+        "library/sea-grapes/wind/10.png",
+        "library/sea-grapes/wind/11.png",
+        "library/sea-grapes/wind/12.png",
+        "library/sea-grapes/wind/13.png",
+        "library/sea-grapes/wind/14.png",
+        "library/sea-grapes/wind/15.png",
+        "library/sea-grapes/wind/16.png",
+        "library/sea-grapes/wind/17.png",
+        "library/sea-grapes/wind/18.png",
+        "library/sea-grapes/wind/19.png",
+        "library/sea-grapes/wind/20.png",
+        "library/sea-grapes/wind/21.png",
+        "library/sea-grapes/wind/22.png",
+        "library/sea-grapes/wind/23.png"
+      ],
+      "durationsMs": [
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "loop": true,
+      "sheet": "library/sea-grapes/wind-sheet.png",
+      "rig": "library/sea-grapes/source/wind-rig.json"
+    }
+  ],
+  "variants": [],
+  "editable": [
+    "library/sea-grapes/source/shadow-ink.png",
+    "library/sea-grapes/source/body-color.png",
+    "library/sea-grapes/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

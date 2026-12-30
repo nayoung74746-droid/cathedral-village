@@ -1,0 +1,35 @@
+{
+  "id": "pond-lantern",
+  "nameKo": "연못길 등주",
+  "nameEn": "Pond Lantern Post",
+  "category": "buildings",
+  "regions": [
+    "forest"
+  ],
+  "image": "library/pond-lantern/base.png",
+  "width": 34,
+  "height": 63,
+  "pivot": [
+    17,
+    62
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/pond-lantern/source/deep.png",
+    "library/pond-lantern/source/material.png",
+    "library/pond-lantern/source/light.png"
+  ],
+  "method": "Pixel-art master, occupied-cell reconstruction, indexed material and lighting cels",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -11,
+    -8,
+    21,
+    8
+  ],
+  "shadow": "library/pond-lantern/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "loom-apprentice-portrait",
+  "planId": "planned-portraits-012",
+  "nameKo": "직조공 표정",
+  "nameEn": "Loom Apprentice Expressions",
+  "category": "portraits",
+  "regions": [
+    "workshop"
+  ],
+  "image": "library/loom-apprentice-portrait/base.png",
+  "width": 128,
+  "height": 128,
+  "pivot": [
+    64,
+    125
+  ],
+  "animations": [],
+  "variants": [
+    "library/loom-apprentice-portrait/laughing.png",
+    "library/loom-apprentice-portrait/determined.png",
+    "library/loom-apprentice-portrait/embarrassed.png"
+  ],
+  "editable": [
+    "library/loom-apprentice-portrait/source/collar-and-costume.png",
+    "library/loom-apprentice-portrait/source/head-and-face.png",
+    "library/loom-apprentice-portrait/source/lit-details.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "subjectId": "loom-apprentice",
+  "expressions": {
+    "base": "library/loom-apprentice-portrait/base.png",
+    "laughing": "library/loom-apprentice-portrait/laughing.png",
+    "determined": "library/loom-apprentice-portrait/determined.png",
+    "embarrassed": "library/loom-apprentice-portrait/embarrassed.png"
+  },
+  "method": "Four separate bust expressions, registered to a shared native pixel palette",
+  "sourceModel": "library/loom-apprentice-portrait/source/model.json",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

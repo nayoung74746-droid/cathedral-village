@@ -1,0 +1,29 @@
+{
+  "id": "wheat-seed",
+  "planId": "planned-items-017",
+  "nameKo": "밀 씨앗",
+  "nameEn": "Wheat Seed",
+  "category": "items",
+  "regions": [
+    "farm"
+  ],
+  "image": "library/wheat-seed/base.png",
+  "animations": [],
+  "variants": [],
+  "licenseStatus": "CC0-1.0",
+  "width": 40,
+  "height": 40,
+  "pivot": [
+    20,
+    20
+  ],
+  "editable": [
+    "library/wheat-seed/source/deep.png",
+    "library/wheat-seed/source/material.png",
+    "library/wheat-seed/source/light.png"
+  ],
+  "method": "Occupied native cells, material-specific indexed palette and editable light planes",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

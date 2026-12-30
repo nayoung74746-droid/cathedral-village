@@ -1,0 +1,32 @@
+{
+  "frameSize": [
+    128,
+    128
+  ],
+  "pivot": [
+    64,
+    125
+  ],
+  "compositing": "source-over",
+  "layerOrder": "back-to-front",
+  "groups": [
+    {
+      "id": "expressions",
+      "grid": [
+        [
+          "base",
+          "laughing"
+        ],
+        [
+          "determined",
+          "embarrassed"
+        ]
+      ],
+      "layers": [
+        "collar-and-costume.png",
+        "head-and-face.png",
+        "lit-details.png"
+      ]
+    }
+  ]
+}

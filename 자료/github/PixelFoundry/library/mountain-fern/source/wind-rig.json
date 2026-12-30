@@ -1,0 +1,160 @@
+{
+  "schema": "PixelFoundry branch rig 1",
+  "imageSize": [
+    66,
+    53
+  ],
+  "medium": "breeze",
+  "cycleMs": 4150,
+  "exposures": 24,
+  "pins": [
+    {
+      "path": [
+        [
+          32,
+          44
+        ],
+        [
+          30,
+          36
+        ]
+      ],
+      "radius": 3.0
+    },
+    {
+      "path": [
+        [
+          37,
+          46
+        ],
+        [
+          35,
+          38
+        ]
+      ],
+      "radius": 2.0
+    }
+  ],
+  "branches": [
+    {
+      "name": "flat west leaf",
+      "path": [
+        [
+          30,
+          34
+        ],
+        [
+          18,
+          30
+        ],
+        [
+          7,
+          34
+        ]
+      ],
+      "radius": 7.0,
+      "degrees": -6.8,
+      "lag": 0.074
+    },
+    {
+      "name": " upper west frond",
+      "path": [
+        [
+          29,
+          32
+        ],
+        [
+          19,
+          18
+        ],
+        [
+          9,
+          11
+        ]
+      ],
+      "radius": 8.0,
+      "degrees": -6.2,
+      "lag": 0.06
+    },
+    {
+      "name": " upward quill",
+      "path": [
+        [
+          31,
+          35
+        ],
+        [
+          28,
+          20
+        ],
+        [
+          22,
+          6
+        ]
+      ],
+      "radius": 7.0,
+      "degrees": 6.0,
+      "lag": 0.045
+    },
+    {
+      "name": " right high frond",
+      "path": [
+        [
+          32,
+          34
+        ],
+        [
+          42,
+          20
+        ],
+        [
+          52,
+          10
+        ]
+      ],
+      "radius": 7.0,
+      "degrees": 7.1,
+      "lag": 0.047
+    },
+    {
+      "name": " low east frond",
+      "path": [
+        [
+          35,
+          34
+        ],
+        [
+          46,
+          31
+        ],
+        [
+          58,
+          43
+        ]
+      ],
+      "radius": 8.0,
+      "degrees": 7.4,
+      "lag": 0.091
+    },
+    {
+      "name": " west ground frond",
+      "path": [
+        [
+          29,
+          36
+        ],
+        [
+          17,
+          38
+        ],
+        [
+          10,
+          45
+        ]
+      ],
+      "radius": 6.0,
+      "degrees": -8.0,
+      "lag": 0.101
+    }
+  ]
+}

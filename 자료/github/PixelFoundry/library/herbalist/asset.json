@@ -1,0 +1,248 @@
+{
+  "id": "herbalist",
+  "nameKo": "공방 약초사",
+  "nameEn": "Workshop Herbalist",
+  "category": "characters",
+  "regions": [
+    "workshop"
+  ],
+  "image": "library/herbalist/base.png",
+  "width": 64,
+  "height": 64,
+  "pivot": [
+    32,
+    61
+  ],
+  "animations": [
+    {
+      "name": "idle",
+      "frames": [
+        "library/herbalist/idle/0.png",
+        "library/herbalist/idle/1.png",
+        "library/herbalist/idle/2.png",
+        "library/herbalist/idle/3.png",
+        "library/herbalist/idle/4.png",
+        "library/herbalist/idle/5.png",
+        "library/herbalist/idle/6.png",
+        "library/herbalist/idle/7.png"
+      ],
+      "durationsMs": [
+        690,
+        190,
+        260,
+        60,
+        90,
+        120,
+        310,
+        200
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-s",
+      "frames": [
+        "library/herbalist/walk-s/0.png",
+        "library/herbalist/walk-s/1.png",
+        "library/herbalist/walk-s/2.png",
+        "library/herbalist/walk-s/3.png",
+        "library/herbalist/walk-s/4.png",
+        "library/herbalist/walk-s/5.png",
+        "library/herbalist/walk-s/6.png",
+        "library/herbalist/walk-s/7.png"
+      ],
+      "durationsMs": [
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-se",
+      "frames": [
+        "library/herbalist/walk-se/0.png",
+        "library/herbalist/walk-se/1.png",
+        "library/herbalist/walk-se/2.png",
+        "library/herbalist/walk-se/3.png",
+        "library/herbalist/walk-se/4.png",
+        "library/herbalist/walk-se/5.png",
+        "library/herbalist/walk-se/6.png",
+        "library/herbalist/walk-se/7.png"
+      ],
+      "durationsMs": [
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-e",
+      "frames": [
+        "library/herbalist/walk-e/0.png",
+        "library/herbalist/walk-e/1.png",
+        "library/herbalist/walk-e/2.png",
+        "library/herbalist/walk-e/3.png",
+        "library/herbalist/walk-e/4.png",
+        "library/herbalist/walk-e/5.png",
+        "library/herbalist/walk-e/6.png",
+        "library/herbalist/walk-e/7.png"
+      ],
+      "durationsMs": [
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-ne",
+      "frames": [
+        "library/herbalist/walk-ne/0.png",
+        "library/herbalist/walk-ne/1.png",
+        "library/herbalist/walk-ne/2.png",
+        "library/herbalist/walk-ne/3.png",
+        "library/herbalist/walk-ne/4.png",
+        "library/herbalist/walk-ne/5.png",
+        "library/herbalist/walk-ne/6.png",
+        "library/herbalist/walk-ne/7.png"
+      ],
+      "durationsMs": [
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-n",
+      "frames": [
+        "library/herbalist/walk-n/0.png",
+        "library/herbalist/walk-n/1.png",
+        "library/herbalist/walk-n/2.png",
+        "library/herbalist/walk-n/3.png",
+        "library/herbalist/walk-n/4.png",
+        "library/herbalist/walk-n/5.png",
+        "library/herbalist/walk-n/6.png",
+        "library/herbalist/walk-n/7.png"
+      ],
+      "durationsMs": [
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-nw",
+      "frames": [
+        "library/herbalist/walk-nw/0.png",
+        "library/herbalist/walk-nw/1.png",
+        "library/herbalist/walk-nw/2.png",
+        "library/herbalist/walk-nw/3.png",
+        "library/herbalist/walk-nw/4.png",
+        "library/herbalist/walk-nw/5.png",
+        "library/herbalist/walk-nw/6.png",
+        "library/herbalist/walk-nw/7.png"
+      ],
+      "durationsMs": [
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-w",
+      "frames": [
+        "library/herbalist/walk-w/0.png",
+        "library/herbalist/walk-w/1.png",
+        "library/herbalist/walk-w/2.png",
+        "library/herbalist/walk-w/3.png",
+        "library/herbalist/walk-w/4.png",
+        "library/herbalist/walk-w/5.png",
+        "library/herbalist/walk-w/6.png",
+        "library/herbalist/walk-w/7.png"
+      ],
+      "durationsMs": [
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-sw",
+      "frames": [
+        "library/herbalist/walk-sw/0.png",
+        "library/herbalist/walk-sw/1.png",
+        "library/herbalist/walk-sw/2.png",
+        "library/herbalist/walk-sw/3.png",
+        "library/herbalist/walk-sw/4.png",
+        "library/herbalist/walk-sw/5.png",
+        "library/herbalist/walk-sw/6.png",
+        "library/herbalist/walk-sw/7.png"
+      ],
+      "durationsMs": [
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70
+      ],
+      "loop": true
+    }
+  ],
+  "variants": [
+    "library/herbalist/facing/s.png",
+    "library/herbalist/facing/se.png",
+    "library/herbalist/facing/e.png",
+    "library/herbalist/facing/ne.png",
+    "library/herbalist/facing/n.png",
+    "library/herbalist/facing/nw.png",
+    "library/herbalist/facing/w.png",
+    "library/herbalist/facing/sw.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

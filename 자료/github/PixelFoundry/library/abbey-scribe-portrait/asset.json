@@ -1,0 +1,41 @@
+{
+  "id": "abbey-scribe-portrait",
+  "planId": "planned-portraits-010",
+  "nameKo": "수도원 기록자 표정",
+  "nameEn": "Abbey Scribe Expressions",
+  "category": "portraits",
+  "regions": [
+    "ruins"
+  ],
+  "image": "library/abbey-scribe-portrait/base.png",
+  "width": 128,
+  "height": 128,
+  "pivot": [
+    64,
+    125
+  ],
+  "animations": [],
+  "variants": [
+    "library/abbey-scribe-portrait/delighted.png",
+    "library/abbey-scribe-portrait/worried.png",
+    "library/abbey-scribe-portrait/startled.png"
+  ],
+  "editable": [
+    "library/abbey-scribe-portrait/source/collar-and-costume.png",
+    "library/abbey-scribe-portrait/source/head-and-face.png",
+    "library/abbey-scribe-portrait/source/lit-details.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "subjectId": "abbey-scribe",
+  "expressions": {
+    "base": "library/abbey-scribe-portrait/base.png",
+    "delighted": "library/abbey-scribe-portrait/delighted.png",
+    "worried": "library/abbey-scribe-portrait/worried.png",
+    "startled": "library/abbey-scribe-portrait/startled.png"
+  },
+  "method": "Four separate bust expressions, registered to a shared native pixel palette",
+  "sourceModel": "library/abbey-scribe-portrait/source/model.json",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

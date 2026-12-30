@@ -1,0 +1,36 @@
+{
+  "id": "sheep-fold",
+  "planId": "planned-buildings-016",
+  "nameKo": "양 우리",
+  "nameEn": "Sheep Fold",
+  "category": "buildings",
+  "regions": [
+    "farm"
+  ],
+  "image": "library/sheep-fold/base.png",
+  "width": 169,
+  "height": 106,
+  "pivot": [
+    84,
+    104
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/sheep-fold/source/shadow-ink.png",
+    "library/sheep-fold/source/body-color.png",
+    "library/sheep-fold/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -70,
+    -14,
+    140,
+    14
+  ],
+  "shadow": "library/sheep-fold/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

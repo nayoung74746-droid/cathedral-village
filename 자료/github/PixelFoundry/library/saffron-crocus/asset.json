@@ -1,0 +1,40 @@
+{
+  "id": "saffron-crocus",
+  "nameKo": "사프란 크로커스",
+  "nameEn": "Saffron Crocus",
+  "category": "nature",
+  "regions": [
+    "farm"
+  ],
+  "image": "library/saffron-crocus/base.png",
+  "width": 32,
+  "height": 32,
+  "pivot": [
+    16,
+    30
+  ],
+  "animations": [],
+  "variants": [
+    "library/saffron-crocus/stages/0.png",
+    "library/saffron-crocus/stages/1.png",
+    "library/saffron-crocus/stages/2.png",
+    "library/saffron-crocus/stages/3.png",
+    "library/saffron-crocus/stages/4.png"
+  ],
+  "transitions": [],
+  "editable": [
+    "library/saffron-crocus/source/full-bloom.png"
+  ],
+  "stageNames": [
+    "bulb",
+    "sprout",
+    "bud",
+    "full-bloom",
+    "post-harvest"
+  ],
+  "harvestItem": "saffron-threads",
+  "licenseStatus": "CC0-1.0",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

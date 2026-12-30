@@ -1,0 +1,36 @@
+{
+  "id": "bastion-curtain",
+  "planId": "planned-buildings-034",
+  "nameKo": "보루 성벽",
+  "nameEn": "Bastion Curtain",
+  "category": "buildings",
+  "regions": [
+    "ruins"
+  ],
+  "image": "library/bastion-curtain/base.png",
+  "width": 183,
+  "height": 114,
+  "pivot": [
+    91,
+    112
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/bastion-curtain/source/shadow-ink.png",
+    "library/bastion-curtain/source/body-color.png",
+    "library/bastion-curtain/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -83,
+    -15,
+    166,
+    15
+  ],
+  "shadow": "library/bastion-curtain/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

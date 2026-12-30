@@ -1,0 +1,578 @@
+{
+  "id": "loom-apprentice",
+  "planId": "planned-characters-015",
+  "nameKo": "수습 직조공",
+  "nameEn": "Loom Apprentice",
+  "category": "characters",
+  "regions": [
+    "workshop"
+  ],
+  "image": "library/loom-apprentice/base.png",
+  "width": 64,
+  "height": 64,
+  "pivot": [
+    32,
+    61
+  ],
+  "animations": [
+    {
+      "name": "walk-s",
+      "frames": [
+        "library/loom-apprentice/walk-s/0.png",
+        "library/loom-apprentice/walk-s/1.png",
+        "library/loom-apprentice/walk-s/2.png",
+        "library/loom-apprentice/walk-s/3.png",
+        "library/loom-apprentice/walk-s/4.png",
+        "library/loom-apprentice/walk-s/5.png",
+        "library/loom-apprentice/walk-s/6.png",
+        "library/loom-apprentice/walk-s/7.png"
+      ],
+      "durationsMs": [
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle",
+      "frames": [
+        "library/loom-apprentice/idle/0.png",
+        "library/loom-apprentice/idle/1.png",
+        "library/loom-apprentice/idle/2.png",
+        "library/loom-apprentice/idle/3.png",
+        "library/loom-apprentice/idle/4.png",
+        "library/loom-apprentice/idle/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-se",
+      "frames": [
+        "library/loom-apprentice/walk-se/0.png",
+        "library/loom-apprentice/walk-se/1.png",
+        "library/loom-apprentice/walk-se/2.png",
+        "library/loom-apprentice/walk-se/3.png",
+        "library/loom-apprentice/walk-se/4.png",
+        "library/loom-apprentice/walk-se/5.png",
+        "library/loom-apprentice/walk-se/6.png",
+        "library/loom-apprentice/walk-se/7.png"
+      ],
+      "durationsMs": [
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-se",
+      "frames": [
+        "library/loom-apprentice/idle-se/0.png",
+        "library/loom-apprentice/idle-se/1.png",
+        "library/loom-apprentice/idle-se/2.png",
+        "library/loom-apprentice/idle-se/3.png",
+        "library/loom-apprentice/idle-se/4.png",
+        "library/loom-apprentice/idle-se/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-e",
+      "frames": [
+        "library/loom-apprentice/walk-e/0.png",
+        "library/loom-apprentice/walk-e/1.png",
+        "library/loom-apprentice/walk-e/2.png",
+        "library/loom-apprentice/walk-e/3.png",
+        "library/loom-apprentice/walk-e/4.png",
+        "library/loom-apprentice/walk-e/5.png",
+        "library/loom-apprentice/walk-e/6.png",
+        "library/loom-apprentice/walk-e/7.png"
+      ],
+      "durationsMs": [
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-e",
+      "frames": [
+        "library/loom-apprentice/idle-e/0.png",
+        "library/loom-apprentice/idle-e/1.png",
+        "library/loom-apprentice/idle-e/2.png",
+        "library/loom-apprentice/idle-e/3.png",
+        "library/loom-apprentice/idle-e/4.png",
+        "library/loom-apprentice/idle-e/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-ne",
+      "frames": [
+        "library/loom-apprentice/walk-ne/0.png",
+        "library/loom-apprentice/walk-ne/1.png",
+        "library/loom-apprentice/walk-ne/2.png",
+        "library/loom-apprentice/walk-ne/3.png",
+        "library/loom-apprentice/walk-ne/4.png",
+        "library/loom-apprentice/walk-ne/5.png",
+        "library/loom-apprentice/walk-ne/6.png",
+        "library/loom-apprentice/walk-ne/7.png"
+      ],
+      "durationsMs": [
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-ne",
+      "frames": [
+        "library/loom-apprentice/idle-ne/0.png",
+        "library/loom-apprentice/idle-ne/1.png",
+        "library/loom-apprentice/idle-ne/2.png",
+        "library/loom-apprentice/idle-ne/3.png",
+        "library/loom-apprentice/idle-ne/4.png",
+        "library/loom-apprentice/idle-ne/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-n",
+      "frames": [
+        "library/loom-apprentice/walk-n/0.png",
+        "library/loom-apprentice/walk-n/1.png",
+        "library/loom-apprentice/walk-n/2.png",
+        "library/loom-apprentice/walk-n/3.png",
+        "library/loom-apprentice/walk-n/4.png",
+        "library/loom-apprentice/walk-n/5.png",
+        "library/loom-apprentice/walk-n/6.png",
+        "library/loom-apprentice/walk-n/7.png"
+      ],
+      "durationsMs": [
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-n",
+      "frames": [
+        "library/loom-apprentice/idle-n/0.png",
+        "library/loom-apprentice/idle-n/1.png",
+        "library/loom-apprentice/idle-n/2.png",
+        "library/loom-apprentice/idle-n/3.png",
+        "library/loom-apprentice/idle-n/4.png",
+        "library/loom-apprentice/idle-n/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-nw",
+      "frames": [
+        "library/loom-apprentice/walk-nw/0.png",
+        "library/loom-apprentice/walk-nw/1.png",
+        "library/loom-apprentice/walk-nw/2.png",
+        "library/loom-apprentice/walk-nw/3.png",
+        "library/loom-apprentice/walk-nw/4.png",
+        "library/loom-apprentice/walk-nw/5.png",
+        "library/loom-apprentice/walk-nw/6.png",
+        "library/loom-apprentice/walk-nw/7.png"
+      ],
+      "durationsMs": [
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-nw",
+      "frames": [
+        "library/loom-apprentice/idle-nw/0.png",
+        "library/loom-apprentice/idle-nw/1.png",
+        "library/loom-apprentice/idle-nw/2.png",
+        "library/loom-apprentice/idle-nw/3.png",
+        "library/loom-apprentice/idle-nw/4.png",
+        "library/loom-apprentice/idle-nw/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-w",
+      "frames": [
+        "library/loom-apprentice/walk-w/0.png",
+        "library/loom-apprentice/walk-w/1.png",
+        "library/loom-apprentice/walk-w/2.png",
+        "library/loom-apprentice/walk-w/3.png",
+        "library/loom-apprentice/walk-w/4.png",
+        "library/loom-apprentice/walk-w/5.png",
+        "library/loom-apprentice/walk-w/6.png",
+        "library/loom-apprentice/walk-w/7.png"
+      ],
+      "durationsMs": [
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-w",
+      "frames": [
+        "library/loom-apprentice/idle-w/0.png",
+        "library/loom-apprentice/idle-w/1.png",
+        "library/loom-apprentice/idle-w/2.png",
+        "library/loom-apprentice/idle-w/3.png",
+        "library/loom-apprentice/idle-w/4.png",
+        "library/loom-apprentice/idle-w/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-sw",
+      "frames": [
+        "library/loom-apprentice/walk-sw/0.png",
+        "library/loom-apprentice/walk-sw/1.png",
+        "library/loom-apprentice/walk-sw/2.png",
+        "library/loom-apprentice/walk-sw/3.png",
+        "library/loom-apprentice/walk-sw/4.png",
+        "library/loom-apprentice/walk-sw/5.png",
+        "library/loom-apprentice/walk-sw/6.png",
+        "library/loom-apprentice/walk-sw/7.png"
+      ],
+      "durationsMs": [
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-sw",
+      "frames": [
+        "library/loom-apprentice/idle-sw/0.png",
+        "library/loom-apprentice/idle-sw/1.png",
+        "library/loom-apprentice/idle-sw/2.png",
+        "library/loom-apprentice/idle-sw/3.png",
+        "library/loom-apprentice/idle-sw/4.png",
+        "library/loom-apprentice/idle-sw/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "talk",
+      "frames": [
+        "library/loom-apprentice/talk/0.png",
+        "library/loom-apprentice/talk/1.png",
+        "library/loom-apprentice/talk/2.png",
+        "library/loom-apprentice/talk/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": true
+    },
+    {
+      "name": "sit",
+      "frames": [
+        "library/loom-apprentice/sit/0.png",
+        "library/loom-apprentice/sit/1.png",
+        "library/loom-apprentice/sit/2.png",
+        "library/loom-apprentice/sit/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": false
+    },
+    {
+      "name": "wave",
+      "frames": [
+        "library/loom-apprentice/wave/0.png",
+        "library/loom-apprentice/wave/1.png",
+        "library/loom-apprentice/wave/2.png",
+        "library/loom-apprentice/wave/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": false
+    },
+    {
+      "name": "carry",
+      "frames": [
+        "library/loom-apprentice/carry/0.png",
+        "library/loom-apprentice/carry/1.png",
+        "library/loom-apprentice/carry/2.png",
+        "library/loom-apprentice/carry/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": false
+    },
+    {
+      "name": "weave",
+      "frames": [
+        "library/loom-apprentice/weave/0.png",
+        "library/loom-apprentice/weave/1.png",
+        "library/loom-apprentice/weave/2.png",
+        "library/loom-apprentice/weave/3.png"
+      ],
+      "durationsMs": [
+        190,
+        160,
+        210,
+        190
+      ],
+      "loop": true
+    }
+  ],
+  "variants": [
+    "library/loom-apprentice/facing/se.png",
+    "library/loom-apprentice/facing/e.png",
+    "library/loom-apprentice/facing/ne.png",
+    "library/loom-apprentice/facing/n.png",
+    "library/loom-apprentice/facing/nw.png",
+    "library/loom-apprentice/facing/w.png",
+    "library/loom-apprentice/facing/sw.png"
+  ],
+  "editable": [
+    "library/loom-apprentice/source/far-arm.png",
+    "library/loom-apprentice/source/far-leg.png",
+    "library/loom-apprentice/source/near-leg.png",
+    "library/loom-apprentice/source/coat.png",
+    "library/loom-apprentice/source/near-arm.png",
+    "library/loom-apprentice/source/head.png",
+    "library/loom-apprentice/source/facing-hair-and-headwear.png",
+    "library/loom-apprentice/source/facing-face.png",
+    "library/loom-apprentice/source/facing-upper-garment.png",
+    "library/loom-apprentice/source/facing-sleeves-and-hands.png",
+    "library/loom-apprentice/source/facing-lower-garment.png",
+    "library/loom-apprentice/source/facing-footwear.png",
+    "library/loom-apprentice/source/idle-poses.png",
+    "library/loom-apprentice/source/gesture-talk.png",
+    "library/loom-apprentice/source/gesture-sit.png",
+    "library/loom-apprentice/source/gesture-wave.png",
+    "library/loom-apprentice/source/gesture-carry.png",
+    "library/loom-apprentice/source/social-contour.png",
+    "library/loom-apprentice/source/social-material.png",
+    "library/loom-apprentice/source/social-light.png",
+    "library/loom-apprentice/source/job-contour.png",
+    "library/loom-apprentice/source/job-material.png",
+    "library/loom-apprentice/source/job-light.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "facing": {
+    "s": "library/loom-apprentice/facing/s.png",
+    "se": "library/loom-apprentice/facing/se.png",
+    "e": "library/loom-apprentice/facing/e.png",
+    "ne": "library/loom-apprentice/facing/ne.png",
+    "n": "library/loom-apprentice/facing/n.png",
+    "nw": "library/loom-apprentice/facing/nw.png",
+    "w": "library/loom-apprentice/facing/w.png",
+    "sw": "library/loom-apprentice/facing/sw.png"
+  },
+  "walkDirections": [
+    "s",
+    "se",
+    "e",
+    "ne",
+    "n",
+    "nw",
+    "w",
+    "sw"
+  ],
+  "walkFrameCount": 8,
+  "stridePixels": 28,
+  "walkSheet": "library/loom-apprentice/walk-sheet.png",
+  "directionalIdle": {
+    "s": "idle",
+    "se": "idle-se",
+    "e": "idle-e",
+    "ne": "idle-ne",
+    "n": "idle-n",
+    "nw": "idle-nw",
+    "w": "idle-w",
+    "sw": "idle-sw"
+  },
+  "roleAction": "weave",
+  "collisionRectRelativeToPivot": [
+    -5,
+    -5,
+    10,
+    6
+  ],
+  "method": "Original costume turnaround, segmented native joint poses and occupational key cels",
+  "playable": false,
+  "rig": {
+    "frameSize": [
+      64,
+      64
+    ],
+    "pivot": [
+      32,
+      61
+    ],
+    "directionOrder": [
+      "s",
+      "se",
+      "e",
+      "ne",
+      "n",
+      "nw",
+      "w",
+      "sw"
+    ],
+    "walkFrames": 8,
+    "contacts": [
+      0,
+      4
+    ],
+    "walkingLayerOrder": [
+      "far-arm",
+      "far-leg",
+      "near-leg",
+      "coat",
+      "near-arm",
+      "head"
+    ],
+    "idleColumns": 6,
+    "facingColumns": 8,
+    "heightPx": 53,
+    "bodyType": "regular",
+    "authoredFacingCount": 8,
+    "socialRows": [
+      "talk",
+      "sit",
+      "wave",
+      "carry"
+    ],
+    "socialFrameCount": 4
+  },
+  "shadow": "library/loom-apprentice/shadow.png",
+  "sourceModel": "library/loom-apprentice/source/model.json",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

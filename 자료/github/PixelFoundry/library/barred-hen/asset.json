@@ -1,0 +1,109 @@
+{
+  "id": "barred-hen",
+  "planId": "planned-animals-002",
+  "nameKo": "암탉",
+  "nameEn": "Barred Hen",
+  "category": "animals",
+  "regions": [
+    "farm"
+  ],
+  "image": "library/barred-hen/base.png",
+  "width": 41,
+  "height": 42,
+  "pivot": [
+    20,
+    40
+  ],
+  "animations": [
+    {
+      "name": "walk",
+      "frames": [
+        "library/barred-hen/walk/0.png",
+        "library/barred-hen/walk/1.png",
+        "library/barred-hen/walk/2.png",
+        "library/barred-hen/walk/3.png",
+        "library/barred-hen/walk/4.png",
+        "library/barred-hen/walk/5.png",
+        "library/barred-hen/walk/6.png",
+        "library/barred-hen/walk/7.png",
+        "library/barred-hen/walk/8.png",
+        "library/barred-hen/walk/9.png",
+        "library/barred-hen/walk/10.png",
+        "library/barred-hen/walk/11.png"
+      ],
+      "durationsMs": [
+        59,
+        59,
+        60,
+        59,
+        59,
+        59,
+        59,
+        59,
+        59,
+        60,
+        59,
+        59
+      ],
+      "loop": true
+    },
+    {
+      "name": "peck",
+      "frames": [
+        "library/barred-hen/peck/0.png",
+        "library/barred-hen/peck/1.png",
+        "library/barred-hen/peck/2.png",
+        "library/barred-hen/peck/3.png",
+        "library/barred-hen/peck/4.png",
+        "library/barred-hen/peck/5.png",
+        "library/barred-hen/peck/6.png",
+        "library/barred-hen/peck/7.png",
+        "library/barred-hen/peck/8.png",
+        "library/barred-hen/peck/9.png"
+      ],
+      "durationsMs": [
+        100,
+        55,
+        50,
+        75,
+        45,
+        45,
+        95,
+        75,
+        80,
+        95
+      ],
+      "loop": false
+    }
+  ],
+  "variants": [],
+  "editable": [
+    "library/barred-hen/source/ink-shadows.png",
+    "library/barred-hen/source/local-material.png",
+    "library/barred-hen/source/key-light.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "sheet": "library/barred-hen/sheet.png",
+  "behavior": "peck",
+  "locomotion": "walk",
+  "movable": true,
+  "collisionRectRelativeToPivot": [
+    -5,
+    -5,
+    10,
+    6
+  ],
+  "method": "Native-grid poses with individually registered anatomical landmarks and timed follow-through",
+  "shadow": "library/barred-hen/shadow.png",
+  "sourceModel": "library/barred-hen/source/model.json",
+  "motionProfile": {
+    "facing": "e",
+    "stridePixels": 16,
+    "grounded": true,
+    "contacts": [],
+    "restImage": "library/barred-hen/base.png"
+  },
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

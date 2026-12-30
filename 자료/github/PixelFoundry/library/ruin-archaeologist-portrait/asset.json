@@ -1,0 +1,41 @@
+{
+  "id": "ruin-archaeologist-portrait",
+  "planId": "planned-portraits-017",
+  "nameKo": "고고학자 표정",
+  "nameEn": "Ruin Archaeologist Expressions",
+  "category": "portraits",
+  "regions": [
+    "ruins"
+  ],
+  "image": "library/ruin-archaeologist-portrait/base.png",
+  "width": 128,
+  "height": 128,
+  "pivot": [
+    64,
+    125
+  ],
+  "animations": [],
+  "variants": [
+    "library/ruin-archaeologist-portrait/amused.png",
+    "library/ruin-archaeologist-portrait/angry.png",
+    "library/ruin-archaeologist-portrait/sorrowful.png"
+  ],
+  "editable": [
+    "library/ruin-archaeologist-portrait/source/collar-and-costume.png",
+    "library/ruin-archaeologist-portrait/source/head-and-face.png",
+    "library/ruin-archaeologist-portrait/source/lit-details.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "subjectId": "ruin-archaeologist",
+  "expressions": {
+    "base": "library/ruin-archaeologist-portrait/base.png",
+    "amused": "library/ruin-archaeologist-portrait/amused.png",
+    "angry": "library/ruin-archaeologist-portrait/angry.png",
+    "sorrowful": "library/ruin-archaeologist-portrait/sorrowful.png"
+  },
+  "method": "Four separate bust expressions, registered to a shared native pixel palette",
+  "sourceModel": "library/ruin-archaeologist-portrait/source/model.json",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

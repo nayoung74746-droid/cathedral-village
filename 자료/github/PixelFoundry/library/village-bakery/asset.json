@@ -1,0 +1,40 @@
+{
+  "id": "village-bakery",
+  "nameKo": "복숭앗빛 화덕 빵집",
+  "nameEn": "Apricot Oven Bakery",
+  "category": "buildings",
+  "regions": [
+    "village"
+  ],
+  "image": "library/village-bakery/base.png",
+  "width": 247,
+  "height": 170,
+  "pivot": [
+    123,
+    166
+  ],
+  "animations": [],
+  "variants": [],
+  "transitions": [],
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -103,
+    -29,
+    206,
+    30
+  ],
+  "shadow": "library/village-bakery/shadow.png",
+  "editable": [
+    "library/village-bakery/source/structure.png",
+    "library/village-bakery/source/surface.png",
+    "library/village-bakery/source/sunlight.png"
+  ],
+  "method": "Pixel-art study reconstructed on the native grid and edited in separate material/value cels.",
+  "doorLocal": [
+    165,
+    155
+  ],
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

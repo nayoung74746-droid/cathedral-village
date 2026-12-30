@@ -1,0 +1,172 @@
+{
+  "schema": "PixelFoundry branch rig 1",
+  "imageSize": [
+    83,
+    92
+  ],
+  "medium": "breeze",
+  "cycleMs": 4950,
+  "exposures": 24,
+  "pins": [
+    {
+      "path": [
+        [
+          24,
+          87
+        ],
+        [
+          24,
+          73
+        ],
+        [
+          23,
+          59
+        ],
+        [
+          27,
+          41
+        ],
+        [
+          25,
+          25
+        ]
+      ],
+      "radius": 4.0
+    },
+    {
+      "path": [
+        [
+          27,
+          37
+        ],
+        [
+          34,
+          30
+        ]
+      ],
+      "radius": 1.0
+    }
+  ],
+  "branches": [
+    {
+      "name": "upper left raceme",
+      "path": [
+        [
+          24,
+          13
+        ],
+        [
+          14,
+          20
+        ],
+        [
+          8,
+          39
+        ]
+      ],
+      "radius": 8.0,
+      "degrees": -7.6,
+      "lag": 0.076
+    },
+    {
+      "name": " upper violet tassel",
+      "path": [
+        [
+          27,
+          17
+        ],
+        [
+          31,
+          24
+        ],
+        [
+          31,
+          40
+        ]
+      ],
+      "radius": 8.0,
+      "degrees": -7.7,
+      "lag": 0.086
+    },
+    {
+      "name": " main extending branch",
+      "path": [
+        [
+          26,
+          29
+        ],
+        [
+          43,
+          30
+        ],
+        [
+          66,
+          32
+        ]
+      ],
+      "radius": 8.0,
+      "degrees": 4.4,
+      "lag": 0.035
+    },
+    {
+      "name": " center pendant",
+      "path": [
+        [
+          38,
+          29
+        ],
+        [
+          39,
+          34
+        ],
+        [
+          37,
+          44
+        ]
+      ],
+      "radius": 6.0,
+      "degrees": -9.5,
+      "lag": 0.11
+    },
+    {
+      "name": " long outer raceme",
+      "path": [
+        [
+          48,
+          31
+        ],
+        [
+          54,
+          38
+        ],
+        [
+          52,
+          54
+        ]
+      ],
+      "radius": 7.0,
+      "degrees": -9.0,
+      "lag": 0.122
+    },
+    {
+      "name": " far pendent tip",
+      "path": [
+        [
+          61,
+          31
+        ],
+        [
+          68,
+          36
+        ],
+        [
+          69,
+          48
+        ]
+      ],
+      "radius": 6.0,
+      "degrees": -9.0,
+      "lag": 0.114
+    }
+  ]
+}

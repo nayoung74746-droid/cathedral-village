@@ -1,0 +1,36 @@
+{
+  "id": "family-trestle-table",
+  "planId": "planned-furniture-003",
+  "nameKo": "가족 식탁",
+  "nameEn": "Family Trestle Table",
+  "category": "furniture",
+  "regions": [
+    "residential"
+  ],
+  "image": "library/family-trestle-table/base.png",
+  "width": 108,
+  "height": 55,
+  "pivot": [
+    54,
+    53
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/family-trestle-table/source/shadow-ink.png",
+    "library/family-trestle-table/source/body-color.png",
+    "library/family-trestle-table/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -45,
+    -7,
+    90,
+    7
+  ],
+  "shadow": "library/family-trestle-table/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

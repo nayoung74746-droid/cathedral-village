@@ -1,0 +1,29 @@
+{
+  "id": "wrought-chandelier",
+  "planId": "planned-furniture-032",
+  "nameKo": "연철 샹들리에",
+  "nameEn": "Wrought Chandelier",
+  "category": "furniture",
+  "regions": [
+    "residential"
+  ],
+  "image": "library/wrought-chandelier/base.png",
+  "width": 75,
+  "height": 69,
+  "pivot": [
+    37,
+    67
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/wrought-chandelier/source/shadow-ink.png",
+    "library/wrought-chandelier/source/body-color.png",
+    "library/wrought-chandelier/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

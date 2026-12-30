@@ -1,0 +1,34 @@
+{
+  "id": "modern_boy",
+  "name": "现代少年男主（都市日常风）",
+  "ref1": "samples/modern_boy/ref1_modern_boy.png",
+  "dir": "SE",
+  "kind": "walk",
+  "frames": 8,
+  "archetypes": {
+    "chibi_32": {
+      "strip8": "samples/modern_boy/chibi_32_walk_SE_8f.png",
+      "cell": 32,
+      "footY": 27,
+      "h1LeakPct": 0.0
+    },
+    "cozy_48": {
+      "strip8": "samples/modern_boy/cozy_48_walk_SE_8f.png",
+      "cell": 48,
+      "footY": 40,
+      "h1LeakPct": 0.76
+    },
+    "studio_64": {
+      "strip8": "samples/modern_boy/studio_64_walk_SE_8f.png",
+      "cell": 64,
+      "footY": 51,
+      "h1LeakPct": 0.05
+    },
+    "heroic_128": {
+      "strip8": "samples/modern_boy/heroic_128_walk_SE_8f.png",
+      "cell": 128,
+      "footY": 110,
+      "h1LeakPct": 0.19
+    }
+  }
+}

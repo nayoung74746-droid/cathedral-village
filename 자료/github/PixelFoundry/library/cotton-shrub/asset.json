@@ -1,0 +1,87 @@
+{
+  "id": "cotton-shrub",
+  "planId": "planned-nature-041",
+  "nameKo": "목화 관목",
+  "nameEn": "Cotton Shrub",
+  "category": "nature",
+  "regions": [
+    "farm"
+  ],
+  "image": "library/cotton-shrub/base.png",
+  "width": 79,
+  "height": 69,
+  "pivot": [
+    39,
+    64
+  ],
+  "animations": [
+    {
+      "name": "wind",
+      "frames": [
+        "library/cotton-shrub/wind/0.png",
+        "library/cotton-shrub/wind/1.png",
+        "library/cotton-shrub/wind/2.png",
+        "library/cotton-shrub/wind/3.png",
+        "library/cotton-shrub/wind/4.png",
+        "library/cotton-shrub/wind/5.png",
+        "library/cotton-shrub/wind/6.png",
+        "library/cotton-shrub/wind/7.png",
+        "library/cotton-shrub/wind/8.png",
+        "library/cotton-shrub/wind/9.png",
+        "library/cotton-shrub/wind/10.png",
+        "library/cotton-shrub/wind/11.png",
+        "library/cotton-shrub/wind/12.png",
+        "library/cotton-shrub/wind/13.png",
+        "library/cotton-shrub/wind/14.png",
+        "library/cotton-shrub/wind/15.png",
+        "library/cotton-shrub/wind/16.png",
+        "library/cotton-shrub/wind/17.png",
+        "library/cotton-shrub/wind/18.png",
+        "library/cotton-shrub/wind/19.png"
+      ],
+      "durationsMs": [
+        413,
+        108,
+        162,
+        210,
+        217,
+        218,
+        217,
+        218,
+        217,
+        218,
+        217,
+        218,
+        217,
+        217,
+        218,
+        217,
+        218,
+        209,
+        163,
+        108
+      ],
+      "loop": true,
+      "sheet": "library/cotton-shrub/wind-sheet.png",
+      "rig": "library/cotton-shrub/source/wind-rig.json"
+    }
+  ],
+  "variants": [],
+  "editable": [
+    "library/cotton-shrub/source/shadow-ink.png",
+    "library/cotton-shrub/source/body-color.png",
+    "library/cotton-shrub/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -25,
+    -6,
+    39,
+    6
+  ],
+  "shadow": "library/cotton-shrub/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

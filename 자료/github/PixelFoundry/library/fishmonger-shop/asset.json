@@ -1,0 +1,36 @@
+{
+  "id": "fishmonger-shop",
+  "planId": "planned-buildings-008",
+  "nameKo": "생선 가게",
+  "nameEn": "Fishmonger Shop",
+  "category": "buildings",
+  "regions": [
+    "harbor"
+  ],
+  "image": "library/fishmonger-shop/base.png",
+  "width": 154,
+  "height": 137,
+  "pivot": [
+    77,
+    135
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/fishmonger-shop/source/shadow-ink.png",
+    "library/fishmonger-shop/source/body-color.png",
+    "library/fishmonger-shop/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -62,
+    -18,
+    130,
+    18
+  ],
+  "shadow": "library/fishmonger-shop/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "rural-postwoman-portrait",
+  "planId": "planned-portraits-011",
+  "nameKo": "배달부 표정",
+  "nameEn": "Rural Postwoman Expressions",
+  "category": "portraits",
+  "regions": [
+    "village"
+  ],
+  "image": "library/rural-postwoman-portrait/base.png",
+  "width": 128,
+  "height": 128,
+  "pivot": [
+    64,
+    125
+  ],
+  "animations": [],
+  "variants": [
+    "library/rural-postwoman-portrait/amused.png",
+    "library/rural-postwoman-portrait/angry.png",
+    "library/rural-postwoman-portrait/sorrowful.png"
+  ],
+  "editable": [
+    "library/rural-postwoman-portrait/source/collar-and-costume.png",
+    "library/rural-postwoman-portrait/source/head-and-face.png",
+    "library/rural-postwoman-portrait/source/lit-details.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "subjectId": "rural-postwoman",
+  "expressions": {
+    "base": "library/rural-postwoman-portrait/base.png",
+    "amused": "library/rural-postwoman-portrait/amused.png",
+    "angry": "library/rural-postwoman-portrait/angry.png",
+    "sorrowful": "library/rural-postwoman-portrait/sorrowful.png"
+  },
+  "method": "Four separate bust expressions, registered to a shared native pixel palette",
+  "sourceModel": "library/rural-postwoman-portrait/source/model.json",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "joinery-shop",
+  "planId": "planned-buildings-009",
+  "nameKo": "목공소",
+  "nameEn": "Joinery Shop",
+  "category": "buildings",
+  "regions": [
+    "village"
+  ],
+  "image": "library/joinery-shop/base.png",
+  "width": 193,
+  "height": 137,
+  "pivot": [
+    96,
+    135
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/joinery-shop/source/shadow-ink.png",
+    "library/joinery-shop/source/body-color.png",
+    "library/joinery-shop/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -83,
+    -18,
+    170,
+    18
+  ],
+  "shadow": "library/joinery-shop/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

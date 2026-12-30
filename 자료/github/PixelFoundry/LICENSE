@@ -1,0 +1,21 @@
+PixelFoundry licensing
+
+Artwork and data — CC0 1.0 Universal
+
+To the extent they hold the relevant rights, the PixelFoundry contributors
+apply CC0 1.0 Universal to the pixel artwork, palettes, animation cels,
+sprite sheets, editable visual layers, texture atlases, and original example
+map art. This also covers the project's catalog entries, coordinates, timing,
+pivots, collisions, tile maps, rig data, and other asset and scene data.
+The data keeps this dedication when embedded in a JavaScript data file.
+See LICENSES/CC0-1.0.txt for the full legal text.
+
+Software and documentation — MIT
+
+The website interface, executable scripts, source code, shaders, engine
+adapters, sample game logic, build tools, and project documentation are
+licensed under the MIT License. See LICENSES/MIT.txt for the copyright
+notice, permission grant and conditions.
+
+Engine, tool and product names identify supported software. This release
+does not grant rights to third-party trademarks.

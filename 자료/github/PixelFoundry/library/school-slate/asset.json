@@ -1,0 +1,36 @@
+{
+  "id": "school-slate",
+  "planId": "planned-furniture-045",
+  "nameKo": "교실 칠판",
+  "nameEn": "School Slate",
+  "category": "furniture",
+  "regions": [
+    "residential"
+  ],
+  "image": "library/school-slate/base.png",
+  "width": 93,
+  "height": 68,
+  "pivot": [
+    46,
+    66
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/school-slate/source/shadow-ink.png",
+    "library/school-slate/source/body-color.png",
+    "library/school-slate/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -42,
+    -9,
+    86,
+    9
+  ],
+  "shadow": "library/school-slate/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

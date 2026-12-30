@@ -1,0 +1,37 @@
+{
+  "id": "orchard-billhook",
+  "planId": "planned-items-001",
+  "nameKo": "과수원 전정검",
+  "nameEn": "Orchard Pruning Blade",
+  "category": "items",
+  "regions": [
+    "workshop"
+  ],
+  "image": "library/orchard-billhook/base.png",
+  "animations": [],
+  "variants": [],
+  "licenseStatus": "CC0-1.0",
+  "width": 48,
+  "height": 48,
+  "pivot": [
+    24,
+    24
+  ],
+  "editable": [
+    "library/orchard-billhook/source/deep.png",
+    "library/orchard-billhook/source/material.png",
+    "library/orchard-billhook/source/light.png"
+  ],
+  "method": "Occupied native cells, material-specific indexed palette and editable light planes",
+  "equipped": {
+    "image": "library/orchard-billhook/equipped.png",
+    "grip": [
+      5,
+      20
+    ],
+    "slot": "hand"
+  },
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

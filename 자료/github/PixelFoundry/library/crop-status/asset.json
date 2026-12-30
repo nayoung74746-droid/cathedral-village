@@ -1,0 +1,159 @@
+{
+  "id": "crop-status",
+  "planId": "planned-ui-008",
+  "nameKo": "농사 상태",
+  "nameEn": "Crop Status",
+  "category": "ui",
+  "regions": [
+    "farm"
+  ],
+  "width": 138,
+  "height": 67,
+  "pivot": [
+    0,
+    0
+  ],
+  "image": "library/crop-status/base.png",
+  "animations": [],
+  "variants": [
+    "library/crop-status/states/focused.png",
+    "library/crop-status/states/disabled.png"
+  ],
+  "transitions": [],
+  "editable": [
+    "library/crop-status/source/backplate.png",
+    "library/crop-status/source/controls.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "components": {
+    "crocus-insignia": {
+      "image": "library/crop-status/parts/crocus-insignia.png",
+      "width": 14,
+      "height": 22,
+      "positions": [
+        [
+          6,
+          7
+        ]
+      ]
+    },
+    "growth-0": {
+      "image": "library/crop-status/parts/growth-0.png",
+      "width": 15,
+      "height": 11,
+      "positions": [
+        [
+          13,
+          31
+        ]
+      ]
+    },
+    "growth-1": {
+      "image": "library/crop-status/parts/growth-1.png",
+      "width": 12,
+      "height": 18,
+      "positions": [
+        [
+          38,
+          31
+        ]
+      ]
+    },
+    "growth-2": {
+      "image": "library/crop-status/parts/growth-2.png",
+      "width": 12,
+      "height": 18,
+      "positions": [
+        [
+          63,
+          31
+        ]
+      ]
+    },
+    "growth-3": {
+      "image": "library/crop-status/parts/growth-3.png",
+      "width": 15,
+      "height": 16,
+      "positions": [
+        [
+          88,
+          31
+        ]
+      ]
+    },
+    "growth-4": {
+      "image": "library/crop-status/parts/growth-4.png",
+      "width": 15,
+      "height": 17,
+      "positions": [
+        [
+          113,
+          31
+        ]
+      ]
+    },
+    "irrigation": {
+      "image": "library/crop-status/parts/irrigation.png",
+      "width": 7,
+      "height": 6,
+      "positions": [
+        [
+          9,
+          54
+        ]
+      ]
+    },
+    "moisture-track": {
+      "image": "library/crop-status/parts/moisture-track.png",
+      "width": 97,
+      "height": 8,
+      "positions": [
+        [
+          23,
+          54
+        ]
+      ]
+    }
+  },
+  "textAreas": {
+    "crop": [
+      28,
+      9,
+      92,
+      8
+    ]
+  },
+  "slots": {},
+  "scalableFrame": {
+    "image": "library/crop-status/parts/scalable-frame.png",
+    "nineSlice": {
+      "left": 7,
+      "top": 7,
+      "right": 7,
+      "bottom": 7
+    },
+    "tileCenter": true
+  },
+  "meters": {
+    "moisture": {
+      "track": "moisture-track",
+      "fill": "library/crop-status/parts/moisture-fill.png",
+      "rect": [
+        26,
+        56,
+        91,
+        3
+      ],
+      "axis": "x"
+    }
+  },
+  "states": {
+    "normal": "library/crop-status/base.png",
+    "focused": "library/crop-status/states/focused.png",
+    "disabled": "library/crop-status/states/disabled.png"
+  },
+  "method": "Native nine-slice materials and silhouettes, individually registered ornaments, separately addressable controls and localized text bounds",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

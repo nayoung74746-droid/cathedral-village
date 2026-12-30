@@ -1,0 +1,129 @@
+{
+  "frameSize": [
+    71,
+    51
+  ],
+  "pivot": [
+    35,
+    49
+  ],
+  "compositing": "source-over",
+  "layerOrder": "back-to-front",
+  "groups": [
+    {
+      "id": "motion",
+      "rows": [
+        "walk",
+        "root"
+      ],
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "rowFrameCounts": [
+        12,
+        10
+      ],
+      "layers": [
+        "ink-shadows.png",
+        "local-material.png",
+        "key-light.png"
+      ]
+    },
+    {
+      "id": "articulated-gait",
+      "rows": [
+        "walk"
+      ],
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "layers": [
+        "gait/far-hind.png",
+        "gait/far-fore.png",
+        "gait/near-hind.png",
+        "gait/near-fore.png",
+        "gait/coat.png"
+      ]
+    }
+  ],
+  "gaitLandmarks": {
+    "far-hind": [
+      [
+        13.0,
+        33.0
+      ],
+      [
+        9.0,
+        35.0
+      ],
+      [
+        6.0,
+        40.0
+      ]
+    ],
+    "far-fore": [
+      [
+        40.0,
+        34.0
+      ],
+      [
+        39.0,
+        39.0
+      ],
+      [
+        40.0,
+        42.0
+      ]
+    ],
+    "near-hind": [
+      [
+        19.0,
+        34.0
+      ],
+      [
+        18.0,
+        40.0
+      ],
+      [
+        23.0,
+        46.0
+      ]
+    ],
+    "near-fore": [
+      [
+        44.0,
+        34.0
+      ],
+      [
+        48.0,
+        40.0
+      ],
+      [
+        53.0,
+        47.0
+      ]
+    ]
+  }
+}

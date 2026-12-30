@@ -1,0 +1,61 @@
+{
+  "id": "landing-dust",
+  "planId": "planned-effects-003",
+  "nameKo": "착지 먼지",
+  "nameEn": "Landing Dust",
+  "category": "effects",
+  "regions": [
+    "farm",
+    "mountain",
+    "ruins"
+  ],
+  "width": 80,
+  "height": 44,
+  "pivot": [
+    40,
+    41
+  ],
+  "image": "library/landing-dust/base.png",
+  "animations": [
+    {
+      "name": "release",
+      "frames": [
+        "library/landing-dust/frames/00.png",
+        "library/landing-dust/frames/01.png",
+        "library/landing-dust/frames/02.png",
+        "library/landing-dust/frames/03.png",
+        "library/landing-dust/frames/04.png",
+        "library/landing-dust/frames/05.png",
+        "library/landing-dust/frames/06.png",
+        "library/landing-dust/frames/07.png",
+        "library/landing-dust/frames/08.png",
+        "library/landing-dust/frames/09.png"
+      ],
+      "durationsMs": [
+        38,
+        42,
+        48,
+        55,
+        65,
+        74,
+        86,
+        92,
+        104,
+        112
+      ],
+      "loop": false,
+      "sheet": "library/landing-dust/sheets/release.png"
+    }
+  ],
+  "variants": [],
+  "transitions": [],
+  "editable": [
+    "library/landing-dust/source/key-cel.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "blendMode": "alpha",
+  "method": "Original material-key cell, native clustered pigments and exposure chart with directional and component-specific animation",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

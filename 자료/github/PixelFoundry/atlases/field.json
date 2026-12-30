@@ -1,0 +1,4635 @@
+{
+  "pages": [
+    "field-0.png",
+    "field-1.png",
+    "field-2.png",
+    "field-3.png",
+    "field-4.png"
+  ],
+  "size": [
+    1024,
+    1024
+  ],
+  "frames": {
+    "cloister-distance": {
+      "page": 0,
+      "x": 2,
+      "y": 2,
+      "w": 480,
+      "h": 240,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "elmwood-distance": {
+      "page": 0,
+      "x": 486,
+      "y": 2,
+      "w": 480,
+      "h": 240,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "ember-quay": {
+      "page": 0,
+      "x": 2,
+      "y": 246,
+      "w": 480,
+      "h": 240,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "folded-ridgelines": {
+      "page": 0,
+      "x": 486,
+      "y": 246,
+      "w": 480,
+      "h": 240,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "saltwind-cliffs": {
+      "page": 0,
+      "x": 2,
+      "y": 490,
+      "w": 480,
+      "h": 240,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "submerged-sunbeams": {
+      "page": 0,
+      "x": 486,
+      "y": 490,
+      "w": 480,
+      "h": 240,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "tide-horizon": {
+      "page": 0,
+      "x": 2,
+      "y": 734,
+      "w": 480,
+      "h": 240,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "towering-cumulus": {
+      "page": 0,
+      "x": 486,
+      "y": 734,
+      "w": 480,
+      "h": 240,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "valley-town": {
+      "page": 1,
+      "x": 2,
+      "y": 2,
+      "w": 480,
+      "h": 240,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "winter-constellations": {
+      "page": 1,
+      "x": 486,
+      "y": 2,
+      "w": 480,
+      "h": 240,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "unwound-clocktower": {
+      "page": 1,
+      "x": 2,
+      "y": 246,
+      "w": 77,
+      "h": 227,
+      "pivot": [
+        38,
+        225
+      ]
+    },
+    "headland-lighthouse": {
+      "page": 1,
+      "x": 83,
+      "y": 246,
+      "w": 85,
+      "h": 217,
+      "pivot": [
+        42,
+        215
+      ]
+    },
+    "field-windmill": {
+      "page": 1,
+      "x": 172,
+      "y": 246,
+      "w": 172,
+      "h": 215,
+      "pivot": [
+        86,
+        213
+      ]
+    },
+    "seed-exchange": {
+      "page": 1,
+      "x": 348,
+      "y": 246,
+      "w": 171,
+      "h": 198,
+      "pivot": [
+        85,
+        194
+      ]
+    },
+    "ridge-watchtower": {
+      "page": 1,
+      "x": 523,
+      "y": 246,
+      "w": 114,
+      "h": 189,
+      "pivot": [
+        57,
+        187
+      ]
+    },
+    "guild-village-hall": {
+      "page": 1,
+      "x": 641,
+      "y": 246,
+      "w": 226,
+      "h": 180,
+      "pivot": [
+        113,
+        178
+      ]
+    },
+    "coach-inn": {
+      "page": 1,
+      "x": 2,
+      "y": 477,
+      "w": 223,
+      "h": 180,
+      "pivot": [
+        111,
+        178
+      ]
+    },
+    "coastal-lugger": {
+      "page": 1,
+      "x": 229,
+      "y": 477,
+      "w": 176,
+      "h": 180,
+      "pivot": [
+        88,
+        178
+      ]
+    },
+    "quayside-crane": {
+      "page": 1,
+      "x": 409,
+      "y": 477,
+      "w": 151,
+      "h": 174,
+      "pivot": [
+        75,
+        172
+      ]
+    },
+    "lunar-observatory": {
+      "page": 1,
+      "x": 564,
+      "y": 477,
+      "w": 161,
+      "h": 173,
+      "pivot": [
+        80,
+        171
+      ]
+    },
+    "village-bakery": {
+      "page": 1,
+      "x": 729,
+      "y": 477,
+      "w": 247,
+      "h": 170,
+      "pivot": [
+        123,
+        166
+      ]
+    },
+    "red-pine": {
+      "page": 1,
+      "x": 2,
+      "y": 661,
+      "w": 96,
+      "h": 165,
+      "pivot": [
+        48,
+        160
+      ]
+    },
+    "redbrick-school": {
+      "page": 1,
+      "x": 102,
+      "y": 661,
+      "w": 195,
+      "h": 163,
+      "pivot": [
+        97,
+        161
+      ]
+    },
+    "cryptomeria": {
+      "page": 1,
+      "x": 301,
+      "y": 661,
+      "w": 91,
+      "h": 163,
+      "pivot": [
+        45,
+        158
+      ]
+    },
+    "herb-cottage": {
+      "page": 1,
+      "x": 396,
+      "y": 661,
+      "w": 176,
+      "h": 160,
+      "pivot": [
+        88,
+        157
+      ]
+    },
+    "silver-birch": {
+      "page": 1,
+      "x": 576,
+      "y": 661,
+      "w": 112,
+      "h": 160,
+      "pivot": [
+        56,
+        155
+      ]
+    },
+    "millrace-watermill": {
+      "page": 1,
+      "x": 692,
+      "y": 661,
+      "w": 211,
+      "h": 153,
+      "pivot": [
+        105,
+        151
+      ]
+    },
+    "fallen-ruin-gateway": {
+      "page": 1,
+      "x": 2,
+      "y": 830,
+      "w": 172,
+      "h": 152,
+      "pivot": [
+        86,
+        150
+      ]
+    },
+    "cobbler-house": {
+      "page": 1,
+      "x": 178,
+      "y": 830,
+      "w": 141,
+      "h": 150,
+      "pivot": [
+        70,
+        148
+      ]
+    },
+    "fisher-gable": {
+      "page": 1,
+      "x": 323,
+      "y": 830,
+      "w": 155,
+      "h": 148,
+      "pivot": [
+        77,
+        146
+      ]
+    },
+    "village-library": {
+      "page": 1,
+      "x": 482,
+      "y": 830,
+      "w": 220,
+      "h": 146,
+      "pivot": [
+        110,
+        144
+      ]
+    },
+    "willow-teahouse": {
+      "page": 1,
+      "x": 706,
+      "y": 830,
+      "w": 169,
+      "h": 146,
+      "pivot": [
+        84,
+        144
+      ]
+    },
+    "shore-palm": {
+      "page": 1,
+      "x": 879,
+      "y": 830,
+      "w": 118,
+      "h": 146,
+      "pivot": [
+        59,
+        141
+      ]
+    },
+    "village-smithy": {
+      "page": 2,
+      "x": 2,
+      "y": 2,
+      "w": 176,
+      "h": 144,
+      "pivot": [
+        88,
+        142
+      ]
+    },
+    "oak": {
+      "page": 2,
+      "x": 182,
+      "y": 2,
+      "w": 128,
+      "h": 144,
+      "pivot": [
+        64,
+        141
+      ]
+    },
+    "mountain-maple": {
+      "page": 2,
+      "x": 314,
+      "y": 2,
+      "w": 130,
+      "h": 141,
+      "pivot": [
+        65,
+        136
+      ]
+    },
+    "underground-wheel": {
+      "page": 2,
+      "x": 448,
+      "y": 2,
+      "w": 120,
+      "h": 138,
+      "pivot": [
+        60,
+        136
+      ]
+    },
+    "joinery-shop": {
+      "page": 2,
+      "x": 572,
+      "y": 2,
+      "w": 193,
+      "h": 137,
+      "pivot": [
+        96,
+        135
+      ]
+    },
+    "fishmonger-shop": {
+      "page": 2,
+      "x": 769,
+      "y": 2,
+      "w": 154,
+      "h": 137,
+      "pivot": [
+        77,
+        135
+      ]
+    },
+    "river-willow": {
+      "page": 2,
+      "x": 2,
+      "y": 150,
+      "w": 124,
+      "h": 137,
+      "pivot": [
+        62,
+        136
+      ]
+    },
+    "customs-warehouse": {
+      "page": 2,
+      "x": 130,
+      "y": 150,
+      "w": 225,
+      "h": 135,
+      "pivot": [
+        112,
+        133
+      ]
+    },
+    "crownroot-colossus": {
+      "page": 2,
+      "x": 359,
+      "y": 150,
+      "w": 126,
+      "h": 132,
+      "pivot": [
+        63,
+        130
+      ]
+    },
+    "bamboo-thicket": {
+      "page": 2,
+      "x": 489,
+      "y": 150,
+      "w": 105,
+      "h": 130,
+      "pivot": [
+        52,
+        125
+      ]
+    },
+    "wayside-sanctuary": {
+      "page": 2,
+      "x": 598,
+      "y": 150,
+      "w": 95,
+      "h": 129,
+      "pivot": [
+        47,
+        127
+      ]
+    },
+    "abbey-scribe-portrait": {
+      "page": 2,
+      "x": 697,
+      "y": 150,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        64,
+        125
+      ]
+    },
+    "alpine-guide-portrait": {
+      "page": 2,
+      "x": 829,
+      "y": 150,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        64,
+        125
+      ]
+    },
+    "estuary-captain-portrait": {
+      "page": 2,
+      "x": 2,
+      "y": 291,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        64,
+        125
+      ]
+    },
+    "field-botanist-portrait": {
+      "page": 2,
+      "x": 134,
+      "y": 291,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        64,
+        125
+      ]
+    },
+    "hearth-baker-portrait": {
+      "page": 2,
+      "x": 266,
+      "y": 291,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        64,
+        125
+      ]
+    },
+    "herbalist-portrait": {
+      "page": 2,
+      "x": 398,
+      "y": 291,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        64,
+        126
+      ]
+    },
+    "joiner-apprentice-portrait": {
+      "page": 2,
+      "x": 530,
+      "y": 291,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        64,
+        125
+      ]
+    },
+    "library-elder-portrait": {
+      "page": 2,
+      "x": 662,
+      "y": 291,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        64,
+        125
+      ]
+    },
+    "lightkeeper-portrait": {
+      "page": 2,
+      "x": 794,
+      "y": 291,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        64,
+        125
+      ]
+    },
+    "loom-apprentice-portrait": {
+      "page": 2,
+      "x": 2,
+      "y": 423,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        64,
+        125
+      ]
+    },
+    "mine-foreman-portrait": {
+      "page": 2,
+      "x": 134,
+      "y": 423,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        64,
+        125
+      ]
+    },
+    "ranch-keeper-portrait": {
+      "page": 2,
+      "x": 266,
+      "y": 423,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        64,
+        125
+      ]
+    },
+    "ruin-archaeologist-portrait": {
+      "page": 2,
+      "x": 398,
+      "y": 423,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        64,
+        125
+      ]
+    },
+    "rural-postwoman-portrait": {
+      "page": 2,
+      "x": 530,
+      "y": 423,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        64,
+        125
+      ]
+    },
+    "seed-merchant-portrait": {
+      "page": 2,
+      "x": 662,
+      "y": 423,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        64,
+        125
+      ]
+    },
+    "shore-fisher-portrait": {
+      "page": 2,
+      "x": 794,
+      "y": 423,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        64,
+        125
+      ]
+    },
+    "travelling-lutenist-portrait": {
+      "page": 2,
+      "x": 2,
+      "y": 555,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        64,
+        125
+      ]
+    },
+    "village-doctor-portrait": {
+      "page": 2,
+      "x": 134,
+      "y": 555,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        64,
+        125
+      ]
+    },
+    "watch-captain-portrait": {
+      "page": 2,
+      "x": 266,
+      "y": 555,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        64,
+        125
+      ]
+    },
+    "young-diver-portrait": {
+      "page": 2,
+      "x": 398,
+      "y": 555,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        64,
+        125
+      ]
+    },
+    "lightning-snag": {
+      "page": 2,
+      "x": 530,
+      "y": 555,
+      "w": 91,
+      "h": 127,
+      "pivot": [
+        45,
+        122
+      ]
+    },
+    "shipwright-slipway": {
+      "page": 2,
+      "x": 625,
+      "y": 555,
+      "w": 198,
+      "h": 126,
+      "pivot": [
+        99,
+        124
+      ]
+    },
+    "glass-conservatory": {
+      "page": 2,
+      "x": 2,
+      "y": 687,
+      "w": 198,
+      "h": 122,
+      "pivot": [
+        99,
+        120
+      ]
+    },
+    "orchard-pear": {
+      "page": 2,
+      "x": 204,
+      "y": 687,
+      "w": 116,
+      "h": 121,
+      "pivot": [
+        58,
+        116
+      ]
+    },
+    "mandarin-tree": {
+      "page": 2,
+      "x": 324,
+      "y": 687,
+      "w": 112,
+      "h": 117,
+      "pivot": [
+        56,
+        112
+      ]
+    },
+    "mountain-refuge": {
+      "page": 2,
+      "x": 440,
+      "y": 687,
+      "w": 168,
+      "h": 115,
+      "pivot": [
+        84,
+        113
+      ]
+    },
+    "adit-entrance": {
+      "page": 2,
+      "x": 612,
+      "y": 687,
+      "w": 157,
+      "h": 115,
+      "pivot": [
+        78,
+        113
+      ]
+    },
+    "limestone-column": {
+      "page": 2,
+      "x": 773,
+      "y": 687,
+      "w": 66,
+      "h": 115,
+      "pivot": [
+        33,
+        110
+      ]
+    },
+    "bastion-curtain": {
+      "page": 2,
+      "x": 2,
+      "y": 813,
+      "w": 183,
+      "h": 114,
+      "pivot": [
+        91,
+        112
+      ]
+    },
+    "cedar-wardrobe": {
+      "page": 2,
+      "x": 189,
+      "y": 813,
+      "w": 78,
+      "h": 111,
+      "pivot": [
+        39,
+        109
+      ]
+    },
+    "kelp-grove": {
+      "page": 2,
+      "x": 271,
+      "y": 813,
+      "w": 97,
+      "h": 110,
+      "pivot": [
+        48,
+        105
+      ]
+    },
+    "channel-fountain": {
+      "page": 2,
+      "x": 372,
+      "y": 813,
+      "w": 117,
+      "h": 108,
+      "pivot": [
+        58,
+        106
+      ]
+    },
+    "antique-bookcase": {
+      "page": 2,
+      "x": 493,
+      "y": 813,
+      "w": 80,
+      "h": 108,
+      "pivot": [
+        40,
+        106
+      ]
+    },
+    "sheep-fold": {
+      "page": 2,
+      "x": 577,
+      "y": 813,
+      "w": 169,
+      "h": 106,
+      "pivot": [
+        84,
+        104
+      ]
+    },
+    "main-menu": {
+      "page": 2,
+      "x": 750,
+      "y": 813,
+      "w": 108,
+      "h": 106,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "world-map-frame": {
+      "page": 2,
+      "x": 862,
+      "y": 813,
+      "w": 156,
+      "h": 104,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "country-bus-stop": {
+      "page": 3,
+      "x": 2,
+      "y": 2,
+      "w": 139,
+      "h": 103,
+      "pivot": [
+        69,
+        101
+      ]
+    },
+    "saltworks-sluice": {
+      "page": 3,
+      "x": 145,
+      "y": 2,
+      "w": 130,
+      "h": 101,
+      "pivot": [
+        65,
+        99
+      ]
+    },
+    "merchant-trade-window": {
+      "page": 3,
+      "x": 279,
+      "y": 2,
+      "w": 154,
+      "h": 100,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "clay-smelting-furnace": {
+      "page": 3,
+      "x": 437,
+      "y": 2,
+      "w": 86,
+      "h": 100,
+      "pivot": [
+        43,
+        98
+      ]
+    },
+    "basalt-golem": {
+      "page": 3,
+      "x": 527,
+      "y": 2,
+      "w": 98,
+      "h": 99,
+      "pivot": [
+        49,
+        97
+      ]
+    },
+    "quest-ledger": {
+      "page": 3,
+      "x": 629,
+      "y": 2,
+      "w": 130,
+      "h": 98,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "implement-barn": {
+      "page": 3,
+      "x": 763,
+      "y": 2,
+      "w": 186,
+      "h": 96,
+      "pivot": [
+        93,
+        94
+      ]
+    },
+    "almanac-calendar": {
+      "page": 3,
+      "x": 2,
+      "y": 109,
+      "w": 124,
+      "h": 96,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "equipment-board": {
+      "page": 3,
+      "x": 130,
+      "y": 109,
+      "w": 116,
+      "h": 96,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "linen-cupboard": {
+      "page": 3,
+      "x": 250,
+      "y": 109,
+      "w": 70,
+      "h": 96,
+      "pivot": [
+        35,
+        94
+      ]
+    },
+    "merit-crest": {
+      "page": 3,
+      "x": 324,
+      "y": 109,
+      "w": 90,
+      "h": 94,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "character-dossier": {
+      "page": 3,
+      "x": 418,
+      "y": 109,
+      "w": 144,
+      "h": 92,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "abyss-manta": {
+      "page": 3,
+      "x": 566,
+      "y": 109,
+      "w": 131,
+      "h": 92,
+      "pivot": [
+        65,
+        46
+      ]
+    },
+    "wisteria-vine": {
+      "page": 3,
+      "x": 701,
+      "y": 109,
+      "w": 83,
+      "h": 92,
+      "pivot": [
+        41,
+        87
+      ]
+    },
+    "climbing-rose": {
+      "page": 3,
+      "x": 788,
+      "y": 109,
+      "w": 71,
+      "h": 92,
+      "pivot": [
+        35,
+        87
+      ]
+    },
+    "ice-stalagmites": {
+      "page": 3,
+      "x": 863,
+      "y": 109,
+      "w": 63,
+      "h": 92,
+      "pivot": [
+        31,
+        87
+      ]
+    },
+    "covered-produce-stall": {
+      "page": 3,
+      "x": 930,
+      "y": 109,
+      "w": 89,
+      "h": 91,
+      "pivot": [
+        44,
+        87
+      ]
+    },
+    "desert-cactus": {
+      "page": 3,
+      "x": 2,
+      "y": 209,
+      "w": 69,
+      "h": 89,
+      "pivot": [
+        34,
+        84
+      ]
+    },
+    "stone-arch-bridge": {
+      "page": 3,
+      "x": 75,
+      "y": 209,
+      "w": 176,
+      "h": 88,
+      "pivot": [
+        88,
+        86
+      ]
+    },
+    "settings-folio": {
+      "page": 3,
+      "x": 255,
+      "y": 209,
+      "w": 124,
+      "h": 88,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "canopy-rays": {
+      "page": 3,
+      "x": 383,
+      "y": 209,
+      "w": 84,
+      "h": 88,
+      "pivot": [
+        42,
+        44
+      ]
+    },
+    "apothecary-cabinet": {
+      "page": 3,
+      "x": 471,
+      "y": 209,
+      "w": 66,
+      "h": 88,
+      "pivot": [
+        33,
+        87
+      ]
+    },
+    "forked-lightning": {
+      "page": 3,
+      "x": 541,
+      "y": 209,
+      "w": 60,
+      "h": 88,
+      "pivot": [
+        30,
+        85
+      ]
+    },
+    "crafting-desk": {
+      "page": 3,
+      "x": 605,
+      "y": 209,
+      "w": 136,
+      "h": 84,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "chimney-smoke": {
+      "page": 3,
+      "x": 745,
+      "y": 209,
+      "w": 60,
+      "h": 84,
+      "pivot": [
+        30,
+        81
+      ]
+    },
+    "limestone-fireplace": {
+      "page": 3,
+      "x": 809,
+      "y": 209,
+      "w": 96,
+      "h": 83,
+      "pivot": [
+        48,
+        81
+      ]
+    },
+    "orchard-gate": {
+      "page": 3,
+      "x": 2,
+      "y": 302,
+      "w": 114,
+      "h": 82,
+      "pivot": [
+        57,
+        80
+      ]
+    },
+    "narrow-drawer-chest": {
+      "page": 3,
+      "x": 120,
+      "y": 302,
+      "w": 39,
+      "h": 82,
+      "pivot": [
+        19,
+        80
+      ]
+    },
+    "brass-observing-telescope": {
+      "page": 3,
+      "x": 163,
+      "y": 302,
+      "w": 67,
+      "h": 81,
+      "pivot": [
+        33,
+        79
+      ]
+    },
+    "studio-easel": {
+      "page": 3,
+      "x": 234,
+      "y": 302,
+      "w": 52,
+      "h": 81,
+      "pivot": [
+        26,
+        79
+      ]
+    },
+    "sea-fan": {
+      "page": 3,
+      "x": 290,
+      "y": 302,
+      "w": 85,
+      "h": 80,
+      "pivot": [
+        42,
+        75
+      ]
+    },
+    "marsh-reed": {
+      "page": 3,
+      "x": 379,
+      "y": 302,
+      "w": 66,
+      "h": 80,
+      "pivot": [
+        33,
+        75
+      ]
+    },
+    "sand-whirl": {
+      "page": 3,
+      "x": 449,
+      "y": 302,
+      "w": 58,
+      "h": 80,
+      "pivot": [
+        29,
+        77
+      ]
+    },
+    "forked-waypost": {
+      "page": 3,
+      "x": 511,
+      "y": 302,
+      "w": 52,
+      "h": 80,
+      "pivot": [
+        26,
+        78
+      ]
+    },
+    "rope-ferry": {
+      "page": 3,
+      "x": 567,
+      "y": 302,
+      "w": 133,
+      "h": 79,
+      "pivot": [
+        66,
+        77
+      ]
+    },
+    "cotton-drapes": {
+      "page": 3,
+      "x": 704,
+      "y": 302,
+      "w": 78,
+      "h": 78,
+      "pivot": [
+        39,
+        76
+      ]
+    },
+    "detonation-flash": {
+      "page": 3,
+      "x": 786,
+      "y": 302,
+      "w": 72,
+      "h": 78,
+      "pivot": [
+        36,
+        75
+      ]
+    },
+    "brewers-aging-tun": {
+      "page": 3,
+      "x": 862,
+      "y": 302,
+      "w": 71,
+      "h": 78,
+      "pivot": [
+        35,
+        76
+      ]
+    },
+    "field-well": {
+      "page": 3,
+      "x": 937,
+      "y": 302,
+      "w": 68,
+      "h": 78,
+      "pivot": [
+        34,
+        77
+      ]
+    },
+    "zinc-icebox": {
+      "page": 3,
+      "x": 2,
+      "y": 388,
+      "w": 62,
+      "h": 78,
+      "pivot": [
+        31,
+        76
+      ]
+    },
+    "pendulum-wall-clock": {
+      "page": 3,
+      "x": 68,
+      "y": 388,
+      "w": 31,
+      "h": 77,
+      "pivot": [
+        15,
+        75
+      ]
+    },
+    "maple-leaffall": {
+      "page": 3,
+      "x": 103,
+      "y": 388,
+      "w": 72,
+      "h": 76,
+      "pivot": [
+        36,
+        38
+      ]
+    },
+    "treadle-sewing-machine": {
+      "page": 3,
+      "x": 179,
+      "y": 388,
+      "w": 70,
+      "h": 76,
+      "pivot": [
+        35,
+        74
+      ]
+    },
+    "stepped-goods-rack": {
+      "page": 3,
+      "x": 253,
+      "y": 388,
+      "w": 91,
+      "h": 73,
+      "pivot": [
+        45,
+        71
+      ]
+    },
+    "branching-coral": {
+      "page": 3,
+      "x": 348,
+      "y": 388,
+      "w": 83,
+      "h": 73,
+      "pivot": [
+        41,
+        68
+      ]
+    },
+    "spotted-doe": {
+      "page": 3,
+      "x": 435,
+      "y": 388,
+      "w": 83,
+      "h": 73,
+      "pivot": [
+        41,
+        71
+      ]
+    },
+    "brick-hearth": {
+      "page": 3,
+      "x": 522,
+      "y": 388,
+      "w": 64,
+      "h": 73,
+      "pivot": [
+        32,
+        72
+      ]
+    },
+    "amethyst-geode": {
+      "page": 3,
+      "x": 590,
+      "y": 388,
+      "w": 62,
+      "h": 73,
+      "pivot": [
+        31,
+        68
+      ]
+    },
+    "title-cartouche": {
+      "page": 3,
+      "x": 656,
+      "y": 388,
+      "w": 152,
+      "h": 72,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "dairy-cow": {
+      "page": 3,
+      "x": 812,
+      "y": 388,
+      "w": 97,
+      "h": 72,
+      "pivot": [
+        48,
+        70
+      ]
+    },
+    "turned-stair-rail": {
+      "page": 3,
+      "x": 913,
+      "y": 388,
+      "w": 88,
+      "h": 72,
+      "pivot": [
+        44,
+        70
+      ]
+    },
+    "illuminator-desk": {
+      "page": 3,
+      "x": 2,
+      "y": 470,
+      "w": 82,
+      "h": 72,
+      "pivot": [
+        41,
+        70
+      ]
+    },
+    "blizzard-flakes": {
+      "page": 3,
+      "x": 88,
+      "y": 470,
+      "w": 72,
+      "h": 72,
+      "pivot": [
+        36,
+        36
+      ]
+    },
+    "orchard-petals": {
+      "page": 3,
+      "x": 164,
+      "y": 470,
+      "w": 72,
+      "h": 72,
+      "pivot": [
+        36,
+        36
+      ]
+    },
+    "submerged-caustics": {
+      "page": 3,
+      "x": 240,
+      "y": 470,
+      "w": 72,
+      "h": 72,
+      "pivot": [
+        36,
+        36
+      ]
+    },
+    "sword-afterimage": {
+      "page": 3,
+      "x": 316,
+      "y": 470,
+      "w": 72,
+      "h": 72,
+      "pivot": [
+        36,
+        36
+      ]
+    },
+    "vanishing-embers": {
+      "page": 3,
+      "x": 392,
+      "y": 470,
+      "w": 64,
+      "h": 72,
+      "pivot": [
+        32,
+        69
+      ]
+    },
+    "healing-wave": {
+      "page": 3,
+      "x": 460,
+      "y": 470,
+      "w": 56,
+      "h": 72,
+      "pivot": [
+        28,
+        69
+      ]
+    },
+    "poison-mist": {
+      "page": 3,
+      "x": 520,
+      "y": 470,
+      "w": 56,
+      "h": 72,
+      "pivot": [
+        28,
+        36
+      ]
+    },
+    "dapple-pony": {
+      "page": 3,
+      "x": 580,
+      "y": 470,
+      "w": 88,
+      "h": 71,
+      "pivot": [
+        44,
+        69
+      ]
+    },
+    "pearwood-lute": {
+      "page": 3,
+      "x": 672,
+      "y": 470,
+      "w": 40,
+      "h": 71,
+      "pivot": [
+        20,
+        69
+      ]
+    },
+    "vessel-helm": {
+      "page": 3,
+      "x": 716,
+      "y": 470,
+      "w": 66,
+      "h": 70,
+      "pivot": [
+        33,
+        68
+      ]
+    },
+    "evening-primrose": {
+      "page": 3,
+      "x": 786,
+      "y": 470,
+      "w": 55,
+      "h": 70,
+      "pivot": [
+        27,
+        65
+      ]
+    },
+    "ember-flame": {
+      "page": 3,
+      "x": 845,
+      "y": 470,
+      "w": 52,
+      "h": 70,
+      "pivot": [
+        26,
+        67
+      ]
+    },
+    "cotton-shrub": {
+      "page": 3,
+      "x": 901,
+      "y": 470,
+      "w": 79,
+      "h": 69,
+      "pivot": [
+        39,
+        64
+      ]
+    },
+    "wrought-chandelier": {
+      "page": 3,
+      "x": 2,
+      "y": 546,
+      "w": 75,
+      "h": 69,
+      "pivot": [
+        37,
+        67
+      ]
+    },
+    "herbal-alembic": {
+      "page": 3,
+      "x": 81,
+      "y": 546,
+      "w": 65,
+      "h": 69,
+      "pivot": [
+        32,
+        67
+      ]
+    },
+    "linen-bed": {
+      "page": 3,
+      "x": 150,
+      "y": 546,
+      "w": 52,
+      "h": 69,
+      "pivot": [
+        26,
+        68
+      ]
+    },
+    "reeved-rope-block": {
+      "page": 3,
+      "x": 206,
+      "y": 546,
+      "w": 34,
+      "h": 69,
+      "pivot": [
+        17,
+        67
+      ]
+    },
+    "dialogue-choices": {
+      "page": 3,
+      "x": 244,
+      "y": 546,
+      "w": 132,
+      "h": 68,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "school-slate": {
+      "page": 3,
+      "x": 380,
+      "y": 546,
+      "w": 93,
+      "h": 68,
+      "pivot": [
+        46,
+        66
+      ]
+    },
+    "honeysuckle": {
+      "page": 3,
+      "x": 477,
+      "y": 546,
+      "w": 73,
+      "h": 68,
+      "pivot": [
+        36,
+        63
+      ]
+    },
+    "cap-guardian": {
+      "page": 3,
+      "x": 554,
+      "y": 546,
+      "w": 65,
+      "h": 68,
+      "pivot": [
+        32,
+        66
+      ]
+    },
+    "ossuary-sentinel": {
+      "page": 3,
+      "x": 623,
+      "y": 546,
+      "w": 62,
+      "h": 68,
+      "pivot": [
+        31,
+        66
+      ]
+    },
+    "falling-droplet": {
+      "page": 3,
+      "x": 689,
+      "y": 546,
+      "w": 54,
+      "h": 68,
+      "pivot": [
+        27,
+        65
+      ]
+    },
+    "shipping-cask": {
+      "page": 3,
+      "x": 747,
+      "y": 546,
+      "w": 48,
+      "h": 68,
+      "pivot": [
+        24,
+        66
+      ]
+    },
+    "street-postbox": {
+      "page": 3,
+      "x": 799,
+      "y": 546,
+      "w": 31,
+      "h": 68,
+      "pivot": [
+        15,
+        66
+      ]
+    },
+    "crop-status": {
+      "page": 3,
+      "x": 834,
+      "y": 546,
+      "w": 138,
+      "h": 67,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "potting-bench": {
+      "page": 3,
+      "x": 2,
+      "y": 619,
+      "w": 96,
+      "h": 67,
+      "pivot": [
+        48,
+        66
+      ]
+    },
+    "fishing-pier": {
+      "page": 3,
+      "x": 102,
+      "y": 619,
+      "w": 71,
+      "h": 67,
+      "pivot": [
+        35,
+        66
+      ]
+    },
+    "bookbinder-press": {
+      "page": 3,
+      "x": 177,
+      "y": 619,
+      "w": 62,
+      "h": 67,
+      "pivot": [
+        31,
+        65
+      ]
+    },
+    "confirmation-slip": {
+      "page": 3,
+      "x": 243,
+      "y": 619,
+      "w": 122,
+      "h": 66,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "ice-splinters": {
+      "page": 3,
+      "x": 369,
+      "y": 619,
+      "w": 68,
+      "h": 66,
+      "pivot": [
+        34,
+        63
+      ]
+    },
+    "spring-wisp": {
+      "page": 3,
+      "x": 441,
+      "y": 619,
+      "w": 62,
+      "h": 66,
+      "pivot": [
+        31,
+        33
+      ]
+    },
+    "vise-workbench": {
+      "page": 3,
+      "x": 507,
+      "y": 619,
+      "w": 110,
+      "h": 65,
+      "pivot": [
+        55,
+        63
+      ]
+    },
+    "cloud-shadow": {
+      "page": 3,
+      "x": 621,
+      "y": 619,
+      "w": 96,
+      "h": 64,
+      "pivot": [
+        48,
+        32
+      ]
+    },
+    "soapstone-sink": {
+      "page": 3,
+      "x": 721,
+      "y": 619,
+      "w": 69,
+      "h": 64,
+      "pivot": [
+        34,
+        62
+      ]
+    },
+    "field-minimap": {
+      "page": 3,
+      "x": 794,
+      "y": 619,
+      "w": 68,
+      "h": 64,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "abbey-scribe": {
+      "page": 3,
+      "x": 866,
+      "y": 619,
+      "w": 64,
+      "h": 64,
+      "pivot": [
+        32,
+        61
+      ]
+    },
+    "alpine-guide": {
+      "page": 3,
+      "x": 934,
+      "y": 619,
+      "w": 64,
+      "h": 64,
+      "pivot": [
+        32,
+        61
+      ]
+    },
+    "ceramic-artist": {
+      "page": 3,
+      "x": 2,
+      "y": 690,
+      "w": 64,
+      "h": 64,
+      "pivot": [
+        32,
+        61
+      ]
+    },
+    "estuary-captain": {
+      "page": 3,
+      "x": 70,
+      "y": 690,
+      "w": 64,
+      "h": 64,
+      "pivot": [
+        32,
+        61
+      ]
+    },
+    "field-botanist": {
+      "page": 3,
+      "x": 138,
+      "y": 690,
+      "w": 64,
+      "h": 64,
+      "pivot": [
+        32,
+        61
+      ]
+    },
+    "flower-seller": {
+      "page": 3,
+      "x": 206,
+      "y": 690,
+      "w": 64,
+      "h": 64,
+      "pivot": [
+        32,
+        61
+      ]
+    },
+    "hammer-impact": {
+      "page": 3,
+      "x": 274,
+      "y": 690,
+      "w": 64,
+      "h": 64,
+      "pivot": [
+        32,
+        32
+      ]
+    },
+    "hearth-baker": {
+      "page": 3,
+      "x": 342,
+      "y": 690,
+      "w": 64,
+      "h": 64,
+      "pivot": [
+        32,
+        61
+      ]
+    },
+    "herbalist": {
+      "page": 3,
+      "x": 410,
+      "y": 690,
+      "w": 64,
+      "h": 64,
+      "pivot": [
+        32,
+        61
+      ]
+    },
+    "inn-cook": {
+      "page": 3,
+      "x": 478,
+      "y": 690,
+      "w": 64,
+      "h": 64,
+      "pivot": [
+        32,
+        61
+      ]
+    },
+    "joiner-apprentice": {
+      "page": 3,
+      "x": 546,
+      "y": 690,
+      "w": 64,
+      "h": 64,
+      "pivot": [
+        32,
+        61
+      ]
+    },
+    "library-elder": {
+      "page": 3,
+      "x": 614,
+      "y": 690,
+      "w": 64,
+      "h": 64,
+      "pivot": [
+        32,
+        61
+      ]
+    },
+    "lightkeeper": {
+      "page": 3,
+      "x": 682,
+      "y": 690,
+      "w": 64,
+      "h": 64,
+      "pivot": [
+        32,
+        61
+      ]
+    },
+    "loom-apprentice": {
+      "page": 3,
+      "x": 750,
+      "y": 690,
+      "w": 64,
+      "h": 64,
+      "pivot": [
+        32,
+        61
+      ]
+    },
+    "mine-foreman": {
+      "page": 3,
+      "x": 818,
+      "y": 690,
+      "w": 64,
+      "h": 64,
+      "pivot": [
+        32,
+        61
+      ]
+    },
+    "moor-shepherd": {
+      "page": 3,
+      "x": 886,
+      "y": 690,
+      "w": 64,
+      "h": 64,
+      "pivot": [
+        32,
+        61
+      ]
+    },
+    "ranch-keeper": {
+      "page": 3,
+      "x": 954,
+      "y": 690,
+      "w": 64,
+      "h": 64,
+      "pivot": [
+        32,
+        61
+      ]
+    },
+    "ruin-archaeologist": {
+      "page": 3,
+      "x": 2,
+      "y": 758,
+      "w": 64,
+      "h": 64,
+      "pivot": [
+        32,
+        61
+      ]
+    },
+    "ruin-warden": {
+      "page": 3,
+      "x": 70,
+      "y": 758,
+      "w": 64,
+      "h": 64,
+      "pivot": [
+        32,
+        61
+      ]
+    },
+    "rural-postwoman": {
+      "page": 3,
+      "x": 138,
+      "y": 758,
+      "w": 64,
+      "h": 64,
+      "pivot": [
+        32,
+        61
+      ]
+    },
+    "salt-porter": {
+      "page": 3,
+      "x": 206,
+      "y": 758,
+      "w": 64,
+      "h": 64,
+      "pivot": [
+        32,
+        61
+      ]
+    },
+    "school-pupil": {
+      "page": 3,
+      "x": 274,
+      "y": 758,
+      "w": 64,
+      "h": 64,
+      "pivot": [
+        32,
+        61
+      ]
+    },
+    "sea-cartographer": {
+      "page": 3,
+      "x": 342,
+      "y": 758,
+      "w": 64,
+      "h": 64,
+      "pivot": [
+        32,
+        61
+      ]
+    },
+    "seed-merchant": {
+      "page": 3,
+      "x": 410,
+      "y": 758,
+      "w": 64,
+      "h": 64,
+      "pivot": [
+        32,
+        61
+      ]
+    },
+    "shore-fisher": {
+      "page": 3,
+      "x": 478,
+      "y": 758,
+      "w": 64,
+      "h": 64,
+      "pivot": [
+        32,
+        61
+      ]
+    },
+    "suspended-silt": {
+      "page": 3,
+      "x": 546,
+      "y": 758,
+      "w": 64,
+      "h": 64,
+      "pivot": [
+        32,
+        32
+      ]
+    },
+    "travelling-lutenist": {
+      "page": 3,
+      "x": 614,
+      "y": 758,
+      "w": 64,
+      "h": 64,
+      "pivot": [
+        32,
+        61
+      ]
+    },
+    "village-cooper": {
+      "page": 3,
+      "x": 682,
+      "y": 758,
+      "w": 64,
+      "h": 64,
+      "pivot": [
+        32,
+        61
+      ]
+    },
+    "village-doctor": {
+      "page": 3,
+      "x": 750,
+      "y": 758,
+      "w": 64,
+      "h": 64,
+      "pivot": [
+        32,
+        61
+      ]
+    },
+    "watch-captain": {
+      "page": 3,
+      "x": 818,
+      "y": 758,
+      "w": 64,
+      "h": 64,
+      "pivot": [
+        32,
+        61
+      ]
+    },
+    "wreck-salvager": {
+      "page": 3,
+      "x": 886,
+      "y": 758,
+      "w": 64,
+      "h": 64,
+      "pivot": [
+        32,
+        61
+      ]
+    },
+    "young-diver": {
+      "page": 3,
+      "x": 954,
+      "y": 758,
+      "w": 64,
+      "h": 64,
+      "pivot": [
+        32,
+        61
+      ]
+    },
+    "brewing-steam": {
+      "page": 3,
+      "x": 2,
+      "y": 826,
+      "w": 38,
+      "h": 64,
+      "pivot": [
+        19,
+        61
+      ]
+    },
+    "fallen-beech": {
+      "page": 3,
+      "x": 44,
+      "y": 826,
+      "w": 133,
+      "h": 63,
+      "pivot": [
+        66,
+        58
+      ]
+    },
+    "pastry-glass-case": {
+      "page": 3,
+      "x": 181,
+      "y": 826,
+      "w": 98,
+      "h": 63,
+      "pivot": [
+        49,
+        61
+      ]
+    },
+    "moss-linen-sofa": {
+      "page": 3,
+      "x": 283,
+      "y": 826,
+      "w": 93,
+      "h": 63,
+      "pivot": [
+        46,
+        61
+      ]
+    },
+    "water-iris": {
+      "page": 3,
+      "x": 380,
+      "y": 826,
+      "w": 57,
+      "h": 63,
+      "pivot": [
+        28,
+        58
+      ]
+    },
+    "pond-lantern": {
+      "page": 3,
+      "x": 441,
+      "y": 826,
+      "w": 34,
+      "h": 63,
+      "pivot": [
+        17,
+        62
+      ]
+    },
+    "boss-shockwave": {
+      "page": 3,
+      "x": 479,
+      "y": 826,
+      "w": 90,
+      "h": 62,
+      "pivot": [
+        45,
+        31
+      ]
+    },
+    "azurite-vein": {
+      "page": 3,
+      "x": 573,
+      "y": 826,
+      "w": 78,
+      "h": 62,
+      "pivot": [
+        39,
+        57
+      ]
+    },
+    "tilting-dressing-mirror": {
+      "page": 3,
+      "x": 655,
+      "y": 826,
+      "w": 37,
+      "h": 62,
+      "pivot": [
+        18,
+        60
+      ]
+    },
+    "timber-footbridge": {
+      "page": 3,
+      "x": 696,
+      "y": 826,
+      "w": 151,
+      "h": 61,
+      "pivot": [
+        75,
+        59
+      ]
+    },
+    "bakers-kneading-bench": {
+      "page": 3,
+      "x": 851,
+      "y": 826,
+      "w": 102,
+      "h": 60,
+      "pivot": [
+        51,
+        58
+      ]
+    },
+    "ward-dome": {
+      "page": 3,
+      "x": 2,
+      "y": 894,
+      "w": 80,
+      "h": 60,
+      "pivot": [
+        40,
+        30
+      ]
+    },
+    "geode-aura": {
+      "page": 3,
+      "x": 86,
+      "y": 894,
+      "w": 60,
+      "h": 60,
+      "pivot": [
+        30,
+        30
+      ]
+    },
+    "merchant-counter": {
+      "page": 3,
+      "x": 150,
+      "y": 894,
+      "w": 106,
+      "h": 59,
+      "pivot": [
+        53,
+        57
+      ]
+    },
+    "pyrite-vein": {
+      "page": 3,
+      "x": 260,
+      "y": 894,
+      "w": 79,
+      "h": 59,
+      "pivot": [
+        39,
+        54
+      ]
+    },
+    "burrow-goblin": {
+      "page": 3,
+      "x": 343,
+      "y": 894,
+      "w": 58,
+      "h": 59,
+      "pivot": [
+        29,
+        57
+      ]
+    },
+    "timber-wolf": {
+      "page": 3,
+      "x": 405,
+      "y": 894,
+      "w": 78,
+      "h": 58,
+      "pivot": [
+        39,
+        56
+      ]
+    },
+    "quarry-chips": {
+      "page": 3,
+      "x": 487,
+      "y": 894,
+      "w": 66,
+      "h": 58,
+      "pivot": [
+        33,
+        29
+      ]
+    },
+    "wild-zinnias": {
+      "page": 3,
+      "x": 557,
+      "y": 894,
+      "w": 60,
+      "h": 57,
+      "pivot": [
+        30,
+        52
+      ]
+    },
+    "sea-grapes": {
+      "page": 3,
+      "x": 621,
+      "y": 894,
+      "w": 58,
+      "h": 57,
+      "pivot": [
+        29,
+        52
+      ]
+    },
+    "tide-octopus": {
+      "page": 3,
+      "x": 683,
+      "y": 894,
+      "w": 66,
+      "h": 56,
+      "pivot": [
+        33,
+        28
+      ]
+    },
+    "moon-jelly": {
+      "page": 3,
+      "x": 753,
+      "y": 894,
+      "w": 49,
+      "h": 56,
+      "pivot": [
+        24,
+        28
+      ]
+    },
+    "torch-flame": {
+      "page": 3,
+      "x": 806,
+      "y": 894,
+      "w": 38,
+      "h": 56,
+      "pivot": [
+        19,
+        53
+      ]
+    },
+    "spindle-dining-chair": {
+      "page": 3,
+      "x": 848,
+      "y": 894,
+      "w": 27,
+      "h": 56,
+      "pivot": [
+        13,
+        54
+      ]
+    },
+    "family-trestle-table": {
+      "page": 3,
+      "x": 879,
+      "y": 894,
+      "w": 108,
+      "h": 55,
+      "pivot": [
+        54,
+        53
+      ]
+    },
+    "wool-sheep": {
+      "page": 3,
+      "x": 2,
+      "y": 958,
+      "w": 68,
+      "h": 55,
+      "pivot": [
+        34,
+        53
+      ]
+    },
+    "breaking-surf": {
+      "page": 3,
+      "x": 74,
+      "y": 958,
+      "w": 88,
+      "h": 54,
+      "pivot": [
+        44,
+        51
+      ]
+    },
+    "marsh-hound": {
+      "page": 3,
+      "x": 166,
+      "y": 958,
+      "w": 79,
+      "h": 54,
+      "pivot": [
+        39,
+        52
+      ]
+    },
+    "thorn-raspberry": {
+      "page": 3,
+      "x": 249,
+      "y": 958,
+      "w": 75,
+      "h": 54,
+      "pivot": [
+        37,
+        49
+      ]
+    },
+    "sea-gull": {
+      "page": 3,
+      "x": 328,
+      "y": 958,
+      "w": 66,
+      "h": 54,
+      "pivot": [
+        33,
+        27
+      ]
+    },
+    "coral-seahorse": {
+      "page": 3,
+      "x": 398,
+      "y": 958,
+      "w": 39,
+      "h": 54,
+      "pivot": [
+        19,
+        27
+      ]
+    },
+    "oil-desk-lamp": {
+      "page": 3,
+      "x": 441,
+      "y": 958,
+      "w": 21,
+      "h": 54,
+      "pivot": [
+        10,
+        52
+      ]
+    },
+    "dish-rack": {
+      "page": 3,
+      "x": 466,
+      "y": 958,
+      "w": 72,
+      "h": 53,
+      "pivot": [
+        36,
+        51
+      ]
+    },
+    "mountain-fern": {
+      "page": 3,
+      "x": 542,
+      "y": 958,
+      "w": 66,
+      "h": 53,
+      "pivot": [
+        33,
+        48
+      ]
+    },
+    "stratified-outcrop": {
+      "page": 3,
+      "x": 612,
+      "y": 958,
+      "w": 102,
+      "h": 52,
+      "pivot": [
+        51,
+        47
+      ]
+    },
+    "spell-inscription": {
+      "page": 3,
+      "x": 718,
+      "y": 958,
+      "w": 80,
+      "h": 52,
+      "pivot": [
+        40,
+        26
+      ]
+    },
+    "coastal-chart-frame": {
+      "page": 3,
+      "x": 802,
+      "y": 958,
+      "w": 71,
+      "h": 52,
+      "pivot": [
+        35,
+        50
+      ]
+    },
+    "black-pig": {
+      "page": 3,
+      "x": 877,
+      "y": 958,
+      "w": 71,
+      "h": 51,
+      "pivot": [
+        35,
+        49
+      ]
+    },
+    "smith-anvil": {
+      "page": 3,
+      "x": 952,
+      "y": 958,
+      "w": 58,
+      "h": 51,
+      "pivot": [
+        29,
+        49
+      ]
+    },
+    "bleached-driftwood": {
+      "page": 4,
+      "x": 2,
+      "y": 2,
+      "w": 107,
+      "h": 50,
+      "pivot": [
+        53,
+        45
+      ]
+    },
+    "herbarium-window": {
+      "page": 4,
+      "x": 113,
+      "y": 2,
+      "w": 72,
+      "h": 50,
+      "pivot": [
+        36,
+        49
+      ]
+    },
+    "parasol-mushrooms": {
+      "page": 4,
+      "x": 189,
+      "y": 2,
+      "w": 47,
+      "h": 50,
+      "pivot": [
+        23,
+        45
+      ]
+    },
+    "red-fox": {
+      "page": 4,
+      "x": 240,
+      "y": 2,
+      "w": 69,
+      "h": 49,
+      "pivot": [
+        34,
+        47
+      ]
+    },
+    "valley-mist": {
+      "page": 4,
+      "x": 313,
+      "y": 2,
+      "w": 96,
+      "h": 48,
+      "pivot": [
+        48,
+        24
+      ]
+    },
+    "blanket-chest": {
+      "page": 4,
+      "x": 413,
+      "y": 2,
+      "w": 73,
+      "h": 48,
+      "pivot": [
+        36,
+        46
+      ]
+    },
+    "swimming-wake": {
+      "page": 4,
+      "x": 490,
+      "y": 2,
+      "w": 68,
+      "h": 48,
+      "pivot": [
+        34,
+        24
+      ]
+    },
+    "dialogue-panel": {
+      "page": 4,
+      "x": 562,
+      "y": 2,
+      "w": 64,
+      "h": 48,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "apprentice-bow": {
+      "page": 4,
+      "x": 630,
+      "y": 2,
+      "w": 48,
+      "h": 48,
+      "pivot": [
+        24,
+        24
+      ]
+    },
+    "brass-diving-helm": {
+      "page": 4,
+      "x": 682,
+      "y": 2,
+      "w": 48,
+      "h": 48,
+      "pivot": [
+        24,
+        24
+      ]
+    },
+    "broad-hoe": {
+      "page": 4,
+      "x": 734,
+      "y": 2,
+      "w": 48,
+      "h": 48,
+      "pivot": [
+        24,
+        24
+      ]
+    },
+    "cockle-rake": {
+      "page": 4,
+      "x": 786,
+      "y": 2,
+      "w": 48,
+      "h": 48,
+      "pivot": [
+        24,
+        24
+      ]
+    },
+    "felling-axe": {
+      "page": 4,
+      "x": 838,
+      "y": 2,
+      "w": 48,
+      "h": 48,
+      "pivot": [
+        24,
+        24
+      ]
+    },
+    "garden-shears": {
+      "page": 4,
+      "x": 890,
+      "y": 2,
+      "w": 48,
+      "h": 48,
+      "pivot": [
+        24,
+        24
+      ]
+    },
+    "iron-pickaxe": {
+      "page": 4,
+      "x": 942,
+      "y": 2,
+      "w": 48,
+      "h": 48,
+      "pivot": [
+        24,
+        24
+      ]
+    },
+    "joiner-hammer": {
+      "page": 4,
+      "x": 2,
+      "y": 56,
+      "w": 48,
+      "h": 48,
+      "pivot": [
+        24,
+        24
+      ]
+    },
+    "linden-shield": {
+      "page": 4,
+      "x": 54,
+      "y": 56,
+      "w": 48,
+      "h": 48,
+      "pivot": [
+        24,
+        24
+      ]
+    },
+    "orchard-billhook": {
+      "page": 4,
+      "x": 106,
+      "y": 56,
+      "w": 48,
+      "h": 48,
+      "pivot": [
+        24,
+        24
+      ]
+    },
+    "pit-gloves": {
+      "page": 4,
+      "x": 158,
+      "y": 56,
+      "w": 48,
+      "h": 48,
+      "pivot": [
+        24,
+        24
+      ]
+    },
+    "prospector-sieve": {
+      "page": 4,
+      "x": 210,
+      "y": 56,
+      "w": 48,
+      "h": 48,
+      "pivot": [
+        24,
+        24
+      ]
+    },
+    "shore-harpoon": {
+      "page": 4,
+      "x": 262,
+      "y": 56,
+      "w": 48,
+      "h": 48,
+      "pivot": [
+        24,
+        24
+      ]
+    },
+    "sunweave-staff": {
+      "page": 4,
+      "x": 314,
+      "y": 56,
+      "w": 48,
+      "h": 48,
+      "pivot": [
+        24,
+        24
+      ]
+    },
+    "tanner-vest": {
+      "page": 4,
+      "x": 366,
+      "y": 56,
+      "w": 48,
+      "h": 48,
+      "pivot": [
+        24,
+        24
+      ]
+    },
+    "village-cat": {
+      "page": 4,
+      "x": 418,
+      "y": 56,
+      "w": 48,
+      "h": 48,
+      "pivot": [
+        24,
+        45
+      ]
+    },
+    "weed-sickle": {
+      "page": 4,
+      "x": 470,
+      "y": 56,
+      "w": 48,
+      "h": 48,
+      "pivot": [
+        24,
+        24
+      ]
+    },
+    "chisel-file-rack": {
+      "page": 4,
+      "x": 522,
+      "y": 56,
+      "w": 68,
+      "h": 47,
+      "pivot": [
+        34,
+        45
+      ]
+    },
+    "wild-mint": {
+      "page": 4,
+      "x": 594,
+      "y": 56,
+      "w": 55,
+      "h": 47,
+      "pivot": [
+        27,
+        42
+      ]
+    },
+    "bank-foam": {
+      "page": 4,
+      "x": 653,
+      "y": 56,
+      "w": 82,
+      "h": 46,
+      "pivot": [
+        41,
+        23
+      ]
+    },
+    "water-glitter": {
+      "page": 4,
+      "x": 739,
+      "y": 56,
+      "w": 72,
+      "h": 46,
+      "pivot": [
+        36,
+        23
+      ]
+    },
+    "weathered-packing-crate": {
+      "page": 4,
+      "x": 815,
+      "y": 56,
+      "w": 64,
+      "h": 46,
+      "pivot": [
+        32,
+        44
+      ]
+    },
+    "village-bench": {
+      "page": 4,
+      "x": 883,
+      "y": 56,
+      "w": 63,
+      "h": 46,
+      "pivot": [
+        31,
+        42
+      ]
+    },
+    "pickup-glints": {
+      "page": 4,
+      "x": 950,
+      "y": 56,
+      "w": 54,
+      "h": 46,
+      "pivot": [
+        27,
+        23
+      ]
+    },
+    "small-sheepdog": {
+      "page": 4,
+      "x": 2,
+      "y": 108,
+      "w": 54,
+      "h": 46,
+      "pivot": [
+        27,
+        44
+      ]
+    },
+    "red-squirrel": {
+      "page": 4,
+      "x": 60,
+      "y": 108,
+      "w": 46,
+      "h": 46,
+      "pivot": [
+        23,
+        44
+      ]
+    },
+    "blue-moss-island": {
+      "page": 4,
+      "x": 110,
+      "y": 108,
+      "w": 67,
+      "h": 45,
+      "pivot": [
+        33,
+        40
+      ]
+    },
+    "banded-treasure-chest": {
+      "page": 4,
+      "x": 181,
+      "y": 108,
+      "w": 63,
+      "h": 45,
+      "pivot": [
+        31,
+        43
+      ]
+    },
+    "cave-bat": {
+      "page": 4,
+      "x": 248,
+      "y": 108,
+      "w": 54,
+      "h": 45,
+      "pivot": [
+        27,
+        22
+      ]
+    },
+    "field-hare": {
+      "page": 4,
+      "x": 306,
+      "y": 108,
+      "w": 49,
+      "h": 45,
+      "pivot": [
+        24,
+        43
+      ]
+    },
+    "terracotta-planter": {
+      "page": 4,
+      "x": 359,
+      "y": 108,
+      "w": 44,
+      "h": 45,
+      "pivot": [
+        22,
+        43
+      ]
+    },
+    "vitality-mana": {
+      "page": 4,
+      "x": 407,
+      "y": 108,
+      "w": 112,
+      "h": 44,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "landing-dust": {
+      "page": 4,
+      "x": 523,
+      "y": 108,
+      "w": 80,
+      "h": 44,
+      "pivot": [
+        40,
+        41
+      ]
+    },
+    "longleg-spider": {
+      "page": 4,
+      "x": 607,
+      "y": 108,
+      "w": 61,
+      "h": 44,
+      "pivot": [
+        30,
+        42
+      ]
+    },
+    "amber-slime": {
+      "page": 4,
+      "x": 672,
+      "y": 108,
+      "w": 51,
+      "h": 44,
+      "pivot": [
+        25,
+        42
+      ]
+    },
+    "woven-rug": {
+      "page": 4,
+      "x": 727,
+      "y": 108,
+      "w": 93,
+      "h": 43,
+      "pivot": [
+        46,
+        42
+      ]
+    },
+    "drying-rack": {
+      "page": 4,
+      "x": 824,
+      "y": 108,
+      "w": 64,
+      "h": 43,
+      "pivot": [
+        32,
+        42
+      ]
+    },
+    "river-otter": {
+      "page": 4,
+      "x": 892,
+      "y": 108,
+      "w": 62,
+      "h": 43,
+      "pivot": [
+        31,
+        21
+      ]
+    },
+    "wheelbarrow": {
+      "page": 4,
+      "x": 958,
+      "y": 108,
+      "w": 61,
+      "h": 43,
+      "pivot": [
+        30,
+        42
+      ]
+    },
+    "tidal-shell-colony": {
+      "page": 4,
+      "x": 2,
+      "y": 158,
+      "w": 57,
+      "h": 43,
+      "pivot": [
+        28,
+        38
+      ]
+    },
+    "angling-gauge": {
+      "page": 4,
+      "x": 63,
+      "y": 158,
+      "w": 114,
+      "h": 42,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "day-clock": {
+      "page": 4,
+      "x": 181,
+      "y": 158,
+      "w": 102,
+      "h": 42,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "pond-lilies": {
+      "page": 4,
+      "x": 287,
+      "y": 158,
+      "w": 58,
+      "h": 42,
+      "pivot": [
+        29,
+        37
+      ]
+    },
+    "barred-hen": {
+      "page": 4,
+      "x": 349,
+      "y": 158,
+      "w": 41,
+      "h": 42,
+      "pivot": [
+        20,
+        40
+      ]
+    },
+    "wood-ear-fungus": {
+      "page": 4,
+      "x": 394,
+      "y": 158,
+      "w": 64,
+      "h": 41,
+      "pivot": [
+        32,
+        36
+      ]
+    },
+    "river-pebble-pile": {
+      "page": 4,
+      "x": 462,
+      "y": 158,
+      "w": 72,
+      "h": 40,
+      "pivot": [
+        36,
+        35
+      ]
+    },
+    "ribwort-plantain": {
+      "page": 4,
+      "x": 538,
+      "y": 158,
+      "w": 58,
+      "h": 40,
+      "pivot": [
+        29,
+        35
+      ]
+    },
+    "greenhead-mallard": {
+      "page": 4,
+      "x": 600,
+      "y": 158,
+      "w": 48,
+      "h": 40,
+      "pivot": [
+        24,
+        38
+      ]
+    },
+    "amber-pendant": {
+      "page": 4,
+      "x": 652,
+      "y": 158,
+      "w": 40,
+      "h": 40,
+      "pivot": [
+        20,
+        20
+      ]
+    },
+    "beeswax-block": {
+      "page": 4,
+      "x": 696,
+      "y": 158,
+      "w": 40,
+      "h": 40,
+      "pivot": [
+        20,
+        20
+      ]
+    },
+    "blue-swimmer-crab": {
+      "page": 4,
+      "x": 740,
+      "y": 158,
+      "w": 40,
+      "h": 40,
+      "pivot": [
+        20,
+        20
+      ]
+    },
+    "bronze-ingot": {
+      "page": 4,
+      "x": 784,
+      "y": 158,
+      "w": 40,
+      "h": 40,
+      "pivot": [
+        20,
+        20
+      ]
+    },
+    "butter-pear": {
+      "page": 4,
+      "x": 828,
+      "y": 158,
+      "w": 40,
+      "h": 40,
+      "pivot": [
+        20,
+        20
+      ]
+    },
+    "chart-fragment": {
+      "page": 4,
+      "x": 872,
+      "y": 158,
+      "w": 40,
+      "h": 40,
+      "pivot": [
+        20,
+        20
+      ]
+    },
+    "citrine": {
+      "page": 4,
+      "x": 916,
+      "y": 158,
+      "w": 40,
+      "h": 40,
+      "pivot": [
+        20,
+        20
+      ]
+    },
+    "clear-quartz": {
+      "page": 4,
+      "x": 960,
+      "y": 158,
+      "w": 40,
+      "h": 40,
+      "pivot": [
+        20,
+        20
+      ]
+    },
+    "coin-purse": {
+      "page": 4,
+      "x": 2,
+      "y": 205,
+      "w": 40,
+      "h": 40,
+      "pivot": [
+        20,
+        20
+      ]
+    },
+    "copper-onion": {
+      "page": 4,
+      "x": 46,
+      "y": 205,
+      "w": 40,
+      "h": 40,
+      "pivot": [
+        20,
+        20
+      ]
+    },
+    "field-carrot": {
+      "page": 4,
+      "x": 90,
+      "y": 205,
+      "w": 40,
+      "h": 40,
+      "pivot": [
+        20,
+        20
+      ]
+    },
+    "field-pumpkin": {
+      "page": 4,
+      "x": 134,
+      "y": 205,
+      "w": 40,
+      "h": 40,
+      "pivot": [
+        20,
+        20
+      ]
+    },
+    "fisher-pie": {
+      "page": 4,
+      "x": 178,
+      "y": 205,
+      "w": 40,
+      "h": 40,
+      "pivot": [
+        20,
+        20
+      ]
+    },
+    "garden-peas": {
+      "page": 4,
+      "x": 222,
+      "y": 205,
+      "w": 40,
+      "h": 40,
+      "pivot": [
+        20,
+        20
+      ]
+    },
+    "garden-tisane": {
+      "page": 4,
+      "x": 266,
+      "y": 205,
+      "w": 40,
+      "h": 40,
+      "pivot": [
+        20,
+        20
+      ]
+    },
+    "garlic-head": {
+      "page": 4,
+      "x": 310,
+      "y": 205,
+      "w": 40,
+      "h": 40,
+      "pivot": [
+        20,
+        20
+      ]
+    },
+    "gateward-key": {
+      "page": 4,
+      "x": 354,
+      "y": 205,
+      "w": 40,
+      "h": 40,
+      "pivot": [
+        20,
+        20
+      ]
+    },
+    "glass-compass": {
+      "page": 4,
+      "x": 398,
+      "y": 205,
+      "w": 40,
+      "h": 40,
+      "pivot": [
+        20,
+        20
+      ]
+    },
+    "heather-honey": {
+      "page": 4,
+      "x": 442,
+      "y": 205,
+      "w": 40,
+      "h": 40,
+      "pivot": [
+        20,
+        20
+      ]
+    },
+    "hemp-twine": {
+      "page": 4,
+      "x": 486,
+      "y": 205,
+      "w": 40,
+      "h": 40,
+      "pivot": [
+        20,
+        20
+      ]
+    },
+    "herb-loaf": {
+      "page": 4,
+      "x": 530,
+      "y": 205,
+      "w": 40,
+      "h": 40,
+      "pivot": [
+        20,
+        20
+      ]
+    },
+    "iron-ingot": {
+      "page": 4,
+      "x": 574,
+      "y": 205,
+      "w": 40,
+      "h": 40,
+      "pivot": [
+        20,
+        20
+      ]
+    },
+    "ironstone": {
+      "page": 4,
+      "x": 618,
+      "y": 205,
+      "w": 40,
+      "h": 40,
+      "pivot": [
+        20,
+        20
+      ]
+    },
+    "madder-cloth": {
+      "page": 4,
+      "x": 662,
+      "y": 205,
+      "w": 40,
+      "h": 40,
+      "pivot": [
+        20,
+        20
+      ]
+    },
+    "memory-ink": {
+      "page": 4,
+      "x": 706,
+      "y": 205,
+      "w": 40,
+      "h": 40,
+      "pivot": [
+        20,
+        20
+      ]
+    },
+    "mushroom-soup": {
+      "page": 4,
+      "x": 750,
+      "y": 205,
+      "w": 40,
+      "h": 40,
+      "pivot": [
+        20,
+        20
+      ]
+    },
+    "native-copper": {
+      "page": 4,
+      "x": 794,
+      "y": 205,
+      "w": 40,
+      "h": 40,
+      "pivot": [
+        20,
+        20
+      ]
+    },
+    "oak-billet": {
+      "page": 4,
+      "x": 838,
+      "y": 205,
+      "w": 40,
+      "h": 40,
+      "pivot": [
+        20,
+        20
+      ]
+    },
+    "oyster-pearl": {
+      "page": 4,
+      "x": 882,
+      "y": 205,
+      "w": 40,
+      "h": 40,
+      "pivot": [
+        20,
+        20
+      ]
+    },
+    "pea-seed": {
+      "page": 4,
+      "x": 926,
+      "y": 205,
+      "w": 40,
+      "h": 40,
+      "pivot": [
+        20,
+        20
+      ]
+    },
+    "pressed-apple-juice": {
+      "page": 4,
+      "x": 970,
+      "y": 205,
+      "w": 40,
+      "h": 40,
+      "pivot": [
+        20,
+        20
+      ]
+    },
+    "pumpkin-seed": {
+      "page": 4,
+      "x": 2,
+      "y": 249,
+      "w": 40,
+      "h": 40,
+      "pivot": [
+        20,
+        20
+      ]
+    },
+    "ribbon-kelp": {
+      "page": 4,
+      "x": 46,
+      "y": 249,
+      "w": 40,
+      "h": 40,
+      "pivot": [
+        20,
+        20
+      ]
+    },
+    "ripe-wheat": {
+      "page": 4,
+      "x": 90,
+      "y": 249,
+      "w": 40,
+      "h": 40,
+      "pivot": [
+        20,
+        20
+      ]
+    },
+    "river-salmon": {
+      "page": 4,
+      "x": 134,
+      "y": 249,
+      "w": 40,
+      "h": 40,
+      "pivot": [
+        20,
+        20
+      ]
+    },
+    "rose-restorative": {
+      "page": 4,
+      "x": 178,
+      "y": 249,
+      "w": 40,
+      "h": 40,
+      "pivot": [
+        20,
+        20
+      ]
+    },
+    "russet-apple": {
+      "page": 4,
+      "x": 222,
+      "y": 249,
+      "w": 40,
+      "h": 40,
+      "pivot": [
+        20,
+        20
+      ]
+    },
+    "sailor-brooch": {
+      "page": 4,
+      "x": 266,
+      "y": 249,
+      "w": 40,
+      "h": 40,
+      "pivot": [
+        20,
+        20
+      ]
+    },
+    "sea-salt": {
+      "page": 4,
+      "x": 310,
+      "y": 249,
+      "w": 40,
+      "h": 40,
+      "pivot": [
+        20,
+        20
+      ]
+    },
+    "silver-anchovy": {
+      "page": 4,
+      "x": 354,
+      "y": 249,
+      "w": 40,
+      "h": 40,
+      "pivot": [
+        20,
+        20
+      ]
+    },
+    "silver-ingot": {
+      "page": 4,
+      "x": 398,
+      "y": 249,
+      "w": 40,
+      "h": 40,
+      "pivot": [
+        20,
+        20
+      ]
+    },
+    "stardust-phial": {
+      "page": 4,
+      "x": 442,
+      "y": 249,
+      "w": 40,
+      "h": 40,
+      "pivot": [
+        20,
+        20
+      ]
+    },
+    "survey-writ": {
+      "page": 4,
+      "x": 486,
+      "y": 249,
+      "w": 40,
+      "h": 40,
+      "pivot": [
+        20,
+        20
+      ]
+    },
+    "turnip-seed": {
+      "page": 4,
+      "x": 530,
+      "y": 249,
+      "w": 40,
+      "h": 40,
+      "pivot": [
+        20,
+        20
+      ]
+    },
+    "venom-antidote": {
+      "page": 4,
+      "x": 574,
+      "y": 249,
+      "w": 40,
+      "h": 40,
+      "pivot": [
+        20,
+        20
+      ]
+    },
+    "wheat-seed": {
+      "page": 4,
+      "x": 618,
+      "y": 249,
+      "w": 40,
+      "h": 40,
+      "pivot": [
+        20,
+        20
+      ]
+    },
+    "white-turnip": {
+      "page": 4,
+      "x": 662,
+      "y": 249,
+      "w": 40,
+      "h": 40,
+      "pivot": [
+        20,
+        20
+      ]
+    },
+    "wild-strawberry": {
+      "page": 4,
+      "x": 706,
+      "y": 249,
+      "w": 40,
+      "h": 40,
+      "pivot": [
+        20,
+        20
+      ]
+    },
+    "cold-water-moss": {
+      "page": 4,
+      "x": 750,
+      "y": 249,
+      "w": 65,
+      "h": 39,
+      "pivot": [
+        32,
+        34
+      ]
+    },
+    "hollow-stump": {
+      "page": 4,
+      "x": 819,
+      "y": 249,
+      "w": 51,
+      "h": 38,
+      "pivot": [
+        25,
+        37
+      ]
+    },
+    "spiral-hermit": {
+      "page": 4,
+      "x": 874,
+      "y": 249,
+      "w": 42,
+      "h": 38,
+      "pivot": [
+        21,
+        36
+      ]
+    },
+    "blue-kingfisher": {
+      "page": 4,
+      "x": 920,
+      "y": 249,
+      "w": 40,
+      "h": 38,
+      "pivot": [
+        20,
+        19
+      ]
+    },
+    "low-rubble-wall": {
+      "page": 4,
+      "x": 2,
+      "y": 293,
+      "w": 122,
+      "h": 37,
+      "pivot": [
+        61,
+        35
+      ]
+    },
+    "condition-badges": {
+      "page": 4,
+      "x": 128,
+      "y": 293,
+      "w": 88,
+      "h": 36,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "garden-hurdle": {
+      "page": 4,
+      "x": 220,
+      "y": 293,
+      "w": 65,
+      "h": 36,
+      "pivot": [
+        32,
+        35
+      ]
+    },
+    "reed-frog": {
+      "page": 4,
+      "x": 289,
+      "y": 293,
+      "w": 43,
+      "h": 36,
+      "pivot": [
+        21,
+        34
+      ]
+    },
+    "tiger-swallowtail": {
+      "page": 4,
+      "x": 336,
+      "y": 293,
+      "w": 36,
+      "h": 36,
+      "pivot": [
+        18,
+        18
+      ]
+    },
+    "tool-quickbar": {
+      "page": 4,
+      "x": 376,
+      "y": 293,
+      "w": 142,
+      "h": 35,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "reed-creel": {
+      "page": 4,
+      "x": 522,
+      "y": 293,
+      "w": 38,
+      "h": 34,
+      "pivot": [
+        19,
+        33
+      ]
+    },
+    "celadon-teapot": {
+      "page": 4,
+      "x": 564,
+      "y": 293,
+      "w": 32,
+      "h": 34,
+      "pivot": [
+        16,
+        32
+      ]
+    },
+    "silver-ayu": {
+      "page": 4,
+      "x": 600,
+      "y": 293,
+      "w": 51,
+      "h": 33,
+      "pivot": [
+        25,
+        16
+      ]
+    },
+    "fruit-crate": {
+      "page": 4,
+      "x": 655,
+      "y": 293,
+      "w": 40,
+      "h": 32,
+      "pivot": [
+        20,
+        31
+      ]
+    },
+    "alpine-scree": {
+      "page": 4,
+      "x": 699,
+      "y": 293,
+      "w": 32,
+      "h": 32,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "altar-mosaic": {
+      "page": 4,
+      "x": 735,
+      "y": 293,
+      "w": 32,
+      "h": 32,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "ashlar-wall": {
+      "page": 4,
+      "x": 771,
+      "y": 293,
+      "w": 32,
+      "h": 32,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "basalt-cavern": {
+      "page": 4,
+      "x": 807,
+      "y": 293,
+      "w": 32,
+      "h": 32,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "botany-journal": {
+      "page": 4,
+      "x": 843,
+      "y": 293,
+      "w": 32,
+      "h": 32,
+      "pivot": [
+        16,
+        31
+      ]
+    },
+    "brook-trout": {
+      "page": 4,
+      "x": 879,
+      "y": 293,
+      "w": 32,
+      "h": 32,
+      "pivot": [
+        16,
+        31
+      ]
+    },
+    "cloister-steps": {
+      "page": 4,
+      "x": 915,
+      "y": 293,
+      "w": 32,
+      "h": 32,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "coastal-surface": {
+      "page": 4,
+      "x": 951,
+      "y": 293,
+      "w": 32,
+      "h": 32,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "cobble-lane": {
+      "page": 4,
+      "x": 987,
+      "y": 293,
+      "w": 32,
+      "h": 32,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "copper-can": {
+      "page": 4,
+      "x": 2,
+      "y": 334,
+      "w": 32,
+      "h": 32,
+      "pivot": [
+        16,
+        31
+      ]
+    },
+    "coral-sand": {
+      "page": 4,
+      "x": 38,
+      "y": 334,
+      "w": 32,
+      "h": 32,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "deep-ocean": {
+      "page": 4,
+      "x": 74,
+      "y": 334,
+      "w": 32,
+      "h": 32,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "floodplain-silt": {
+      "page": 4,
+      "x": 110,
+      "y": 334,
+      "w": 32,
+      "h": 32,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "forest-humus": {
+      "page": 4,
+      "x": 146,
+      "y": 334,
+      "w": 32,
+      "h": 32,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "fractured-ice": {
+      "page": 4,
+      "x": 182,
+      "y": 334,
+      "w": 32,
+      "h": 32,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "gaol-flagstones": {
+      "page": 4,
+      "x": 218,
+      "y": 334,
+      "w": 32,
+      "h": 32,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "granite-escarpment": {
+      "page": 4,
+      "x": 254,
+      "y": 334,
+      "w": 32,
+      "h": 32,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "inventory-slot": {
+      "page": 4,
+      "x": 290,
+      "y": 334,
+      "w": 32,
+      "h": 32,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "kiln-brick-wall": {
+      "page": 4,
+      "x": 326,
+      "y": 334,
+      "w": 32,
+      "h": 32,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "lake-surface": {
+      "page": 4,
+      "x": 362,
+      "y": 334,
+      "w": 32,
+      "h": 32,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "limestone-grotto": {
+      "page": 4,
+      "x": 398,
+      "y": 334,
+      "w": 32,
+      "h": 32,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "loft-joists": {
+      "page": 4,
+      "x": 434,
+      "y": 334,
+      "w": 32,
+      "h": 32,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "lowland-river": {
+      "page": 4,
+      "x": 470,
+      "y": 334,
+      "w": 32,
+      "h": 32,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "marble-hall": {
+      "page": 4,
+      "x": 506,
+      "y": 334,
+      "w": 32,
+      "h": 32,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "meadow": {
+      "page": 4,
+      "x": 542,
+      "y": 334,
+      "w": 32,
+      "h": 32,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "mine-rail": {
+      "page": 4,
+      "x": 578,
+      "y": 334,
+      "w": 32,
+      "h": 32,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "mountain-switchback": {
+      "page": 4,
+      "x": 614,
+      "y": 334,
+      "w": 32,
+      "h": 32,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "needle-litter": {
+      "page": 4,
+      "x": 650,
+      "y": 334,
+      "w": 32,
+      "h": 32,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "ocean-trench": {
+      "page": 4,
+      "x": 686,
+      "y": 334,
+      "w": 32,
+      "h": 32,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "ochre-track": {
+      "page": 4,
+      "x": 722,
+      "y": 334,
+      "w": 32,
+      "h": 32,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "peat-ground": {
+      "page": 4,
+      "x": 758,
+      "y": 334,
+      "w": 32,
+      "h": 32,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "permafrost": {
+      "page": 4,
+      "x": 794,
+      "y": 334,
+      "w": 32,
+      "h": 32,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "plaster-wall": {
+      "page": 4,
+      "x": 830,
+      "y": 334,
+      "w": 32,
+      "h": 32,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "pond-water": {
+      "page": 4,
+      "x": 866,
+      "y": 334,
+      "w": 32,
+      "h": 32,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "rain-shower": {
+      "page": 4,
+      "x": 902,
+      "y": 334,
+      "w": 32,
+      "h": 32,
+      "pivot": [
+        16,
+        20
+      ]
+    },
+    "rainfed-paddy": {
+      "page": 4,
+      "x": 938,
+      "y": 334,
+      "w": 32,
+      "h": 32,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "reed-marsh": {
+      "page": 4,
+      "x": 974,
+      "y": 334,
+      "w": 32,
+      "h": 32,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "river-shingle": {
+      "page": 4,
+      "x": 2,
+      "y": 370,
+      "w": 32,
+      "h": 32,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "ruined-pavement": {
+      "page": 4,
+      "x": 38,
+      "y": 370,
+      "w": 32,
+      "h": 32,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "saffron-crocus": {
+      "page": 4,
+      "x": 74,
+      "y": 370,
+      "w": 32,
+      "h": 32,
+      "pivot": [
+        16,
+        30
+      ]
+    },
+    "saffron-threads": {
+      "page": 4,
+      "x": 110,
+      "y": 370,
+      "w": 32,
+      "h": 32,
+      "pivot": [
+        16,
+        16
+      ]
+    },
+    "sandstone-dunes": {
+      "page": 4,
+      "x": 146,
+      "y": 370,
+      "w": 32,
+      "h": 32,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "seed-packet": {
+      "page": 4,
+      "x": 182,
+      "y": 370,
+      "w": 32,
+      "h": 32,
+      "pivot": [
+        16,
+        31
+      ]
+    },
+    "snowfield-drift": {
+      "page": 4,
+      "x": 218,
+      "y": 370,
+      "w": 32,
+      "h": 32,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "submerged-reef": {
+      "page": 4,
+      "x": 254,
+      "y": 370,
+      "w": 32,
+      "h": 32,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "tidal-mudflat": {
+      "page": 4,
+      "x": 290,
+      "y": 370,
+      "w": 32,
+      "h": 32,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "tidal-sandbar": {
+      "page": 4,
+      "x": 326,
+      "y": 370,
+      "w": 32,
+      "h": 32,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "tilled-soil": {
+      "page": 4,
+      "x": 362,
+      "y": 370,
+      "w": 32,
+      "h": 32,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "timber-floor": {
+      "page": 4,
+      "x": 398,
+      "y": 370,
+      "w": 32,
+      "h": 32,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "timber-stairs": {
+      "page": 4,
+      "x": 434,
+      "y": 370,
+      "w": 32,
+      "h": 32,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "timbered-shaft": {
+      "page": 4,
+      "x": 470,
+      "y": 370,
+      "w": 32,
+      "h": 32,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "waterfall-lip": {
+      "page": 4,
+      "x": 506,
+      "y": 370,
+      "w": 32,
+      "h": 32,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "whitewater-rapids": {
+      "page": 4,
+      "x": 542,
+      "y": 370,
+      "w": 32,
+      "h": 32,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "willow-rod": {
+      "page": 4,
+      "x": 578,
+      "y": 370,
+      "w": 32,
+      "h": 32,
+      "pivot": [
+        16,
+        31
+      ]
+    },
+    "folded-tablecloth-set": {
+      "page": 4,
+      "x": 614,
+      "y": 370,
+      "w": 55,
+      "h": 31,
+      "pivot": [
+        27,
+        29
+      ]
+    },
+    "buff-bumblebee": {
+      "page": 4,
+      "x": 673,
+      "y": 370,
+      "w": 33,
+      "h": 31,
+      "pivot": [
+        16,
+        15
+      ]
+    },
+    "inkstone-writing-set": {
+      "page": 4,
+      "x": 710,
+      "y": 370,
+      "w": 47,
+      "h": 29,
+      "pivot": [
+        23,
+        27
+      ]
+    },
+    "hammered-copper-pot": {
+      "page": 4,
+      "x": 761,
+      "y": 370,
+      "w": 37,
+      "h": 29,
+      "pivot": [
+        18,
+        27
+      ]
+    },
+    "three-leg-stool": {
+      "page": 4,
+      "x": 802,
+      "y": 370,
+      "w": 31,
+      "h": 28,
+      "pivot": [
+        15,
+        27
+      ]
+    },
+    "experience-ribbon": {
+      "page": 4,
+      "x": 837,
+      "y": 370,
+      "w": 116,
+      "h": 24,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "menu-button": {
+      "page": 4,
+      "x": 2,
+      "y": 406,
+      "w": 76,
+      "h": 24,
+      "pivot": [
+        0,
+        0
+      ]
+    },
+    "firefly-glow": {
+      "page": 4,
+      "x": 82,
+      "y": 406,
+      "w": 24,
+      "h": 24,
+      "pivot": [
+        12,
+        13
+      ]
+    },
+    "game-cursors": {
+      "page": 4,
+      "x": 110,
+      "y": 406,
+      "w": 20,
+      "h": 22,
+      "pivot": [
+        0,
+        0
+      ]
+    }
+  }
+}

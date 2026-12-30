@@ -1,0 +1,28 @@
+{
+  "id": "fishing-pier",
+  "nameKo": "낚시 잔교",
+  "nameEn": "Fishing Jetty",
+  "category": "buildings",
+  "regions": [
+    "forest"
+  ],
+  "image": "library/fishing-pier/base.png",
+  "width": 71,
+  "height": 67,
+  "pivot": [
+    35,
+    66
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/fishing-pier/source/deep.png",
+    "library/fishing-pier/source/material.png",
+    "library/fishing-pier/source/light.png"
+  ],
+  "method": "Pixel-art master, occupied-cell reconstruction, indexed material and lighting cels",
+  "licenseStatus": "CC0-1.0",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

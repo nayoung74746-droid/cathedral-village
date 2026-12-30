@@ -1,0 +1,13 @@
+{
+  "name": "nb3-pixel-character-craft",
+  "description": "Pixel-art skills for AI agents: characters and four-legged pets as game-ready sprite sheets, plus three sister skills for whole living isometric scenes, props / plants / small animals, and paper-doll clothes. 像素角色、场景、道具、纸娃娃，一次装齐。",
+  "author": {
+    "name": "cayden970207",
+    "url": "https://github.com/cayden970207"
+  },
+  "homepage": "https://github.com/cayden970207/nb3-pixel-craft",
+  "repository": "https://github.com/cayden970207/nb3-pixel-craft",
+  "license": "MIT AND CC0-1.0",
+  "keywords": ["pixel-art", "sprite-sheet", "isometric", "walk-cycle", "scene", "props", "paper-doll", "nano-banana"],
+  "skills": ["./"]
+}

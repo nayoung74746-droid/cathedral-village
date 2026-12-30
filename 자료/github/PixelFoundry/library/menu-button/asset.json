@@ -1,0 +1,72 @@
+{
+  "id": "menu-button",
+  "planId": "planned-ui-022",
+  "nameKo": "다중 상태 버튼",
+  "nameEn": "Menu Button",
+  "category": "ui",
+  "regions": [
+    "village",
+    "workshop"
+  ],
+  "width": 76,
+  "height": 24,
+  "pivot": [
+    0,
+    0
+  ],
+  "image": "library/menu-button/base.png",
+  "animations": [],
+  "variants": [
+    "library/menu-button/states/focused.png",
+    "library/menu-button/states/pressed.png",
+    "library/menu-button/states/disabled.png"
+  ],
+  "transitions": [],
+  "editable": [
+    "library/menu-button/source/backplate.png",
+    "library/menu-button/source/controls.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "components": {
+    "lead-in": {
+      "image": "library/menu-button/parts/lead-in.png",
+      "width": 7,
+      "height": 9,
+      "positions": [
+        [
+          8,
+          8
+        ]
+      ]
+    }
+  },
+  "textAreas": {
+    "caption": [
+      20,
+      7,
+      46,
+      10
+    ]
+  },
+  "slots": {},
+  "scalableFrame": {
+    "image": "library/menu-button/parts/scalable-frame.png",
+    "nineSlice": {
+      "left": 7,
+      "top": 7,
+      "right": 7,
+      "bottom": 7
+    },
+    "tileCenter": true
+  },
+  "states": {
+    "normal": "library/menu-button/base.png",
+    "focused": "library/menu-button/states/focused.png",
+    "pressed": "library/menu-button/states/pressed.png",
+    "disabled": "library/menu-button/states/disabled.png"
+  },
+  "method": "Native nine-slice materials and silhouettes, individually registered ornaments, separately addressable controls and localized text bounds",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

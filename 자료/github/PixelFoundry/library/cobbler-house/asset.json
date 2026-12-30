@@ -1,0 +1,36 @@
+{
+  "id": "cobbler-house",
+  "planId": "planned-buildings-004",
+  "nameKo": "구두장이 집",
+  "nameEn": "Cobbler House",
+  "category": "buildings",
+  "regions": [
+    "residential"
+  ],
+  "image": "library/cobbler-house/base.png",
+  "width": 141,
+  "height": 150,
+  "pivot": [
+    70,
+    148
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/cobbler-house/source/shadow-ink.png",
+    "library/cobbler-house/source/body-color.png",
+    "library/cobbler-house/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -56,
+    -20,
+    107,
+    20
+  ],
+  "shadow": "library/cobbler-house/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

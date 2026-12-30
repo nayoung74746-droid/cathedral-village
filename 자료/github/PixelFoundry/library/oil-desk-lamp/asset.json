@@ -1,0 +1,29 @@
+{
+  "id": "oil-desk-lamp",
+  "planId": "planned-furniture-031",
+  "nameKo": "책상 등잔",
+  "nameEn": "Oil Desk Lamp",
+  "category": "furniture",
+  "regions": [
+    "workshop"
+  ],
+  "image": "library/oil-desk-lamp/base.png",
+  "width": 21,
+  "height": 54,
+  "pivot": [
+    10,
+    52
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/oil-desk-lamp/source/shadow-ink.png",
+    "library/oil-desk-lamp/source/body-color.png",
+    "library/oil-desk-lamp/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

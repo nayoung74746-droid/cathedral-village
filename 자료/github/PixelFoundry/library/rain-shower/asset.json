@@ -1,0 +1,94 @@
+{
+  "id": "rain-shower",
+  "nameKo": "봄비와 물방울",
+  "nameEn": "Spring Shower",
+  "category": "effects",
+  "regions": [
+    "farm",
+    "forest"
+  ],
+  "image": "library/rain-shower/base.png",
+  "width": 32,
+  "height": 32,
+  "pivot": [
+    16,
+    20
+  ],
+  "animations": [
+    {
+      "name": "front",
+      "frames": [
+        "library/rain-shower/frames/front/0.png",
+        "library/rain-shower/frames/front/1.png",
+        "library/rain-shower/frames/front/2.png",
+        "library/rain-shower/frames/front/3.png",
+        "library/rain-shower/frames/front/4.png",
+        "library/rain-shower/frames/front/5.png",
+        "library/rain-shower/frames/front/6.png",
+        "library/rain-shower/frames/front/7.png"
+      ],
+      "durationsMs": [
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75
+      ],
+      "loop": true,
+      "sheet": "library/rain-shower/sheets/front.png"
+    },
+    {
+      "name": "splash",
+      "frames": [
+        "library/rain-shower/frames/splash/0.png",
+        "library/rain-shower/frames/splash/1.png",
+        "library/rain-shower/frames/splash/2.png",
+        "library/rain-shower/frames/splash/3.png",
+        "library/rain-shower/frames/splash/4.png",
+        "library/rain-shower/frames/splash/5.png",
+        "library/rain-shower/frames/splash/6.png",
+        "library/rain-shower/frames/splash/7.png"
+      ],
+      "durationsMs": [
+        45,
+        45,
+        55,
+        60,
+        70,
+        80,
+        90,
+        110
+      ],
+      "loop": false,
+      "sheet": "library/rain-shower/sheets/splash.png"
+    }
+  ],
+  "variants": [],
+  "transitions": [],
+  "editable": [
+    "library/rain-shower/frames/front/0.png",
+    "library/rain-shower/frames/front/1.png",
+    "library/rain-shower/frames/front/2.png",
+    "library/rain-shower/frames/front/3.png",
+    "library/rain-shower/frames/front/4.png",
+    "library/rain-shower/frames/front/5.png",
+    "library/rain-shower/frames/front/6.png",
+    "library/rain-shower/frames/front/7.png",
+    "library/rain-shower/frames/splash/0.png",
+    "library/rain-shower/frames/splash/1.png",
+    "library/rain-shower/frames/splash/2.png",
+    "library/rain-shower/frames/splash/3.png",
+    "library/rain-shower/frames/splash/4.png",
+    "library/rain-shower/frames/splash/5.png",
+    "library/rain-shower/frames/splash/6.png",
+    "library/rain-shower/frames/splash/7.png"
+  ],
+  "tileableClip": "front",
+  "licenseStatus": "CC0-1.0",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "saffron-threads",
+  "nameKo": "사프란 암술",
+  "nameEn": "Saffron Threads",
+  "category": "items",
+  "regions": [
+    "farm",
+    "workshop"
+  ],
+  "image": "library/saffron-threads/base.png",
+  "width": 32,
+  "height": 32,
+  "pivot": [
+    16,
+    16
+  ],
+  "animations": [],
+  "variants": [],
+  "transitions": [],
+  "editable": [
+    "library/saffron-threads/source/ingredient.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

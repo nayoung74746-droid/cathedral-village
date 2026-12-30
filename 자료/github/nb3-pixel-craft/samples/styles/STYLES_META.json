@@ -1,0 +1,46 @@
+{
+  "archetype": "studio_64",
+  "cell": 64,
+  "frames": 8,
+  "styles": [
+    {
+      "id": "jp_urban",
+      "name": "日系都市风",
+      "enName": "Japanese Urban Indie",
+      "sub": "东京少女 · 针织开衫 + 酒红围巾 + 学院百褶裙",
+      "games": "小镇故事 · 青春校园冒险 · 都市 RPG",
+      "ref1": "samples/styles/ref1_jp_urban.png",
+      "strip8": "samples/styles/jp_urban_walk_SE_8f.png",
+      "cell": 64,
+      "footY": 51,
+      "leakPct": 0.42,
+      "varScore": 2.04
+    },
+    {
+      "id": "cn_wuxia",
+      "name": "中华武侠风",
+      "enName": "Chinese Wuxia Martial",
+      "sub": "高马尾江湖剑客 · 月白墨青交领劲装 + 朱红束腰",
+      "games": "国风武侠 · 江湖 RPG · 仙侠古镇",
+      "ref1": "samples/styles/ref1_cn_wuxia.png",
+      "strip8": "samples/styles/cn_wuxia_walk_SE_8f.png",
+      "cell": 64,
+      "footY": 51,
+      "leakPct": 0.17,
+      "varScore": 1.67
+    },
+    {
+      "id": "west_fantasy",
+      "name": "西方奇幻风",
+      "enName": "Western Fantasy JRPG",
+      "sub": "圣骑游侠 · 银金肩甲 + 皇家蓝内衬 + 绯红半披风",
+      "games": "新复古 JRPG · 时空冒险 RPG · 复古战棋",
+      "ref1": "samples/styles/ref1_west_fantasy.png",
+      "strip8": "samples/styles/west_fantasy_walk_SE_8f.png",
+      "cell": 64,
+      "footY": 51,
+      "leakPct": 0.0,
+      "varScore": 1.78
+    }
+  ]
+}

@@ -1,0 +1,262 @@
+{
+  "id": "almanac-calendar",
+  "planId": "planned-ui-014",
+  "nameKo": "달력",
+  "nameEn": "Almanac Calendar",
+  "category": "ui",
+  "regions": [
+    "farm",
+    "residential"
+  ],
+  "width": 124,
+  "height": 96,
+  "pivot": [
+    0,
+    0
+  ],
+  "image": "library/almanac-calendar/base.png",
+  "animations": [],
+  "variants": [
+    "library/almanac-calendar/states/focused.png",
+    "library/almanac-calendar/states/disabled.png"
+  ],
+  "transitions": [],
+  "editable": [
+    "library/almanac-calendar/source/backplate.png",
+    "library/almanac-calendar/source/controls.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "components": {
+    "season": {
+      "image": "library/almanac-calendar/parts/season.png",
+      "width": 7,
+      "height": 7,
+      "positions": [
+        [
+          10,
+          8
+        ]
+      ]
+    },
+    "selected-date": {
+      "image": "library/almanac-calendar/parts/selected-date.png",
+      "width": 14,
+      "height": 10,
+      "positions": [
+        [
+          67,
+          35
+        ]
+      ]
+    }
+  },
+  "textAreas": {
+    "month": [
+      24,
+      8,
+      85,
+      7
+    ]
+  },
+  "slots": {
+    "day-1": [
+      8,
+      23,
+      13,
+      10
+    ],
+    "day-2": [
+      23,
+      23,
+      13,
+      10
+    ],
+    "day-3": [
+      38,
+      23,
+      13,
+      10
+    ],
+    "day-4": [
+      53,
+      23,
+      13,
+      10
+    ],
+    "day-5": [
+      68,
+      23,
+      13,
+      10
+    ],
+    "day-6": [
+      83,
+      23,
+      13,
+      10
+    ],
+    "day-7": [
+      98,
+      23,
+      13,
+      10
+    ],
+    "day-8": [
+      8,
+      36,
+      13,
+      10
+    ],
+    "day-9": [
+      23,
+      36,
+      13,
+      10
+    ],
+    "day-10": [
+      38,
+      36,
+      13,
+      10
+    ],
+    "day-11": [
+      53,
+      36,
+      13,
+      10
+    ],
+    "day-12": [
+      68,
+      36,
+      13,
+      10
+    ],
+    "day-13": [
+      83,
+      36,
+      13,
+      10
+    ],
+    "day-14": [
+      98,
+      36,
+      13,
+      10
+    ],
+    "day-15": [
+      8,
+      49,
+      13,
+      10
+    ],
+    "day-16": [
+      23,
+      49,
+      13,
+      10
+    ],
+    "day-17": [
+      38,
+      49,
+      13,
+      10
+    ],
+    "day-18": [
+      53,
+      49,
+      13,
+      10
+    ],
+    "day-19": [
+      68,
+      49,
+      13,
+      10
+    ],
+    "day-20": [
+      83,
+      49,
+      13,
+      10
+    ],
+    "day-21": [
+      98,
+      49,
+      13,
+      10
+    ],
+    "day-22": [
+      8,
+      62,
+      13,
+      10
+    ],
+    "day-23": [
+      23,
+      62,
+      13,
+      10
+    ],
+    "day-24": [
+      38,
+      62,
+      13,
+      10
+    ],
+    "day-25": [
+      53,
+      62,
+      13,
+      10
+    ],
+    "day-26": [
+      68,
+      62,
+      13,
+      10
+    ],
+    "day-27": [
+      83,
+      62,
+      13,
+      10
+    ],
+    "day-28": [
+      98,
+      62,
+      13,
+      10
+    ],
+    "day-29": [
+      8,
+      75,
+      13,
+      10
+    ],
+    "day-30": [
+      23,
+      75,
+      13,
+      10
+    ]
+  },
+  "scalableFrame": {
+    "image": "library/almanac-calendar/parts/scalable-frame.png",
+    "nineSlice": {
+      "left": 7,
+      "top": 7,
+      "right": 7,
+      "bottom": 7
+    },
+    "tileCenter": true
+  },
+  "states": {
+    "normal": "library/almanac-calendar/base.png",
+    "focused": "library/almanac-calendar/states/focused.png",
+    "disabled": "library/almanac-calendar/states/disabled.png"
+  },
+  "method": "Native nine-slice materials and silhouettes, individually registered ornaments, separately addressable controls and localized text bounds",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

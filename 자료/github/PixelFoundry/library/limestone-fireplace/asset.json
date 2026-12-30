@@ -1,0 +1,36 @@
+{
+  "id": "limestone-fireplace",
+  "planId": "planned-furniture-033",
+  "nameKo": "벽난로",
+  "nameEn": "Limestone Fireplace",
+  "category": "furniture",
+  "regions": [
+    "residential"
+  ],
+  "image": "library/limestone-fireplace/base.png",
+  "width": 96,
+  "height": 83,
+  "pivot": [
+    48,
+    81
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/limestone-fireplace/source/shadow-ink.png",
+    "library/limestone-fireplace/source/body-color.png",
+    "library/limestone-fireplace/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -40,
+    -11,
+    80,
+    11
+  ],
+  "shadow": "library/limestone-fireplace/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

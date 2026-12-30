@@ -1,0 +1,90 @@
+{
+  "motionModel": "locomotion/gait.json",
+  "renderer": "tools/cat_walk.py",
+  "fallbackClip": "idle",
+  "layers": {
+    "body": "01-body.png",
+    "tail": "02-tail.png",
+    "face": "03-eyes-open.png",
+    "half": "03-eyes-narrow.png",
+    "closed": "03-eyes-closed.png"
+  },
+  "stack": [
+    "body",
+    "tail",
+    "face"
+  ],
+  "joints": {
+    "tail": {
+      "axis": "x",
+      "fixed": 33,
+      "tip": 21
+    }
+  },
+  "frames": [
+    {
+      "ms": 750,
+      "face": "face",
+      "tail": [
+        0,
+        0
+      ]
+    },
+    {
+      "ms": 140,
+      "face": "face",
+      "tail": [
+        0,
+        -1
+      ]
+    },
+    {
+      "ms": 280,
+      "face": "face",
+      "tail": [
+        0,
+        -2
+      ]
+    },
+    {
+      "ms": 70,
+      "face": "half",
+      "tail": [
+        0,
+        -2
+      ]
+    },
+    {
+      "ms": 130,
+      "face": "closed",
+      "tail": [
+        0,
+        -1
+      ]
+    },
+    {
+      "ms": 70,
+      "face": "half",
+      "tail": [
+        0,
+        0
+      ]
+    },
+    {
+      "ms": 220,
+      "face": "face",
+      "tail": [
+        0,
+        2
+      ]
+    },
+    {
+      "ms": 150,
+      "face": "face",
+      "tail": [
+        0,
+        1
+      ]
+    }
+  ]
+}

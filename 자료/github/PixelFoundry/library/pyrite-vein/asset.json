@@ -1,0 +1,36 @@
+{
+  "id": "pyrite-vein",
+  "planId": "planned-nature-028",
+  "nameKo": "황철석 광맥",
+  "nameEn": "Pyrite Vein",
+  "category": "nature",
+  "regions": [
+    "cavern"
+  ],
+  "image": "library/pyrite-vein/base.png",
+  "width": 79,
+  "height": 59,
+  "pivot": [
+    39,
+    54
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/pyrite-vein/source/shadow-ink.png",
+    "library/pyrite-vein/source/body-color.png",
+    "library/pyrite-vein/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -23,
+    -5,
+    41,
+    5
+  ],
+  "shadow": "library/pyrite-vein/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

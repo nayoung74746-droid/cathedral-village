@@ -1,0 +1,36 @@
+{
+  "id": "brass-observing-telescope",
+  "planId": "planned-furniture-037",
+  "nameKo": "관측 망원경",
+  "nameEn": "Brass Observing Telescope",
+  "category": "furniture",
+  "regions": [
+    "mountain"
+  ],
+  "image": "library/brass-observing-telescope/base.png",
+  "width": 67,
+  "height": 81,
+  "pivot": [
+    33,
+    79
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/brass-observing-telescope/source/shadow-ink.png",
+    "library/brass-observing-telescope/source/body-color.png",
+    "library/brass-observing-telescope/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -21,
+    -11,
+    39,
+    11
+  ],
+  "shadow": "library/brass-observing-telescope/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

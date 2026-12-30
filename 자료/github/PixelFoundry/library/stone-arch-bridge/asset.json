@@ -1,0 +1,29 @@
+{
+  "id": "stone-arch-bridge",
+  "planId": "planned-buildings-026",
+  "nameKo": "돌 아치교",
+  "nameEn": "Stone Arch Bridge",
+  "category": "buildings",
+  "regions": [
+    "village"
+  ],
+  "image": "library/stone-arch-bridge/base.png",
+  "width": 176,
+  "height": 88,
+  "pivot": [
+    88,
+    86
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/stone-arch-bridge/source/shadow-ink.png",
+    "library/stone-arch-bridge/source/body-color.png",
+    "library/stone-arch-bridge/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

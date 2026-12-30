@@ -1,0 +1,40 @@
+{
+  "id": "seed-exchange",
+  "nameKo": "씨앗 교환소",
+  "nameEn": "Seed Exchange",
+  "category": "buildings",
+  "regions": [
+    "village"
+  ],
+  "image": "library/seed-exchange/base.png",
+  "width": 171,
+  "height": 198,
+  "pivot": [
+    85,
+    194
+  ],
+  "animations": [],
+  "variants": [],
+  "transitions": [],
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -66,
+    -27,
+    132,
+    28
+  ],
+  "shadow": "library/seed-exchange/shadow.png",
+  "editable": [
+    "library/seed-exchange/source/structure.png",
+    "library/seed-exchange/source/surface.png",
+    "library/seed-exchange/source/sunlight.png"
+  ],
+  "method": "Pixel-art study reconstructed on the native grid and edited in separate material/value cels.",
+  "doorLocal": [
+    42,
+    180
+  ],
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

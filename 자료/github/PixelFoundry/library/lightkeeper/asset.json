@@ -1,0 +1,578 @@
+{
+  "id": "lightkeeper",
+  "planId": "planned-characters-017",
+  "nameKo": "등대지기",
+  "nameEn": "Lightkeeper",
+  "category": "characters",
+  "regions": [
+    "harbor"
+  ],
+  "image": "library/lightkeeper/base.png",
+  "width": 64,
+  "height": 64,
+  "pivot": [
+    32,
+    61
+  ],
+  "animations": [
+    {
+      "name": "walk-s",
+      "frames": [
+        "library/lightkeeper/walk-s/0.png",
+        "library/lightkeeper/walk-s/1.png",
+        "library/lightkeeper/walk-s/2.png",
+        "library/lightkeeper/walk-s/3.png",
+        "library/lightkeeper/walk-s/4.png",
+        "library/lightkeeper/walk-s/5.png",
+        "library/lightkeeper/walk-s/6.png",
+        "library/lightkeeper/walk-s/7.png"
+      ],
+      "durationsMs": [
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle",
+      "frames": [
+        "library/lightkeeper/idle/0.png",
+        "library/lightkeeper/idle/1.png",
+        "library/lightkeeper/idle/2.png",
+        "library/lightkeeper/idle/3.png",
+        "library/lightkeeper/idle/4.png",
+        "library/lightkeeper/idle/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-se",
+      "frames": [
+        "library/lightkeeper/walk-se/0.png",
+        "library/lightkeeper/walk-se/1.png",
+        "library/lightkeeper/walk-se/2.png",
+        "library/lightkeeper/walk-se/3.png",
+        "library/lightkeeper/walk-se/4.png",
+        "library/lightkeeper/walk-se/5.png",
+        "library/lightkeeper/walk-se/6.png",
+        "library/lightkeeper/walk-se/7.png"
+      ],
+      "durationsMs": [
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-se",
+      "frames": [
+        "library/lightkeeper/idle-se/0.png",
+        "library/lightkeeper/idle-se/1.png",
+        "library/lightkeeper/idle-se/2.png",
+        "library/lightkeeper/idle-se/3.png",
+        "library/lightkeeper/idle-se/4.png",
+        "library/lightkeeper/idle-se/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-e",
+      "frames": [
+        "library/lightkeeper/walk-e/0.png",
+        "library/lightkeeper/walk-e/1.png",
+        "library/lightkeeper/walk-e/2.png",
+        "library/lightkeeper/walk-e/3.png",
+        "library/lightkeeper/walk-e/4.png",
+        "library/lightkeeper/walk-e/5.png",
+        "library/lightkeeper/walk-e/6.png",
+        "library/lightkeeper/walk-e/7.png"
+      ],
+      "durationsMs": [
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-e",
+      "frames": [
+        "library/lightkeeper/idle-e/0.png",
+        "library/lightkeeper/idle-e/1.png",
+        "library/lightkeeper/idle-e/2.png",
+        "library/lightkeeper/idle-e/3.png",
+        "library/lightkeeper/idle-e/4.png",
+        "library/lightkeeper/idle-e/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-ne",
+      "frames": [
+        "library/lightkeeper/walk-ne/0.png",
+        "library/lightkeeper/walk-ne/1.png",
+        "library/lightkeeper/walk-ne/2.png",
+        "library/lightkeeper/walk-ne/3.png",
+        "library/lightkeeper/walk-ne/4.png",
+        "library/lightkeeper/walk-ne/5.png",
+        "library/lightkeeper/walk-ne/6.png",
+        "library/lightkeeper/walk-ne/7.png"
+      ],
+      "durationsMs": [
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-ne",
+      "frames": [
+        "library/lightkeeper/idle-ne/0.png",
+        "library/lightkeeper/idle-ne/1.png",
+        "library/lightkeeper/idle-ne/2.png",
+        "library/lightkeeper/idle-ne/3.png",
+        "library/lightkeeper/idle-ne/4.png",
+        "library/lightkeeper/idle-ne/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-n",
+      "frames": [
+        "library/lightkeeper/walk-n/0.png",
+        "library/lightkeeper/walk-n/1.png",
+        "library/lightkeeper/walk-n/2.png",
+        "library/lightkeeper/walk-n/3.png",
+        "library/lightkeeper/walk-n/4.png",
+        "library/lightkeeper/walk-n/5.png",
+        "library/lightkeeper/walk-n/6.png",
+        "library/lightkeeper/walk-n/7.png"
+      ],
+      "durationsMs": [
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-n",
+      "frames": [
+        "library/lightkeeper/idle-n/0.png",
+        "library/lightkeeper/idle-n/1.png",
+        "library/lightkeeper/idle-n/2.png",
+        "library/lightkeeper/idle-n/3.png",
+        "library/lightkeeper/idle-n/4.png",
+        "library/lightkeeper/idle-n/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-nw",
+      "frames": [
+        "library/lightkeeper/walk-nw/0.png",
+        "library/lightkeeper/walk-nw/1.png",
+        "library/lightkeeper/walk-nw/2.png",
+        "library/lightkeeper/walk-nw/3.png",
+        "library/lightkeeper/walk-nw/4.png",
+        "library/lightkeeper/walk-nw/5.png",
+        "library/lightkeeper/walk-nw/6.png",
+        "library/lightkeeper/walk-nw/7.png"
+      ],
+      "durationsMs": [
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-nw",
+      "frames": [
+        "library/lightkeeper/idle-nw/0.png",
+        "library/lightkeeper/idle-nw/1.png",
+        "library/lightkeeper/idle-nw/2.png",
+        "library/lightkeeper/idle-nw/3.png",
+        "library/lightkeeper/idle-nw/4.png",
+        "library/lightkeeper/idle-nw/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-w",
+      "frames": [
+        "library/lightkeeper/walk-w/0.png",
+        "library/lightkeeper/walk-w/1.png",
+        "library/lightkeeper/walk-w/2.png",
+        "library/lightkeeper/walk-w/3.png",
+        "library/lightkeeper/walk-w/4.png",
+        "library/lightkeeper/walk-w/5.png",
+        "library/lightkeeper/walk-w/6.png",
+        "library/lightkeeper/walk-w/7.png"
+      ],
+      "durationsMs": [
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-w",
+      "frames": [
+        "library/lightkeeper/idle-w/0.png",
+        "library/lightkeeper/idle-w/1.png",
+        "library/lightkeeper/idle-w/2.png",
+        "library/lightkeeper/idle-w/3.png",
+        "library/lightkeeper/idle-w/4.png",
+        "library/lightkeeper/idle-w/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-sw",
+      "frames": [
+        "library/lightkeeper/walk-sw/0.png",
+        "library/lightkeeper/walk-sw/1.png",
+        "library/lightkeeper/walk-sw/2.png",
+        "library/lightkeeper/walk-sw/3.png",
+        "library/lightkeeper/walk-sw/4.png",
+        "library/lightkeeper/walk-sw/5.png",
+        "library/lightkeeper/walk-sw/6.png",
+        "library/lightkeeper/walk-sw/7.png"
+      ],
+      "durationsMs": [
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-sw",
+      "frames": [
+        "library/lightkeeper/idle-sw/0.png",
+        "library/lightkeeper/idle-sw/1.png",
+        "library/lightkeeper/idle-sw/2.png",
+        "library/lightkeeper/idle-sw/3.png",
+        "library/lightkeeper/idle-sw/4.png",
+        "library/lightkeeper/idle-sw/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "talk",
+      "frames": [
+        "library/lightkeeper/talk/0.png",
+        "library/lightkeeper/talk/1.png",
+        "library/lightkeeper/talk/2.png",
+        "library/lightkeeper/talk/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": true
+    },
+    {
+      "name": "sit",
+      "frames": [
+        "library/lightkeeper/sit/0.png",
+        "library/lightkeeper/sit/1.png",
+        "library/lightkeeper/sit/2.png",
+        "library/lightkeeper/sit/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": false
+    },
+    {
+      "name": "wave",
+      "frames": [
+        "library/lightkeeper/wave/0.png",
+        "library/lightkeeper/wave/1.png",
+        "library/lightkeeper/wave/2.png",
+        "library/lightkeeper/wave/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": false
+    },
+    {
+      "name": "carry",
+      "frames": [
+        "library/lightkeeper/carry/0.png",
+        "library/lightkeeper/carry/1.png",
+        "library/lightkeeper/carry/2.png",
+        "library/lightkeeper/carry/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": false
+    },
+    {
+      "name": "trim-wick",
+      "frames": [
+        "library/lightkeeper/trim-wick/0.png",
+        "library/lightkeeper/trim-wick/1.png",
+        "library/lightkeeper/trim-wick/2.png",
+        "library/lightkeeper/trim-wick/3.png"
+      ],
+      "durationsMs": [
+        190,
+        160,
+        210,
+        190
+      ],
+      "loop": false
+    }
+  ],
+  "variants": [
+    "library/lightkeeper/facing/se.png",
+    "library/lightkeeper/facing/e.png",
+    "library/lightkeeper/facing/ne.png",
+    "library/lightkeeper/facing/n.png",
+    "library/lightkeeper/facing/nw.png",
+    "library/lightkeeper/facing/w.png",
+    "library/lightkeeper/facing/sw.png"
+  ],
+  "editable": [
+    "library/lightkeeper/source/far-arm.png",
+    "library/lightkeeper/source/far-leg.png",
+    "library/lightkeeper/source/near-leg.png",
+    "library/lightkeeper/source/coat.png",
+    "library/lightkeeper/source/near-arm.png",
+    "library/lightkeeper/source/head.png",
+    "library/lightkeeper/source/facing-hair-and-headwear.png",
+    "library/lightkeeper/source/facing-face.png",
+    "library/lightkeeper/source/facing-upper-garment.png",
+    "library/lightkeeper/source/facing-sleeves-and-hands.png",
+    "library/lightkeeper/source/facing-lower-garment.png",
+    "library/lightkeeper/source/facing-footwear.png",
+    "library/lightkeeper/source/idle-poses.png",
+    "library/lightkeeper/source/gesture-talk.png",
+    "library/lightkeeper/source/gesture-sit.png",
+    "library/lightkeeper/source/gesture-wave.png",
+    "library/lightkeeper/source/gesture-carry.png",
+    "library/lightkeeper/source/social-contour.png",
+    "library/lightkeeper/source/social-material.png",
+    "library/lightkeeper/source/social-light.png",
+    "library/lightkeeper/source/job-contour.png",
+    "library/lightkeeper/source/job-material.png",
+    "library/lightkeeper/source/job-light.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "facing": {
+    "s": "library/lightkeeper/facing/s.png",
+    "se": "library/lightkeeper/facing/se.png",
+    "e": "library/lightkeeper/facing/e.png",
+    "ne": "library/lightkeeper/facing/ne.png",
+    "n": "library/lightkeeper/facing/n.png",
+    "nw": "library/lightkeeper/facing/nw.png",
+    "w": "library/lightkeeper/facing/w.png",
+    "sw": "library/lightkeeper/facing/sw.png"
+  },
+  "walkDirections": [
+    "s",
+    "se",
+    "e",
+    "ne",
+    "n",
+    "nw",
+    "w",
+    "sw"
+  ],
+  "walkFrameCount": 8,
+  "stridePixels": 28,
+  "walkSheet": "library/lightkeeper/walk-sheet.png",
+  "directionalIdle": {
+    "s": "idle",
+    "se": "idle-se",
+    "e": "idle-e",
+    "ne": "idle-ne",
+    "n": "idle-n",
+    "nw": "idle-nw",
+    "w": "idle-w",
+    "sw": "idle-sw"
+  },
+  "roleAction": "trim-wick",
+  "collisionRectRelativeToPivot": [
+    -5,
+    -5,
+    10,
+    6
+  ],
+  "method": "Original costume turnaround, segmented native joint poses and occupational key cels",
+  "playable": false,
+  "rig": {
+    "frameSize": [
+      64,
+      64
+    ],
+    "pivot": [
+      32,
+      61
+    ],
+    "directionOrder": [
+      "s",
+      "se",
+      "e",
+      "ne",
+      "n",
+      "nw",
+      "w",
+      "sw"
+    ],
+    "walkFrames": 8,
+    "contacts": [
+      0,
+      4
+    ],
+    "walkingLayerOrder": [
+      "far-arm",
+      "far-leg",
+      "near-leg",
+      "coat",
+      "near-arm",
+      "head"
+    ],
+    "idleColumns": 6,
+    "facingColumns": 8,
+    "heightPx": 54,
+    "bodyType": "tall",
+    "authoredFacingCount": 8,
+    "socialRows": [
+      "talk",
+      "sit",
+      "wave",
+      "carry"
+    ],
+    "socialFrameCount": 4
+  },
+  "shadow": "library/lightkeeper/shadow.png",
+  "sourceModel": "library/lightkeeper/source/model.json",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

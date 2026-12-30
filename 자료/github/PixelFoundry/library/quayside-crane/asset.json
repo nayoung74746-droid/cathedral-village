@@ -1,0 +1,36 @@
+{
+  "id": "quayside-crane",
+  "planId": "planned-buildings-038",
+  "nameKo": "항만 기중기",
+  "nameEn": "Quayside Crane",
+  "category": "buildings",
+  "regions": [
+    "harbor"
+  ],
+  "image": "library/quayside-crane/base.png",
+  "width": 151,
+  "height": 174,
+  "pivot": [
+    75,
+    172
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/quayside-crane/source/shadow-ink.png",
+    "library/quayside-crane/source/body-color.png",
+    "library/quayside-crane/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -60,
+    -23,
+    80,
+    23
+  ],
+  "shadow": "library/quayside-crane/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "beeswax-block",
+  "planId": "planned-items-048",
+  "nameKo": "밀랍",
+  "nameEn": "Beeswax Block",
+  "category": "items",
+  "regions": [
+    "cavern"
+  ],
+  "image": "library/beeswax-block/base.png",
+  "animations": [],
+  "variants": [],
+  "licenseStatus": "CC0-1.0",
+  "width": 40,
+  "height": 40,
+  "pivot": [
+    20,
+    20
+  ],
+  "editable": [
+    "library/beeswax-block/source/deep.png",
+    "library/beeswax-block/source/material.png",
+    "library/beeswax-block/source/light.png"
+  ],
+  "method": "Occupied native cells, material-specific indexed palette and editable light planes",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

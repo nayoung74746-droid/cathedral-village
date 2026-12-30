@@ -1,0 +1,87 @@
+{
+  "id": "mountain-maple",
+  "planId": "planned-nature-002",
+  "nameKo": "산단풍",
+  "nameEn": "Mountain Maple",
+  "category": "nature",
+  "regions": [
+    "mountain"
+  ],
+  "image": "library/mountain-maple/base.png",
+  "width": 130,
+  "height": 141,
+  "pivot": [
+    65,
+    136
+  ],
+  "animations": [
+    {
+      "name": "wind",
+      "frames": [
+        "library/mountain-maple/wind/0.png",
+        "library/mountain-maple/wind/1.png",
+        "library/mountain-maple/wind/2.png",
+        "library/mountain-maple/wind/3.png",
+        "library/mountain-maple/wind/4.png",
+        "library/mountain-maple/wind/5.png",
+        "library/mountain-maple/wind/6.png",
+        "library/mountain-maple/wind/7.png",
+        "library/mountain-maple/wind/8.png",
+        "library/mountain-maple/wind/9.png",
+        "library/mountain-maple/wind/10.png",
+        "library/mountain-maple/wind/11.png",
+        "library/mountain-maple/wind/12.png",
+        "library/mountain-maple/wind/13.png",
+        "library/mountain-maple/wind/14.png",
+        "library/mountain-maple/wind/15.png",
+        "library/mountain-maple/wind/16.png",
+        "library/mountain-maple/wind/17.png",
+        "library/mountain-maple/wind/18.png",
+        "library/mountain-maple/wind/19.png"
+      ],
+      "durationsMs": [
+        487,
+        127,
+        192,
+        247,
+        256,
+        256,
+        257,
+        256,
+        256,
+        257,
+        256,
+        256,
+        256,
+        257,
+        256,
+        256,
+        257,
+        246,
+        192,
+        127
+      ],
+      "loop": true,
+      "sheet": "library/mountain-maple/wind-sheet.png",
+      "rig": "library/mountain-maple/source/wind-rig.json"
+    }
+  ],
+  "variants": [],
+  "editable": [
+    "library/mountain-maple/source/shadow-ink.png",
+    "library/mountain-maple/source/body-color.png",
+    "library/mountain-maple/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -23,
+    -13,
+    33,
+    13
+  ],
+  "shadow": "library/mountain-maple/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

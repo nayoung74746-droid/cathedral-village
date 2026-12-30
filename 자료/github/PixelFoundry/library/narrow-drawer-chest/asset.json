@@ -1,0 +1,36 @@
+{
+  "id": "narrow-drawer-chest",
+  "planId": "planned-furniture-008",
+  "nameKo": "좁은 서랍장",
+  "nameEn": "Narrow Drawer Chest",
+  "category": "furniture",
+  "regions": [
+    "residential"
+  ],
+  "image": "library/narrow-drawer-chest/base.png",
+  "width": 39,
+  "height": 82,
+  "pivot": [
+    19,
+    80
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/narrow-drawer-chest/source/shadow-ink.png",
+    "library/narrow-drawer-chest/source/body-color.png",
+    "library/narrow-drawer-chest/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -16,
+    -11,
+    33,
+    11
+  ],
+  "shadow": "library/narrow-drawer-chest/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

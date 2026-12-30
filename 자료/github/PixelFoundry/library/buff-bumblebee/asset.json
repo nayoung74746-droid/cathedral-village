@@ -1,0 +1,152 @@
+{
+  "id": "buff-bumblebee",
+  "planId": "planned-animals-016",
+  "nameKo": "뒤영벌",
+  "nameEn": "Buff Bumblebee",
+  "category": "animals",
+  "regions": [
+    "farm"
+  ],
+  "image": "library/buff-bumblebee/base.png",
+  "width": 33,
+  "height": 31,
+  "pivot": [
+    16,
+    15
+  ],
+  "animations": [
+    {
+      "name": "hover",
+      "frames": [
+        "library/buff-bumblebee/hover/0.png",
+        "library/buff-bumblebee/hover/1.png",
+        "library/buff-bumblebee/hover/2.png",
+        "library/buff-bumblebee/hover/3.png",
+        "library/buff-bumblebee/hover/4.png",
+        "library/buff-bumblebee/hover/5.png",
+        "library/buff-bumblebee/hover/6.png",
+        "library/buff-bumblebee/hover/7.png",
+        "library/buff-bumblebee/hover/8.png",
+        "library/buff-bumblebee/hover/9.png",
+        "library/buff-bumblebee/hover/10.png",
+        "library/buff-bumblebee/hover/11.png",
+        "library/buff-bumblebee/hover/12.png",
+        "library/buff-bumblebee/hover/13.png",
+        "library/buff-bumblebee/hover/14.png",
+        "library/buff-bumblebee/hover/15.png"
+      ],
+      "durationsMs": [
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
+      ],
+      "loop": true,
+      "motionProfile": {
+        "facing": "e",
+        "stridePixels": 15,
+        "grounded": false,
+        "contacts": [],
+        "restImage": "library/buff-bumblebee/base.png"
+      }
+    },
+    {
+      "name": "pollinate",
+      "frames": [
+        "library/buff-bumblebee/pollinate/0.png",
+        "library/buff-bumblebee/pollinate/1.png",
+        "library/buff-bumblebee/pollinate/2.png",
+        "library/buff-bumblebee/pollinate/3.png",
+        "library/buff-bumblebee/pollinate/4.png",
+        "library/buff-bumblebee/pollinate/5.png",
+        "library/buff-bumblebee/pollinate/6.png",
+        "library/buff-bumblebee/pollinate/7.png",
+        "library/buff-bumblebee/pollinate/8.png",
+        "library/buff-bumblebee/pollinate/9.png",
+        "library/buff-bumblebee/pollinate/10.png",
+        "library/buff-bumblebee/pollinate/11.png",
+        "library/buff-bumblebee/pollinate/12.png",
+        "library/buff-bumblebee/pollinate/13.png",
+        "library/buff-bumblebee/pollinate/14.png",
+        "library/buff-bumblebee/pollinate/15.png",
+        "library/buff-bumblebee/pollinate/16.png",
+        "library/buff-bumblebee/pollinate/17.png",
+        "library/buff-bumblebee/pollinate/18.png",
+        "library/buff-bumblebee/pollinate/19.png",
+        "library/buff-bumblebee/pollinate/20.png",
+        "library/buff-bumblebee/pollinate/21.png",
+        "library/buff-bumblebee/pollinate/22.png",
+        "library/buff-bumblebee/pollinate/23.png"
+      ],
+      "durationsMs": [
+        85,
+        57,
+        57,
+        57,
+        57,
+        57,
+        57,
+        57,
+        57,
+        57,
+        57,
+        57,
+        57,
+        57,
+        57,
+        57,
+        57,
+        57,
+        57,
+        57,
+        57,
+        57,
+        57,
+        114
+      ],
+      "loop": false
+    }
+  ],
+  "variants": [],
+  "editable": [
+    "library/buff-bumblebee/source/ink-shadows.png",
+    "library/buff-bumblebee/source/local-material.png",
+    "library/buff-bumblebee/source/key-light.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "sheet": "library/buff-bumblebee/sheet.png",
+  "behavior": "pollinate",
+  "locomotion": "hover",
+  "movable": true,
+  "collisionRectRelativeToPivot": [
+    -4,
+    -5,
+    8,
+    6
+  ],
+  "method": "Native indexed painting with independently timed articulated parts and keyed body controls",
+  "sourceModel": "library/buff-bumblebee/source/model.json",
+  "motionProfile": {
+    "facing": "e",
+    "stridePixels": 15,
+    "grounded": false,
+    "contacts": [],
+    "restImage": "library/buff-bumblebee/base.png"
+  },
+  "motionSource": "library/buff-bumblebee/source/aquatic-motion.json",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

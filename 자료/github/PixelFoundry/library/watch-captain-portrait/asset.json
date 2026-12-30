@@ -1,0 +1,41 @@
+{
+  "id": "watch-captain-portrait",
+  "planId": "planned-portraits-016",
+  "nameKo": "경비 대장 표정",
+  "nameEn": "Watch Captain Expressions",
+  "category": "portraits",
+  "regions": [
+    "village"
+  ],
+  "image": "library/watch-captain-portrait/base.png",
+  "width": 128,
+  "height": 128,
+  "pivot": [
+    64,
+    125
+  ],
+  "animations": [],
+  "variants": [
+    "library/watch-captain-portrait/delighted.png",
+    "library/watch-captain-portrait/worried.png",
+    "library/watch-captain-portrait/startled.png"
+  ],
+  "editable": [
+    "library/watch-captain-portrait/source/collar-and-costume.png",
+    "library/watch-captain-portrait/source/head-and-face.png",
+    "library/watch-captain-portrait/source/lit-details.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "subjectId": "watch-captain",
+  "expressions": {
+    "base": "library/watch-captain-portrait/base.png",
+    "delighted": "library/watch-captain-portrait/delighted.png",
+    "worried": "library/watch-captain-portrait/worried.png",
+    "startled": "library/watch-captain-portrait/startled.png"
+  },
+  "method": "Four separate bust expressions, registered to a shared native pixel palette",
+  "sourceModel": "library/watch-captain-portrait/source/model.json",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

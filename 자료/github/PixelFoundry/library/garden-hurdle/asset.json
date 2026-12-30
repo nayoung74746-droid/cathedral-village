@@ -1,0 +1,35 @@
+{
+  "id": "garden-hurdle",
+  "nameKo": "엮은 개암나무 울타리",
+  "nameEn": "Hazel Hurdle",
+  "category": "buildings",
+  "regions": [
+    "farm"
+  ],
+  "image": "library/garden-hurdle/base.png",
+  "width": 65,
+  "height": 36,
+  "pivot": [
+    32,
+    35
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/garden-hurdle/source/deep.png",
+    "library/garden-hurdle/source/material.png",
+    "library/garden-hurdle/source/light.png"
+  ],
+  "method": "Pixel-art master, occupied-cell reconstruction, indexed material and lighting cels",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -20,
+    -5,
+    40,
+    5
+  ],
+  "shadow": "library/garden-hurdle/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

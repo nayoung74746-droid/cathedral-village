@@ -1,0 +1,196 @@
+{
+  "schema": "PixelFoundry branch rig 1",
+  "imageSize": [
+    118,
+    146
+  ],
+  "medium": "breeze",
+  "cycleMs": 4900,
+  "exposures": 24,
+  "pins": [
+    {
+      "path": [
+        [
+          18,
+          141
+        ],
+        [
+          20,
+          125
+        ],
+        [
+          29,
+          106
+        ],
+        [
+          35,
+          92
+        ],
+        [
+          41,
+          78
+        ],
+        [
+          49,
+          66
+        ]
+      ],
+      "radius": 4.0
+    },
+    {
+      "path": [
+        [
+          48,
+          64
+        ],
+        [
+          52,
+          58
+        ]
+      ],
+      "radius": 3.0
+    }
+  ],
+  "branches": [
+    {
+      "name": "upper west frond",
+      "path": [
+        [
+          53,
+          55
+        ],
+        [
+          37,
+          25
+        ],
+        [
+          7,
+          43
+        ]
+      ],
+      "radius": 10.0,
+      "degrees": -5.3,
+      "lag": 0.065
+    },
+    {
+      "name": " west drooping frond",
+      "path": [
+        [
+          52,
+          58
+        ],
+        [
+          29,
+          49
+        ],
+        [
+          10,
+          73
+        ]
+      ],
+      "radius": 10.0,
+      "degrees": -5.8,
+      "lag": 0.102
+    },
+    {
+      "name": " low west leaflet",
+      "path": [
+        [
+          52,
+          59
+        ],
+        [
+          40,
+          65
+        ],
+        [
+          29,
+          82
+        ]
+      ],
+      "radius": 7.0,
+      "degrees": -7.1,
+      "lag": 0.118
+    },
+    {
+      "name": " tall central frond",
+      "path": [
+        [
+          53,
+          53
+        ],
+        [
+          57,
+          29
+        ],
+        [
+          74,
+          6
+        ]
+      ],
+      "radius": 9.0,
+      "degrees": 4.4,
+      "lag": 0.036
+    },
+    {
+      "name": " east long frond",
+      "path": [
+        [
+          54,
+          56
+        ],
+        [
+          79,
+          25
+        ],
+        [
+          108,
+          36
+        ]
+      ],
+      "radius": 11.0,
+      "degrees": 4.6,
+      "lag": 0.075
+    },
+    {
+      "name": " east low frond",
+      "path": [
+        [
+          55,
+          56
+        ],
+        [
+          85,
+          61
+        ],
+        [
+          101,
+          85
+        ]
+      ],
+      "radius": 13.0,
+      "degrees": 5.1,
+      "lag": 0.087
+    },
+    {
+      "name": " bronze pendant",
+      "path": [
+        [
+          54,
+          65
+        ],
+        [
+          64,
+          80
+        ],
+        [
+          68,
+          101
+        ]
+      ],
+      "radius": 7.0,
+      "degrees": -6.6,
+      "lag": 0.126
+    }
+  ]
+}

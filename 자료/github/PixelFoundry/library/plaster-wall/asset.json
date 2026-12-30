@@ -1,0 +1,47 @@
+{
+  "id": "plaster-wall",
+  "nameKo": "회벽과 참나무 들보",
+  "nameEn": "Limewash and Oak Beams",
+  "category": "terrain",
+  "regions": [
+    "workshop"
+  ],
+  "image": "library/plaster-wall/base.png",
+  "width": 32,
+  "height": 32,
+  "pivot": [
+    0,
+    0
+  ],
+  "animations": [],
+  "variants": [
+    "library/plaster-wall/variants/post-left.png",
+    "library/plaster-wall/variants/post-right.png",
+    "library/plaster-wall/variants/brace-left.png",
+    "library/plaster-wall/variants/brace-right.png",
+    "library/plaster-wall/variants/upper-course.png",
+    "library/plaster-wall/variants/lower-course.png",
+    "library/plaster-wall/variants/return-left.png",
+    "library/plaster-wall/variants/return-right.png"
+  ],
+  "variantRoles": {
+    "post-left": "library/plaster-wall/variants/post-left.png",
+    "post-right": "library/plaster-wall/variants/post-right.png",
+    "brace-left": "library/plaster-wall/variants/brace-left.png",
+    "brace-right": "library/plaster-wall/variants/brace-right.png",
+    "upper-course": "library/plaster-wall/variants/upper-course.png",
+    "lower-course": "library/plaster-wall/variants/lower-course.png",
+    "return-left": "library/plaster-wall/variants/return-left.png",
+    "return-right": "library/plaster-wall/variants/return-right.png"
+  },
+  "transitions": [],
+  "editable": [
+    "library/plaster-wall/source/limewash.png",
+    "library/plaster-wall/source/plaster.png",
+    "library/plaster-wall/source/timbers.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

@@ -1,0 +1,107 @@
+{
+  "schema": "PixelFoundry branch rig 1",
+  "imageSize": [
+    55,
+    47
+  ],
+  "medium": "breeze",
+  "cycleMs": 4150,
+  "exposures": 24,
+  "pins": [
+    {
+      "path": [
+        [
+          24,
+          42
+        ],
+        [
+          24,
+          36
+        ]
+      ],
+      "radius": 2.0
+    }
+  ],
+  "branches": [
+    {
+      "name": "terminal leaf pair",
+      "path": [
+        [
+          24,
+          36
+        ],
+        [
+          25,
+          23
+        ],
+        [
+          25,
+          5
+        ]
+      ],
+      "radius": 7.0,
+      "degrees": 6.4,
+      "lag": 0.03
+    },
+    {
+      "name": " west side leaves",
+      "path": [
+        [
+          24,
+          32
+        ],
+        [
+          18,
+          23
+        ],
+        [
+          8,
+          21
+        ]
+      ],
+      "radius": 7.0,
+      "degrees": -7.8,
+      "lag": 0.075
+    },
+    {
+      "name": " east side leaves",
+      "path": [
+        [
+          26,
+          32
+        ],
+        [
+          36,
+          21
+        ],
+        [
+          46,
+          22
+        ]
+      ],
+      "radius": 7.0,
+      "degrees": 6.9,
+      "lag": 0.093
+    },
+    {
+      "name": " low left",
+      "path": [
+        [
+          24,
+          35
+        ],
+        [
+          16,
+          34
+        ],
+        [
+          8,
+          37
+        ]
+      ],
+      "radius": 5.0,
+      "degrees": -9.0,
+      "lag": 0.102
+    }
+  ]
+}

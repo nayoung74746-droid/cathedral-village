@@ -1,0 +1,80 @@
+{
+  "id": "honeysuckle",
+  "planId": "planned-nature-020",
+  "nameKo": "인동덩굴",
+  "nameEn": "Honeysuckle",
+  "category": "nature",
+  "regions": [
+    "forest"
+  ],
+  "image": "library/honeysuckle/base.png",
+  "width": 73,
+  "height": 68,
+  "pivot": [
+    36,
+    63
+  ],
+  "animations": [
+    {
+      "name": "wind",
+      "frames": [
+        "library/honeysuckle/wind/0.png",
+        "library/honeysuckle/wind/1.png",
+        "library/honeysuckle/wind/2.png",
+        "library/honeysuckle/wind/3.png",
+        "library/honeysuckle/wind/4.png",
+        "library/honeysuckle/wind/5.png",
+        "library/honeysuckle/wind/6.png",
+        "library/honeysuckle/wind/7.png",
+        "library/honeysuckle/wind/8.png",
+        "library/honeysuckle/wind/9.png",
+        "library/honeysuckle/wind/10.png",
+        "library/honeysuckle/wind/11.png",
+        "library/honeysuckle/wind/12.png",
+        "library/honeysuckle/wind/13.png",
+        "library/honeysuckle/wind/14.png",
+        "library/honeysuckle/wind/15.png",
+        "library/honeysuckle/wind/16.png",
+        "library/honeysuckle/wind/17.png",
+        "library/honeysuckle/wind/18.png",
+        "library/honeysuckle/wind/19.png"
+      ],
+      "durationsMs": [
+        433,
+        113,
+        170,
+        219,
+        228,
+        228,
+        228,
+        228,
+        228,
+        227,
+        228,
+        228,
+        228,
+        228,
+        227,
+        228,
+        228,
+        219,
+        171,
+        113
+      ],
+      "loop": true,
+      "sheet": "library/honeysuckle/wind-sheet.png",
+      "rig": "library/honeysuckle/source/wind-rig.json"
+    }
+  ],
+  "variants": [],
+  "editable": [
+    "library/honeysuckle/source/shadow-ink.png",
+    "library/honeysuckle/source/body-color.png",
+    "library/honeysuckle/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

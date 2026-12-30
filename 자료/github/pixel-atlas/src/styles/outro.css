@@ -1,0 +1,734 @@
+/* ===== 08 OUTRO =====
+ * One box that should fit the window without scrolling on a laptop. Sizes come from the
+ * --o-* properties: roomy by default, one step down when the window is under 840px tall,
+ * another for short laptop screens. Cards run three across from 1000px, two across below, one on phones.
+ */
+.ch-outro {
+  --o-ink: #111b32;
+  background: #f4ecd8;
+  color: var(--o-ink);
+  display: grid;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  place-items: center;
+  /* clear of the top bar, and of the keyboard hint in the bottom-left corner */
+  padding: 68px 16px 46px;
+}
+.outro-rain {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.outro-rain img {
+  position: absolute;
+  width: 48px;
+  height: 48px;
+  image-rendering: pixelated;
+  opacity: 0.9;
+}
+.outro-box {
+  --o-pad: 18px 24px;
+  --o-gap: 10px;
+  --o-card-pad: 12px;
+  --o-text: 14px;
+  --o-well: 112px;
+  --o-sprite: 96px;
+  --o-tile: 32px;
+  position: relative;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  grid-template-areas:
+    'eyebrow eyebrow eyebrow'
+    'title intro intro'
+    'cards cards cards'
+    'rights rights rights'
+    'links links back';
+  align-items: center;
+  gap: var(--o-gap) 18px;
+  background: #f4ecd8;
+  border: 4px solid var(--o-ink);
+  box-shadow: 10px 10px 0 var(--o-ink);
+  padding: var(--o-pad);
+  width: 100%;
+  max-width: 1160px;
+  max-height: 100%;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  touch-action: pan-x pan-y;
+}
+.outro-box::-webkit-scrollbar {
+  width: 12px;
+}
+.outro-box::-webkit-scrollbar-track {
+  background: repeating-conic-gradient(rgb(21 18 28 / 0.28) 0 25%, transparent 0 50%) 0 0 / 4px 4px;
+}
+.outro-box::-webkit-scrollbar-thumb {
+  background: #15121c;
+  box-shadow:
+    inset 2px 2px 0 #f4ecd8,
+    inset -2px -2px 0 #f4ecd8;
+}
+@supports not selector(::-webkit-scrollbar) {
+  .outro-box {
+    scrollbar-width: thin;
+    scrollbar-color: #15121c #e2d8c0;
+  }
+}
+.outro-box .eyebrow {
+  grid-area: eyebrow;
+  color: #514c60;
+  font-size: 12px;
+  line-height: 1.3;
+}
+.ch-outro .outro-box h2 {
+  grid-area: title;
+  align-self: baseline;
+  font-size: clamp(36px, 3.4vw, 48px);
+  margin: 0;
+  text-wrap: balance;
+}
+.outro-box .outro-intro {
+  grid-area: intro;
+  align-self: center;
+  font-size: 15px;
+  line-height: 1.5;
+  max-width: none;
+  text-wrap: pretty;
+}
+.outro-cards {
+  grid-area: cards;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--o-gap);
+}
+.outro-card {
+  min-width: 0;
+  position: relative;
+  border: 3px solid var(--o-ink);
+  overflow-wrap: anywhere;
+  padding: var(--o-card-pad);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: var(--o-text);
+  line-height: 1.55;
+  text-wrap: pretty;
+  transition:
+    transform 0.12s steps(2),
+    box-shadow 0.12s steps(2);
+}
+.outro-card:hover,
+.outro-card:focus-within {
+  transform: translate(-3px, -3px);
+  box-shadow: 4px 4px 0 #15121c;
+}
+.outro-card-head {
+  background: var(--o-ink);
+  color: #f4ecd8;
+  margin: calc(-1 * var(--o-card-pad)) calc(-1 * var(--o-card-pad)) 0;
+  padding: 4px var(--o-card-pad) 6px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.outro-card-head h3 {
+  font-size: 16px;
+  line-height: 1.25;
+  color: inherit;
+}
+.outro-kicker {
+  font-size: 12px;
+  line-height: 1;
+  color: var(--gold);
+}
+.outro-example,
+.outro-kits {
+  border: 0;
+  border-top: 2px dashed #b8ae99;
+  padding-top: 8px;
+  background: none;
+  font-size: 14px;
+  line-height: 1.4;
+  text-align: left;
+}
+.outro-kits {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  align-items: baseline;
+}
+.outro-example,
+.outro-kits a {
+  color: var(--o-ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+.outro-example:hover,
+.outro-kits a:hover {
+  background: var(--gold);
+}
+.outro-box .chip[aria-pressed='true'] {
+  border-color: var(--o-ink);
+  box-shadow: inset 0 -3px #d69a27;
+}
+.outro-box .outro-card p {
+  max-width: none;
+  font-size: var(--o-text);
+  line-height: 1.55;
+}
+.outro-card-content {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 12px;
+  align-items: center;
+}
+.outro-card-copy {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+.outro-card-copy .chip {
+  margin-top: auto;
+  max-width: 100%;
+  text-align: left;
+}
+.outro-sprite {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: var(--o-well);
+  height: var(--o-well);
+  border: 3px solid #15121c;
+  background: #15121c;
+  cursor: pointer;
+}
+.outro-sprite img {
+  width: var(--o-sprite);
+  height: var(--o-sprite);
+  image-rendering: pixelated;
+}
+.outro-sheet {
+  flex: none;
+  display: grid;
+  grid-template-columns: repeat(4, var(--o-tile));
+  grid-template-rows: repeat(4, var(--o-tile));
+  width: calc(var(--o-tile) * 4);
+  height: calc(var(--o-tile) * 4);
+  background: #15121c;
+}
+.outro-sheet img {
+  width: var(--o-tile);
+  height: var(--o-tile);
+  image-rendering: pixelated;
+}
+.outro-formats {
+  display: flex;
+  gap: 8px;
+}
+.outro-box:focus-visible {
+  outline: 3px solid #15121c;
+  outline-offset: 3px;
+}
+.outro-box :focus-visible {
+  outline-color: #15121c;
+}
+.outro-code {
+  align-self: stretch;
+  min-width: 0;
+  max-width: 100%;
+  background: var(--o-ink);
+  color: var(--gold);
+  font:
+    12px / 1.4 ui-monospace,
+    Consolas,
+    monospace;
+  padding: 6px 9px;
+  margin: 0;
+  overflow-x: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  user-select: text;
+  tab-size: 2;
+}
+.outro-code code {
+  font: inherit;
+}
+.outro-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 14px;
+  font-size: 13px;
+}
+.outro-copied {
+  position: absolute;
+  right: 4px;
+  top: 2px;
+  background: var(--gold);
+  color: var(--o-ink);
+  padding: 2px 8px;
+  font: 13px / 1.4 var(--sans);
+  pointer-events: none;
+  opacity: 0;
+}
+.outro-copied.is-visible {
+  opacity: 1;
+}
+.outro-box .outro-links {
+  grid-area: links;
+  margin: 0;
+}
+.outro-search {
+  grid-area: back;
+  justify-self: end;
+  /* its gold shadow needs room inside the scroll box */
+  margin: 0 6px 6px 0;
+  font-size: 14px;
+  background: #15121c;
+  color: var(--gold);
+  border: 0;
+  padding: 10px 16px;
+  cursor: pointer;
+  box-shadow: 4px 4px 0 var(--gold);
+}
+.outro-search:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0 var(--gold);
+}
+
+/* ---------- under 840px tall: one size down, so a 760px window needs no scrolling ---------- */
+@media (max-height: 839px) {
+  .outro-box {
+    --o-pad: 18px 22px;
+    --o-gap: 10px;
+    --o-card-pad: 12px;
+    --o-text: 13px;
+    --o-well: 96px;
+    --o-sprite: 80px;
+    --o-tile: 24px;
+  }
+  .ch-outro .outro-box h2 {
+    font-size: clamp(30px, 3.2vw, 36px);
+  }
+  .outro-box .outro-intro {
+    font-size: 14px;
+  }
+  .outro-card-content {
+    gap: 10px;
+  }
+}
+@media (max-height: 680px), (min-width: 1000px) and (max-height: 815px) {
+  .ch-outro {
+    padding-top: 62px;
+    padding-bottom: 50px;
+  }
+  .outro-box {
+    --o-pad: 12px 18px;
+    --o-gap: 8px;
+    --o-card-pad: 10px;
+    box-shadow: 6px 6px 0 #15121c;
+  }
+  .ch-outro .outro-box h2 {
+    font-size: 30px;
+  }
+  .outro-card,
+  .outro-card.is-all {
+    row-gap: 6px;
+  }
+}
+
+@media (min-width: 1000px) and (max-height: 859px) {
+  .outro-card-head {
+    padding-block: 2px 4px;
+  }
+  .outro-box .chip {
+    padding: 5px 8px;
+  }
+  .outro-box .outro-code {
+    padding: 5px 8px;
+    line-height: 1.35;
+  }
+  .outro-box [data-guide-panel]:not([hidden]) {
+    gap: 6px;
+  }
+}
+
+/* ---------- under 1000px wide: two columns, in source order ---------- */
+@media (max-width: 999px) {
+  .outro-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-flow: row;
+  }
+}
+@media (max-width: 820px) {
+  /* no keyboard hint down here, and the top bar is 50px */
+  .ch-outro {
+    padding: 58px 12px 22px;
+  }
+  .outro-box {
+    --o-pad: 14px 16px;
+    --o-well: 64px;
+    --o-sprite: 48px;
+    --o-tile: 24px;
+    column-gap: 12px;
+    box-shadow: 8px 8px 0 #15121c;
+  }
+  .outro-box .chip {
+    min-height: 40px;
+    font-size: 14px;
+  }
+  .outro-example,
+  .outro-kits a {
+    padding-block: 10px;
+  }
+  .outro-code {
+    font-size: 13px;
+  }
+}
+/* a short landscape window: the sheet drops to actual size, which is what buys the most height */
+@media (min-width: 640px) and (max-width: 820px) and (max-height: 700px) and (orientation: landscape) {
+  .outro-box {
+    --o-tile: 16px;
+  }
+}
+
+/* ---------- phone: one column, and the box scrolls ---------- */
+@media (max-width: 820px) and (orientation: portrait), (max-width: 639px) {
+  .outro-box {
+    --o-pad: 20px 18px;
+    --o-gap: 12px;
+    --o-card-pad: 14px;
+    --o-text: 14px;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      'eyebrow'
+      'title'
+      'intro'
+      'cards'
+      'rights'
+      'links'
+      'back';
+  }
+  .outro-box .eyebrow {
+    display: block;
+  }
+  .ch-outro .outro-box h2 {
+    font-size: 36px;
+  }
+  .outro-cards {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .outro-search {
+    justify-self: start;
+  }
+}
+@media (max-width: 380px) {
+  .outro-box {
+    --o-pad: 16px 10px;
+    --o-card-pad: 10px;
+    --o-tile: 16px;
+  }
+  .ch-outro .outro-box h2 {
+    font-size: 30px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .outro-card,
+  .outro-box .chip {
+    transition: none;
+  }
+  .outro-card:hover,
+  .outro-card:focus-within,
+  .outro-box .chip:hover,
+  .outro-search:hover {
+    transform: none;
+  }
+}
+
+.outro-command {
+  display: flex;
+  align-items: stretch;
+  gap: 8px;
+  min-width: 0;
+}
+.outro-command .outro-code {
+  flex: 1;
+}
+.outro-command .chip {
+  flex: none;
+}
+
+[data-guide-panel]:not([hidden]) {
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+}
+.outro-guide .outro-formats {
+  flex-wrap: wrap;
+}
+.outro-setup summary {
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.outro-setup p {
+  margin-block: 6px;
+}
+.outro-guide > a {
+  margin-top: auto;
+  align-self: flex-start;
+  font: 16px var(--pixel);
+}
+.outro-guide a {
+  color: #322546;
+  text-underline-offset: 3px;
+}
+.outro-guide a:hover {
+  background: #15121c;
+  color: var(--gold);
+}
+.outro-copied:not(.is-visible) {
+  display: none;
+}
+
+/* Preview the editor's three picks on the actual sample background. */
+.is-aseprite {
+  grid-column: span 2;
+}
+.is-aseprite .outro-card-head h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #98ffdf;
+}
+.is-aseprite .outro-card-head img {
+  image-rendering: pixelated;
+}
+.vault-demo {
+  display: grid;
+  grid-template-columns: min(41%, 288px) 1fr;
+  gap: clamp(12px, 1.4vw, 24px);
+  align-items: center;
+  flex: 1;
+  min-width: 0;
+}
+.vault-scene,
+.vault-picks i {
+  image-rendering: pixelated;
+  background-size: 400% 100%;
+  background-position-x: calc(var(--pick, 1) * 100% / 3);
+  background-repeat: no-repeat;
+}
+.vault-scene {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  background-color: #191628;
+  background-image: url('/aseprite-shots/vault-scenes.png');
+  outline: 3px solid var(--o-ink);
+  outline-offset: -3px;
+}
+.vault-use {
+  display: grid;
+  min-width: 0;
+  gap: 12px;
+}
+.vault-picks,
+.vault-links {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.vault-picks button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1 0 auto;
+  gap: 6px;
+  padding: 4px;
+  min-height: 44px;
+  background: #23263c;
+  color: #fff7e5;
+  border: 2px solid var(--o-ink);
+  font-size: 14px;
+  cursor: pointer;
+}
+.vault-picks i {
+  width: 32px;
+  height: 32px;
+  background-image: url('/aseprite-shots/vault-picks.png');
+}
+.vault-picks button[aria-pressed='true'] {
+  background: #284254;
+  color: var(--gold);
+  box-shadow: inset 0 0 0 2px var(--gold);
+}
+.vault-picks button:hover {
+  background: #414765;
+}
+.vault-links {
+  gap: 8px 14px;
+}
+.outro-ase {
+  display: inline-block;
+  color: var(--o-ink);
+  padding: 7px 10px;
+  background: var(--gold);
+  border: 2px solid;
+  text-decoration: none;
+  line-height: 1.2;
+  font-size: 15px;
+}
+.outro-ase::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+.vault-download,
+.vault-picks {
+  position: relative;
+  z-index: 1;
+}
+.vault-download {
+  color: var(--o-ink);
+  font-size: 14px;
+  text-underline-offset: 4px;
+}
+.outro-ase:hover,
+.outro-ase:focus-visible {
+  background: #98ffdf;
+}
+.vault-download:hover {
+  background: var(--gold);
+}
+.outro-rights {
+  grid-area: rights;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 14px;
+  line-height: 1.45;
+  font-size: 13px;
+  color: #4a4458;
+  border-top: 2px dashed #b8ae99;
+  padding-top: 8px;
+}
+.outro-rights span {
+  flex: 1 1 230px;
+}
+.outro-rights button,
+.outro-licence button {
+  padding: 0;
+  background: none;
+  color: var(--o-ink);
+  font-size: 15px;
+  border: 0;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+.outro-rights button::after {
+  content: ' +';
+}
+.outro-rights button:hover {
+  background: var(--gold);
+}
+.outro-licence {
+  width: min(530px, 92vw);
+  margin: auto;
+  border: 3px solid var(--o-ink);
+  color: var(--o-ink);
+  background: #f4ecd8;
+  padding: 20px;
+  line-height: 1.5;
+  font-size: 15px;
+  max-height: 86svh;
+}
+.outro-licence::backdrop {
+  background: #080919c9;
+}
+.outro-licence .outro-card-head {
+  margin: -20px -20px 16px;
+  padding: 10px 16px;
+}
+.outro-licence button {
+  color: var(--gold);
+  padding: 5px;
+}
+.outro-licence ul {
+  padding-left: 18px;
+}
+.outro-licence li,
+.outro-licence .outro-actions {
+  margin-top: 10px;
+}
+@media (max-width: 999px) {
+  .is-aseprite,
+  .outro-card.is-one,
+  .outro-guide {
+    grid-column: 1 / -1;
+  }
+}
+@media (min-width: 1000px) and (max-height: 839px) {
+  .vault-demo {
+    grid-template-columns: min(36%, 240px) 1fr;
+  }
+  .vault-use {
+    gap: 8px;
+  }
+}
+@media (max-width: 639px) {
+  .vault-demo {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+  .vault-picks {
+    gap: 4px;
+  }
+  .vault-picks button {
+    gap: 3px;
+    padding: 4px 2px;
+    font-size: 13px;
+  }
+  .vault-links {
+    gap: 8px;
+  }
+  .outro-rights button {
+    min-height: 40px;
+  }
+}
+
+@media (min-width: 1000px) and (max-height: 919px) {
+  .outro-box .eyebrow {
+    display: none;
+  }
+}
+@media (min-width: 1000px) and (max-height: 860px) {
+  .outro-box {
+    --o-pad: 12px 18px;
+    --o-gap: 8px;
+  }
+  .outro-box .outro-card p {
+    line-height: 1.4;
+  }
+}
+@media (min-width: 1000px) and (max-height: 739px) {
+  .ch-outro .outro-box {
+    --o-pad: 9px 14px;
+    --o-gap: 6px;
+  }
+  .vault-demo {
+    grid-template-columns: min(36%, 222px) 1fr;
+  }
+  .outro-box .outro-rights {
+    padding-top: 4px;
+  }
+  .outro-box .outro-search {
+    padding: 7px 12px;
+  }
+}

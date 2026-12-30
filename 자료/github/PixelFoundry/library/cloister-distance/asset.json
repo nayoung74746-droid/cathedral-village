@@ -1,0 +1,43 @@
+{
+  "id": "cloister-distance",
+  "planId": "planned-backgrounds-010",
+  "nameKo": "유적 회랑 원경",
+  "nameEn": "Distant Ruin Arcade",
+  "category": "backgrounds",
+  "regions": [
+    "ruins"
+  ],
+  "image": "library/cloister-distance/base.png",
+  "animations": [],
+  "variants": [],
+  "licenseStatus": "CC0-1.0",
+  "width": 480,
+  "height": 240,
+  "pivot": [
+    0,
+    0
+  ],
+  "editable": [
+    "library/cloister-distance/source/distance.png",
+    "library/cloister-distance/source/midground.png",
+    "library/cloister-distance/source/foreground.png"
+  ],
+  "parallax": [
+    {
+      "image": "library/cloister-distance/source/distance.png",
+      "scrollFactor": 0.14
+    },
+    {
+      "image": "library/cloister-distance/source/midground.png",
+      "scrollFactor": 0.36
+    },
+    {
+      "image": "library/cloister-distance/source/foreground.png",
+      "scrollFactor": 0.68
+    }
+  ],
+  "method": "Native cluster sampling, indexed color art, contrast-traced depth masks with occlusion extension",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

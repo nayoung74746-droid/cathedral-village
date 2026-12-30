@@ -1,0 +1,155 @@
+{
+  "id": "character-dossier",
+  "planId": "planned-ui-005",
+  "nameKo": "인물 정보판",
+  "nameEn": "Character Dossier",
+  "category": "ui",
+  "regions": [
+    "workshop",
+    "residential"
+  ],
+  "width": 144,
+  "height": 92,
+  "pivot": [
+    0,
+    0
+  ],
+  "image": "library/character-dossier/base.png",
+  "animations": [],
+  "variants": [
+    "library/character-dossier/states/focused.png",
+    "library/character-dossier/states/disabled.png"
+  ],
+  "transitions": [],
+  "editable": [
+    "library/character-dossier/source/backplate.png",
+    "library/character-dossier/source/controls.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "components": {
+    "portrait-mount": {
+      "image": "library/character-dossier/parts/portrait-mount.png",
+      "width": 50,
+      "height": 62,
+      "positions": [
+        [
+          9,
+          12
+        ]
+      ]
+    },
+    "portrait": {
+      "image": "library/character-dossier/parts/portrait.png",
+      "width": 42,
+      "height": 44,
+      "positions": [
+        [
+          13,
+          18
+        ]
+      ]
+    },
+    "stat-0-track": {
+      "image": "library/character-dossier/parts/stat-0-track.png",
+      "width": 62,
+      "height": 8,
+      "positions": [
+        [
+          68,
+          37
+        ]
+      ]
+    },
+    "stat-1-track": {
+      "image": "library/character-dossier/parts/stat-1-track.png",
+      "width": 62,
+      "height": 8,
+      "positions": [
+        [
+          68,
+          50
+        ]
+      ]
+    },
+    "stat-2-track": {
+      "image": "library/character-dossier/parts/stat-2-track.png",
+      "width": 62,
+      "height": 8,
+      "positions": [
+        [
+          68,
+          63
+        ]
+      ]
+    }
+  },
+  "textAreas": {
+    "name": [
+      67,
+      13,
+      67,
+      11
+    ],
+    "biography": [
+      12,
+      78,
+      119,
+      8
+    ]
+  },
+  "slots": {},
+  "scalableFrame": {
+    "image": "library/character-dossier/parts/scalable-frame.png",
+    "nineSlice": {
+      "left": 7,
+      "top": 7,
+      "right": 7,
+      "bottom": 7
+    },
+    "tileCenter": true
+  },
+  "meters": {
+    "stat-0": {
+      "track": "stat-0-track",
+      "fill": "library/character-dossier/parts/stat-0-fill.png",
+      "rect": [
+        71,
+        39,
+        56,
+        3
+      ],
+      "axis": "x"
+    },
+    "stat-1": {
+      "track": "stat-1-track",
+      "fill": "library/character-dossier/parts/stat-1-fill.png",
+      "rect": [
+        71,
+        52,
+        56,
+        3
+      ],
+      "axis": "x"
+    },
+    "stat-2": {
+      "track": "stat-2-track",
+      "fill": "library/character-dossier/parts/stat-2-fill.png",
+      "rect": [
+        71,
+        65,
+        56,
+        3
+      ],
+      "axis": "x"
+    }
+  },
+  "states": {
+    "normal": "library/character-dossier/base.png",
+    "focused": "library/character-dossier/states/focused.png",
+    "disabled": "library/character-dossier/states/disabled.png"
+  },
+  "method": "Native nine-slice materials and silhouettes, individually registered ornaments, separately addressable controls and localized text bounds",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

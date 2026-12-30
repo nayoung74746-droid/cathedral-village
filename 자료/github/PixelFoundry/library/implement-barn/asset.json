@@ -1,0 +1,36 @@
+{
+  "id": "implement-barn",
+  "planId": "planned-buildings-002",
+  "nameKo": "농기구 헛간",
+  "nameEn": "Implement Barn",
+  "category": "buildings",
+  "regions": [
+    "farm"
+  ],
+  "image": "library/implement-barn/base.png",
+  "width": 186,
+  "height": 96,
+  "pivot": [
+    93,
+    94
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/implement-barn/source/shadow-ink.png",
+    "library/implement-barn/source/body-color.png",
+    "library/implement-barn/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -80,
+    -13,
+    159,
+    13
+  ],
+  "shadow": "library/implement-barn/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

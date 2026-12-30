@@ -1,0 +1,115 @@
+{
+  "id": "world-map-frame",
+  "planId": "planned-ui-012",
+  "nameKo": "세계지도 프레임",
+  "nameEn": "World Map Frame",
+  "category": "ui",
+  "regions": [
+    "village",
+    "harbor",
+    "mountain"
+  ],
+  "width": 156,
+  "height": 104,
+  "pivot": [
+    0,
+    0
+  ],
+  "image": "library/world-map-frame/base.png",
+  "animations": [],
+  "variants": [
+    "library/world-map-frame/states/focused.png",
+    "library/world-map-frame/states/disabled.png"
+  ],
+  "transitions": [],
+  "editable": [
+    "library/world-map-frame/source/backplate.png",
+    "library/world-map-frame/source/controls.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "components": {
+    "survey-map": {
+      "image": "library/world-map-frame/parts/survey-map.png",
+      "width": 138,
+      "height": 86,
+      "positions": [
+        [
+          9,
+          9
+        ]
+      ]
+    },
+    "compass": {
+      "image": "library/world-map-frame/parts/compass.png",
+      "width": 21,
+      "height": 20,
+      "positions": [
+        [
+          123,
+          11
+        ]
+      ]
+    },
+    "site-pin-0": {
+      "image": "library/world-map-frame/parts/site-pin-0.png",
+      "width": 7,
+      "height": 6,
+      "positions": [
+        [
+          43,
+          54
+        ]
+      ]
+    },
+    "site-pin-1": {
+      "image": "library/world-map-frame/parts/site-pin-1.png",
+      "width": 7,
+      "height": 6,
+      "positions": [
+        [
+          72,
+          53
+        ]
+      ]
+    },
+    "site-pin-2": {
+      "image": "library/world-map-frame/parts/site-pin-2.png",
+      "width": 7,
+      "height": 6,
+      "positions": [
+        [
+          106,
+          47
+        ]
+      ]
+    }
+  },
+  "textAreas": {
+    "location-caption": [
+      13,
+      85,
+      72,
+      6
+    ]
+  },
+  "slots": {},
+  "scalableFrame": {
+    "image": "library/world-map-frame/parts/scalable-frame.png",
+    "nineSlice": {
+      "left": 7,
+      "top": 7,
+      "right": 7,
+      "bottom": 7
+    },
+    "tileCenter": true
+  },
+  "states": {
+    "normal": "library/world-map-frame/base.png",
+    "focused": "library/world-map-frame/states/focused.png",
+    "disabled": "library/world-map-frame/states/disabled.png"
+  },
+  "method": "Native nine-slice materials and silhouettes, individually registered ornaments, separately addressable controls and localized text bounds",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

@@ -1,0 +1,578 @@
+{
+  "id": "alpine-guide",
+  "planId": "planned-characters-026",
+  "nameKo": "산악 안내인",
+  "nameEn": "Alpine Guide",
+  "category": "characters",
+  "regions": [
+    "snowfield"
+  ],
+  "image": "library/alpine-guide/base.png",
+  "width": 64,
+  "height": 64,
+  "pivot": [
+    32,
+    61
+  ],
+  "animations": [
+    {
+      "name": "walk-s",
+      "frames": [
+        "library/alpine-guide/walk-s/0.png",
+        "library/alpine-guide/walk-s/1.png",
+        "library/alpine-guide/walk-s/2.png",
+        "library/alpine-guide/walk-s/3.png",
+        "library/alpine-guide/walk-s/4.png",
+        "library/alpine-guide/walk-s/5.png",
+        "library/alpine-guide/walk-s/6.png",
+        "library/alpine-guide/walk-s/7.png"
+      ],
+      "durationsMs": [
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle",
+      "frames": [
+        "library/alpine-guide/idle/0.png",
+        "library/alpine-guide/idle/1.png",
+        "library/alpine-guide/idle/2.png",
+        "library/alpine-guide/idle/3.png",
+        "library/alpine-guide/idle/4.png",
+        "library/alpine-guide/idle/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-se",
+      "frames": [
+        "library/alpine-guide/walk-se/0.png",
+        "library/alpine-guide/walk-se/1.png",
+        "library/alpine-guide/walk-se/2.png",
+        "library/alpine-guide/walk-se/3.png",
+        "library/alpine-guide/walk-se/4.png",
+        "library/alpine-guide/walk-se/5.png",
+        "library/alpine-guide/walk-se/6.png",
+        "library/alpine-guide/walk-se/7.png"
+      ],
+      "durationsMs": [
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-se",
+      "frames": [
+        "library/alpine-guide/idle-se/0.png",
+        "library/alpine-guide/idle-se/1.png",
+        "library/alpine-guide/idle-se/2.png",
+        "library/alpine-guide/idle-se/3.png",
+        "library/alpine-guide/idle-se/4.png",
+        "library/alpine-guide/idle-se/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-e",
+      "frames": [
+        "library/alpine-guide/walk-e/0.png",
+        "library/alpine-guide/walk-e/1.png",
+        "library/alpine-guide/walk-e/2.png",
+        "library/alpine-guide/walk-e/3.png",
+        "library/alpine-guide/walk-e/4.png",
+        "library/alpine-guide/walk-e/5.png",
+        "library/alpine-guide/walk-e/6.png",
+        "library/alpine-guide/walk-e/7.png"
+      ],
+      "durationsMs": [
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-e",
+      "frames": [
+        "library/alpine-guide/idle-e/0.png",
+        "library/alpine-guide/idle-e/1.png",
+        "library/alpine-guide/idle-e/2.png",
+        "library/alpine-guide/idle-e/3.png",
+        "library/alpine-guide/idle-e/4.png",
+        "library/alpine-guide/idle-e/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-ne",
+      "frames": [
+        "library/alpine-guide/walk-ne/0.png",
+        "library/alpine-guide/walk-ne/1.png",
+        "library/alpine-guide/walk-ne/2.png",
+        "library/alpine-guide/walk-ne/3.png",
+        "library/alpine-guide/walk-ne/4.png",
+        "library/alpine-guide/walk-ne/5.png",
+        "library/alpine-guide/walk-ne/6.png",
+        "library/alpine-guide/walk-ne/7.png"
+      ],
+      "durationsMs": [
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-ne",
+      "frames": [
+        "library/alpine-guide/idle-ne/0.png",
+        "library/alpine-guide/idle-ne/1.png",
+        "library/alpine-guide/idle-ne/2.png",
+        "library/alpine-guide/idle-ne/3.png",
+        "library/alpine-guide/idle-ne/4.png",
+        "library/alpine-guide/idle-ne/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-n",
+      "frames": [
+        "library/alpine-guide/walk-n/0.png",
+        "library/alpine-guide/walk-n/1.png",
+        "library/alpine-guide/walk-n/2.png",
+        "library/alpine-guide/walk-n/3.png",
+        "library/alpine-guide/walk-n/4.png",
+        "library/alpine-guide/walk-n/5.png",
+        "library/alpine-guide/walk-n/6.png",
+        "library/alpine-guide/walk-n/7.png"
+      ],
+      "durationsMs": [
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-n",
+      "frames": [
+        "library/alpine-guide/idle-n/0.png",
+        "library/alpine-guide/idle-n/1.png",
+        "library/alpine-guide/idle-n/2.png",
+        "library/alpine-guide/idle-n/3.png",
+        "library/alpine-guide/idle-n/4.png",
+        "library/alpine-guide/idle-n/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-nw",
+      "frames": [
+        "library/alpine-guide/walk-nw/0.png",
+        "library/alpine-guide/walk-nw/1.png",
+        "library/alpine-guide/walk-nw/2.png",
+        "library/alpine-guide/walk-nw/3.png",
+        "library/alpine-guide/walk-nw/4.png",
+        "library/alpine-guide/walk-nw/5.png",
+        "library/alpine-guide/walk-nw/6.png",
+        "library/alpine-guide/walk-nw/7.png"
+      ],
+      "durationsMs": [
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-nw",
+      "frames": [
+        "library/alpine-guide/idle-nw/0.png",
+        "library/alpine-guide/idle-nw/1.png",
+        "library/alpine-guide/idle-nw/2.png",
+        "library/alpine-guide/idle-nw/3.png",
+        "library/alpine-guide/idle-nw/4.png",
+        "library/alpine-guide/idle-nw/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-w",
+      "frames": [
+        "library/alpine-guide/walk-w/0.png",
+        "library/alpine-guide/walk-w/1.png",
+        "library/alpine-guide/walk-w/2.png",
+        "library/alpine-guide/walk-w/3.png",
+        "library/alpine-guide/walk-w/4.png",
+        "library/alpine-guide/walk-w/5.png",
+        "library/alpine-guide/walk-w/6.png",
+        "library/alpine-guide/walk-w/7.png"
+      ],
+      "durationsMs": [
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-w",
+      "frames": [
+        "library/alpine-guide/idle-w/0.png",
+        "library/alpine-guide/idle-w/1.png",
+        "library/alpine-guide/idle-w/2.png",
+        "library/alpine-guide/idle-w/3.png",
+        "library/alpine-guide/idle-w/4.png",
+        "library/alpine-guide/idle-w/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-sw",
+      "frames": [
+        "library/alpine-guide/walk-sw/0.png",
+        "library/alpine-guide/walk-sw/1.png",
+        "library/alpine-guide/walk-sw/2.png",
+        "library/alpine-guide/walk-sw/3.png",
+        "library/alpine-guide/walk-sw/4.png",
+        "library/alpine-guide/walk-sw/5.png",
+        "library/alpine-guide/walk-sw/6.png",
+        "library/alpine-guide/walk-sw/7.png"
+      ],
+      "durationsMs": [
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-sw",
+      "frames": [
+        "library/alpine-guide/idle-sw/0.png",
+        "library/alpine-guide/idle-sw/1.png",
+        "library/alpine-guide/idle-sw/2.png",
+        "library/alpine-guide/idle-sw/3.png",
+        "library/alpine-guide/idle-sw/4.png",
+        "library/alpine-guide/idle-sw/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "talk",
+      "frames": [
+        "library/alpine-guide/talk/0.png",
+        "library/alpine-guide/talk/1.png",
+        "library/alpine-guide/talk/2.png",
+        "library/alpine-guide/talk/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": true
+    },
+    {
+      "name": "sit",
+      "frames": [
+        "library/alpine-guide/sit/0.png",
+        "library/alpine-guide/sit/1.png",
+        "library/alpine-guide/sit/2.png",
+        "library/alpine-guide/sit/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": false
+    },
+    {
+      "name": "wave",
+      "frames": [
+        "library/alpine-guide/wave/0.png",
+        "library/alpine-guide/wave/1.png",
+        "library/alpine-guide/wave/2.png",
+        "library/alpine-guide/wave/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": false
+    },
+    {
+      "name": "carry",
+      "frames": [
+        "library/alpine-guide/carry/0.png",
+        "library/alpine-guide/carry/1.png",
+        "library/alpine-guide/carry/2.png",
+        "library/alpine-guide/carry/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": false
+    },
+    {
+      "name": "belay",
+      "frames": [
+        "library/alpine-guide/belay/0.png",
+        "library/alpine-guide/belay/1.png",
+        "library/alpine-guide/belay/2.png",
+        "library/alpine-guide/belay/3.png"
+      ],
+      "durationsMs": [
+        190,
+        160,
+        210,
+        190
+      ],
+      "loop": false
+    }
+  ],
+  "variants": [
+    "library/alpine-guide/facing/se.png",
+    "library/alpine-guide/facing/e.png",
+    "library/alpine-guide/facing/ne.png",
+    "library/alpine-guide/facing/n.png",
+    "library/alpine-guide/facing/nw.png",
+    "library/alpine-guide/facing/w.png",
+    "library/alpine-guide/facing/sw.png"
+  ],
+  "editable": [
+    "library/alpine-guide/source/far-arm.png",
+    "library/alpine-guide/source/far-leg.png",
+    "library/alpine-guide/source/near-leg.png",
+    "library/alpine-guide/source/coat.png",
+    "library/alpine-guide/source/near-arm.png",
+    "library/alpine-guide/source/head.png",
+    "library/alpine-guide/source/facing-hair-and-headwear.png",
+    "library/alpine-guide/source/facing-face.png",
+    "library/alpine-guide/source/facing-upper-garment.png",
+    "library/alpine-guide/source/facing-sleeves-and-hands.png",
+    "library/alpine-guide/source/facing-lower-garment.png",
+    "library/alpine-guide/source/facing-footwear.png",
+    "library/alpine-guide/source/idle-poses.png",
+    "library/alpine-guide/source/gesture-talk.png",
+    "library/alpine-guide/source/gesture-sit.png",
+    "library/alpine-guide/source/gesture-wave.png",
+    "library/alpine-guide/source/gesture-carry.png",
+    "library/alpine-guide/source/social-contour.png",
+    "library/alpine-guide/source/social-material.png",
+    "library/alpine-guide/source/social-light.png",
+    "library/alpine-guide/source/job-contour.png",
+    "library/alpine-guide/source/job-material.png",
+    "library/alpine-guide/source/job-light.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "facing": {
+    "s": "library/alpine-guide/facing/s.png",
+    "se": "library/alpine-guide/facing/se.png",
+    "e": "library/alpine-guide/facing/e.png",
+    "ne": "library/alpine-guide/facing/ne.png",
+    "n": "library/alpine-guide/facing/n.png",
+    "nw": "library/alpine-guide/facing/nw.png",
+    "w": "library/alpine-guide/facing/w.png",
+    "sw": "library/alpine-guide/facing/sw.png"
+  },
+  "walkDirections": [
+    "s",
+    "se",
+    "e",
+    "ne",
+    "n",
+    "nw",
+    "w",
+    "sw"
+  ],
+  "walkFrameCount": 8,
+  "stridePixels": 28,
+  "walkSheet": "library/alpine-guide/walk-sheet.png",
+  "directionalIdle": {
+    "s": "idle",
+    "se": "idle-se",
+    "e": "idle-e",
+    "ne": "idle-ne",
+    "n": "idle-n",
+    "nw": "idle-nw",
+    "w": "idle-w",
+    "sw": "idle-sw"
+  },
+  "roleAction": "belay",
+  "collisionRectRelativeToPivot": [
+    -5,
+    -5,
+    10,
+    6
+  ],
+  "method": "Original costume turnaround, segmented native joint poses and occupational key cels",
+  "playable": false,
+  "rig": {
+    "frameSize": [
+      64,
+      64
+    ],
+    "pivot": [
+      32,
+      61
+    ],
+    "directionOrder": [
+      "s",
+      "se",
+      "e",
+      "ne",
+      "n",
+      "nw",
+      "w",
+      "sw"
+    ],
+    "walkFrames": 8,
+    "contacts": [
+      0,
+      4
+    ],
+    "walkingLayerOrder": [
+      "far-arm",
+      "far-leg",
+      "near-leg",
+      "coat",
+      "near-arm",
+      "head"
+    ],
+    "idleColumns": 6,
+    "facingColumns": 8,
+    "heightPx": 54,
+    "bodyType": "tall",
+    "authoredFacingCount": 8,
+    "socialRows": [
+      "talk",
+      "sit",
+      "wave",
+      "carry"
+    ],
+    "socialFrameCount": 4
+  },
+  "shadow": "library/alpine-guide/shadow.png",
+  "sourceModel": "library/alpine-guide/source/model.json",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "lightning-snag",
+  "planId": "planned-nature-010",
+  "nameKo": "불탄 고목",
+  "nameEn": "Lightning Snag",
+  "category": "nature",
+  "regions": [
+    "ruins"
+  ],
+  "image": "library/lightning-snag/base.png",
+  "width": 91,
+  "height": 127,
+  "pivot": [
+    45,
+    122
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/lightning-snag/source/shadow-ink.png",
+    "library/lightning-snag/source/body-color.png",
+    "library/lightning-snag/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -31,
+    -12,
+    59,
+    12
+  ],
+  "shadow": "library/lightning-snag/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

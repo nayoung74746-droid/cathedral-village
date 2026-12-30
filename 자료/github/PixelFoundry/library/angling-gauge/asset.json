@@ -1,0 +1,105 @@
+{
+  "id": "angling-gauge",
+  "planId": "planned-ui-009",
+  "nameKo": "낚시 게이지",
+  "nameEn": "Angling Gauge",
+  "category": "ui",
+  "regions": [
+    "forest",
+    "harbor"
+  ],
+  "width": 114,
+  "height": 42,
+  "pivot": [
+    0,
+    0
+  ],
+  "image": "library/angling-gauge/base.png",
+  "animations": [],
+  "variants": [
+    "library/angling-gauge/states/focused.png",
+    "library/angling-gauge/states/disabled.png"
+  ],
+  "transitions": [],
+  "editable": [
+    "library/angling-gauge/source/backplate.png",
+    "library/angling-gauge/source/controls.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "components": {
+    "float-and-fish": {
+      "image": "library/angling-gauge/parts/float-and-fish.png",
+      "width": 28,
+      "height": 30,
+      "positions": [
+        [
+          5,
+          4
+        ]
+      ]
+    },
+    "tension-track": {
+      "image": "library/angling-gauge/parts/tension-track.png",
+      "width": 66,
+      "height": 12,
+      "positions": [
+        [
+          38,
+          21
+        ]
+      ]
+    },
+    "needle": {
+      "image": "library/angling-gauge/parts/needle.png",
+      "width": 7,
+      "height": 9,
+      "positions": [
+        [
+          76,
+          15
+        ]
+      ]
+    }
+  },
+  "textAreas": {
+    "tension": [
+      39,
+      6,
+      64,
+      7
+    ]
+  },
+  "slots": {},
+  "scalableFrame": {
+    "image": "library/angling-gauge/parts/scalable-frame.png",
+    "nineSlice": {
+      "left": 7,
+      "top": 7,
+      "right": 7,
+      "bottom": 7
+    },
+    "tileCenter": true
+  },
+  "meters": {
+    "tension": {
+      "track": "tension-track",
+      "fill": "library/angling-gauge/parts/tension-fill.png",
+      "rect": [
+        41,
+        23,
+        60,
+        7
+      ],
+      "axis": "x"
+    }
+  },
+  "states": {
+    "normal": "library/angling-gauge/base.png",
+    "focused": "library/angling-gauge/states/focused.png",
+    "disabled": "library/angling-gauge/states/disabled.png"
+  },
+  "method": "Native nine-slice materials and silhouettes, individually registered ornaments, separately addressable controls and localized text bounds",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

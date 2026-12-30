@@ -1,0 +1,78 @@
+{
+  "id": "evening-primrose",
+  "planId": "planned-nature-013",
+  "nameKo": "달맞이꽃",
+  "nameEn": "Evening Primrose",
+  "category": "nature",
+  "regions": [
+    "forest"
+  ],
+  "image": "library/evening-primrose/base.png",
+  "width": 55,
+  "height": 70,
+  "pivot": [
+    27,
+    65
+  ],
+  "animations": [
+    {
+      "name": "wind",
+      "frames": [
+        "library/evening-primrose/wind/0.png",
+        "library/evening-primrose/wind/1.png",
+        "library/evening-primrose/wind/2.png",
+        "library/evening-primrose/wind/3.png",
+        "library/evening-primrose/wind/4.png",
+        "library/evening-primrose/wind/5.png",
+        "library/evening-primrose/wind/6.png",
+        "library/evening-primrose/wind/7.png",
+        "library/evening-primrose/wind/8.png",
+        "library/evening-primrose/wind/9.png",
+        "library/evening-primrose/wind/10.png",
+        "library/evening-primrose/wind/11.png",
+        "library/evening-primrose/wind/12.png",
+        "library/evening-primrose/wind/13.png",
+        "library/evening-primrose/wind/14.png",
+        "library/evening-primrose/wind/15.png",
+        "library/evening-primrose/wind/16.png",
+        "library/evening-primrose/wind/17.png",
+        "library/evening-primrose/wind/18.png"
+      ],
+      "durationsMs": [
+        496,
+        131,
+        185,
+        212,
+        213,
+        212,
+        212,
+        212,
+        213,
+        212,
+        212,
+        213,
+        212,
+        212,
+        212,
+        213,
+        212,
+        185,
+        131
+      ],
+      "loop": true,
+      "sheet": "library/evening-primrose/wind-sheet.png",
+      "rig": "library/evening-primrose/source/wind-rig.json"
+    }
+  ],
+  "variants": [],
+  "editable": [
+    "library/evening-primrose/source/shadow-ink.png",
+    "library/evening-primrose/source/body-color.png",
+    "library/evening-primrose/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

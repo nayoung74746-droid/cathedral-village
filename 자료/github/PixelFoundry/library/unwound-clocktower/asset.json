@@ -1,0 +1,36 @@
+{
+  "id": "unwound-clocktower",
+  "planId": "planned-buildings-010",
+  "nameKo": "시계탑",
+  "nameEn": "Unwound Clocktower",
+  "category": "buildings",
+  "regions": [
+    "village"
+  ],
+  "image": "library/unwound-clocktower/base.png",
+  "width": 77,
+  "height": 227,
+  "pivot": [
+    38,
+    225
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/unwound-clocktower/source/shadow-ink.png",
+    "library/unwound-clocktower/source/body-color.png",
+    "library/unwound-clocktower/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -34,
+    -31,
+    69,
+    31
+  ],
+  "shadow": "library/unwound-clocktower/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

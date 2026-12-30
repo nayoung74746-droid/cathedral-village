@@ -1,0 +1,62 @@
+{
+  "id": "pickup-glints",
+  "planId": "planned-effects-032",
+  "nameKo": "획득 반짝임",
+  "nameEn": "Pickup Glints",
+  "category": "effects",
+  "regions": [
+    "farm",
+    "harbor",
+    "ruins"
+  ],
+  "width": 54,
+  "height": 46,
+  "pivot": [
+    27,
+    23
+  ],
+  "image": "library/pickup-glints/base.png",
+  "animations": [
+    {
+      "name": "release",
+      "frames": [
+        "library/pickup-glints/frames/00.png",
+        "library/pickup-glints/frames/01.png",
+        "library/pickup-glints/frames/02.png",
+        "library/pickup-glints/frames/03.png",
+        "library/pickup-glints/frames/04.png",
+        "library/pickup-glints/frames/05.png",
+        "library/pickup-glints/frames/06.png",
+        "library/pickup-glints/frames/07.png",
+        "library/pickup-glints/frames/08.png",
+        "library/pickup-glints/frames/09.png"
+      ],
+      "durationsMs": [
+        38,
+        42,
+        48,
+        55,
+        65,
+        74,
+        86,
+        92,
+        104,
+        112
+      ],
+      "loop": false,
+      "sheet": "library/pickup-glints/sheets/release.png"
+    }
+  ],
+  "variants": [],
+  "transitions": [],
+  "editable": [
+    "library/pickup-glints/source/key-cel.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "lightMask": "library/pickup-glints/source/light-mask.png",
+  "blendMode": "screen",
+  "method": "Original material-key cell, native clustered pigments and exposure chart with directional and component-specific animation",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

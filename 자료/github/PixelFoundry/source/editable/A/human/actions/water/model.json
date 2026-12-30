@@ -1,0 +1,33 @@
+{
+  "name": "water",
+  "facing": "e",
+  "frameSize": [
+    64,
+    64
+  ],
+  "pivot": [
+    32,
+    61
+  ],
+  "layers": [
+    "back-leg",
+    "front-leg",
+    "back-arm",
+    "coat",
+    "equipment",
+    "front-arm",
+    "head",
+    "effects"
+  ],
+  "durationsMs": [
+    110,
+    100,
+    100,
+    135,
+    190,
+    135,
+    105,
+    125
+  ],
+  "loop": false
+}

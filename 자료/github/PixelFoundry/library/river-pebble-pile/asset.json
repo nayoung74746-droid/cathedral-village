@@ -1,0 +1,36 @@
+{
+  "id": "river-pebble-pile",
+  "planId": "planned-nature-025",
+  "nameKo": "조약돌 더미",
+  "nameEn": "River Pebble Pile",
+  "category": "nature",
+  "regions": [
+    "forest"
+  ],
+  "image": "library/river-pebble-pile/base.png",
+  "width": 72,
+  "height": 40,
+  "pivot": [
+    36,
+    35
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/river-pebble-pile/source/shadow-ink.png",
+    "library/river-pebble-pile/source/body-color.png",
+    "library/river-pebble-pile/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -23,
+    -4,
+    49,
+    4
+  ],
+  "shadow": "library/river-pebble-pile/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

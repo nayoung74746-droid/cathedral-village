@@ -1,0 +1,43 @@
+{
+  "id": "valley-town",
+  "planId": "planned-backgrounds-003",
+  "nameKo": "골짜기 마을 전경",
+  "nameEn": "Town Across the Valley",
+  "category": "backgrounds",
+  "regions": [
+    "residential"
+  ],
+  "image": "library/valley-town/base.png",
+  "animations": [],
+  "variants": [],
+  "licenseStatus": "CC0-1.0",
+  "width": 480,
+  "height": 240,
+  "pivot": [
+    0,
+    0
+  ],
+  "editable": [
+    "library/valley-town/source/distance.png",
+    "library/valley-town/source/midground.png",
+    "library/valley-town/source/foreground.png"
+  ],
+  "parallax": [
+    {
+      "image": "library/valley-town/source/distance.png",
+      "scrollFactor": 0.14
+    },
+    {
+      "image": "library/valley-town/source/midground.png",
+      "scrollFactor": 0.36
+    },
+    {
+      "image": "library/valley-town/source/foreground.png",
+      "scrollFactor": 0.68
+    }
+  ],
+  "method": "Native cluster sampling, indexed color art, contrast-traced depth masks with occlusion extension",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

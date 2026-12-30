@@ -1,0 +1,140 @@
+{
+  "schema": "PixelFoundry branch rig 1",
+  "imageSize": [
+    57,
+    63
+  ],
+  "medium": "breeze",
+  "cycleMs": 4300,
+  "exposures": 24,
+  "pins": [
+    {
+      "path": [
+        [
+          25,
+          58
+        ],
+        [
+          25,
+          48
+        ]
+      ],
+      "radius": 2.0
+    },
+    {
+      "path": [
+        [
+          30,
+          58
+        ],
+        [
+          30,
+          52
+        ]
+      ],
+      "radius": 2.0
+    }
+  ],
+  "branches": [
+    {
+      "name": "tall indigo flower",
+      "path": [
+        [
+          24,
+          49
+        ],
+        [
+          20,
+          26
+        ],
+        [
+          14,
+          8
+        ]
+      ],
+      "radius": 8.0,
+      "degrees": 4.7,
+      "lag": 0.038
+    },
+    {
+      "name": " branching middle bloom",
+      "path": [
+        [
+          26,
+          47
+        ],
+        [
+          29,
+          27
+        ],
+        [
+          32,
+          15
+        ]
+      ],
+      "radius": 8.0,
+      "degrees": 5.4,
+      "lag": 0.059
+    },
+    {
+      "name": " violet side bloom",
+      "path": [
+        [
+          30,
+          49
+        ],
+        [
+          38,
+          36
+        ],
+        [
+          46,
+          28
+        ]
+      ],
+      "radius": 8.0,
+      "degrees": 7.2,
+      "lag": 0.083
+    },
+    {
+      "name": " low left leaves",
+      "path": [
+        [
+          25,
+          53
+        ],
+        [
+          17,
+          41
+        ],
+        [
+          8,
+          30
+        ]
+      ],
+      "radius": 4.0,
+      "degrees": -7.7,
+      "lag": 0.096
+    },
+    {
+      "name": " slender outside leaf",
+      "path": [
+        [
+          32,
+          53
+        ],
+        [
+          44,
+          38
+        ],
+        [
+          49,
+          18
+        ]
+      ],
+      "radius": 4.0,
+      "degrees": 5.8,
+      "lag": 0.078
+    }
+  ]
+}

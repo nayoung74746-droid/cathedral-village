@@ -1,0 +1,50 @@
+{
+  "id": "apothecary-cabinet",
+  "nameKo": "약재 서랍장",
+  "nameEn": "Apothecary Cabinet",
+  "category": "furniture",
+  "regions": [
+    "workshop"
+  ],
+  "image": "library/apothecary-cabinet/base.png",
+  "width": 66,
+  "height": 88,
+  "pivot": [
+    33,
+    87
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/apothecary-cabinet/source/rear-top.png",
+    "library/apothecary-cabinet/source/front-elevation.png",
+    "library/apothecary-cabinet/source/fittings.png"
+  ],
+  "method": "Front elevation, horizontal top plane and removable fittings registered from original pixel-art material studies onto a common native grid",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -20,
+    -11,
+    41,
+    11
+  ],
+  "shadow": "library/apothecary-cabinet/shadow.png",
+  "projection": {
+    "type": "orthographic",
+    "cameraYawDegrees": 0,
+    "cameraDepressionDegrees": 32,
+    "front": "south",
+    "screenEast": [
+      1,
+      0
+    ],
+    "screenNorth": [
+      0,
+      -1
+    ],
+    "topDepthPixels": 8
+  },
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

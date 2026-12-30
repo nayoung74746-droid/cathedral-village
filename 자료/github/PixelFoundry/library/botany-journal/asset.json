@@ -1,0 +1,28 @@
+{
+  "id": "botany-journal",
+  "nameKo": "식물 채집 수첩",
+  "nameEn": "Botany Field Journal",
+  "category": "items",
+  "regions": [
+    "workshop"
+  ],
+  "image": "library/botany-journal/base.png",
+  "width": 32,
+  "height": 32,
+  "pivot": [
+    16,
+    31
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/botany-journal/source/deep.png",
+    "library/botany-journal/source/material.png",
+    "library/botany-journal/source/light.png"
+  ],
+  "method": "Pixel-art master, occupied-cell reconstruction, indexed material and lighting cels",
+  "licenseStatus": "CC0-1.0",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

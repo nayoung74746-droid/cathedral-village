@@ -1,0 +1,36 @@
+{
+  "id": "wayside-sanctuary",
+  "planId": "planned-buildings-014",
+  "nameKo": "작은 성소",
+  "nameEn": "Wayside Sanctuary",
+  "category": "buildings",
+  "regions": [
+    "forest"
+  ],
+  "image": "library/wayside-sanctuary/base.png",
+  "width": 95,
+  "height": 129,
+  "pivot": [
+    47,
+    127
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/wayside-sanctuary/source/shadow-ink.png",
+    "library/wayside-sanctuary/source/body-color.png",
+    "library/wayside-sanctuary/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -36,
+    -17,
+    75,
+    17
+  ],
+  "shadow": "library/wayside-sanctuary/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

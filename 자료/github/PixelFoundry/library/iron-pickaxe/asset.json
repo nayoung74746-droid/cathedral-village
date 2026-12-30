@@ -1,0 +1,37 @@
+{
+  "id": "iron-pickaxe",
+  "planId": "planned-items-011",
+  "nameKo": "철 곡괭이",
+  "nameEn": "Iron Pickaxe",
+  "category": "items",
+  "regions": [
+    "workshop"
+  ],
+  "image": "library/iron-pickaxe/base.png",
+  "animations": [],
+  "variants": [],
+  "licenseStatus": "CC0-1.0",
+  "width": 48,
+  "height": 48,
+  "pivot": [
+    24,
+    24
+  ],
+  "editable": [
+    "library/iron-pickaxe/source/deep.png",
+    "library/iron-pickaxe/source/material.png",
+    "library/iron-pickaxe/source/light.png"
+  ],
+  "method": "Occupied native cells, material-specific indexed palette and editable light planes",
+  "equipped": {
+    "image": "library/iron-pickaxe/equipped.png",
+    "grip": [
+      7,
+      25
+    ],
+    "slot": "hand"
+  },
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

@@ -1,0 +1,578 @@
+{
+  "id": "hearth-baker",
+  "planId": "planned-characters-003",
+  "nameKo": "빵집 제빵사",
+  "nameEn": "Hearth Baker",
+  "category": "characters",
+  "regions": [
+    "village"
+  ],
+  "image": "library/hearth-baker/base.png",
+  "width": 64,
+  "height": 64,
+  "pivot": [
+    32,
+    61
+  ],
+  "animations": [
+    {
+      "name": "walk-s",
+      "frames": [
+        "library/hearth-baker/walk-s/0.png",
+        "library/hearth-baker/walk-s/1.png",
+        "library/hearth-baker/walk-s/2.png",
+        "library/hearth-baker/walk-s/3.png",
+        "library/hearth-baker/walk-s/4.png",
+        "library/hearth-baker/walk-s/5.png",
+        "library/hearth-baker/walk-s/6.png",
+        "library/hearth-baker/walk-s/7.png"
+      ],
+      "durationsMs": [
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle",
+      "frames": [
+        "library/hearth-baker/idle/0.png",
+        "library/hearth-baker/idle/1.png",
+        "library/hearth-baker/idle/2.png",
+        "library/hearth-baker/idle/3.png",
+        "library/hearth-baker/idle/4.png",
+        "library/hearth-baker/idle/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-se",
+      "frames": [
+        "library/hearth-baker/walk-se/0.png",
+        "library/hearth-baker/walk-se/1.png",
+        "library/hearth-baker/walk-se/2.png",
+        "library/hearth-baker/walk-se/3.png",
+        "library/hearth-baker/walk-se/4.png",
+        "library/hearth-baker/walk-se/5.png",
+        "library/hearth-baker/walk-se/6.png",
+        "library/hearth-baker/walk-se/7.png"
+      ],
+      "durationsMs": [
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-se",
+      "frames": [
+        "library/hearth-baker/idle-se/0.png",
+        "library/hearth-baker/idle-se/1.png",
+        "library/hearth-baker/idle-se/2.png",
+        "library/hearth-baker/idle-se/3.png",
+        "library/hearth-baker/idle-se/4.png",
+        "library/hearth-baker/idle-se/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-e",
+      "frames": [
+        "library/hearth-baker/walk-e/0.png",
+        "library/hearth-baker/walk-e/1.png",
+        "library/hearth-baker/walk-e/2.png",
+        "library/hearth-baker/walk-e/3.png",
+        "library/hearth-baker/walk-e/4.png",
+        "library/hearth-baker/walk-e/5.png",
+        "library/hearth-baker/walk-e/6.png",
+        "library/hearth-baker/walk-e/7.png"
+      ],
+      "durationsMs": [
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-e",
+      "frames": [
+        "library/hearth-baker/idle-e/0.png",
+        "library/hearth-baker/idle-e/1.png",
+        "library/hearth-baker/idle-e/2.png",
+        "library/hearth-baker/idle-e/3.png",
+        "library/hearth-baker/idle-e/4.png",
+        "library/hearth-baker/idle-e/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-ne",
+      "frames": [
+        "library/hearth-baker/walk-ne/0.png",
+        "library/hearth-baker/walk-ne/1.png",
+        "library/hearth-baker/walk-ne/2.png",
+        "library/hearth-baker/walk-ne/3.png",
+        "library/hearth-baker/walk-ne/4.png",
+        "library/hearth-baker/walk-ne/5.png",
+        "library/hearth-baker/walk-ne/6.png",
+        "library/hearth-baker/walk-ne/7.png"
+      ],
+      "durationsMs": [
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-ne",
+      "frames": [
+        "library/hearth-baker/idle-ne/0.png",
+        "library/hearth-baker/idle-ne/1.png",
+        "library/hearth-baker/idle-ne/2.png",
+        "library/hearth-baker/idle-ne/3.png",
+        "library/hearth-baker/idle-ne/4.png",
+        "library/hearth-baker/idle-ne/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-n",
+      "frames": [
+        "library/hearth-baker/walk-n/0.png",
+        "library/hearth-baker/walk-n/1.png",
+        "library/hearth-baker/walk-n/2.png",
+        "library/hearth-baker/walk-n/3.png",
+        "library/hearth-baker/walk-n/4.png",
+        "library/hearth-baker/walk-n/5.png",
+        "library/hearth-baker/walk-n/6.png",
+        "library/hearth-baker/walk-n/7.png"
+      ],
+      "durationsMs": [
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-n",
+      "frames": [
+        "library/hearth-baker/idle-n/0.png",
+        "library/hearth-baker/idle-n/1.png",
+        "library/hearth-baker/idle-n/2.png",
+        "library/hearth-baker/idle-n/3.png",
+        "library/hearth-baker/idle-n/4.png",
+        "library/hearth-baker/idle-n/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-nw",
+      "frames": [
+        "library/hearth-baker/walk-nw/0.png",
+        "library/hearth-baker/walk-nw/1.png",
+        "library/hearth-baker/walk-nw/2.png",
+        "library/hearth-baker/walk-nw/3.png",
+        "library/hearth-baker/walk-nw/4.png",
+        "library/hearth-baker/walk-nw/5.png",
+        "library/hearth-baker/walk-nw/6.png",
+        "library/hearth-baker/walk-nw/7.png"
+      ],
+      "durationsMs": [
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-nw",
+      "frames": [
+        "library/hearth-baker/idle-nw/0.png",
+        "library/hearth-baker/idle-nw/1.png",
+        "library/hearth-baker/idle-nw/2.png",
+        "library/hearth-baker/idle-nw/3.png",
+        "library/hearth-baker/idle-nw/4.png",
+        "library/hearth-baker/idle-nw/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-w",
+      "frames": [
+        "library/hearth-baker/walk-w/0.png",
+        "library/hearth-baker/walk-w/1.png",
+        "library/hearth-baker/walk-w/2.png",
+        "library/hearth-baker/walk-w/3.png",
+        "library/hearth-baker/walk-w/4.png",
+        "library/hearth-baker/walk-w/5.png",
+        "library/hearth-baker/walk-w/6.png",
+        "library/hearth-baker/walk-w/7.png"
+      ],
+      "durationsMs": [
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-w",
+      "frames": [
+        "library/hearth-baker/idle-w/0.png",
+        "library/hearth-baker/idle-w/1.png",
+        "library/hearth-baker/idle-w/2.png",
+        "library/hearth-baker/idle-w/3.png",
+        "library/hearth-baker/idle-w/4.png",
+        "library/hearth-baker/idle-w/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-sw",
+      "frames": [
+        "library/hearth-baker/walk-sw/0.png",
+        "library/hearth-baker/walk-sw/1.png",
+        "library/hearth-baker/walk-sw/2.png",
+        "library/hearth-baker/walk-sw/3.png",
+        "library/hearth-baker/walk-sw/4.png",
+        "library/hearth-baker/walk-sw/5.png",
+        "library/hearth-baker/walk-sw/6.png",
+        "library/hearth-baker/walk-sw/7.png"
+      ],
+      "durationsMs": [
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-sw",
+      "frames": [
+        "library/hearth-baker/idle-sw/0.png",
+        "library/hearth-baker/idle-sw/1.png",
+        "library/hearth-baker/idle-sw/2.png",
+        "library/hearth-baker/idle-sw/3.png",
+        "library/hearth-baker/idle-sw/4.png",
+        "library/hearth-baker/idle-sw/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "talk",
+      "frames": [
+        "library/hearth-baker/talk/0.png",
+        "library/hearth-baker/talk/1.png",
+        "library/hearth-baker/talk/2.png",
+        "library/hearth-baker/talk/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": true
+    },
+    {
+      "name": "sit",
+      "frames": [
+        "library/hearth-baker/sit/0.png",
+        "library/hearth-baker/sit/1.png",
+        "library/hearth-baker/sit/2.png",
+        "library/hearth-baker/sit/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": false
+    },
+    {
+      "name": "wave",
+      "frames": [
+        "library/hearth-baker/wave/0.png",
+        "library/hearth-baker/wave/1.png",
+        "library/hearth-baker/wave/2.png",
+        "library/hearth-baker/wave/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": false
+    },
+    {
+      "name": "carry",
+      "frames": [
+        "library/hearth-baker/carry/0.png",
+        "library/hearth-baker/carry/1.png",
+        "library/hearth-baker/carry/2.png",
+        "library/hearth-baker/carry/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": false
+    },
+    {
+      "name": "knead",
+      "frames": [
+        "library/hearth-baker/knead/0.png",
+        "library/hearth-baker/knead/1.png",
+        "library/hearth-baker/knead/2.png",
+        "library/hearth-baker/knead/3.png"
+      ],
+      "durationsMs": [
+        190,
+        160,
+        210,
+        190
+      ],
+      "loop": true
+    }
+  ],
+  "variants": [
+    "library/hearth-baker/facing/se.png",
+    "library/hearth-baker/facing/e.png",
+    "library/hearth-baker/facing/ne.png",
+    "library/hearth-baker/facing/n.png",
+    "library/hearth-baker/facing/nw.png",
+    "library/hearth-baker/facing/w.png",
+    "library/hearth-baker/facing/sw.png"
+  ],
+  "editable": [
+    "library/hearth-baker/source/far-arm.png",
+    "library/hearth-baker/source/far-leg.png",
+    "library/hearth-baker/source/near-leg.png",
+    "library/hearth-baker/source/coat.png",
+    "library/hearth-baker/source/near-arm.png",
+    "library/hearth-baker/source/head.png",
+    "library/hearth-baker/source/facing-hair-and-headwear.png",
+    "library/hearth-baker/source/facing-face.png",
+    "library/hearth-baker/source/facing-upper-garment.png",
+    "library/hearth-baker/source/facing-sleeves-and-hands.png",
+    "library/hearth-baker/source/facing-lower-garment.png",
+    "library/hearth-baker/source/facing-footwear.png",
+    "library/hearth-baker/source/idle-poses.png",
+    "library/hearth-baker/source/gesture-talk.png",
+    "library/hearth-baker/source/gesture-sit.png",
+    "library/hearth-baker/source/gesture-wave.png",
+    "library/hearth-baker/source/gesture-carry.png",
+    "library/hearth-baker/source/social-contour.png",
+    "library/hearth-baker/source/social-material.png",
+    "library/hearth-baker/source/social-light.png",
+    "library/hearth-baker/source/job-contour.png",
+    "library/hearth-baker/source/job-material.png",
+    "library/hearth-baker/source/job-light.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "facing": {
+    "s": "library/hearth-baker/facing/s.png",
+    "se": "library/hearth-baker/facing/se.png",
+    "e": "library/hearth-baker/facing/e.png",
+    "ne": "library/hearth-baker/facing/ne.png",
+    "n": "library/hearth-baker/facing/n.png",
+    "nw": "library/hearth-baker/facing/nw.png",
+    "w": "library/hearth-baker/facing/w.png",
+    "sw": "library/hearth-baker/facing/sw.png"
+  },
+  "walkDirections": [
+    "s",
+    "se",
+    "e",
+    "ne",
+    "n",
+    "nw",
+    "w",
+    "sw"
+  ],
+  "walkFrameCount": 8,
+  "stridePixels": 28,
+  "walkSheet": "library/hearth-baker/walk-sheet.png",
+  "directionalIdle": {
+    "s": "idle",
+    "se": "idle-se",
+    "e": "idle-e",
+    "ne": "idle-ne",
+    "n": "idle-n",
+    "nw": "idle-nw",
+    "w": "idle-w",
+    "sw": "idle-sw"
+  },
+  "roleAction": "knead",
+  "collisionRectRelativeToPivot": [
+    -5,
+    -5,
+    10,
+    6
+  ],
+  "method": "Original costume turnaround, segmented native joint poses and occupational key cels",
+  "playable": false,
+  "rig": {
+    "frameSize": [
+      64,
+      64
+    ],
+    "pivot": [
+      32,
+      61
+    ],
+    "directionOrder": [
+      "s",
+      "se",
+      "e",
+      "ne",
+      "n",
+      "nw",
+      "w",
+      "sw"
+    ],
+    "walkFrames": 8,
+    "contacts": [
+      0,
+      4
+    ],
+    "walkingLayerOrder": [
+      "far-arm",
+      "far-leg",
+      "near-leg",
+      "coat",
+      "near-arm",
+      "head"
+    ],
+    "idleColumns": 6,
+    "facingColumns": 8,
+    "heightPx": 47,
+    "bodyType": "compact",
+    "authoredFacingCount": 8,
+    "socialRows": [
+      "talk",
+      "sit",
+      "wave",
+      "carry"
+    ],
+    "socialFrameCount": 4
+  },
+  "shadow": "library/hearth-baker/shadow.png",
+  "sourceModel": "library/hearth-baker/source/model.json",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

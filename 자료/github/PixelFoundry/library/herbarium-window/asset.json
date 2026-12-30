@@ -1,0 +1,35 @@
+{
+  "id": "herbarium-window",
+  "nameKo": "색유리 작업실 창",
+  "nameEn": "Pressed Glass Window",
+  "category": "buildings",
+  "regions": [
+    "workshop"
+  ],
+  "image": "library/herbarium-window/base.png",
+  "width": 72,
+  "height": 50,
+  "pivot": [
+    36,
+    49
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/herbarium-window/source/deep.png",
+    "library/herbarium-window/source/material.png",
+    "library/herbarium-window/source/light.png"
+  ],
+  "method": "Pixel-art master, occupied-cell reconstruction, indexed material and lighting cels",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -22,
+    -6,
+    45,
+    6
+  ],
+  "shadow": "library/herbarium-window/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

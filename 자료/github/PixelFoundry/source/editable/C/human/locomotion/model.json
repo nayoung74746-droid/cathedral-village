@@ -1,0 +1,65 @@
+{
+  "frameSize": [
+    64,
+    64
+  ],
+  "anchor": [
+    32,
+    61
+  ],
+  "rows": [
+    "s",
+    "se",
+    "e",
+    "ne",
+    "n",
+    "nw",
+    "w",
+    "sw"
+  ],
+  "columns": [
+    "contact",
+    "down",
+    "passing",
+    "up",
+    "contact",
+    "down",
+    "passing",
+    "up"
+  ],
+  "footContactFrames": [
+    0,
+    4
+  ],
+  "cycleTravelPx": 28,
+  "walkDurationsMs": [
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70,
+    70
+  ],
+  "idleDurationsMs": [
+    690,
+    190,
+    260,
+    60,
+    90,
+    120,
+    310,
+    200
+  ],
+  "layers": [
+    "far-arm",
+    "far-leg",
+    "near-leg",
+    "coat",
+    "near-arm",
+    "head"
+  ],
+  "facingSource": "rest-poses.png",
+  "idleSource": "idle-poses.png"
+}

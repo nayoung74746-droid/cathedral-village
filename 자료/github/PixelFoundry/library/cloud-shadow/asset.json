@@ -1,0 +1,66 @@
+{
+  "id": "cloud-shadow",
+  "planId": "planned-effects-019",
+  "nameKo": "구름 그림자",
+  "nameEn": "Cloud Shadow",
+  "category": "effects",
+  "regions": [
+    "farm",
+    "residential",
+    "harbor"
+  ],
+  "width": 96,
+  "height": 64,
+  "pivot": [
+    48,
+    32
+  ],
+  "image": "library/cloud-shadow/base.png",
+  "animations": [
+    {
+      "name": "cycle",
+      "frames": [
+        "library/cloud-shadow/frames/00.png",
+        "library/cloud-shadow/frames/01.png",
+        "library/cloud-shadow/frames/02.png",
+        "library/cloud-shadow/frames/03.png",
+        "library/cloud-shadow/frames/04.png",
+        "library/cloud-shadow/frames/05.png",
+        "library/cloud-shadow/frames/06.png",
+        "library/cloud-shadow/frames/07.png",
+        "library/cloud-shadow/frames/08.png",
+        "library/cloud-shadow/frames/09.png"
+      ],
+      "durationsMs": [
+        105,
+        100,
+        100,
+        90,
+        95,
+        95,
+        100,
+        105,
+        105,
+        110
+      ],
+      "loop": true,
+      "sheet": "library/cloud-shadow/sheets/cycle.png"
+    }
+  ],
+  "variants": [],
+  "transitions": [],
+  "editable": [
+    "library/cloud-shadow/source/key-cel.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "blendMode": "multiply",
+  "shaderExample": "library/cloud-shadow/source/shadow.gdshader",
+  "method": "Original material-key cell, native clustered pigments and exposure chart with directional and component-specific animation",
+  "shaderExamples": {
+    "glslEs300": "library/cloud-shadow/source/layer.frag",
+    "godot": "library/cloud-shadow/source/shadow.gdshader"
+  },
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

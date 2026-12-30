@@ -1,0 +1,41 @@
+{
+  "id": "ranch-keeper-portrait",
+  "planId": "planned-portraits-008",
+  "nameKo": "목장지기 표정",
+  "nameEn": "Ranch Keeper Expressions",
+  "category": "portraits",
+  "regions": [
+    "farm"
+  ],
+  "image": "library/ranch-keeper-portrait/base.png",
+  "width": 128,
+  "height": 128,
+  "pivot": [
+    64,
+    125
+  ],
+  "animations": [],
+  "variants": [
+    "library/ranch-keeper-portrait/amused.png",
+    "library/ranch-keeper-portrait/angry.png",
+    "library/ranch-keeper-portrait/sorrowful.png"
+  ],
+  "editable": [
+    "library/ranch-keeper-portrait/source/collar-and-costume.png",
+    "library/ranch-keeper-portrait/source/head-and-face.png",
+    "library/ranch-keeper-portrait/source/lit-details.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "subjectId": "ranch-keeper",
+  "expressions": {
+    "base": "library/ranch-keeper-portrait/base.png",
+    "amused": "library/ranch-keeper-portrait/amused.png",
+    "angry": "library/ranch-keeper-portrait/angry.png",
+    "sorrowful": "library/ranch-keeper-portrait/sorrowful.png"
+  },
+  "method": "Four separate bust expressions, registered to a shared native pixel palette",
+  "sourceModel": "library/ranch-keeper-portrait/source/model.json",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

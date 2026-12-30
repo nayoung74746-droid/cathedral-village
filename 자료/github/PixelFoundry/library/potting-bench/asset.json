@@ -1,0 +1,49 @@
+{
+  "id": "potting-bench",
+  "nameKo": "식물 표본 작업대",
+  "nameEn": "Specimen Potting Bench",
+  "category": "furniture",
+  "regions": [
+    "workshop"
+  ],
+  "image": "library/potting-bench/base.png",
+  "width": 96,
+  "height": 67,
+  "pivot": [
+    48,
+    66
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/potting-bench/source/deep.png",
+    "library/potting-bench/source/material.png",
+    "library/potting-bench/source/light.png"
+  ],
+  "method": "Pixel-art master, occupied-cell reconstruction, indexed material and lighting cels",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -40,
+    -14,
+    80,
+    15
+  ],
+  "shadow": "library/potting-bench/shadow.png",
+  "projection": {
+    "type": "orthographic",
+    "cameraYawDegrees": 0,
+    "cameraDepressionDegrees": 32,
+    "front": "south",
+    "screenEast": [
+      1,
+      0
+    ],
+    "screenNorth": [
+      0,
+      -1
+    ]
+  },
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

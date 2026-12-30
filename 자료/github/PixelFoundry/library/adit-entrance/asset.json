@@ -1,0 +1,36 @@
+{
+  "id": "adit-entrance",
+  "planId": "planned-buildings-031",
+  "nameKo": "광산 입구",
+  "nameEn": "Adit Entrance",
+  "category": "buildings",
+  "regions": [
+    "cavern"
+  ],
+  "image": "library/adit-entrance/base.png",
+  "width": 157,
+  "height": 115,
+  "pivot": [
+    78,
+    113
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/adit-entrance/source/shadow-ink.png",
+    "library/adit-entrance/source/body-color.png",
+    "library/adit-entrance/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -68,
+    -16,
+    134,
+    16
+  ],
+  "shadow": "library/adit-entrance/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

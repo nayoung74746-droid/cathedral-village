@@ -1,0 +1,60 @@
+{
+  "id": "canopy-rays",
+  "planId": "planned-effects-027",
+  "nameKo": "캐노피 빛줄기",
+  "nameEn": "Canopy Rays",
+  "category": "effects",
+  "regions": [
+    "forest"
+  ],
+  "width": 84,
+  "height": 88,
+  "pivot": [
+    42,
+    44
+  ],
+  "image": "library/canopy-rays/base.png",
+  "animations": [
+    {
+      "name": "cycle",
+      "frames": [
+        "library/canopy-rays/frames/00.png",
+        "library/canopy-rays/frames/01.png",
+        "library/canopy-rays/frames/02.png",
+        "library/canopy-rays/frames/03.png",
+        "library/canopy-rays/frames/04.png",
+        "library/canopy-rays/frames/05.png",
+        "library/canopy-rays/frames/06.png",
+        "library/canopy-rays/frames/07.png",
+        "library/canopy-rays/frames/08.png",
+        "library/canopy-rays/frames/09.png"
+      ],
+      "durationsMs": [
+        105,
+        100,
+        100,
+        90,
+        95,
+        95,
+        100,
+        105,
+        105,
+        110
+      ],
+      "loop": true,
+      "sheet": "library/canopy-rays/sheets/cycle.png"
+    }
+  ],
+  "variants": [],
+  "transitions": [],
+  "editable": [
+    "library/canopy-rays/source/key-cel.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "lightMask": "library/canopy-rays/source/light-mask.png",
+  "blendMode": "screen",
+  "method": "Original material-key cell, native clustered pigments and exposure chart with directional and component-specific animation",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

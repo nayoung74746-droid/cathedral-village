@@ -1,0 +1,578 @@
+{
+  "id": "flower-seller",
+  "planId": "planned-characters-009",
+  "nameKo": "시장 꽃장수",
+  "nameEn": "Flower Seller",
+  "category": "characters",
+  "regions": [
+    "village"
+  ],
+  "image": "library/flower-seller/base.png",
+  "width": 64,
+  "height": 64,
+  "pivot": [
+    32,
+    61
+  ],
+  "animations": [
+    {
+      "name": "walk-s",
+      "frames": [
+        "library/flower-seller/walk-s/0.png",
+        "library/flower-seller/walk-s/1.png",
+        "library/flower-seller/walk-s/2.png",
+        "library/flower-seller/walk-s/3.png",
+        "library/flower-seller/walk-s/4.png",
+        "library/flower-seller/walk-s/5.png",
+        "library/flower-seller/walk-s/6.png",
+        "library/flower-seller/walk-s/7.png"
+      ],
+      "durationsMs": [
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle",
+      "frames": [
+        "library/flower-seller/idle/0.png",
+        "library/flower-seller/idle/1.png",
+        "library/flower-seller/idle/2.png",
+        "library/flower-seller/idle/3.png",
+        "library/flower-seller/idle/4.png",
+        "library/flower-seller/idle/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-se",
+      "frames": [
+        "library/flower-seller/walk-se/0.png",
+        "library/flower-seller/walk-se/1.png",
+        "library/flower-seller/walk-se/2.png",
+        "library/flower-seller/walk-se/3.png",
+        "library/flower-seller/walk-se/4.png",
+        "library/flower-seller/walk-se/5.png",
+        "library/flower-seller/walk-se/6.png",
+        "library/flower-seller/walk-se/7.png"
+      ],
+      "durationsMs": [
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-se",
+      "frames": [
+        "library/flower-seller/idle-se/0.png",
+        "library/flower-seller/idle-se/1.png",
+        "library/flower-seller/idle-se/2.png",
+        "library/flower-seller/idle-se/3.png",
+        "library/flower-seller/idle-se/4.png",
+        "library/flower-seller/idle-se/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-e",
+      "frames": [
+        "library/flower-seller/walk-e/0.png",
+        "library/flower-seller/walk-e/1.png",
+        "library/flower-seller/walk-e/2.png",
+        "library/flower-seller/walk-e/3.png",
+        "library/flower-seller/walk-e/4.png",
+        "library/flower-seller/walk-e/5.png",
+        "library/flower-seller/walk-e/6.png",
+        "library/flower-seller/walk-e/7.png"
+      ],
+      "durationsMs": [
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-e",
+      "frames": [
+        "library/flower-seller/idle-e/0.png",
+        "library/flower-seller/idle-e/1.png",
+        "library/flower-seller/idle-e/2.png",
+        "library/flower-seller/idle-e/3.png",
+        "library/flower-seller/idle-e/4.png",
+        "library/flower-seller/idle-e/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-ne",
+      "frames": [
+        "library/flower-seller/walk-ne/0.png",
+        "library/flower-seller/walk-ne/1.png",
+        "library/flower-seller/walk-ne/2.png",
+        "library/flower-seller/walk-ne/3.png",
+        "library/flower-seller/walk-ne/4.png",
+        "library/flower-seller/walk-ne/5.png",
+        "library/flower-seller/walk-ne/6.png",
+        "library/flower-seller/walk-ne/7.png"
+      ],
+      "durationsMs": [
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-ne",
+      "frames": [
+        "library/flower-seller/idle-ne/0.png",
+        "library/flower-seller/idle-ne/1.png",
+        "library/flower-seller/idle-ne/2.png",
+        "library/flower-seller/idle-ne/3.png",
+        "library/flower-seller/idle-ne/4.png",
+        "library/flower-seller/idle-ne/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-n",
+      "frames": [
+        "library/flower-seller/walk-n/0.png",
+        "library/flower-seller/walk-n/1.png",
+        "library/flower-seller/walk-n/2.png",
+        "library/flower-seller/walk-n/3.png",
+        "library/flower-seller/walk-n/4.png",
+        "library/flower-seller/walk-n/5.png",
+        "library/flower-seller/walk-n/6.png",
+        "library/flower-seller/walk-n/7.png"
+      ],
+      "durationsMs": [
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-n",
+      "frames": [
+        "library/flower-seller/idle-n/0.png",
+        "library/flower-seller/idle-n/1.png",
+        "library/flower-seller/idle-n/2.png",
+        "library/flower-seller/idle-n/3.png",
+        "library/flower-seller/idle-n/4.png",
+        "library/flower-seller/idle-n/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-nw",
+      "frames": [
+        "library/flower-seller/walk-nw/0.png",
+        "library/flower-seller/walk-nw/1.png",
+        "library/flower-seller/walk-nw/2.png",
+        "library/flower-seller/walk-nw/3.png",
+        "library/flower-seller/walk-nw/4.png",
+        "library/flower-seller/walk-nw/5.png",
+        "library/flower-seller/walk-nw/6.png",
+        "library/flower-seller/walk-nw/7.png"
+      ],
+      "durationsMs": [
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-nw",
+      "frames": [
+        "library/flower-seller/idle-nw/0.png",
+        "library/flower-seller/idle-nw/1.png",
+        "library/flower-seller/idle-nw/2.png",
+        "library/flower-seller/idle-nw/3.png",
+        "library/flower-seller/idle-nw/4.png",
+        "library/flower-seller/idle-nw/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-w",
+      "frames": [
+        "library/flower-seller/walk-w/0.png",
+        "library/flower-seller/walk-w/1.png",
+        "library/flower-seller/walk-w/2.png",
+        "library/flower-seller/walk-w/3.png",
+        "library/flower-seller/walk-w/4.png",
+        "library/flower-seller/walk-w/5.png",
+        "library/flower-seller/walk-w/6.png",
+        "library/flower-seller/walk-w/7.png"
+      ],
+      "durationsMs": [
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-w",
+      "frames": [
+        "library/flower-seller/idle-w/0.png",
+        "library/flower-seller/idle-w/1.png",
+        "library/flower-seller/idle-w/2.png",
+        "library/flower-seller/idle-w/3.png",
+        "library/flower-seller/idle-w/4.png",
+        "library/flower-seller/idle-w/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-sw",
+      "frames": [
+        "library/flower-seller/walk-sw/0.png",
+        "library/flower-seller/walk-sw/1.png",
+        "library/flower-seller/walk-sw/2.png",
+        "library/flower-seller/walk-sw/3.png",
+        "library/flower-seller/walk-sw/4.png",
+        "library/flower-seller/walk-sw/5.png",
+        "library/flower-seller/walk-sw/6.png",
+        "library/flower-seller/walk-sw/7.png"
+      ],
+      "durationsMs": [
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-sw",
+      "frames": [
+        "library/flower-seller/idle-sw/0.png",
+        "library/flower-seller/idle-sw/1.png",
+        "library/flower-seller/idle-sw/2.png",
+        "library/flower-seller/idle-sw/3.png",
+        "library/flower-seller/idle-sw/4.png",
+        "library/flower-seller/idle-sw/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "talk",
+      "frames": [
+        "library/flower-seller/talk/0.png",
+        "library/flower-seller/talk/1.png",
+        "library/flower-seller/talk/2.png",
+        "library/flower-seller/talk/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": true
+    },
+    {
+      "name": "sit",
+      "frames": [
+        "library/flower-seller/sit/0.png",
+        "library/flower-seller/sit/1.png",
+        "library/flower-seller/sit/2.png",
+        "library/flower-seller/sit/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": false
+    },
+    {
+      "name": "wave",
+      "frames": [
+        "library/flower-seller/wave/0.png",
+        "library/flower-seller/wave/1.png",
+        "library/flower-seller/wave/2.png",
+        "library/flower-seller/wave/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": false
+    },
+    {
+      "name": "carry",
+      "frames": [
+        "library/flower-seller/carry/0.png",
+        "library/flower-seller/carry/1.png",
+        "library/flower-seller/carry/2.png",
+        "library/flower-seller/carry/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": false
+    },
+    {
+      "name": "arrange",
+      "frames": [
+        "library/flower-seller/arrange/0.png",
+        "library/flower-seller/arrange/1.png",
+        "library/flower-seller/arrange/2.png",
+        "library/flower-seller/arrange/3.png"
+      ],
+      "durationsMs": [
+        190,
+        160,
+        210,
+        190
+      ],
+      "loop": false
+    }
+  ],
+  "variants": [
+    "library/flower-seller/facing/se.png",
+    "library/flower-seller/facing/e.png",
+    "library/flower-seller/facing/ne.png",
+    "library/flower-seller/facing/n.png",
+    "library/flower-seller/facing/nw.png",
+    "library/flower-seller/facing/w.png",
+    "library/flower-seller/facing/sw.png"
+  ],
+  "editable": [
+    "library/flower-seller/source/far-arm.png",
+    "library/flower-seller/source/far-leg.png",
+    "library/flower-seller/source/near-leg.png",
+    "library/flower-seller/source/coat.png",
+    "library/flower-seller/source/near-arm.png",
+    "library/flower-seller/source/head.png",
+    "library/flower-seller/source/facing-hair-and-headwear.png",
+    "library/flower-seller/source/facing-face.png",
+    "library/flower-seller/source/facing-upper-garment.png",
+    "library/flower-seller/source/facing-sleeves-and-hands.png",
+    "library/flower-seller/source/facing-lower-garment.png",
+    "library/flower-seller/source/facing-footwear.png",
+    "library/flower-seller/source/idle-poses.png",
+    "library/flower-seller/source/gesture-talk.png",
+    "library/flower-seller/source/gesture-sit.png",
+    "library/flower-seller/source/gesture-wave.png",
+    "library/flower-seller/source/gesture-carry.png",
+    "library/flower-seller/source/social-contour.png",
+    "library/flower-seller/source/social-material.png",
+    "library/flower-seller/source/social-light.png",
+    "library/flower-seller/source/job-contour.png",
+    "library/flower-seller/source/job-material.png",
+    "library/flower-seller/source/job-light.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "facing": {
+    "s": "library/flower-seller/facing/s.png",
+    "se": "library/flower-seller/facing/se.png",
+    "e": "library/flower-seller/facing/e.png",
+    "ne": "library/flower-seller/facing/ne.png",
+    "n": "library/flower-seller/facing/n.png",
+    "nw": "library/flower-seller/facing/nw.png",
+    "w": "library/flower-seller/facing/w.png",
+    "sw": "library/flower-seller/facing/sw.png"
+  },
+  "walkDirections": [
+    "s",
+    "se",
+    "e",
+    "ne",
+    "n",
+    "nw",
+    "w",
+    "sw"
+  ],
+  "walkFrameCount": 8,
+  "stridePixels": 28,
+  "walkSheet": "library/flower-seller/walk-sheet.png",
+  "directionalIdle": {
+    "s": "idle",
+    "se": "idle-se",
+    "e": "idle-e",
+    "ne": "idle-ne",
+    "n": "idle-n",
+    "nw": "idle-nw",
+    "w": "idle-w",
+    "sw": "idle-sw"
+  },
+  "roleAction": "arrange",
+  "collisionRectRelativeToPivot": [
+    -5,
+    -5,
+    10,
+    6
+  ],
+  "method": "Original costume turnaround, segmented native joint poses and occupational key cels",
+  "playable": false,
+  "rig": {
+    "frameSize": [
+      64,
+      64
+    ],
+    "pivot": [
+      32,
+      61
+    ],
+    "directionOrder": [
+      "s",
+      "se",
+      "e",
+      "ne",
+      "n",
+      "nw",
+      "w",
+      "sw"
+    ],
+    "walkFrames": 8,
+    "contacts": [
+      0,
+      4
+    ],
+    "walkingLayerOrder": [
+      "far-arm",
+      "far-leg",
+      "near-leg",
+      "coat",
+      "near-arm",
+      "head"
+    ],
+    "idleColumns": 6,
+    "facingColumns": 8,
+    "heightPx": 46,
+    "bodyType": "compact",
+    "authoredFacingCount": 8,
+    "socialRows": [
+      "talk",
+      "sit",
+      "wave",
+      "carry"
+    ],
+    "socialFrameCount": 4
+  },
+  "shadow": "library/flower-seller/shadow.png",
+  "sourceModel": "library/flower-seller/source/model.json",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

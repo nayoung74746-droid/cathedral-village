@@ -1,0 +1,80 @@
+{
+  "id": "wild-mint",
+  "planId": "planned-nature-039",
+  "nameKo": "민트 채집 포기",
+  "nameEn": "Wild Mint",
+  "category": "nature",
+  "regions": [
+    "farm"
+  ],
+  "image": "library/wild-mint/base.png",
+  "width": 55,
+  "height": 47,
+  "pivot": [
+    27,
+    42
+  ],
+  "animations": [
+    {
+      "name": "wind",
+      "frames": [
+        "library/wild-mint/wind/0.png",
+        "library/wild-mint/wind/1.png",
+        "library/wild-mint/wind/2.png",
+        "library/wild-mint/wind/3.png",
+        "library/wild-mint/wind/4.png",
+        "library/wild-mint/wind/5.png",
+        "library/wild-mint/wind/6.png",
+        "library/wild-mint/wind/7.png",
+        "library/wild-mint/wind/8.png",
+        "library/wild-mint/wind/9.png",
+        "library/wild-mint/wind/10.png",
+        "library/wild-mint/wind/11.png",
+        "library/wild-mint/wind/12.png",
+        "library/wild-mint/wind/13.png",
+        "library/wild-mint/wind/14.png",
+        "library/wild-mint/wind/15.png",
+        "library/wild-mint/wind/16.png",
+        "library/wild-mint/wind/17.png",
+        "library/wild-mint/wind/18.png",
+        "library/wild-mint/wind/19.png"
+      ],
+      "durationsMs": [
+        408,
+        106,
+        161,
+        207,
+        215,
+        215,
+        215,
+        215,
+        215,
+        214,
+        215,
+        215,
+        215,
+        215,
+        215,
+        215,
+        215,
+        206,
+        161,
+        107
+      ],
+      "loop": true,
+      "sheet": "library/wild-mint/wind-sheet.png",
+      "rig": "library/wild-mint/source/wind-rig.json"
+    }
+  ],
+  "variants": [],
+  "editable": [
+    "library/wild-mint/source/shadow-ink.png",
+    "library/wild-mint/source/body-color.png",
+    "library/wild-mint/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

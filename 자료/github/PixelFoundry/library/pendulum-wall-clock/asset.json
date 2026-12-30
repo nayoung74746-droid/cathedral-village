@@ -1,0 +1,29 @@
+{
+  "id": "pendulum-wall-clock",
+  "planId": "planned-furniture-029",
+  "nameKo": "추 벽시계",
+  "nameEn": "Pendulum Wall Clock",
+  "category": "furniture",
+  "regions": [
+    "residential"
+  ],
+  "image": "library/pendulum-wall-clock/base.png",
+  "width": 31,
+  "height": 77,
+  "pivot": [
+    15,
+    75
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/pendulum-wall-clock/source/shadow-ink.png",
+    "library/pendulum-wall-clock/source/body-color.png",
+    "library/pendulum-wall-clock/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

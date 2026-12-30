@@ -1,0 +1,121 @@
+{
+  "id": "main-menu",
+  "planId": "planned-ui-002",
+  "nameKo": "메인 메뉴",
+  "nameEn": "Main Menu",
+  "category": "ui",
+  "regions": [
+    "village",
+    "farm"
+  ],
+  "width": 108,
+  "height": 106,
+  "pivot": [
+    0,
+    0
+  ],
+  "image": "library/main-menu/base.png",
+  "animations": [],
+  "variants": [
+    "library/main-menu/states/focused.png",
+    "library/main-menu/states/pressed.png",
+    "library/main-menu/states/disabled.png"
+  ],
+  "transitions": [],
+  "editable": [
+    "library/main-menu/source/backplate.png",
+    "library/main-menu/source/controls.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "components": {
+    "leaf-crown": {
+      "image": "library/main-menu/parts/leaf-crown.png",
+      "width": 30,
+      "height": 17,
+      "positions": [
+        [
+          38,
+          5
+        ]
+      ]
+    },
+    "active-menu-row": {
+      "image": "library/main-menu/parts/active-menu-row.png",
+      "width": 80,
+      "height": 17,
+      "positions": [
+        [
+          14,
+          27
+        ]
+      ]
+    },
+    "menu-row": {
+      "image": "library/main-menu/parts/menu-row.png",
+      "width": 80,
+      "height": 17,
+      "positions": [
+        [
+          14,
+          50
+        ],
+        [
+          14,
+          73
+        ]
+      ]
+    },
+    "selected-leaf": {
+      "image": "library/main-menu/parts/selected-leaf.png",
+      "width": 7,
+      "height": 9,
+      "positions": [
+        [
+          18,
+          31
+        ]
+      ]
+    }
+  },
+  "textAreas": {
+    "option-1": [
+      31,
+      31,
+      56,
+      8
+    ],
+    "option-2": [
+      31,
+      54,
+      56,
+      8
+    ],
+    "option-3": [
+      31,
+      77,
+      56,
+      8
+    ]
+  },
+  "slots": {},
+  "scalableFrame": {
+    "image": "library/main-menu/parts/scalable-frame.png",
+    "nineSlice": {
+      "left": 7,
+      "top": 7,
+      "right": 7,
+      "bottom": 7
+    },
+    "tileCenter": true
+  },
+  "states": {
+    "normal": "library/main-menu/base.png",
+    "focused": "library/main-menu/states/focused.png",
+    "pressed": "library/main-menu/states/pressed.png",
+    "disabled": "library/main-menu/states/disabled.png"
+  },
+  "method": "Native nine-slice materials and silhouettes, individually registered ornaments, separately addressable controls and localized text bounds",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

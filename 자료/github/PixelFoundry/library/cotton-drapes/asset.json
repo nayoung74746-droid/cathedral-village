@@ -1,0 +1,29 @@
+{
+  "id": "cotton-drapes",
+  "planId": "planned-furniture-026",
+  "nameKo": "코튼 커튼",
+  "nameEn": "Cotton Drapes",
+  "category": "furniture",
+  "regions": [
+    "residential"
+  ],
+  "image": "library/cotton-drapes/base.png",
+  "width": 78,
+  "height": 78,
+  "pivot": [
+    39,
+    76
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/cotton-drapes/source/shadow-ink.png",
+    "library/cotton-drapes/source/body-color.png",
+    "library/cotton-drapes/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

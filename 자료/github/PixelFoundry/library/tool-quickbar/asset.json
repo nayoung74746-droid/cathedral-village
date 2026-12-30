@@ -1,0 +1,194 @@
+{
+  "id": "tool-quickbar",
+  "planId": "planned-ui-018",
+  "nameKo": "사용 도구 퀵바",
+  "nameEn": "Tool Quickbar",
+  "category": "ui",
+  "regions": [
+    "farm",
+    "forest",
+    "workshop"
+  ],
+  "width": 142,
+  "height": 35,
+  "pivot": [
+    0,
+    0
+  ],
+  "image": "library/tool-quickbar/base.png",
+  "animations": [],
+  "variants": [
+    "library/tool-quickbar/states/focused.png",
+    "library/tool-quickbar/states/disabled.png"
+  ],
+  "transitions": [],
+  "editable": [
+    "library/tool-quickbar/source/backplate.png",
+    "library/tool-quickbar/source/controls.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "components": {
+    "shortcut-0": {
+      "image": "library/tool-quickbar/parts/shortcut-0.png",
+      "width": 23,
+      "height": 23,
+      "positions": [
+        [
+          7,
+          6
+        ]
+      ]
+    },
+    "tool-0": {
+      "image": "library/tool-quickbar/parts/tool-0.png",
+      "width": 15,
+      "height": 14,
+      "positions": [
+        [
+          12,
+          10
+        ]
+      ]
+    },
+    "shortcut-1": {
+      "image": "library/tool-quickbar/parts/shortcut-1.png",
+      "width": 23,
+      "height": 23,
+      "positions": [
+        [
+          33,
+          6
+        ]
+      ]
+    },
+    "tool-1": {
+      "image": "library/tool-quickbar/parts/tool-1.png",
+      "width": 15,
+      "height": 12,
+      "positions": [
+        [
+          38,
+          10
+        ]
+      ]
+    },
+    "shortcut-2": {
+      "image": "library/tool-quickbar/parts/shortcut-2.png",
+      "width": 23,
+      "height": 23,
+      "positions": [
+        [
+          59,
+          6
+        ]
+      ]
+    },
+    "tool-2": {
+      "image": "library/tool-quickbar/parts/tool-2.png",
+      "width": 15,
+      "height": 12,
+      "positions": [
+        [
+          64,
+          10
+        ]
+      ]
+    },
+    "shortcut-3": {
+      "image": "library/tool-quickbar/parts/shortcut-3.png",
+      "width": 23,
+      "height": 23,
+      "positions": [
+        [
+          85,
+          6
+        ]
+      ]
+    },
+    "tool-3": {
+      "image": "library/tool-quickbar/parts/tool-3.png",
+      "width": 12,
+      "height": 15,
+      "positions": [
+        [
+          90,
+          10
+        ]
+      ]
+    },
+    "shortcut-4": {
+      "image": "library/tool-quickbar/parts/shortcut-4.png",
+      "width": 23,
+      "height": 23,
+      "positions": [
+        [
+          111,
+          6
+        ]
+      ]
+    },
+    "tool-4": {
+      "image": "library/tool-quickbar/parts/tool-4.png",
+      "width": 15,
+      "height": 11,
+      "positions": [
+        [
+          116,
+          10
+        ]
+      ]
+    }
+  },
+  "textAreas": {},
+  "slots": {
+    "shortcut-0": [
+      10,
+      9,
+      17,
+      17
+    ],
+    "shortcut-1": [
+      36,
+      9,
+      17,
+      17
+    ],
+    "shortcut-2": [
+      62,
+      9,
+      17,
+      17
+    ],
+    "shortcut-3": [
+      88,
+      9,
+      17,
+      17
+    ],
+    "shortcut-4": [
+      114,
+      9,
+      17,
+      17
+    ]
+  },
+  "scalableFrame": {
+    "image": "library/tool-quickbar/parts/scalable-frame.png",
+    "nineSlice": {
+      "left": 7,
+      "top": 7,
+      "right": 7,
+      "bottom": 7
+    },
+    "tileCenter": true
+  },
+  "states": {
+    "normal": "library/tool-quickbar/base.png",
+    "focused": "library/tool-quickbar/states/focused.png",
+    "disabled": "library/tool-quickbar/states/disabled.png"
+  },
+  "method": "Native nine-slice materials and silhouettes, individually registered ornaments, separately addressable controls and localized text bounds",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

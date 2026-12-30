@@ -1,0 +1,36 @@
+{
+  "id": "willow-teahouse",
+  "planId": "planned-buildings-007",
+  "nameKo": "찻집",
+  "nameEn": "Willow Teahouse",
+  "category": "buildings",
+  "regions": [
+    "village"
+  ],
+  "image": "library/willow-teahouse/base.png",
+  "width": 169,
+  "height": 146,
+  "pivot": [
+    84,
+    144
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/willow-teahouse/source/shadow-ink.png",
+    "library/willow-teahouse/source/body-color.png",
+    "library/willow-teahouse/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -67,
+    -20,
+    137,
+    20
+  ],
+  "shadow": "library/willow-teahouse/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

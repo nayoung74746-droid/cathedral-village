@@ -1,0 +1,29 @@
+{
+  "id": "tilting-dressing-mirror",
+  "planId": "planned-furniture-027",
+  "nameKo": "손거울 받침대",
+  "nameEn": "Tilting Dressing Mirror",
+  "category": "furniture",
+  "regions": [
+    "residential"
+  ],
+  "image": "library/tilting-dressing-mirror/base.png",
+  "width": 37,
+  "height": 62,
+  "pivot": [
+    18,
+    60
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/tilting-dressing-mirror/source/shadow-ink.png",
+    "library/tilting-dressing-mirror/source/body-color.png",
+    "library/tilting-dressing-mirror/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

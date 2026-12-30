@@ -1,0 +1,217 @@
+{
+  "id": "deep-ocean",
+  "planId": "planned-terrain-019",
+  "nameKo": "깊은 바다",
+  "nameEn": "Deep Ocean",
+  "category": "terrain",
+  "regions": [
+    "harbor",
+    "underwater"
+  ],
+  "width": 32,
+  "height": 32,
+  "pivot": [
+    0,
+    0
+  ],
+  "image": "library/deep-ocean/base.png",
+  "animations": [
+    {
+      "name": "flow",
+      "frames": [
+        "library/deep-ocean/cells/1-1-0.png",
+        "library/deep-ocean/cells/1-1-1.png",
+        "library/deep-ocean/cells/1-1-2.png",
+        "library/deep-ocean/cells/1-1-3.png",
+        "library/deep-ocean/cells/1-1-4.png",
+        "library/deep-ocean/cells/1-1-5.png",
+        "library/deep-ocean/cells/1-1-6.png",
+        "library/deep-ocean/cells/1-1-7.png"
+      ],
+      "durationsMs": [
+        145,
+        155,
+        175,
+        145,
+        155,
+        175,
+        165,
+        150
+      ],
+      "loop": true,
+      "sheet": "library/deep-ocean/sheets/flow.png"
+    }
+  ],
+  "variants": [
+    "library/deep-ocean/cells/0-0-0.png",
+    "library/deep-ocean/cells/2-1-0.png",
+    "library/deep-ocean/cells/1-2-0.png"
+  ],
+  "transitions": [
+    "library/deep-ocean/edges/00.png",
+    "library/deep-ocean/edges/01.png",
+    "library/deep-ocean/edges/02.png",
+    "library/deep-ocean/edges/03.png",
+    "library/deep-ocean/edges/04.png",
+    "library/deep-ocean/edges/05.png",
+    "library/deep-ocean/edges/06.png",
+    "library/deep-ocean/edges/07.png",
+    "library/deep-ocean/edges/08.png",
+    "library/deep-ocean/edges/09.png",
+    "library/deep-ocean/edges/10.png",
+    "library/deep-ocean/edges/11.png",
+    "library/deep-ocean/edges/12.png",
+    "library/deep-ocean/edges/13.png",
+    "library/deep-ocean/edges/14.png",
+    "library/deep-ocean/edges/15.png",
+    "library/deep-ocean/edges/inside-nw.png",
+    "library/deep-ocean/edges/inside-ne.png",
+    "library/deep-ocean/edges/inside-se.png",
+    "library/deep-ocean/edges/inside-sw.png"
+  ],
+  "editable": [
+    "library/deep-ocean/source/bed.png",
+    "library/deep-ocean/source/finish.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "macroSize": 3,
+  "macroTiles": {
+    "0,0": "library/deep-ocean/cells/0-0-0.png",
+    "1,0": "library/deep-ocean/cells/1-0-0.png",
+    "2,0": "library/deep-ocean/cells/2-0-0.png",
+    "0,1": "library/deep-ocean/cells/0-1-0.png",
+    "1,1": "library/deep-ocean/cells/1-1-0.png",
+    "2,1": "library/deep-ocean/cells/2-1-0.png",
+    "0,2": "library/deep-ocean/cells/0-2-0.png",
+    "1,2": "library/deep-ocean/cells/1-2-0.png",
+    "2,2": "library/deep-ocean/cells/2-2-0.png"
+  },
+  "tileSize": 32,
+  "macroFrames": {
+    "0,0": [
+      "library/deep-ocean/cells/0-0-0.png",
+      "library/deep-ocean/cells/0-0-1.png",
+      "library/deep-ocean/cells/0-0-2.png",
+      "library/deep-ocean/cells/0-0-3.png",
+      "library/deep-ocean/cells/0-0-4.png",
+      "library/deep-ocean/cells/0-0-5.png",
+      "library/deep-ocean/cells/0-0-6.png",
+      "library/deep-ocean/cells/0-0-7.png"
+    ],
+    "1,0": [
+      "library/deep-ocean/cells/1-0-0.png",
+      "library/deep-ocean/cells/1-0-1.png",
+      "library/deep-ocean/cells/1-0-2.png",
+      "library/deep-ocean/cells/1-0-3.png",
+      "library/deep-ocean/cells/1-0-4.png",
+      "library/deep-ocean/cells/1-0-5.png",
+      "library/deep-ocean/cells/1-0-6.png",
+      "library/deep-ocean/cells/1-0-7.png"
+    ],
+    "2,0": [
+      "library/deep-ocean/cells/2-0-0.png",
+      "library/deep-ocean/cells/2-0-1.png",
+      "library/deep-ocean/cells/2-0-2.png",
+      "library/deep-ocean/cells/2-0-3.png",
+      "library/deep-ocean/cells/2-0-4.png",
+      "library/deep-ocean/cells/2-0-5.png",
+      "library/deep-ocean/cells/2-0-6.png",
+      "library/deep-ocean/cells/2-0-7.png"
+    ],
+    "0,1": [
+      "library/deep-ocean/cells/0-1-0.png",
+      "library/deep-ocean/cells/0-1-1.png",
+      "library/deep-ocean/cells/0-1-2.png",
+      "library/deep-ocean/cells/0-1-3.png",
+      "library/deep-ocean/cells/0-1-4.png",
+      "library/deep-ocean/cells/0-1-5.png",
+      "library/deep-ocean/cells/0-1-6.png",
+      "library/deep-ocean/cells/0-1-7.png"
+    ],
+    "1,1": [
+      "library/deep-ocean/cells/1-1-0.png",
+      "library/deep-ocean/cells/1-1-1.png",
+      "library/deep-ocean/cells/1-1-2.png",
+      "library/deep-ocean/cells/1-1-3.png",
+      "library/deep-ocean/cells/1-1-4.png",
+      "library/deep-ocean/cells/1-1-5.png",
+      "library/deep-ocean/cells/1-1-6.png",
+      "library/deep-ocean/cells/1-1-7.png"
+    ],
+    "2,1": [
+      "library/deep-ocean/cells/2-1-0.png",
+      "library/deep-ocean/cells/2-1-1.png",
+      "library/deep-ocean/cells/2-1-2.png",
+      "library/deep-ocean/cells/2-1-3.png",
+      "library/deep-ocean/cells/2-1-4.png",
+      "library/deep-ocean/cells/2-1-5.png",
+      "library/deep-ocean/cells/2-1-6.png",
+      "library/deep-ocean/cells/2-1-7.png"
+    ],
+    "0,2": [
+      "library/deep-ocean/cells/0-2-0.png",
+      "library/deep-ocean/cells/0-2-1.png",
+      "library/deep-ocean/cells/0-2-2.png",
+      "library/deep-ocean/cells/0-2-3.png",
+      "library/deep-ocean/cells/0-2-4.png",
+      "library/deep-ocean/cells/0-2-5.png",
+      "library/deep-ocean/cells/0-2-6.png",
+      "library/deep-ocean/cells/0-2-7.png"
+    ],
+    "1,2": [
+      "library/deep-ocean/cells/1-2-0.png",
+      "library/deep-ocean/cells/1-2-1.png",
+      "library/deep-ocean/cells/1-2-2.png",
+      "library/deep-ocean/cells/1-2-3.png",
+      "library/deep-ocean/cells/1-2-4.png",
+      "library/deep-ocean/cells/1-2-5.png",
+      "library/deep-ocean/cells/1-2-6.png",
+      "library/deep-ocean/cells/1-2-7.png"
+    ],
+    "2,2": [
+      "library/deep-ocean/cells/2-2-0.png",
+      "library/deep-ocean/cells/2-2-1.png",
+      "library/deep-ocean/cells/2-2-2.png",
+      "library/deep-ocean/cells/2-2-3.png",
+      "library/deep-ocean/cells/2-2-4.png",
+      "library/deep-ocean/cells/2-2-5.png",
+      "library/deep-ocean/cells/2-2-6.png",
+      "library/deep-ocean/cells/2-2-7.png"
+    ]
+  },
+  "macroSource": "library/deep-ocean/source/material-field.png",
+  "transitionBitmask": {
+    "north": 1,
+    "east": 2,
+    "south": 4,
+    "west": 8
+  },
+  "cardinalMasks": {
+    "0": "library/deep-ocean/edges/00.png",
+    "1": "library/deep-ocean/edges/01.png",
+    "2": "library/deep-ocean/edges/02.png",
+    "3": "library/deep-ocean/edges/03.png",
+    "4": "library/deep-ocean/edges/04.png",
+    "5": "library/deep-ocean/edges/05.png",
+    "6": "library/deep-ocean/edges/06.png",
+    "7": "library/deep-ocean/edges/07.png",
+    "8": "library/deep-ocean/edges/08.png",
+    "9": "library/deep-ocean/edges/09.png",
+    "10": "library/deep-ocean/edges/10.png",
+    "11": "library/deep-ocean/edges/11.png",
+    "12": "library/deep-ocean/edges/12.png",
+    "13": "library/deep-ocean/edges/13.png",
+    "14": "library/deep-ocean/edges/14.png",
+    "15": "library/deep-ocean/edges/15.png"
+  },
+  "innerCorners": {
+    "nw": "library/deep-ocean/edges/inside-nw.png",
+    "ne": "library/deep-ocean/edges/inside-ne.png",
+    "se": "library/deep-ocean/edges/inside-se.png",
+    "sw": "library/deep-ocean/edges/inside-sw.png"
+  },
+  "method": "Material study and discrete source-cell registration, minimum-error periodic joins, region-specific native detail and shared surface phases",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

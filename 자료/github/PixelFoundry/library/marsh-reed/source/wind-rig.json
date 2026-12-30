@@ -1,0 +1,173 @@
+{
+  "schema": "PixelFoundry branch rig 1",
+  "imageSize": [
+    66,
+    80
+  ],
+  "medium": "breeze",
+  "cycleMs": 4050,
+  "exposures": 24,
+  "pins": [
+    {
+      "path": [
+        [
+          19,
+          75
+        ],
+        [
+          20,
+          68
+        ]
+      ],
+      "radius": 3.0
+    },
+    {
+      "path": [
+        [
+          25,
+          75
+        ],
+        [
+          26,
+          69
+        ]
+      ],
+      "radius": 2.0
+    },
+    {
+      "path": [
+        [
+          13,
+          72
+        ],
+        [
+          14,
+          63
+        ]
+      ],
+      "radius": 2.0
+    }
+  ],
+  "branches": [
+    {
+      "name": "reddish high plume",
+      "path": [
+        [
+          19,
+          69
+        ],
+        [
+          26,
+          39
+        ],
+        [
+          48,
+          5
+        ]
+      ],
+      "radius": 8.0,
+      "degrees": 5.3,
+      "lag": 0.025
+    },
+    {
+      "name": " middle seedhead",
+      "path": [
+        [
+          23,
+          69
+        ],
+        [
+          34,
+          46
+        ],
+        [
+          54,
+          17
+        ]
+      ],
+      "radius": 8.0,
+      "degrees": 5.8,
+      "lag": 0.062
+    },
+    {
+      "name": " outer right plume",
+      "path": [
+        [
+          25,
+          70
+        ],
+        [
+          39,
+          54
+        ],
+        [
+          55,
+          37
+        ]
+      ],
+      "radius": 8.0,
+      "degrees": 6.7,
+      "lag": 0.084
+    },
+    {
+      "name": " short west plume",
+      "path": [
+        [
+          15,
+          66
+        ],
+        [
+          12,
+          45
+        ],
+        [
+          18,
+          28
+        ]
+      ],
+      "radius": 7.0,
+      "degrees": 5.8,
+      "lag": 0.048
+    },
+    {
+      "name": " west bow",
+      "path": [
+        [
+          19,
+          66
+        ],
+        [
+          11,
+          54
+        ],
+        [
+          5,
+          60
+        ]
+      ],
+      "radius": 5.0,
+      "degrees": -9.0,
+      "lag": 0.098
+    },
+    {
+      "name": " blade fan",
+      "path": [
+        [
+          19,
+          65
+        ],
+        [
+          36,
+          56
+        ],
+        [
+          57,
+          51
+        ]
+      ],
+      "radius": 7.0,
+      "degrees": 6.3,
+      "lag": 0.104
+    }
+  ]
+}

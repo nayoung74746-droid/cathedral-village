@@ -1,0 +1,109 @@
+{
+  "id": "longleg-spider",
+  "planId": "planned-animals-026",
+  "nameKo": "긴다리 거미",
+  "nameEn": "Longleg Spider",
+  "category": "animals",
+  "regions": [
+    "cavern"
+  ],
+  "image": "library/longleg-spider/base.png",
+  "width": 61,
+  "height": 44,
+  "pivot": [
+    30,
+    42
+  ],
+  "animations": [
+    {
+      "name": "scuttle",
+      "frames": [
+        "library/longleg-spider/scuttle/0.png",
+        "library/longleg-spider/scuttle/1.png",
+        "library/longleg-spider/scuttle/2.png",
+        "library/longleg-spider/scuttle/3.png",
+        "library/longleg-spider/scuttle/4.png",
+        "library/longleg-spider/scuttle/5.png",
+        "library/longleg-spider/scuttle/6.png",
+        "library/longleg-spider/scuttle/7.png",
+        "library/longleg-spider/scuttle/8.png",
+        "library/longleg-spider/scuttle/9.png",
+        "library/longleg-spider/scuttle/10.png",
+        "library/longleg-spider/scuttle/11.png"
+      ],
+      "durationsMs": [
+        54,
+        54,
+        54,
+        55,
+        54,
+        54,
+        54,
+        54,
+        55,
+        54,
+        54,
+        54
+      ],
+      "loop": true
+    },
+    {
+      "name": "threaten",
+      "frames": [
+        "library/longleg-spider/threaten/0.png",
+        "library/longleg-spider/threaten/1.png",
+        "library/longleg-spider/threaten/2.png",
+        "library/longleg-spider/threaten/3.png",
+        "library/longleg-spider/threaten/4.png",
+        "library/longleg-spider/threaten/5.png",
+        "library/longleg-spider/threaten/6.png",
+        "library/longleg-spider/threaten/7.png",
+        "library/longleg-spider/threaten/8.png",
+        "library/longleg-spider/threaten/9.png"
+      ],
+      "durationsMs": [
+        130,
+        80,
+        90,
+        130,
+        75,
+        90,
+        205,
+        105,
+        90,
+        130
+      ],
+      "loop": false
+    }
+  ],
+  "variants": [],
+  "editable": [
+    "library/longleg-spider/source/ink-shadows.png",
+    "library/longleg-spider/source/local-material.png",
+    "library/longleg-spider/source/key-light.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "sheet": "library/longleg-spider/sheet.png",
+  "behavior": "threaten",
+  "locomotion": "scuttle",
+  "movable": true,
+  "collisionRectRelativeToPivot": [
+    -8,
+    -5,
+    16,
+    6
+  ],
+  "method": "Native-grid poses with individually registered anatomical landmarks and timed follow-through",
+  "shadow": "library/longleg-spider/shadow.png",
+  "sourceModel": "library/longleg-spider/source/model.json",
+  "motionProfile": {
+    "facing": "e",
+    "stridePixels": 18,
+    "grounded": true,
+    "contacts": [],
+    "restImage": "library/longleg-spider/base.png"
+  },
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

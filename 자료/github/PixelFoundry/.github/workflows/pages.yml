@@ -1,0 +1,111 @@
+name: Publish PixelFoundry demo
+
+"on":
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: >-
+      (github.event_name == 'release' && github.event.release.tag_name == 'v1.0.0') ||
+      (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main')
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Assemble public site and fetch its release downloads
+        shell: bash
+        env:
+          RELEASE_TAG: ${{ github.event.release.tag_name || 'v1.0.0' }}
+        run: |
+          mkdir "$RUNNER_TEMP/site"
+          git archive HEAD -- index.html gallery.css gallery.js gallery-bench.js world-player.js \
+            project.godot 'README*.md' LICENSE LICENSES assets atlases examples gallery-media \
+            library metadata portable review source tools world | tar -x -C "$RUNNER_TEMP/site"
+          cd "$RUNNER_TEMP"
+          release="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/releases/download/$RELEASE_TAG"
+          curl --fail --fail-early --silent --show-error --location --proto '=https' --proto-redir '=https' \
+            --retry 3 -O "$release/PixelFoundry-Complete.zip" -O "$release/SHA256SUMS.txt"
+          awk '$2 == "PixelFoundry-Complete.zip" {print $1 "  PixelFoundry-Complete.zip"}' SHA256SUMS.txt \
+            | sha256sum --check --strict -
+
+      - name: Restore and verify catalog downloads
+        shell: python
+        run: |
+          import json
+          import os
+          import re
+          import shutil
+          import stat
+          import zipfile
+          from pathlib import Path
+
+          temp = Path(os.environ["RUNNER_TEMP"])
+          site = temp / "site"
+          for path in site.rglob("*"):
+              if path.is_symlink() or path.name.startswith("."):
+                  raise SystemExit(f"Unexpected site entry: {path.relative_to(site)}")
+          for name in ("index.html", "README.md", "LICENSE", "LICENSES/MIT.txt", "LICENSES/CC0-1.0.txt"):
+              if not (site / name).is_file():
+                  raise SystemExit(f"Missing distribution file: {name}")
+          licenses = {name: (site / name).read_bytes().splitlines()
+                      for name in ("LICENSE", "LICENSES/MIT.txt", "LICENSES/CC0-1.0.txt")}
+
+          pilot, library = [
+              json.loads((site / "metadata" / name).read_text(encoding="utf-8"))
+              for name in ("manifest.json", "library.json")
+          ]
+          expected = {item["package"] for catalog in (pilot, library) for item in catalog["assets"]}
+          expected.update(library["categoryPackages"].values())
+          expected.update(("downloads/assets.zip", "downloads/editable.zip"))
+          if any(not re.fullmatch(r"downloads/[A-Za-z0-9][A-Za-z0-9._-]*\.zip", name) for name in expected):
+              raise SystemExit("A catalog download is outside the flat downloads directory")
+
+          (site / "downloads").mkdir()
+          with zipfile.ZipFile(temp / "PixelFoundry-Complete.zip") as archive:
+              entries = [i for i in archive.infolist() if i.filename.startswith("PixelFoundry/downloads/") and not i.is_dir()]
+              names = [i.filename.removeprefix("PixelFoundry/") for i in entries]
+              if len(names) != len(expected) or set(names) != expected:
+                  raise SystemExit("Release and catalog download lists differ or contain duplicates")
+              if sum(i.file_size for i in entries) > 1024**3:
+                  raise SystemExit("Release downloads exceed the GitHub Pages site size limit")
+              for info, name in zip(entries, names):
+                  if stat.S_ISLNK(info.external_attr >> 16):
+                      raise SystemExit(f"Unexpected symbolic link: {name}")
+                  target = site / name
+                  with archive.open(info) as source, target.open("xb") as output:
+                      shutil.copyfileobj(source, output)
+                  with zipfile.ZipFile(target) as package:
+                      for document, lines in licenses.items():
+                          if package.getinfo(document).file_size > 65536 or package.read(document).splitlines() != lines:
+                              raise SystemExit(f"Distribution terms differ: {name}/{document}")
+          print(f"Verified {len(expected)} downloadable archives")
+
+      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        with:
+          path: ${{ runner.temp }}/site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: publish
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

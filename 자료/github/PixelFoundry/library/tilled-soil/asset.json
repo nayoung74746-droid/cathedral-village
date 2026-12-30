@@ -1,0 +1,60 @@
+{
+  "id": "tilled-soil",
+  "nameKo": "고랑이 난 밭흙",
+  "nameEn": "Cultivated Loam",
+  "category": "terrain",
+  "regions": [
+    "farm"
+  ],
+  "image": "library/tilled-soil/base.png",
+  "width": 32,
+  "height": 32,
+  "pivot": [
+    0,
+    0
+  ],
+  "animations": [],
+  "variants": [
+    "library/tilled-soil/variants/raked.png",
+    "library/tilled-soil/variants/seedlings.png",
+    "library/tilled-soil/variants/root-fragment.png"
+  ],
+  "variantRoles": {
+    "raked": "library/tilled-soil/variants/raked.png",
+    "seedlings": "library/tilled-soil/variants/seedlings.png",
+    "root-fragment": "library/tilled-soil/variants/root-fragment.png"
+  },
+  "transitions": [
+    "library/tilled-soil/transitions/0.png",
+    "library/tilled-soil/transitions/1.png",
+    "library/tilled-soil/transitions/2.png",
+    "library/tilled-soil/transitions/3.png",
+    "library/tilled-soil/transitions/4.png",
+    "library/tilled-soil/transitions/5.png",
+    "library/tilled-soil/transitions/6.png",
+    "library/tilled-soil/transitions/7.png",
+    "library/tilled-soil/transitions/8.png",
+    "library/tilled-soil/transitions/9.png",
+    "library/tilled-soil/transitions/10.png",
+    "library/tilled-soil/transitions/11.png",
+    "library/tilled-soil/transitions/12.png",
+    "library/tilled-soil/transitions/13.png",
+    "library/tilled-soil/transitions/14.png",
+    "library/tilled-soil/transitions/15.png"
+  ],
+  "editable": [
+    "library/tilled-soil/source/clods.png",
+    "library/tilled-soil/source/earth.png",
+    "library/tilled-soil/source/ridges.png"
+  ],
+  "cornerBits": [
+    "NW",
+    "NE",
+    "SW",
+    "SE"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

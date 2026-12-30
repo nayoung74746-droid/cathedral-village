@@ -1,0 +1,87 @@
+{
+  "id": "experience-ribbon",
+  "planId": "planned-ui-017",
+  "nameKo": "경험치",
+  "nameEn": "Experience Ribbon",
+  "category": "ui",
+  "regions": [
+    "cavern",
+    "ruins"
+  ],
+  "width": 116,
+  "height": 24,
+  "pivot": [
+    0,
+    0
+  ],
+  "image": "library/experience-ribbon/base.png",
+  "animations": [],
+  "variants": [
+    "library/experience-ribbon/states/focused.png",
+    "library/experience-ribbon/states/disabled.png"
+  ],
+  "transitions": [],
+  "editable": [
+    "library/experience-ribbon/source/backplate.png",
+    "library/experience-ribbon/source/controls.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "components": {
+    "rosette": {
+      "image": "library/experience-ribbon/parts/rosette.png",
+      "width": 20,
+      "height": 20,
+      "positions": [
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    "experience-track": {
+      "image": "library/experience-ribbon/parts/experience-track.png",
+      "width": 81,
+      "height": 10,
+      "positions": [
+        [
+          25,
+          8
+        ]
+      ]
+    }
+  },
+  "textAreas": {},
+  "slots": {},
+  "scalableFrame": {
+    "image": "library/experience-ribbon/parts/scalable-frame.png",
+    "nineSlice": {
+      "left": 7,
+      "top": 7,
+      "right": 7,
+      "bottom": 7
+    },
+    "tileCenter": true
+  },
+  "meters": {
+    "experience": {
+      "track": "experience-track",
+      "fill": "library/experience-ribbon/parts/experience-fill.png",
+      "rect": [
+        28,
+        10,
+        75,
+        5
+      ],
+      "axis": "x"
+    }
+  },
+  "states": {
+    "normal": "library/experience-ribbon/base.png",
+    "focused": "library/experience-ribbon/states/focused.png",
+    "disabled": "library/experience-ribbon/states/disabled.png"
+  },
+  "method": "Native nine-slice materials and silhouettes, individually registered ornaments, separately addressable controls and localized text bounds",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "willow-rod",
+  "nameKo": "버드나무 낚싯대",
+  "nameEn": "Willow Fishing Rod",
+  "category": "items",
+  "regions": [
+    "forest"
+  ],
+  "image": "library/willow-rod/base.png",
+  "width": 32,
+  "height": 32,
+  "pivot": [
+    16,
+    31
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/willow-rod/source/deep.png",
+    "library/willow-rod/source/material.png",
+    "library/willow-rod/source/light.png"
+  ],
+  "method": "Pixel-art master, occupied-cell reconstruction, indexed material and lighting cels",
+  "licenseStatus": "CC0-1.0",
+  "equipped": {
+    "image": "library/willow-rod/equipped.png",
+    "grip": [
+      2,
+      12
+    ]
+  },
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

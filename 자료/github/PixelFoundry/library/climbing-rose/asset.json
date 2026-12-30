@@ -1,0 +1,80 @@
+{
+  "id": "climbing-rose",
+  "planId": "planned-nature-017",
+  "nameKo": "덩굴장미",
+  "nameEn": "Climbing Rose",
+  "category": "nature",
+  "regions": [
+    "residential"
+  ],
+  "image": "library/climbing-rose/base.png",
+  "width": 71,
+  "height": 92,
+  "pivot": [
+    35,
+    87
+  ],
+  "animations": [
+    {
+      "name": "wind",
+      "frames": [
+        "library/climbing-rose/wind/0.png",
+        "library/climbing-rose/wind/1.png",
+        "library/climbing-rose/wind/2.png",
+        "library/climbing-rose/wind/3.png",
+        "library/climbing-rose/wind/4.png",
+        "library/climbing-rose/wind/5.png",
+        "library/climbing-rose/wind/6.png",
+        "library/climbing-rose/wind/7.png",
+        "library/climbing-rose/wind/8.png",
+        "library/climbing-rose/wind/9.png",
+        "library/climbing-rose/wind/10.png",
+        "library/climbing-rose/wind/11.png",
+        "library/climbing-rose/wind/12.png",
+        "library/climbing-rose/wind/13.png",
+        "library/climbing-rose/wind/14.png",
+        "library/climbing-rose/wind/15.png",
+        "library/climbing-rose/wind/16.png",
+        "library/climbing-rose/wind/17.png",
+        "library/climbing-rose/wind/18.png",
+        "library/climbing-rose/wind/19.png"
+      ],
+      "durationsMs": [
+        448,
+        116,
+        177,
+        226,
+        236,
+        236,
+        235,
+        236,
+        235,
+        236,
+        236,
+        235,
+        236,
+        235,
+        236,
+        236,
+        235,
+        227,
+        176,
+        117
+      ],
+      "loop": true,
+      "sheet": "library/climbing-rose/wind-sheet.png",
+      "rig": "library/climbing-rose/source/wind-rig.json"
+    }
+  ],
+  "variants": [],
+  "editable": [
+    "library/climbing-rose/source/shadow-ink.png",
+    "library/climbing-rose/source/body-color.png",
+    "library/climbing-rose/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

@@ -1,0 +1,78 @@
+{
+  "id": "water-iris",
+  "planId": "planned-nature-015",
+  "nameKo": "창포",
+  "nameEn": "Water Iris",
+  "category": "nature",
+  "regions": [
+    "forest"
+  ],
+  "image": "library/water-iris/base.png",
+  "width": 57,
+  "height": 63,
+  "pivot": [
+    28,
+    58
+  ],
+  "animations": [
+    {
+      "name": "wind",
+      "frames": [
+        "library/water-iris/wind/0.png",
+        "library/water-iris/wind/1.png",
+        "library/water-iris/wind/2.png",
+        "library/water-iris/wind/3.png",
+        "library/water-iris/wind/4.png",
+        "library/water-iris/wind/5.png",
+        "library/water-iris/wind/6.png",
+        "library/water-iris/wind/7.png",
+        "library/water-iris/wind/8.png",
+        "library/water-iris/wind/9.png",
+        "library/water-iris/wind/10.png",
+        "library/water-iris/wind/11.png",
+        "library/water-iris/wind/12.png",
+        "library/water-iris/wind/13.png",
+        "library/water-iris/wind/14.png",
+        "library/water-iris/wind/15.png",
+        "library/water-iris/wind/16.png",
+        "library/water-iris/wind/17.png",
+        "library/water-iris/wind/18.png"
+      ],
+      "durationsMs": [
+        521,
+        137,
+        194,
+        223,
+        222,
+        223,
+        223,
+        222,
+        223,
+        223,
+        222,
+        223,
+        223,
+        222,
+        223,
+        222,
+        223,
+        194,
+        137
+      ],
+      "loop": true,
+      "sheet": "library/water-iris/wind-sheet.png",
+      "rig": "library/water-iris/source/wind-rig.json"
+    }
+  ],
+  "variants": [],
+  "editable": [
+    "library/water-iris/source/shadow-ink.png",
+    "library/water-iris/source/body-color.png",
+    "library/water-iris/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

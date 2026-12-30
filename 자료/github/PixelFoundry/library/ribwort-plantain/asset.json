@@ -1,0 +1,78 @@
+{
+  "id": "ribwort-plantain",
+  "planId": "planned-nature-011",
+  "nameKo": "질경이 풀밭",
+  "nameEn": "Ribwort Plantain",
+  "category": "nature",
+  "regions": [
+    "farm"
+  ],
+  "image": "library/ribwort-plantain/base.png",
+  "width": 58,
+  "height": 40,
+  "pivot": [
+    29,
+    35
+  ],
+  "animations": [
+    {
+      "name": "wind",
+      "frames": [
+        "library/ribwort-plantain/wind/0.png",
+        "library/ribwort-plantain/wind/1.png",
+        "library/ribwort-plantain/wind/2.png",
+        "library/ribwort-plantain/wind/3.png",
+        "library/ribwort-plantain/wind/4.png",
+        "library/ribwort-plantain/wind/5.png",
+        "library/ribwort-plantain/wind/6.png",
+        "library/ribwort-plantain/wind/7.png",
+        "library/ribwort-plantain/wind/8.png",
+        "library/ribwort-plantain/wind/9.png",
+        "library/ribwort-plantain/wind/10.png",
+        "library/ribwort-plantain/wind/11.png",
+        "library/ribwort-plantain/wind/12.png",
+        "library/ribwort-plantain/wind/13.png",
+        "library/ribwort-plantain/wind/14.png",
+        "library/ribwort-plantain/wind/15.png",
+        "library/ribwort-plantain/wind/16.png",
+        "library/ribwort-plantain/wind/17.png",
+        "library/ribwort-plantain/wind/18.png"
+      ],
+      "durationsMs": [
+        478,
+        126,
+        178,
+        205,
+        204,
+        205,
+        204,
+        205,
+        204,
+        205,
+        205,
+        204,
+        205,
+        204,
+        205,
+        204,
+        205,
+        178,
+        126
+      ],
+      "loop": true,
+      "sheet": "library/ribwort-plantain/wind-sheet.png",
+      "rig": "library/ribwort-plantain/source/wind-rig.json"
+    }
+  ],
+  "variants": [],
+  "editable": [
+    "library/ribwort-plantain/source/shadow-ink.png",
+    "library/ribwort-plantain/source/body-color.png",
+    "library/ribwort-plantain/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

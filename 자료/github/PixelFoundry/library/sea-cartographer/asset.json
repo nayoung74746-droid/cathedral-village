@@ -1,0 +1,578 @@
+{
+  "id": "sea-cartographer",
+  "planId": "planned-characters-025",
+  "nameKo": "해양 지도사",
+  "nameEn": "Sea Cartographer",
+  "category": "characters",
+  "regions": [
+    "harbor"
+  ],
+  "image": "library/sea-cartographer/base.png",
+  "width": 64,
+  "height": 64,
+  "pivot": [
+    32,
+    61
+  ],
+  "animations": [
+    {
+      "name": "walk-s",
+      "frames": [
+        "library/sea-cartographer/walk-s/0.png",
+        "library/sea-cartographer/walk-s/1.png",
+        "library/sea-cartographer/walk-s/2.png",
+        "library/sea-cartographer/walk-s/3.png",
+        "library/sea-cartographer/walk-s/4.png",
+        "library/sea-cartographer/walk-s/5.png",
+        "library/sea-cartographer/walk-s/6.png",
+        "library/sea-cartographer/walk-s/7.png"
+      ],
+      "durationsMs": [
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle",
+      "frames": [
+        "library/sea-cartographer/idle/0.png",
+        "library/sea-cartographer/idle/1.png",
+        "library/sea-cartographer/idle/2.png",
+        "library/sea-cartographer/idle/3.png",
+        "library/sea-cartographer/idle/4.png",
+        "library/sea-cartographer/idle/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-se",
+      "frames": [
+        "library/sea-cartographer/walk-se/0.png",
+        "library/sea-cartographer/walk-se/1.png",
+        "library/sea-cartographer/walk-se/2.png",
+        "library/sea-cartographer/walk-se/3.png",
+        "library/sea-cartographer/walk-se/4.png",
+        "library/sea-cartographer/walk-se/5.png",
+        "library/sea-cartographer/walk-se/6.png",
+        "library/sea-cartographer/walk-se/7.png"
+      ],
+      "durationsMs": [
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-se",
+      "frames": [
+        "library/sea-cartographer/idle-se/0.png",
+        "library/sea-cartographer/idle-se/1.png",
+        "library/sea-cartographer/idle-se/2.png",
+        "library/sea-cartographer/idle-se/3.png",
+        "library/sea-cartographer/idle-se/4.png",
+        "library/sea-cartographer/idle-se/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-e",
+      "frames": [
+        "library/sea-cartographer/walk-e/0.png",
+        "library/sea-cartographer/walk-e/1.png",
+        "library/sea-cartographer/walk-e/2.png",
+        "library/sea-cartographer/walk-e/3.png",
+        "library/sea-cartographer/walk-e/4.png",
+        "library/sea-cartographer/walk-e/5.png",
+        "library/sea-cartographer/walk-e/6.png",
+        "library/sea-cartographer/walk-e/7.png"
+      ],
+      "durationsMs": [
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-e",
+      "frames": [
+        "library/sea-cartographer/idle-e/0.png",
+        "library/sea-cartographer/idle-e/1.png",
+        "library/sea-cartographer/idle-e/2.png",
+        "library/sea-cartographer/idle-e/3.png",
+        "library/sea-cartographer/idle-e/4.png",
+        "library/sea-cartographer/idle-e/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-ne",
+      "frames": [
+        "library/sea-cartographer/walk-ne/0.png",
+        "library/sea-cartographer/walk-ne/1.png",
+        "library/sea-cartographer/walk-ne/2.png",
+        "library/sea-cartographer/walk-ne/3.png",
+        "library/sea-cartographer/walk-ne/4.png",
+        "library/sea-cartographer/walk-ne/5.png",
+        "library/sea-cartographer/walk-ne/6.png",
+        "library/sea-cartographer/walk-ne/7.png"
+      ],
+      "durationsMs": [
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-ne",
+      "frames": [
+        "library/sea-cartographer/idle-ne/0.png",
+        "library/sea-cartographer/idle-ne/1.png",
+        "library/sea-cartographer/idle-ne/2.png",
+        "library/sea-cartographer/idle-ne/3.png",
+        "library/sea-cartographer/idle-ne/4.png",
+        "library/sea-cartographer/idle-ne/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-n",
+      "frames": [
+        "library/sea-cartographer/walk-n/0.png",
+        "library/sea-cartographer/walk-n/1.png",
+        "library/sea-cartographer/walk-n/2.png",
+        "library/sea-cartographer/walk-n/3.png",
+        "library/sea-cartographer/walk-n/4.png",
+        "library/sea-cartographer/walk-n/5.png",
+        "library/sea-cartographer/walk-n/6.png",
+        "library/sea-cartographer/walk-n/7.png"
+      ],
+      "durationsMs": [
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-n",
+      "frames": [
+        "library/sea-cartographer/idle-n/0.png",
+        "library/sea-cartographer/idle-n/1.png",
+        "library/sea-cartographer/idle-n/2.png",
+        "library/sea-cartographer/idle-n/3.png",
+        "library/sea-cartographer/idle-n/4.png",
+        "library/sea-cartographer/idle-n/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-nw",
+      "frames": [
+        "library/sea-cartographer/walk-nw/0.png",
+        "library/sea-cartographer/walk-nw/1.png",
+        "library/sea-cartographer/walk-nw/2.png",
+        "library/sea-cartographer/walk-nw/3.png",
+        "library/sea-cartographer/walk-nw/4.png",
+        "library/sea-cartographer/walk-nw/5.png",
+        "library/sea-cartographer/walk-nw/6.png",
+        "library/sea-cartographer/walk-nw/7.png"
+      ],
+      "durationsMs": [
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-nw",
+      "frames": [
+        "library/sea-cartographer/idle-nw/0.png",
+        "library/sea-cartographer/idle-nw/1.png",
+        "library/sea-cartographer/idle-nw/2.png",
+        "library/sea-cartographer/idle-nw/3.png",
+        "library/sea-cartographer/idle-nw/4.png",
+        "library/sea-cartographer/idle-nw/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-w",
+      "frames": [
+        "library/sea-cartographer/walk-w/0.png",
+        "library/sea-cartographer/walk-w/1.png",
+        "library/sea-cartographer/walk-w/2.png",
+        "library/sea-cartographer/walk-w/3.png",
+        "library/sea-cartographer/walk-w/4.png",
+        "library/sea-cartographer/walk-w/5.png",
+        "library/sea-cartographer/walk-w/6.png",
+        "library/sea-cartographer/walk-w/7.png"
+      ],
+      "durationsMs": [
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-w",
+      "frames": [
+        "library/sea-cartographer/idle-w/0.png",
+        "library/sea-cartographer/idle-w/1.png",
+        "library/sea-cartographer/idle-w/2.png",
+        "library/sea-cartographer/idle-w/3.png",
+        "library/sea-cartographer/idle-w/4.png",
+        "library/sea-cartographer/idle-w/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-sw",
+      "frames": [
+        "library/sea-cartographer/walk-sw/0.png",
+        "library/sea-cartographer/walk-sw/1.png",
+        "library/sea-cartographer/walk-sw/2.png",
+        "library/sea-cartographer/walk-sw/3.png",
+        "library/sea-cartographer/walk-sw/4.png",
+        "library/sea-cartographer/walk-sw/5.png",
+        "library/sea-cartographer/walk-sw/6.png",
+        "library/sea-cartographer/walk-sw/7.png"
+      ],
+      "durationsMs": [
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82,
+        82
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-sw",
+      "frames": [
+        "library/sea-cartographer/idle-sw/0.png",
+        "library/sea-cartographer/idle-sw/1.png",
+        "library/sea-cartographer/idle-sw/2.png",
+        "library/sea-cartographer/idle-sw/3.png",
+        "library/sea-cartographer/idle-sw/4.png",
+        "library/sea-cartographer/idle-sw/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "talk",
+      "frames": [
+        "library/sea-cartographer/talk/0.png",
+        "library/sea-cartographer/talk/1.png",
+        "library/sea-cartographer/talk/2.png",
+        "library/sea-cartographer/talk/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": true
+    },
+    {
+      "name": "sit",
+      "frames": [
+        "library/sea-cartographer/sit/0.png",
+        "library/sea-cartographer/sit/1.png",
+        "library/sea-cartographer/sit/2.png",
+        "library/sea-cartographer/sit/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": false
+    },
+    {
+      "name": "wave",
+      "frames": [
+        "library/sea-cartographer/wave/0.png",
+        "library/sea-cartographer/wave/1.png",
+        "library/sea-cartographer/wave/2.png",
+        "library/sea-cartographer/wave/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": false
+    },
+    {
+      "name": "carry",
+      "frames": [
+        "library/sea-cartographer/carry/0.png",
+        "library/sea-cartographer/carry/1.png",
+        "library/sea-cartographer/carry/2.png",
+        "library/sea-cartographer/carry/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": false
+    },
+    {
+      "name": "survey",
+      "frames": [
+        "library/sea-cartographer/survey/0.png",
+        "library/sea-cartographer/survey/1.png",
+        "library/sea-cartographer/survey/2.png",
+        "library/sea-cartographer/survey/3.png"
+      ],
+      "durationsMs": [
+        190,
+        160,
+        210,
+        190
+      ],
+      "loop": false
+    }
+  ],
+  "variants": [
+    "library/sea-cartographer/facing/se.png",
+    "library/sea-cartographer/facing/e.png",
+    "library/sea-cartographer/facing/ne.png",
+    "library/sea-cartographer/facing/n.png",
+    "library/sea-cartographer/facing/nw.png",
+    "library/sea-cartographer/facing/w.png",
+    "library/sea-cartographer/facing/sw.png"
+  ],
+  "editable": [
+    "library/sea-cartographer/source/far-arm.png",
+    "library/sea-cartographer/source/far-leg.png",
+    "library/sea-cartographer/source/near-leg.png",
+    "library/sea-cartographer/source/coat.png",
+    "library/sea-cartographer/source/near-arm.png",
+    "library/sea-cartographer/source/head.png",
+    "library/sea-cartographer/source/facing-hair-and-headwear.png",
+    "library/sea-cartographer/source/facing-face.png",
+    "library/sea-cartographer/source/facing-upper-garment.png",
+    "library/sea-cartographer/source/facing-sleeves-and-hands.png",
+    "library/sea-cartographer/source/facing-lower-garment.png",
+    "library/sea-cartographer/source/facing-footwear.png",
+    "library/sea-cartographer/source/idle-poses.png",
+    "library/sea-cartographer/source/gesture-talk.png",
+    "library/sea-cartographer/source/gesture-sit.png",
+    "library/sea-cartographer/source/gesture-wave.png",
+    "library/sea-cartographer/source/gesture-carry.png",
+    "library/sea-cartographer/source/social-contour.png",
+    "library/sea-cartographer/source/social-material.png",
+    "library/sea-cartographer/source/social-light.png",
+    "library/sea-cartographer/source/job-contour.png",
+    "library/sea-cartographer/source/job-material.png",
+    "library/sea-cartographer/source/job-light.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "facing": {
+    "s": "library/sea-cartographer/facing/s.png",
+    "se": "library/sea-cartographer/facing/se.png",
+    "e": "library/sea-cartographer/facing/e.png",
+    "ne": "library/sea-cartographer/facing/ne.png",
+    "n": "library/sea-cartographer/facing/n.png",
+    "nw": "library/sea-cartographer/facing/nw.png",
+    "w": "library/sea-cartographer/facing/w.png",
+    "sw": "library/sea-cartographer/facing/sw.png"
+  },
+  "walkDirections": [
+    "s",
+    "se",
+    "e",
+    "ne",
+    "n",
+    "nw",
+    "w",
+    "sw"
+  ],
+  "walkFrameCount": 8,
+  "stridePixels": 28,
+  "walkSheet": "library/sea-cartographer/walk-sheet.png",
+  "directionalIdle": {
+    "s": "idle",
+    "se": "idle-se",
+    "e": "idle-e",
+    "ne": "idle-ne",
+    "n": "idle-n",
+    "nw": "idle-nw",
+    "w": "idle-w",
+    "sw": "idle-sw"
+  },
+  "roleAction": "survey",
+  "collisionRectRelativeToPivot": [
+    -5,
+    -5,
+    10,
+    6
+  ],
+  "method": "Original costume turnaround, segmented native joint poses and occupational key cels",
+  "playable": false,
+  "rig": {
+    "frameSize": [
+      64,
+      64
+    ],
+    "pivot": [
+      32,
+      61
+    ],
+    "directionOrder": [
+      "s",
+      "se",
+      "e",
+      "ne",
+      "n",
+      "nw",
+      "w",
+      "sw"
+    ],
+    "walkFrames": 8,
+    "contacts": [
+      0,
+      4
+    ],
+    "walkingLayerOrder": [
+      "far-arm",
+      "far-leg",
+      "near-leg",
+      "coat",
+      "near-arm",
+      "head"
+    ],
+    "idleColumns": 6,
+    "facingColumns": 8,
+    "heightPx": 52,
+    "bodyType": "regular",
+    "authoredFacingCount": 8,
+    "socialRows": [
+      "talk",
+      "sit",
+      "wave",
+      "carry"
+    ],
+    "socialFrameCount": 4
+  },
+  "shadow": "library/sea-cartographer/shadow.png",
+  "sourceModel": "library/sea-cartographer/source/model.json",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

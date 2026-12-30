@@ -1,0 +1,36 @@
+{
+  "id": "village-library",
+  "planId": "planned-buildings-003",
+  "nameKo": "마을 도서관",
+  "nameEn": "Village Library",
+  "category": "buildings",
+  "regions": [
+    "village"
+  ],
+  "image": "library/village-library/base.png",
+  "width": 220,
+  "height": 146,
+  "pivot": [
+    110,
+    144
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/village-library/source/shadow-ink.png",
+    "library/village-library/source/body-color.png",
+    "library/village-library/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -92,
+    -20,
+    184,
+    20
+  ],
+  "shadow": "library/village-library/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pixel scenes</title>
+<style>
+  :root { color-scheme: dark; --ink: #f4ecdc; --dim: #a99fb4; --bar: #241d33e6; --on: #ffcf7a; }
+  html, body { margin: 0; height: 100%; background: #171222; color: var(--ink); font: 14px/1.4 system-ui, "PingFang SC", "Noto Sans CJK SC", sans-serif; overflow: hidden; }
+  canvas { display: block; width: 100vw; height: 100vh; image-rendering: pixelated; cursor: grab; touch-action: none; }
+  canvas.walk { cursor: crosshair; }
+  nav { position: fixed; left: 50%; bottom: 14px; transform: translateX(-50%); display: flex; flex-wrap: wrap; justify-content: center; gap: 4px; padding: 6px; background: var(--bar); border-radius: 12px; max-width: calc(100vw - 24px); box-sizing: border-box; }
+  button, select { font: inherit; color: var(--ink); background: none; border: 0; border-radius: 8px; padding: 6px 12px; cursor: pointer; }
+  select { background: #342a48; }
+  button:hover { background: #ffffff18; }
+  button:focus-visible, select:focus-visible { outline: 2px solid var(--on); }
+  button[aria-pressed=true] { background: var(--on); color: #2a1d2e; }
+  #say { position: fixed; left: 16px; top: 12px; color: var(--dim); text-shadow: 0 1px 2px #000; }
+  @media (max-width: 560px) { button, select { padding: 6px 8px; } }
+</style>
+</head>
+<body>
+<canvas id="view" tabindex="0" aria-label="The scene"></canvas>
+<p id="say" role="status">loading</p>
+<nav aria-label="Scene and light">
+  <select id="scene" aria-label="Scene"></select>
+  <span id="lights"></span>
+  <button id="auto" aria-pressed="false">day and night</button>
+  <button id="walk" aria-pressed="false" hidden>walk</button>
+  <button id="zoom" title="also: mouse wheel">zoom</button>
+</nav>
+<script type="module" src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+{
+  "id": "rope-ferry",
+  "planId": "planned-buildings-024",
+  "nameKo": "나룻배",
+  "nameEn": "Rope Ferry",
+  "category": "buildings",
+  "regions": [
+    "harbor"
+  ],
+  "image": "library/rope-ferry/base.png",
+  "width": 133,
+  "height": 79,
+  "pivot": [
+    66,
+    77
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/rope-ferry/source/shadow-ink.png",
+    "library/rope-ferry/source/body-color.png",
+    "library/rope-ferry/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -50,
+    -11,
+    101,
+    11
+  ],
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

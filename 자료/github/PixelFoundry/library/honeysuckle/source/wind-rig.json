@@ -1,0 +1,131 @@
+{
+  "schema": "PixelFoundry branch rig 1",
+  "imageSize": [
+    73,
+    68
+  ],
+  "medium": "breeze",
+  "cycleMs": 4400,
+  "exposures": 24,
+  "pins": [
+    {
+      "path": [
+        [
+          47,
+          61
+        ],
+        [
+          43,
+          51
+        ],
+        [
+          37,
+          42
+        ]
+      ],
+      "radius": 2.0
+    }
+  ],
+  "branches": [
+    {
+      "name": "ascending cane",
+      "path": [
+        [
+          40,
+          49
+        ],
+        [
+          25,
+          30
+        ],
+        [
+          15,
+          6
+        ]
+      ],
+      "radius": 5.0,
+      "degrees": 4.8,
+      "lag": 0.024
+    },
+    {
+      "name": " high blossoms",
+      "path": [
+        [
+          28,
+          33
+        ],
+        [
+          22,
+          20
+        ],
+        [
+          26,
+          12
+        ]
+      ],
+      "radius": 8.0,
+      "degrees": 8.0,
+      "lag": 0.055
+    },
+    {
+      "name": " west cluster",
+      "path": [
+        [
+          33,
+          41
+        ],
+        [
+          25,
+          46
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "radius": 10.0,
+      "degrees": -7.5,
+      "lag": 0.092
+    },
+    {
+      "name": " bronze east branch",
+      "path": [
+        [
+          35,
+          41
+        ],
+        [
+          45,
+          28
+        ],
+        [
+          66,
+          28
+        ]
+      ],
+      "radius": 8.0,
+      "degrees": 6.4,
+      "lag": 0.069
+    },
+    {
+      "name": " amber east cup",
+      "path": [
+        [
+          44,
+          34
+        ],
+        [
+          49,
+          32
+        ],
+        [
+          55,
+          34
+        ]
+      ],
+      "radius": 8.0,
+      "degrees": 8.8,
+      "lag": 0.102
+    }
+  ]
+}

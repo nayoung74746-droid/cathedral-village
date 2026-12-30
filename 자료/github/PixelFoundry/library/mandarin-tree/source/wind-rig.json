@@ -1,0 +1,172 @@
+{
+  "schema": "PixelFoundry branch rig 1",
+  "imageSize": [
+    112,
+    117
+  ],
+  "medium": "breeze",
+  "cycleMs": 4850,
+  "exposures": 24,
+  "pins": [
+    {
+      "path": [
+        [
+          41,
+          111
+        ],
+        [
+          43,
+          98
+        ],
+        [
+          43,
+          88
+        ],
+        [
+          48,
+          72
+        ]
+      ],
+      "radius": 4.0
+    },
+    {
+      "path": [
+        [
+          45,
+          84
+        ],
+        [
+          40,
+          75
+        ],
+        [
+          35,
+          67
+        ]
+      ],
+      "radius": 2.0
+    }
+  ],
+  "branches": [
+    {
+      "name": "top leader",
+      "path": [
+        [
+          47,
+          72
+        ],
+        [
+          48,
+          40
+        ],
+        [
+          48,
+          8
+        ]
+      ],
+      "radius": 21.0,
+      "degrees": 3.1,
+      "lag": 0.018
+    },
+    {
+      "name": " upper left crown",
+      "path": [
+        [
+          43,
+          64
+        ],
+        [
+          32,
+          42
+        ],
+        [
+          19,
+          28
+        ]
+      ],
+      "radius": 16.0,
+      "degrees": -4.9,
+      "lag": 0.059
+    },
+    {
+      "name": " lower west fruit",
+      "path": [
+        [
+          40,
+          70
+        ],
+        [
+          26,
+          63
+        ],
+        [
+          12,
+          67
+        ]
+      ],
+      "radius": 19.0,
+      "degrees": -5.8,
+      "lag": 0.086
+    },
+    {
+      "name": " right crown",
+      "path": [
+        [
+          48,
+          65
+        ],
+        [
+          62,
+          41
+        ],
+        [
+          71,
+          37
+        ]
+      ],
+      "radius": 17.0,
+      "degrees": 5.0,
+      "lag": 0.054
+    },
+    {
+      "name": " low fruiting branch",
+      "path": [
+        [
+          50,
+          79
+        ],
+        [
+          72,
+          79
+        ],
+        [
+          92,
+          89
+        ]
+      ],
+      "radius": 15.0,
+      "degrees": 4.2,
+      "lag": 0.064
+    },
+    {
+      "name": " trailing fruit spray",
+      "path": [
+        [
+          72,
+          81
+        ],
+        [
+          85,
+          90
+        ],
+        [
+          101,
+          103
+        ]
+      ],
+      "radius": 10.0,
+      "degrees": 6.3,
+      "lag": 0.113
+    }
+  ]
+}

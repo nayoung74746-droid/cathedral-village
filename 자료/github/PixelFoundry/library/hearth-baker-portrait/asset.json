@@ -1,0 +1,41 @@
+{
+  "id": "hearth-baker-portrait",
+  "planId": "planned-portraits-003",
+  "nameKo": "제빵사 표정",
+  "nameEn": "Hearth Baker Expressions",
+  "category": "portraits",
+  "regions": [
+    "village"
+  ],
+  "image": "library/hearth-baker-portrait/base.png",
+  "width": 128,
+  "height": 128,
+  "pivot": [
+    64,
+    125
+  ],
+  "animations": [],
+  "variants": [
+    "library/hearth-baker-portrait/laughing.png",
+    "library/hearth-baker-portrait/determined.png",
+    "library/hearth-baker-portrait/embarrassed.png"
+  ],
+  "editable": [
+    "library/hearth-baker-portrait/source/collar-and-costume.png",
+    "library/hearth-baker-portrait/source/head-and-face.png",
+    "library/hearth-baker-portrait/source/lit-details.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "subjectId": "hearth-baker",
+  "expressions": {
+    "base": "library/hearth-baker-portrait/base.png",
+    "laughing": "library/hearth-baker-portrait/laughing.png",
+    "determined": "library/hearth-baker-portrait/determined.png",
+    "embarrassed": "library/hearth-baker-portrait/embarrassed.png"
+  },
+  "method": "Four separate bust expressions, registered to a shared native pixel palette",
+  "sourceModel": "library/hearth-baker-portrait/source/model.json",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

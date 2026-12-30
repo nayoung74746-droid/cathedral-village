@@ -1,0 +1,41 @@
+{
+  "id": "estuary-captain-portrait",
+  "planId": "planned-portraits-002",
+  "nameKo": "선장 표정",
+  "nameEn": "Estuary Captain Expressions",
+  "category": "portraits",
+  "regions": [
+    "harbor"
+  ],
+  "image": "library/estuary-captain-portrait/base.png",
+  "width": 128,
+  "height": 128,
+  "pivot": [
+    64,
+    125
+  ],
+  "animations": [],
+  "variants": [
+    "library/estuary-captain-portrait/amused.png",
+    "library/estuary-captain-portrait/angry.png",
+    "library/estuary-captain-portrait/sorrowful.png"
+  ],
+  "editable": [
+    "library/estuary-captain-portrait/source/collar-and-costume.png",
+    "library/estuary-captain-portrait/source/head-and-face.png",
+    "library/estuary-captain-portrait/source/lit-details.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "subjectId": "estuary-captain",
+  "expressions": {
+    "base": "library/estuary-captain-portrait/base.png",
+    "amused": "library/estuary-captain-portrait/amused.png",
+    "angry": "library/estuary-captain-portrait/angry.png",
+    "sorrowful": "library/estuary-captain-portrait/sorrowful.png"
+  },
+  "method": "Four separate bust expressions, registered to a shared native pixel palette",
+  "sourceModel": "library/estuary-captain-portrait/source/model.json",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

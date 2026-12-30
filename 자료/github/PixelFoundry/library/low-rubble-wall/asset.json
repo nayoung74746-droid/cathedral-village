@@ -1,0 +1,36 @@
+{
+  "id": "low-rubble-wall",
+  "planId": "planned-buildings-029",
+  "nameKo": "낮은 돌담",
+  "nameEn": "Low Rubble Wall",
+  "category": "buildings",
+  "regions": [
+    "residential"
+  ],
+  "image": "library/low-rubble-wall/base.png",
+  "width": 122,
+  "height": 37,
+  "pivot": [
+    61,
+    35
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/low-rubble-wall/source/shadow-ink.png",
+    "library/low-rubble-wall/source/body-color.png",
+    "library/low-rubble-wall/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -55,
+    -5,
+    110,
+    5
+  ],
+  "shadow": "library/low-rubble-wall/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

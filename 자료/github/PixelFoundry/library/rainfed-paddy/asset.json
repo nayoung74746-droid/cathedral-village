@@ -1,0 +1,98 @@
+{
+  "id": "rainfed-paddy",
+  "planId": "planned-terrain-008",
+  "nameKo": "천수답",
+  "nameEn": "Rainfed Paddy",
+  "category": "terrain",
+  "regions": [
+    "farm"
+  ],
+  "width": 32,
+  "height": 32,
+  "pivot": [
+    0,
+    0
+  ],
+  "image": "library/rainfed-paddy/base.png",
+  "animations": [],
+  "variants": [
+    "library/rainfed-paddy/cells/0-0.png",
+    "library/rainfed-paddy/cells/2-1.png",
+    "library/rainfed-paddy/cells/1-2.png"
+  ],
+  "transitions": [
+    "library/rainfed-paddy/edges/00.png",
+    "library/rainfed-paddy/edges/01.png",
+    "library/rainfed-paddy/edges/02.png",
+    "library/rainfed-paddy/edges/03.png",
+    "library/rainfed-paddy/edges/04.png",
+    "library/rainfed-paddy/edges/05.png",
+    "library/rainfed-paddy/edges/06.png",
+    "library/rainfed-paddy/edges/07.png",
+    "library/rainfed-paddy/edges/08.png",
+    "library/rainfed-paddy/edges/09.png",
+    "library/rainfed-paddy/edges/10.png",
+    "library/rainfed-paddy/edges/11.png",
+    "library/rainfed-paddy/edges/12.png",
+    "library/rainfed-paddy/edges/13.png",
+    "library/rainfed-paddy/edges/14.png",
+    "library/rainfed-paddy/edges/15.png",
+    "library/rainfed-paddy/edges/inside-nw.png",
+    "library/rainfed-paddy/edges/inside-ne.png",
+    "library/rainfed-paddy/edges/inside-se.png",
+    "library/rainfed-paddy/edges/inside-sw.png"
+  ],
+  "editable": [
+    "library/rainfed-paddy/source/bed.png",
+    "library/rainfed-paddy/source/finish.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "macroSize": 3,
+  "macroTiles": {
+    "0,0": "library/rainfed-paddy/cells/0-0.png",
+    "1,0": "library/rainfed-paddy/cells/1-0.png",
+    "2,0": "library/rainfed-paddy/cells/2-0.png",
+    "0,1": "library/rainfed-paddy/cells/0-1.png",
+    "1,1": "library/rainfed-paddy/cells/1-1.png",
+    "2,1": "library/rainfed-paddy/cells/2-1.png",
+    "0,2": "library/rainfed-paddy/cells/0-2.png",
+    "1,2": "library/rainfed-paddy/cells/1-2.png",
+    "2,2": "library/rainfed-paddy/cells/2-2.png"
+  },
+  "tileSize": 32,
+  "macroSource": "library/rainfed-paddy/source/material-field.png",
+  "transitionBitmask": {
+    "north": 1,
+    "east": 2,
+    "south": 4,
+    "west": 8
+  },
+  "cardinalMasks": {
+    "0": "library/rainfed-paddy/edges/00.png",
+    "1": "library/rainfed-paddy/edges/01.png",
+    "2": "library/rainfed-paddy/edges/02.png",
+    "3": "library/rainfed-paddy/edges/03.png",
+    "4": "library/rainfed-paddy/edges/04.png",
+    "5": "library/rainfed-paddy/edges/05.png",
+    "6": "library/rainfed-paddy/edges/06.png",
+    "7": "library/rainfed-paddy/edges/07.png",
+    "8": "library/rainfed-paddy/edges/08.png",
+    "9": "library/rainfed-paddy/edges/09.png",
+    "10": "library/rainfed-paddy/edges/10.png",
+    "11": "library/rainfed-paddy/edges/11.png",
+    "12": "library/rainfed-paddy/edges/12.png",
+    "13": "library/rainfed-paddy/edges/13.png",
+    "14": "library/rainfed-paddy/edges/14.png",
+    "15": "library/rainfed-paddy/edges/15.png"
+  },
+  "innerCorners": {
+    "nw": "library/rainfed-paddy/edges/inside-nw.png",
+    "ne": "library/rainfed-paddy/edges/inside-ne.png",
+    "se": "library/rainfed-paddy/edges/inside-se.png",
+    "sw": "library/rainfed-paddy/edges/inside-sw.png"
+  },
+  "method": "Material study and discrete source-cell registration, minimum-error periodic joins, region-specific native detail and shared surface phases",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

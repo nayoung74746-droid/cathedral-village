@@ -1,0 +1,36 @@
+{
+  "id": "village-smithy",
+  "planId": "planned-buildings-005",
+  "nameKo": "마을 대장간",
+  "nameEn": "Village Smithy",
+  "category": "buildings",
+  "regions": [
+    "village"
+  ],
+  "image": "library/village-smithy/base.png",
+  "width": 176,
+  "height": 144,
+  "pivot": [
+    88,
+    142
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/village-smithy/source/shadow-ink.png",
+    "library/village-smithy/source/body-color.png",
+    "library/village-smithy/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -73,
+    -19,
+    148,
+    19
+  ],
+  "shadow": "library/village-smithy/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

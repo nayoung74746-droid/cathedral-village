@@ -1,0 +1,36 @@
+{
+  "id": "studio-easel",
+  "planId": "planned-furniture-041",
+  "nameKo": "화가 이젤",
+  "nameEn": "Studio Easel",
+  "category": "furniture",
+  "regions": [
+    "workshop"
+  ],
+  "image": "library/studio-easel/base.png",
+  "width": 52,
+  "height": 81,
+  "pivot": [
+    26,
+    79
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/studio-easel/source/shadow-ink.png",
+    "library/studio-easel/source/body-color.png",
+    "library/studio-easel/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -24,
+    -11,
+    48,
+    11
+  ],
+  "shadow": "library/studio-easel/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

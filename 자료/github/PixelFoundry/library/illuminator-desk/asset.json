@@ -1,0 +1,36 @@
+{
+  "id": "illuminator-desk",
+  "planId": "planned-furniture-004",
+  "nameKo": "필사 책상",
+  "nameEn": "Illuminator Desk",
+  "category": "furniture",
+  "regions": [
+    "workshop"
+  ],
+  "image": "library/illuminator-desk/base.png",
+  "width": 82,
+  "height": 72,
+  "pivot": [
+    41,
+    70
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/illuminator-desk/source/shadow-ink.png",
+    "library/illuminator-desk/source/body-color.png",
+    "library/illuminator-desk/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -36,
+    -10,
+    72,
+    10
+  ],
+  "shadow": "library/illuminator-desk/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

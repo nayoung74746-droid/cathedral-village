@@ -1,0 +1,37 @@
+{
+  "id": "pit-gloves",
+  "planId": "planned-items-008",
+  "nameKo": "광부 장갑",
+  "nameEn": "Pit Gloves",
+  "category": "items",
+  "regions": [
+    "workshop"
+  ],
+  "image": "library/pit-gloves/base.png",
+  "animations": [],
+  "variants": [],
+  "licenseStatus": "CC0-1.0",
+  "width": 48,
+  "height": 48,
+  "pivot": [
+    24,
+    24
+  ],
+  "editable": [
+    "library/pit-gloves/source/deep.png",
+    "library/pit-gloves/source/material.png",
+    "library/pit-gloves/source/light.png"
+  ],
+  "method": "Occupied native cells, material-specific indexed palette and editable light planes",
+  "equipped": {
+    "image": "library/pit-gloves/equipped.png",
+    "grip": [
+      6,
+      10
+    ],
+    "slot": "hands"
+  },
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

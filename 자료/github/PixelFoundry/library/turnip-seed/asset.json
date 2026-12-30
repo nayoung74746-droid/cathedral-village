@@ -1,0 +1,29 @@
+{
+  "id": "turnip-seed",
+  "planId": "planned-items-018",
+  "nameKo": "순무 씨앗",
+  "nameEn": "Turnip Seed",
+  "category": "items",
+  "regions": [
+    "farm"
+  ],
+  "image": "library/turnip-seed/base.png",
+  "animations": [],
+  "variants": [],
+  "licenseStatus": "CC0-1.0",
+  "width": 40,
+  "height": 40,
+  "pivot": [
+    20,
+    20
+  ],
+  "editable": [
+    "library/turnip-seed/source/deep.png",
+    "library/turnip-seed/source/material.png",
+    "library/turnip-seed/source/light.png"
+  ],
+  "method": "Occupied native cells, material-specific indexed palette and editable light planes",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

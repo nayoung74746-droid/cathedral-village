@@ -1,0 +1,48 @@
+{
+  "perspective": "topdown4",
+  "dirs": [
+    "S",
+    "E",
+    "N",
+    "W"
+  ],
+  "frames": 8,
+  "characters": [
+    {
+      "id": "west_fantasy_chibi_32",
+      "name": "西方奇幻圣骑 · 32×32 超萌 Q 版",
+      "enName": "Top-Down Chibi 32×32",
+      "games": "小勇者冒险 · 掌机收集养成 · 16-bit 俯视 JRPG",
+      "arch": "chibi_32",
+      "cell": 32,
+      "footY": 27,
+      "sheet": "samples/topdown4/west_fantasy_chibi_32_walk_4dir.png",
+      "ref1": "samples/styles/ref1_west_fantasy.png",
+      "avgLeak": 0.26
+    },
+    {
+      "id": "jp_urban_cozy_48",
+      "name": "日系都市少女 · 48×48 暖系生活 RPG",
+      "enName": "Top-Down Cozy 48×48",
+      "games": "农场生活 · 小镇故事 · 开店冒险",
+      "arch": "cozy_48",
+      "cell": 48,
+      "footY": 40,
+      "sheet": "samples/topdown4/jp_urban_cozy_48_walk_4dir.png",
+      "ref1": "samples/styles/ref1_jp_urban.png",
+      "avgLeak": 0.0
+    },
+    {
+      "id": "cn_wuxia_studio_64",
+      "name": "中华武侠剑客 · 64×64 精致宝石级",
+      "enName": "Top-Down Studio 64×64",
+      "games": "新复古 JRPG · 高精国风俯视 RPG",
+      "arch": "studio_64",
+      "cell": 64,
+      "footY": 51,
+      "sheet": "samples/topdown4/cn_wuxia_studio_64_walk_4dir.png",
+      "ref1": "samples/styles/ref1_cn_wuxia.png",
+      "avgLeak": 0.22
+    }
+  ]
+}

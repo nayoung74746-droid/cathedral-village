@@ -1,0 +1,36 @@
+{
+  "id": "vessel-helm",
+  "planId": "planned-furniture-043",
+  "nameKo": "배의 키",
+  "nameEn": "Vessel Helm",
+  "category": "furniture",
+  "regions": [
+    "harbor"
+  ],
+  "image": "library/vessel-helm/base.png",
+  "width": 66,
+  "height": 70,
+  "pivot": [
+    33,
+    68
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/vessel-helm/source/shadow-ink.png",
+    "library/vessel-helm/source/body-color.png",
+    "library/vessel-helm/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -9,
+    -9,
+    17,
+    9
+  ],
+  "shadow": "library/vessel-helm/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

@@ -1,0 +1,98 @@
+{
+  "id": "mine-rail",
+  "planId": "planned-terrain-025",
+  "nameKo": "광산 궤도 바닥",
+  "nameEn": "Mine Railbed",
+  "category": "terrain",
+  "regions": [
+    "cavern"
+  ],
+  "width": 32,
+  "height": 32,
+  "pivot": [
+    0,
+    0
+  ],
+  "image": "library/mine-rail/base.png",
+  "animations": [],
+  "variants": [
+    "library/mine-rail/cells/0-0.png",
+    "library/mine-rail/cells/2-1.png",
+    "library/mine-rail/cells/1-2.png"
+  ],
+  "transitions": [
+    "library/mine-rail/edges/00.png",
+    "library/mine-rail/edges/01.png",
+    "library/mine-rail/edges/02.png",
+    "library/mine-rail/edges/03.png",
+    "library/mine-rail/edges/04.png",
+    "library/mine-rail/edges/05.png",
+    "library/mine-rail/edges/06.png",
+    "library/mine-rail/edges/07.png",
+    "library/mine-rail/edges/08.png",
+    "library/mine-rail/edges/09.png",
+    "library/mine-rail/edges/10.png",
+    "library/mine-rail/edges/11.png",
+    "library/mine-rail/edges/12.png",
+    "library/mine-rail/edges/13.png",
+    "library/mine-rail/edges/14.png",
+    "library/mine-rail/edges/15.png",
+    "library/mine-rail/edges/inside-nw.png",
+    "library/mine-rail/edges/inside-ne.png",
+    "library/mine-rail/edges/inside-se.png",
+    "library/mine-rail/edges/inside-sw.png"
+  ],
+  "editable": [
+    "library/mine-rail/source/bed.png",
+    "library/mine-rail/source/finish.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "macroSize": 3,
+  "macroTiles": {
+    "0,0": "library/mine-rail/cells/0-0.png",
+    "1,0": "library/mine-rail/cells/1-0.png",
+    "2,0": "library/mine-rail/cells/2-0.png",
+    "0,1": "library/mine-rail/cells/0-1.png",
+    "1,1": "library/mine-rail/cells/1-1.png",
+    "2,1": "library/mine-rail/cells/2-1.png",
+    "0,2": "library/mine-rail/cells/0-2.png",
+    "1,2": "library/mine-rail/cells/1-2.png",
+    "2,2": "library/mine-rail/cells/2-2.png"
+  },
+  "tileSize": 32,
+  "macroSource": "library/mine-rail/source/material-field.png",
+  "transitionBitmask": {
+    "north": 1,
+    "east": 2,
+    "south": 4,
+    "west": 8
+  },
+  "cardinalMasks": {
+    "0": "library/mine-rail/edges/00.png",
+    "1": "library/mine-rail/edges/01.png",
+    "2": "library/mine-rail/edges/02.png",
+    "3": "library/mine-rail/edges/03.png",
+    "4": "library/mine-rail/edges/04.png",
+    "5": "library/mine-rail/edges/05.png",
+    "6": "library/mine-rail/edges/06.png",
+    "7": "library/mine-rail/edges/07.png",
+    "8": "library/mine-rail/edges/08.png",
+    "9": "library/mine-rail/edges/09.png",
+    "10": "library/mine-rail/edges/10.png",
+    "11": "library/mine-rail/edges/11.png",
+    "12": "library/mine-rail/edges/12.png",
+    "13": "library/mine-rail/edges/13.png",
+    "14": "library/mine-rail/edges/14.png",
+    "15": "library/mine-rail/edges/15.png"
+  },
+  "innerCorners": {
+    "nw": "library/mine-rail/edges/inside-nw.png",
+    "ne": "library/mine-rail/edges/inside-ne.png",
+    "se": "library/mine-rail/edges/inside-se.png",
+    "sw": "library/mine-rail/edges/inside-sw.png"
+  },
+  "method": "Material study and discrete source-cell registration, minimum-error periodic joins, region-specific native detail and shared surface phases",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

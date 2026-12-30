@@ -1,0 +1,105 @@
+{
+  "schema": "cat-gait-2",
+  "stridePixels": 22,
+  "walkFrames": 24,
+  "cycleMs": 1000,
+  "pawLayers": {
+    "planted": "paw-planted.png",
+    "tucked": "paw-tucked.png",
+    "reaching": "paw-reaching.png"
+  },
+  "legs": [
+    {
+      "layer": "near-fore.png",
+      "kind": "fore",
+      "near": true,
+      "root": [
+        14.5,
+        30.2
+      ]
+    },
+    {
+      "layer": "far-fore.png",
+      "kind": "fore",
+      "near": false,
+      "root": [
+        15.3,
+        30.2
+      ]
+    },
+    {
+      "layer": "near-hind.png",
+      "kind": "hind",
+      "near": true,
+      "root": [
+        32,
+        30.6
+      ]
+    },
+    {
+      "layer": "far-hind.png",
+      "kind": "hind",
+      "near": false,
+      "root": [
+        30.6,
+        30.6
+      ]
+    }
+  ],
+  "headX": 13,
+  "tailSpine": [
+    [
+      36,
+      28
+    ],
+    [
+      42,
+      25
+    ],
+    [
+      44,
+      19
+    ],
+    [
+      40,
+      16
+    ]
+  ],
+  "eye": [
+    8,
+    26
+  ],
+  "restTailSpine": [
+    [
+      31,
+      37
+    ],
+    [
+      35,
+      32
+    ],
+    [
+      36,
+      24
+    ],
+    [
+      31,
+      23
+    ]
+  ],
+  "restEar": [
+    [
+      15,
+      17
+    ],
+    [
+      16,
+      12
+    ]
+  ],
+  "restNeck": [
+    21,
+    27
+  ],
+  "restHipX": 31
+}

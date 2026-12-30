@@ -1,0 +1,29 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Dependencies and build output
+node_modules
+dist
+
+# Local configuration
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.sw?
+
+# Generated atlas and pipeline cache
+public/atlas/
+public/quick/
+pipeline/.cache/
+
+# Local notes, previews and experiments
+.local/
+
+# Local Wrangler state
+.wrangler/

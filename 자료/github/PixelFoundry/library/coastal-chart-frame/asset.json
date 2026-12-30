@@ -1,0 +1,29 @@
+{
+  "id": "coastal-chart-frame",
+  "planId": "planned-furniture-028",
+  "nameKo": "항해 지도 액자",
+  "nameEn": "Coastal Chart Frame",
+  "category": "furniture",
+  "regions": [
+    "harbor"
+  ],
+  "image": "library/coastal-chart-frame/base.png",
+  "width": 71,
+  "height": 52,
+  "pivot": [
+    35,
+    50
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/coastal-chart-frame/source/shadow-ink.png",
+    "library/coastal-chart-frame/source/body-color.png",
+    "library/coastal-chart-frame/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

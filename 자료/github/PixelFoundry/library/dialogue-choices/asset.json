@@ -1,0 +1,117 @@
+{
+  "id": "dialogue-choices",
+  "planId": "planned-ui-010",
+  "nameKo": "대화 선택지",
+  "nameEn": "Dialogue Choices",
+  "category": "ui",
+  "regions": [
+    "village",
+    "workshop"
+  ],
+  "width": 132,
+  "height": 68,
+  "pivot": [
+    0,
+    0
+  ],
+  "image": "library/dialogue-choices/base.png",
+  "animations": [],
+  "variants": [
+    "library/dialogue-choices/states/focused.png",
+    "library/dialogue-choices/states/pressed.png",
+    "library/dialogue-choices/states/disabled.png"
+  ],
+  "transitions": [],
+  "editable": [
+    "library/dialogue-choices/source/backplate.png",
+    "library/dialogue-choices/source/controls.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "components": {
+    "choice-0": {
+      "image": "library/dialogue-choices/parts/choice-0.png",
+      "width": 114,
+      "height": 16,
+      "positions": [
+        [
+          9,
+          7
+        ]
+      ]
+    },
+    "choice-1": {
+      "image": "library/dialogue-choices/parts/choice-1.png",
+      "width": 114,
+      "height": 16,
+      "positions": [
+        [
+          9,
+          26
+        ]
+      ]
+    },
+    "choice-2": {
+      "image": "library/dialogue-choices/parts/choice-2.png",
+      "width": 114,
+      "height": 16,
+      "positions": [
+        [
+          9,
+          45
+        ]
+      ]
+    },
+    "current-choice": {
+      "image": "library/dialogue-choices/parts/current-choice.png",
+      "width": 7,
+      "height": 9,
+      "positions": [
+        [
+          12,
+          28
+        ]
+      ]
+    }
+  },
+  "textAreas": {
+    "choice-0": [
+      25,
+      11,
+      90,
+      8
+    ],
+    "choice-1": [
+      25,
+      30,
+      90,
+      8
+    ],
+    "choice-2": [
+      25,
+      49,
+      90,
+      8
+    ]
+  },
+  "slots": {},
+  "scalableFrame": {
+    "image": "library/dialogue-choices/parts/scalable-frame.png",
+    "nineSlice": {
+      "left": 7,
+      "top": 7,
+      "right": 7,
+      "bottom": 7
+    },
+    "tileCenter": true
+  },
+  "states": {
+    "normal": "library/dialogue-choices/base.png",
+    "focused": "library/dialogue-choices/states/focused.png",
+    "pressed": "library/dialogue-choices/states/pressed.png",
+    "disabled": "library/dialogue-choices/states/disabled.png"
+  },
+  "method": "Native nine-slice materials and silhouettes, individually registered ornaments, separately addressable controls and localized text bounds",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

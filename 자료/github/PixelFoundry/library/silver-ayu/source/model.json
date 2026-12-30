@@ -1,0 +1,61 @@
+{
+  "frameSize": [
+    51,
+    33
+  ],
+  "pivot": [
+    25,
+    16
+  ],
+  "compositing": "source-over",
+  "layerOrder": "back-to-front",
+  "groups": [
+    {
+      "id": "motion",
+      "rows": [
+        "swim",
+        "dart"
+      ],
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "rowFrameCounts": [
+        24,
+        24
+      ],
+      "layers": [
+        "ink-shadows.png",
+        "local-material.png",
+        "key-light.png"
+      ]
+    }
+  ],
+  "motionSource": "aquatic-motion.json",
+  "nativeMasters": [
+    "motion-neutral.png",
+    "motion-action.png"
+  ]
+}

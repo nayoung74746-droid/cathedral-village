@@ -1,0 +1,87 @@
+{
+  "id": "red-pine",
+  "planId": "planned-nature-003",
+  "nameKo": "곧은 적송",
+  "nameEn": "Red Pine",
+  "category": "nature",
+  "regions": [
+    "mountain"
+  ],
+  "image": "library/red-pine/base.png",
+  "width": 96,
+  "height": 165,
+  "pivot": [
+    48,
+    160
+  ],
+  "animations": [
+    {
+      "name": "wind",
+      "frames": [
+        "library/red-pine/wind/0.png",
+        "library/red-pine/wind/1.png",
+        "library/red-pine/wind/2.png",
+        "library/red-pine/wind/3.png",
+        "library/red-pine/wind/4.png",
+        "library/red-pine/wind/5.png",
+        "library/red-pine/wind/6.png",
+        "library/red-pine/wind/7.png",
+        "library/red-pine/wind/8.png",
+        "library/red-pine/wind/9.png",
+        "library/red-pine/wind/10.png",
+        "library/red-pine/wind/11.png",
+        "library/red-pine/wind/12.png",
+        "library/red-pine/wind/13.png",
+        "library/red-pine/wind/14.png",
+        "library/red-pine/wind/15.png",
+        "library/red-pine/wind/16.png",
+        "library/red-pine/wind/17.png",
+        "library/red-pine/wind/18.png",
+        "library/red-pine/wind/19.png"
+      ],
+      "durationsMs": [
+        487,
+        127,
+        192,
+        247,
+        256,
+        256,
+        257,
+        256,
+        256,
+        257,
+        256,
+        256,
+        256,
+        257,
+        256,
+        256,
+        257,
+        246,
+        192,
+        127
+      ],
+      "loop": true,
+      "sheet": "library/red-pine/wind-sheet.png",
+      "rig": "library/red-pine/source/wind-rig.json"
+    }
+  ],
+  "variants": [],
+  "editable": [
+    "library/red-pine/source/shadow-ink.png",
+    "library/red-pine/source/body-color.png",
+    "library/red-pine/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -15,
+    -15,
+    19,
+    15
+  ],
+  "shadow": "library/red-pine/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

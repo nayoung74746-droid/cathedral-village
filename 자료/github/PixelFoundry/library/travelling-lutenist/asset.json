@@ -1,0 +1,578 @@
+{
+  "id": "travelling-lutenist",
+  "planId": "planned-characters-028",
+  "nameKo": "여행 연주자",
+  "nameEn": "Travelling Lutenist",
+  "category": "characters",
+  "regions": [
+    "residential"
+  ],
+  "image": "library/travelling-lutenist/base.png",
+  "width": 64,
+  "height": 64,
+  "pivot": [
+    32,
+    61
+  ],
+  "animations": [
+    {
+      "name": "walk-s",
+      "frames": [
+        "library/travelling-lutenist/walk-s/0.png",
+        "library/travelling-lutenist/walk-s/1.png",
+        "library/travelling-lutenist/walk-s/2.png",
+        "library/travelling-lutenist/walk-s/3.png",
+        "library/travelling-lutenist/walk-s/4.png",
+        "library/travelling-lutenist/walk-s/5.png",
+        "library/travelling-lutenist/walk-s/6.png",
+        "library/travelling-lutenist/walk-s/7.png"
+      ],
+      "durationsMs": [
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle",
+      "frames": [
+        "library/travelling-lutenist/idle/0.png",
+        "library/travelling-lutenist/idle/1.png",
+        "library/travelling-lutenist/idle/2.png",
+        "library/travelling-lutenist/idle/3.png",
+        "library/travelling-lutenist/idle/4.png",
+        "library/travelling-lutenist/idle/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-se",
+      "frames": [
+        "library/travelling-lutenist/walk-se/0.png",
+        "library/travelling-lutenist/walk-se/1.png",
+        "library/travelling-lutenist/walk-se/2.png",
+        "library/travelling-lutenist/walk-se/3.png",
+        "library/travelling-lutenist/walk-se/4.png",
+        "library/travelling-lutenist/walk-se/5.png",
+        "library/travelling-lutenist/walk-se/6.png",
+        "library/travelling-lutenist/walk-se/7.png"
+      ],
+      "durationsMs": [
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-se",
+      "frames": [
+        "library/travelling-lutenist/idle-se/0.png",
+        "library/travelling-lutenist/idle-se/1.png",
+        "library/travelling-lutenist/idle-se/2.png",
+        "library/travelling-lutenist/idle-se/3.png",
+        "library/travelling-lutenist/idle-se/4.png",
+        "library/travelling-lutenist/idle-se/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-e",
+      "frames": [
+        "library/travelling-lutenist/walk-e/0.png",
+        "library/travelling-lutenist/walk-e/1.png",
+        "library/travelling-lutenist/walk-e/2.png",
+        "library/travelling-lutenist/walk-e/3.png",
+        "library/travelling-lutenist/walk-e/4.png",
+        "library/travelling-lutenist/walk-e/5.png",
+        "library/travelling-lutenist/walk-e/6.png",
+        "library/travelling-lutenist/walk-e/7.png"
+      ],
+      "durationsMs": [
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-e",
+      "frames": [
+        "library/travelling-lutenist/idle-e/0.png",
+        "library/travelling-lutenist/idle-e/1.png",
+        "library/travelling-lutenist/idle-e/2.png",
+        "library/travelling-lutenist/idle-e/3.png",
+        "library/travelling-lutenist/idle-e/4.png",
+        "library/travelling-lutenist/idle-e/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-ne",
+      "frames": [
+        "library/travelling-lutenist/walk-ne/0.png",
+        "library/travelling-lutenist/walk-ne/1.png",
+        "library/travelling-lutenist/walk-ne/2.png",
+        "library/travelling-lutenist/walk-ne/3.png",
+        "library/travelling-lutenist/walk-ne/4.png",
+        "library/travelling-lutenist/walk-ne/5.png",
+        "library/travelling-lutenist/walk-ne/6.png",
+        "library/travelling-lutenist/walk-ne/7.png"
+      ],
+      "durationsMs": [
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-ne",
+      "frames": [
+        "library/travelling-lutenist/idle-ne/0.png",
+        "library/travelling-lutenist/idle-ne/1.png",
+        "library/travelling-lutenist/idle-ne/2.png",
+        "library/travelling-lutenist/idle-ne/3.png",
+        "library/travelling-lutenist/idle-ne/4.png",
+        "library/travelling-lutenist/idle-ne/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-n",
+      "frames": [
+        "library/travelling-lutenist/walk-n/0.png",
+        "library/travelling-lutenist/walk-n/1.png",
+        "library/travelling-lutenist/walk-n/2.png",
+        "library/travelling-lutenist/walk-n/3.png",
+        "library/travelling-lutenist/walk-n/4.png",
+        "library/travelling-lutenist/walk-n/5.png",
+        "library/travelling-lutenist/walk-n/6.png",
+        "library/travelling-lutenist/walk-n/7.png"
+      ],
+      "durationsMs": [
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-n",
+      "frames": [
+        "library/travelling-lutenist/idle-n/0.png",
+        "library/travelling-lutenist/idle-n/1.png",
+        "library/travelling-lutenist/idle-n/2.png",
+        "library/travelling-lutenist/idle-n/3.png",
+        "library/travelling-lutenist/idle-n/4.png",
+        "library/travelling-lutenist/idle-n/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-nw",
+      "frames": [
+        "library/travelling-lutenist/walk-nw/0.png",
+        "library/travelling-lutenist/walk-nw/1.png",
+        "library/travelling-lutenist/walk-nw/2.png",
+        "library/travelling-lutenist/walk-nw/3.png",
+        "library/travelling-lutenist/walk-nw/4.png",
+        "library/travelling-lutenist/walk-nw/5.png",
+        "library/travelling-lutenist/walk-nw/6.png",
+        "library/travelling-lutenist/walk-nw/7.png"
+      ],
+      "durationsMs": [
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-nw",
+      "frames": [
+        "library/travelling-lutenist/idle-nw/0.png",
+        "library/travelling-lutenist/idle-nw/1.png",
+        "library/travelling-lutenist/idle-nw/2.png",
+        "library/travelling-lutenist/idle-nw/3.png",
+        "library/travelling-lutenist/idle-nw/4.png",
+        "library/travelling-lutenist/idle-nw/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-w",
+      "frames": [
+        "library/travelling-lutenist/walk-w/0.png",
+        "library/travelling-lutenist/walk-w/1.png",
+        "library/travelling-lutenist/walk-w/2.png",
+        "library/travelling-lutenist/walk-w/3.png",
+        "library/travelling-lutenist/walk-w/4.png",
+        "library/travelling-lutenist/walk-w/5.png",
+        "library/travelling-lutenist/walk-w/6.png",
+        "library/travelling-lutenist/walk-w/7.png"
+      ],
+      "durationsMs": [
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-w",
+      "frames": [
+        "library/travelling-lutenist/idle-w/0.png",
+        "library/travelling-lutenist/idle-w/1.png",
+        "library/travelling-lutenist/idle-w/2.png",
+        "library/travelling-lutenist/idle-w/3.png",
+        "library/travelling-lutenist/idle-w/4.png",
+        "library/travelling-lutenist/idle-w/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-sw",
+      "frames": [
+        "library/travelling-lutenist/walk-sw/0.png",
+        "library/travelling-lutenist/walk-sw/1.png",
+        "library/travelling-lutenist/walk-sw/2.png",
+        "library/travelling-lutenist/walk-sw/3.png",
+        "library/travelling-lutenist/walk-sw/4.png",
+        "library/travelling-lutenist/walk-sw/5.png",
+        "library/travelling-lutenist/walk-sw/6.png",
+        "library/travelling-lutenist/walk-sw/7.png"
+      ],
+      "durationsMs": [
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-sw",
+      "frames": [
+        "library/travelling-lutenist/idle-sw/0.png",
+        "library/travelling-lutenist/idle-sw/1.png",
+        "library/travelling-lutenist/idle-sw/2.png",
+        "library/travelling-lutenist/idle-sw/3.png",
+        "library/travelling-lutenist/idle-sw/4.png",
+        "library/travelling-lutenist/idle-sw/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "talk",
+      "frames": [
+        "library/travelling-lutenist/talk/0.png",
+        "library/travelling-lutenist/talk/1.png",
+        "library/travelling-lutenist/talk/2.png",
+        "library/travelling-lutenist/talk/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": true
+    },
+    {
+      "name": "sit",
+      "frames": [
+        "library/travelling-lutenist/sit/0.png",
+        "library/travelling-lutenist/sit/1.png",
+        "library/travelling-lutenist/sit/2.png",
+        "library/travelling-lutenist/sit/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": false
+    },
+    {
+      "name": "wave",
+      "frames": [
+        "library/travelling-lutenist/wave/0.png",
+        "library/travelling-lutenist/wave/1.png",
+        "library/travelling-lutenist/wave/2.png",
+        "library/travelling-lutenist/wave/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": false
+    },
+    {
+      "name": "carry",
+      "frames": [
+        "library/travelling-lutenist/carry/0.png",
+        "library/travelling-lutenist/carry/1.png",
+        "library/travelling-lutenist/carry/2.png",
+        "library/travelling-lutenist/carry/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": false
+    },
+    {
+      "name": "play-lute",
+      "frames": [
+        "library/travelling-lutenist/play-lute/0.png",
+        "library/travelling-lutenist/play-lute/1.png",
+        "library/travelling-lutenist/play-lute/2.png",
+        "library/travelling-lutenist/play-lute/3.png"
+      ],
+      "durationsMs": [
+        190,
+        160,
+        210,
+        190
+      ],
+      "loop": true
+    }
+  ],
+  "variants": [
+    "library/travelling-lutenist/facing/se.png",
+    "library/travelling-lutenist/facing/e.png",
+    "library/travelling-lutenist/facing/ne.png",
+    "library/travelling-lutenist/facing/n.png",
+    "library/travelling-lutenist/facing/nw.png",
+    "library/travelling-lutenist/facing/w.png",
+    "library/travelling-lutenist/facing/sw.png"
+  ],
+  "editable": [
+    "library/travelling-lutenist/source/far-arm.png",
+    "library/travelling-lutenist/source/far-leg.png",
+    "library/travelling-lutenist/source/near-leg.png",
+    "library/travelling-lutenist/source/coat.png",
+    "library/travelling-lutenist/source/near-arm.png",
+    "library/travelling-lutenist/source/head.png",
+    "library/travelling-lutenist/source/facing-hair-and-headwear.png",
+    "library/travelling-lutenist/source/facing-face.png",
+    "library/travelling-lutenist/source/facing-upper-garment.png",
+    "library/travelling-lutenist/source/facing-sleeves-and-hands.png",
+    "library/travelling-lutenist/source/facing-lower-garment.png",
+    "library/travelling-lutenist/source/facing-footwear.png",
+    "library/travelling-lutenist/source/idle-poses.png",
+    "library/travelling-lutenist/source/gesture-talk.png",
+    "library/travelling-lutenist/source/gesture-sit.png",
+    "library/travelling-lutenist/source/gesture-wave.png",
+    "library/travelling-lutenist/source/gesture-carry.png",
+    "library/travelling-lutenist/source/social-contour.png",
+    "library/travelling-lutenist/source/social-material.png",
+    "library/travelling-lutenist/source/social-light.png",
+    "library/travelling-lutenist/source/job-contour.png",
+    "library/travelling-lutenist/source/job-material.png",
+    "library/travelling-lutenist/source/job-light.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "facing": {
+    "s": "library/travelling-lutenist/facing/s.png",
+    "se": "library/travelling-lutenist/facing/se.png",
+    "e": "library/travelling-lutenist/facing/e.png",
+    "ne": "library/travelling-lutenist/facing/ne.png",
+    "n": "library/travelling-lutenist/facing/n.png",
+    "nw": "library/travelling-lutenist/facing/nw.png",
+    "w": "library/travelling-lutenist/facing/w.png",
+    "sw": "library/travelling-lutenist/facing/sw.png"
+  },
+  "walkDirections": [
+    "s",
+    "se",
+    "e",
+    "ne",
+    "n",
+    "nw",
+    "w",
+    "sw"
+  ],
+  "walkFrameCount": 8,
+  "stridePixels": 28,
+  "walkSheet": "library/travelling-lutenist/walk-sheet.png",
+  "directionalIdle": {
+    "s": "idle",
+    "se": "idle-se",
+    "e": "idle-e",
+    "ne": "idle-ne",
+    "n": "idle-n",
+    "nw": "idle-nw",
+    "w": "idle-w",
+    "sw": "idle-sw"
+  },
+  "roleAction": "play-lute",
+  "collisionRectRelativeToPivot": [
+    -5,
+    -5,
+    10,
+    6
+  ],
+  "method": "Original costume turnaround, segmented native joint poses and occupational key cels",
+  "playable": false,
+  "rig": {
+    "frameSize": [
+      64,
+      64
+    ],
+    "pivot": [
+      32,
+      61
+    ],
+    "directionOrder": [
+      "s",
+      "se",
+      "e",
+      "ne",
+      "n",
+      "nw",
+      "w",
+      "sw"
+    ],
+    "walkFrames": 8,
+    "contacts": [
+      0,
+      4
+    ],
+    "walkingLayerOrder": [
+      "far-arm",
+      "far-leg",
+      "near-leg",
+      "coat",
+      "near-arm",
+      "head"
+    ],
+    "idleColumns": 6,
+    "facingColumns": 8,
+    "heightPx": 51,
+    "bodyType": "regular",
+    "authoredFacingCount": 8,
+    "socialRows": [
+      "talk",
+      "sit",
+      "wave",
+      "carry"
+    ],
+    "socialFrameCount": 4
+  },
+  "shadow": "library/travelling-lutenist/shadow.png",
+  "sourceModel": "library/travelling-lutenist/source/model.json",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

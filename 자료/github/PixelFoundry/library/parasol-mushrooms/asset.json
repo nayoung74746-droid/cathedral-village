@@ -1,0 +1,29 @@
+{
+  "id": "parasol-mushrooms",
+  "planId": "planned-nature-022",
+  "nameKo": "우산버섯",
+  "nameEn": "Parasol Mushrooms",
+  "category": "nature",
+  "regions": [
+    "forest"
+  ],
+  "image": "library/parasol-mushrooms/base.png",
+  "width": 47,
+  "height": 50,
+  "pivot": [
+    23,
+    45
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/parasol-mushrooms/source/shadow-ink.png",
+    "library/parasol-mushrooms/source/body-color.png",
+    "library/parasol-mushrooms/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

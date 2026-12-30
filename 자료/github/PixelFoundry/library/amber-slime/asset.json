@@ -1,0 +1,97 @@
+{
+  "id": "amber-slime",
+  "planId": "planned-animals-024",
+  "nameKo": "젤리 슬라임",
+  "nameEn": "Amber Slime",
+  "category": "animals",
+  "regions": [
+    "cavern"
+  ],
+  "image": "library/amber-slime/base.png",
+  "width": 51,
+  "height": 44,
+  "pivot": [
+    25,
+    42
+  ],
+  "animations": [
+    {
+      "name": "bounce",
+      "frames": [
+        "library/amber-slime/bounce/0.png",
+        "library/amber-slime/bounce/1.png",
+        "library/amber-slime/bounce/2.png",
+        "library/amber-slime/bounce/3.png",
+        "library/amber-slime/bounce/4.png",
+        "library/amber-slime/bounce/5.png",
+        "library/amber-slime/bounce/6.png",
+        "library/amber-slime/bounce/7.png",
+        "library/amber-slime/bounce/8.png",
+        "library/amber-slime/bounce/9.png",
+        "library/amber-slime/bounce/10.png",
+        "library/amber-slime/bounce/11.png"
+      ],
+      "durationsMs": [
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70
+      ],
+      "loop": true
+    },
+    {
+      "name": "tendril",
+      "frames": [
+        "library/amber-slime/tendril/0.png",
+        "library/amber-slime/tendril/1.png",
+        "library/amber-slime/tendril/2.png",
+        "library/amber-slime/tendril/3.png"
+      ],
+      "durationsMs": [
+        135,
+        100,
+        145,
+        155
+      ],
+      "loop": false
+    }
+  ],
+  "variants": [],
+  "editable": [
+    "library/amber-slime/source/ink-shadows.png",
+    "library/amber-slime/source/local-material.png",
+    "library/amber-slime/source/key-light.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "sheet": "library/amber-slime/sheet.png",
+  "behavior": "tendril",
+  "locomotion": "bounce",
+  "movable": true,
+  "collisionRectRelativeToPivot": [
+    -7,
+    -5,
+    14,
+    6
+  ],
+  "method": "Native-grid poses with individually registered anatomical landmarks and timed follow-through",
+  "shadow": "library/amber-slime/shadow.png",
+  "sourceModel": "library/amber-slime/source/model.json",
+  "motionProfile": {
+    "facing": "e",
+    "stridePixels": 18,
+    "grounded": true,
+    "contacts": [],
+    "restImage": "library/amber-slime/base.png"
+  },
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

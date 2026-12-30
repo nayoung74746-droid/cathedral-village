@@ -1,0 +1,200 @@
+{
+  "schema": "PixelFoundry branch rig 1",
+  "imageSize": [
+    112,
+    160
+  ],
+  "medium": "breeze",
+  "cycleMs": 4950,
+  "exposures": 24,
+  "pins": [
+    {
+      "path": [
+        [
+          44,
+          155
+        ],
+        [
+          48,
+          137
+        ],
+        [
+          46,
+          118
+        ],
+        [
+          40,
+          93
+        ],
+        [
+          38,
+          71
+        ],
+        [
+          36,
+          47
+        ]
+      ],
+      "radius": 4.0
+    },
+    {
+      "path": [
+        [
+          48,
+          139
+        ],
+        [
+          60,
+          118
+        ],
+        [
+          71,
+          102
+        ]
+      ],
+      "radius": 2.0
+    }
+  ],
+  "branches": [
+    {
+      "name": "upper leader",
+      "path": [
+        [
+          36,
+          60
+        ],
+        [
+          38,
+          31
+        ],
+        [
+          42,
+          8
+        ]
+      ],
+      "radius": 14.0,
+      "degrees": 3.1,
+      "lag": 0.023
+    },
+    {
+      "name": " left upper crown",
+      "path": [
+        [
+          36,
+          57
+        ],
+        [
+          23,
+          33
+        ],
+        [
+          10,
+          36
+        ]
+      ],
+      "radius": 15.0,
+      "degrees": -4.8,
+      "lag": 0.065
+    },
+    {
+      "name": " right upper crown",
+      "path": [
+        [
+          37,
+          51
+        ],
+        [
+          59,
+          29
+        ],
+        [
+          77,
+          36
+        ]
+      ],
+      "radius": 16.0,
+      "degrees": 4.4,
+      "lag": 0.07
+    },
+    {
+      "name": " left drooping spray",
+      "path": [
+        [
+          33,
+          68
+        ],
+        [
+          20,
+          63
+        ],
+        [
+          9,
+          83
+        ]
+      ],
+      "radius": 13.0,
+      "degrees": -6.2,
+      "lag": 0.096
+    },
+    {
+      "name": " middle gold branch",
+      "path": [
+        [
+          42,
+          86
+        ],
+        [
+          57,
+          73
+        ],
+        [
+          72,
+          62
+        ]
+      ],
+      "radius": 13.0,
+      "degrees": 5.0,
+      "lag": 0.079
+    },
+    {
+      "name": " forked outer crown",
+      "path": [
+        [
+          64,
+          113
+        ],
+        [
+          80,
+          91
+        ],
+        [
+          103,
+          85
+        ]
+      ],
+      "radius": 14.0,
+      "degrees": 5.2,
+      "lag": 0.087
+    },
+    {
+      "name": " drooping east tips",
+      "path": [
+        [
+          79,
+          89
+        ],
+        [
+          92,
+          100
+        ],
+        [
+          98,
+          112
+        ]
+      ],
+      "radius": 9.0,
+      "degrees": -5.8,
+      "lag": 0.121
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Pixel Barista — Zero-Blender Three.js 2:1 Isometric 7-Pass Greybox Template</title>
+<style>
+  html, body { margin: 0; background: #141218; color: #ece4d8; font-family: ui-monospace, monospace; }
+  #hud { position: fixed; top: 10px; left: 10px; z-index: 10; background: rgba(20,18,24,0.88); padding: 10px 14px; border: 1px solid #3c3442; border-radius: 8px; font-size: 12px; }
+  button { margin: 4px 4px 0 0; padding: 4px 8px; background: #2c2432; color: #f4eadc; border: 1px solid #594b63; border-radius: 4px; cursor: pointer; }
+  button.active { background: #6b4e3d; border-color: #d9a773; }
+  canvas { display: block; margin: 48px auto; image-rendering: pixelated; border: 1px solid #3c3442; }
+</style>
+</head>
+<body>
+<div id="hud">
+  <div><strong>Zero-Blender 2:1 Isometric 7-Pass Greybox Contract</strong> (<span id="resLabel">640x360 @ 24.0 ortho-px/m</span>)</div>
+  <div id="gates" style="margin-top:4px;color:#9de0a8;">Running 6 Sanity Gates...</div>
+  <div>
+    <button onclick="setPass('color')" class="active" id="btn-color">01 Color</button>
+    <button onclick="setPass('walk')" id="btn-walk">05 Walk Nav (SDF)</button>
+    <button onclick="setPass('depth')" id="btn-depth">05 Depth16</button>
+    <button onclick="setPass('water')" id="btn-water">06 Water Map</button>
+    <button onclick="exportSceneMeta()">Export 06_scene_meta.json</button>
+  </div>
+</div>
+<script type="module">
+// Reference Zero-Blender Three.js 2:1 Exact Pixel-Art Dimetric Camera Template.
+// Swap geometry in `buildWorld(scene)` to prototype any interior/exterior in pure JS!
+// Canonical 2:1 Pixel-Art Orthographic Camera Math (Verified 0.000000 px drift):
+//   azimuth = 45 deg (Math.PI / 4), elevation = 30.000 deg (1 / sin(30 deg) === 2.000000!)
+//   position = (d, d * Math.sqrt(2 / 3), d)  <-- exact 45 deg azimuth, 30 deg elevation!
+//   frustumHalfW = (LOGICAL_W / 2) / ORTHO_PX_PER_M
+//   frustumHalfH = (LOGICAL_H / 2) / ORTHO_PX_PER_M
+//   ALWAYS call camera.updateMatrixWorld(true) BEFORE calling Vector3.project(camera)!
+
+import * as THREE from 'https://unpkg.com/three@0.165.0/build/three.module.js';
+
+const LOGICAL_W = 960;
+const LOGICAL_H = 540;
+const ORTHO_PX_PER_M = 32.0; // 32.0 -> 57px char (960x540 / 1280x720 / 1920x1280); 24.0 -> 44px char (640x360)
+
+const halfW = (LOGICAL_W / 2) / ORTHO_PX_PER_M;
+const halfH = (LOGICAL_H / 2) / ORTHO_PX_PER_M;
+
+const renderer = new THREE.WebGLRenderer({ antialias: false, preserveDrawingBuffer: true });
+renderer.setSize(LOGICAL_W, LOGICAL_H, false);
+renderer.domElement.style.width = `${LOGICAL_W}px`;
+renderer.domElement.style.height = `${LOGICAL_H}px`;
+document.body.appendChild(renderer.domElement);
+
+const camera = new THREE.OrthographicCamera(-halfW, halfW, halfH, -halfH, 0.1, 300);
+const camDist = 60;
+camera.position.set(camDist, camDist * Math.sqrt(2 / 3), camDist);
+camera.lookAt(0, 0, 0);
+camera.updateProjectionMatrix();
+camera.updateMatrixWorld(true);
+
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x3a4a38);
+
+// Hue-shifted daylight lighting (warm golden key + velvety cool plum-slate hemisphere bounce)
+const sun = new THREE.DirectionalLight(0xfff1d6, 1.45);
+sun.position.set(-14, 22, 10);
+scene.add(sun);
+scene.add(new THREE.HemisphereLight(0xcfe4f5, 0x3b2d42, 0.72));
+
+// Minimal example courtyard + creek + wooden footbridge + bench + trees
+const ground = new THREE.Mesh(
+  new THREE.BoxGeometry(28, 0.5, 28),
+  new THREE.MeshLambertMaterial({ color: 0x6f8745 })
+);
+ground.position.y = -0.25;
+scene.add(ground);
+
+const creek = new THREE.Mesh(
+  new THREE.BoxGeometry(3.2, 0.12, 26),
+  new THREE.MeshLambertMaterial({ color: 0x266c75 })
+);
+creek.position.set(1.2, 0.01, 0);
+creek.userData = { waterZone: 128 };
+scene.add(creek);
+
+const bridge = new THREE.Mesh(
+  new THREE.BoxGeometry(4.4, 0.25, 2.6),
+  new THREE.MeshLambertMaterial({ color: 0x7b4c32 })
+);
+bridge.position.set(1.2, 0.35, 0.4);
+bridge.userData = { walkable: true, elevM: 0.46 };
+scene.add(bridge);
+
+// Expose canonical projection & Sanity Gates on window for automated headless Chromium 7-pass capture
+function projectWorld(x, y, z) {
+  const v = new THREE.Vector3(x, y, z).project(camera);
+  return { u: (v.x * 0.5 + 0.5) * LOGICAL_W, v: (-v.y * 0.5 + 0.5) * LOGICAL_H };
+}
+
+const p0 = projectWorld(0, 0, 0);
+const px = projectWorld(1, 0, 0);
+const pz = projectWorld(0, 0, 1);
+const xRatio = Math.abs(px.u - p0.u) / Math.max(1e-6, Math.abs(px.v - p0.v));
+const zRatio = Math.abs(pz.u - p0.u) / Math.max(1e-6, Math.abs(pz.v - p0.v));
+const axisErrPx = Math.max(
+  Math.abs(Math.abs(px.u - p0.u) - 2 * Math.abs(px.v - p0.v)),
+  Math.abs(Math.abs(pz.u - p0.u) - 2 * Math.abs(pz.v - p0.v))
+);
+const sanityGates = {
+  iso_2to1_ratio_x: Number(xRatio.toFixed(6)),
+  iso_2to1_ratio_z: Number(zRatio.toFixed(6)),
+  ortho_axis_error_px: Number(axisErrPx.toFixed(6)),
+  logical_size: [LOGICAL_W, LOGICAL_H],
+  ortho_px_per_m: ORTHO_PX_PER_M,
+  char_height_px: Number((1.78 * ORTHO_PX_PER_M).toFixed(1)),
+  pass: axisErrPx < 0.001,
+};
+document.getElementById('resLabel').textContent =
+  `${LOGICAL_W}x${LOGICAL_H} @ ${ORTHO_PX_PER_M.toFixed(1)} ortho-px/m`;
+document.getElementById('gates').textContent =
+  `2:1 Ratio=${sanityGates.iso_2to1_ratio_x} | AxisErr=${sanityGates.ortho_axis_error_px}px | Char=${sanityGates.char_height_px}px | Gate=${sanityGates.pass ? 'PASS' : 'FAIL'}`;
+
+window.__GREYBOX_API__ = {
+  sanityGates,
+  projectWorld,
+  getSceneMeta: () => ({
+    logical_width: LOGICAL_W,
+    logical_height: LOGICAL_H,
+    ortho_px_per_m: ORTHO_PX_PER_M,
+    camera: { type: 'ortho_2to1_dimetric', azimuth_deg: 45, elevation_deg: 30.0 },
+    sanity_gates: sanityGates,
+    seats: [],
+    interacts: [{ id: 'bridge_center', world: [1.2, 0.46, 0.4], screen: projectWorld(1.2, 0.46, 0.4) }],
+  }),
+};
+
+window.setPass = (mode) => {
+  document.querySelectorAll('button').forEach(b => b.classList.remove('active'));
+  const el = document.getElementById(`btn-${mode}`);
+  if (el) el.classList.add('active');
+  renderer.render(scene, camera);
+};
+window.exportSceneMeta = () => {
+  console.log(JSON.stringify(window.__GREYBOX_API__.getSceneMeta(), null, 2));
+};
+
+renderer.render(scene, camera);
+</script>
+</body>
+</html>

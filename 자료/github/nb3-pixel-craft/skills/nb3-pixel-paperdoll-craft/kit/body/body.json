@@ -1,0 +1,261 @@
+{
+ "cell": 64,
+ "walk": [
+  "S",
+  "SE",
+  "E",
+  "NE",
+  "N"
+ ],
+ "stand": 2,
+ "split": 46,
+ "lift": {
+  "all": [
+   0,
+   0,
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ]
+ },
+ "poses": {
+  "sit": {
+   "row": 5,
+   "col": 0,
+   "root": [
+    32,
+    45
+   ],
+   "hand": [
+    33,
+    42
+   ],
+   "behind": false,
+   "seated": true
+  },
+  "sip": {
+   "row": 5,
+   "col": 1,
+   "root": [
+    32,
+    45
+   ],
+   "hand": [
+    38,
+    26
+   ],
+   "behind": false,
+   "seated": true
+  },
+  "read": {
+   "row": 5,
+   "col": 2,
+   "root": [
+    32,
+    45
+   ],
+   "hand": [
+    37,
+    36
+   ],
+   "behind": false,
+   "seated": true
+  },
+  "nap": {
+   "row": 5,
+   "col": 3,
+   "root": [
+    32,
+    45
+   ],
+   "hand": [
+    33,
+    40
+   ],
+   "behind": false,
+   "seated": true
+  },
+  "lounge": {
+   "row": 5,
+   "col": 4,
+   "root": [
+    32,
+    45
+   ],
+   "hand": [
+    29,
+    43
+   ],
+   "behind": false,
+   "seated": true
+  },
+  "reach": {
+   "row": 5,
+   "col": 5,
+   "root": [
+    32,
+    58
+   ],
+   "hand": [
+    48,
+    29
+   ],
+   "behind": false,
+   "seated": false
+  },
+  "wave": {
+   "row": 5,
+   "col": 6,
+   "root": [
+    32,
+    58
+   ],
+   "hand": [
+    42,
+    10
+   ],
+   "behind": false,
+   "seated": false
+  },
+  "crouch": {
+   "row": 5,
+   "col": 7,
+   "root": [
+    32,
+    58
+   ],
+   "hand": [
+    37,
+    50
+   ],
+   "behind": false,
+   "seated": false
+  },
+  "work_back": {
+   "row": 6,
+   "col": 0,
+   "root": [
+    32,
+    58
+   ],
+   "hand": [
+    44,
+    29
+   ],
+   "behind": true,
+   "seated": false
+  },
+  "high_back": {
+   "row": 6,
+   "col": 1,
+   "root": [
+    32,
+    58
+   ],
+   "hand": [
+    40,
+    13
+   ],
+   "behind": true,
+   "seated": false
+  },
+  "bend_back": {
+   "row": 6,
+   "col": 2,
+   "root": [
+    32,
+    58
+   ],
+   "hand": [
+    47,
+    33
+   ],
+   "behind": true,
+   "seated": false
+  },
+  "type_back": {
+   "row": 6,
+   "col": 3,
+   "root": [
+    32,
+    45
+   ],
+   "hand": [
+    43,
+    30
+   ],
+   "behind": true,
+   "seated": true
+  },
+  "sit_back": {
+   "row": 6,
+   "col": 4,
+   "root": [
+    32,
+    45
+   ],
+   "hand": [
+    40,
+    38
+   ],
+   "behind": true,
+   "seated": true
+  },
+  "crouch_back": {
+   "row": 6,
+   "col": 5,
+   "root": [
+    32,
+    58
+   ],
+   "hand": [
+    42,
+    42
+   ],
+   "behind": true,
+   "seated": false
+  },
+  "think_back": {
+   "row": 6,
+   "col": 6,
+   "root": [
+    32,
+    58
+   ],
+   "hand": [
+    41,
+    18
+   ],
+   "behind": true,
+   "seated": false
+  },
+  "carry_back": {
+   "row": 6,
+   "col": 7,
+   "root": [
+    32,
+    58
+   ],
+   "hand": [
+    43,
+    31
+   ],
+   "behind": true,
+   "seated": false
+  },
+  "stand": {
+   "row": 1,
+   "col": 2,
+   "root": [
+    32,
+    58
+   ],
+   "hand": null,
+   "behind": false,
+   "seated": false
+  }
+ }
+}

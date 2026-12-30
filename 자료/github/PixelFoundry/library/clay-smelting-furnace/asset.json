@@ -1,0 +1,36 @@
+{
+  "id": "clay-smelting-furnace",
+  "planId": "planned-furniture-019",
+  "nameKo": "용광로",
+  "nameEn": "Clay Smelting Furnace",
+  "category": "furniture",
+  "regions": [
+    "workshop"
+  ],
+  "image": "library/clay-smelting-furnace/base.png",
+  "width": 86,
+  "height": 100,
+  "pivot": [
+    43,
+    98
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/clay-smelting-furnace/source/shadow-ink.png",
+    "library/clay-smelting-furnace/source/body-color.png",
+    "library/clay-smelting-furnace/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -38,
+    -14,
+    67,
+    14
+  ],
+  "shadow": "library/clay-smelting-furnace/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

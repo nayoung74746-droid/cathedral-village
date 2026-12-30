@@ -1,0 +1,64 @@
+{
+  "id": "valley-mist",
+  "planId": "planned-effects-018",
+  "nameKo": "안개층",
+  "nameEn": "Valley Mist",
+  "category": "effects",
+  "regions": [
+    "mountain",
+    "forest"
+  ],
+  "width": 96,
+  "height": 48,
+  "pivot": [
+    48,
+    24
+  ],
+  "image": "library/valley-mist/base.png",
+  "animations": [
+    {
+      "name": "cycle",
+      "frames": [
+        "library/valley-mist/frames/00.png",
+        "library/valley-mist/frames/01.png",
+        "library/valley-mist/frames/02.png",
+        "library/valley-mist/frames/03.png",
+        "library/valley-mist/frames/04.png",
+        "library/valley-mist/frames/05.png",
+        "library/valley-mist/frames/06.png",
+        "library/valley-mist/frames/07.png",
+        "library/valley-mist/frames/08.png",
+        "library/valley-mist/frames/09.png",
+        "library/valley-mist/frames/10.png",
+        "library/valley-mist/frames/11.png"
+      ],
+      "durationsMs": [
+        130,
+        120,
+        110,
+        100,
+        110,
+        120,
+        130,
+        120,
+        110,
+        100,
+        110,
+        120
+      ],
+      "loop": true,
+      "sheet": "library/valley-mist/sheets/cycle.png"
+    }
+  ],
+  "variants": [],
+  "transitions": [],
+  "editable": [
+    "library/valley-mist/source/key-cel.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "blendMode": "alpha",
+  "method": "Original material-key cell, native clustered pigments and exposure chart with directional and component-specific animation",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

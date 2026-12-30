@@ -1,0 +1,37 @@
+{
+  "id": "timber-floor",
+  "nameKo": "꿀빛 나무 마루",
+  "nameEn": "Honey Oak Floor",
+  "category": "terrain",
+  "regions": [
+    "workshop"
+  ],
+  "image": "library/timber-floor/base.png",
+  "width": 32,
+  "height": 32,
+  "pivot": [
+    0,
+    0
+  ],
+  "animations": [],
+  "variants": [
+    "library/timber-floor/variants/stagger-b.png",
+    "library/timber-floor/variants/stagger-c.png",
+    "library/timber-floor/variants/threshold.png"
+  ],
+  "variantRoles": {
+    "stagger-b": "library/timber-floor/variants/stagger-b.png",
+    "stagger-c": "library/timber-floor/variants/stagger-c.png",
+    "threshold": "library/timber-floor/variants/threshold.png"
+  },
+  "transitions": [],
+  "editable": [
+    "library/timber-floor/source/boards.png",
+    "library/timber-floor/source/grain.png",
+    "library/timber-floor/source/joints.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

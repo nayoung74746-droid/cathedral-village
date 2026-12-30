@@ -1,0 +1,36 @@
+{
+  "id": "covered-produce-stall",
+  "nameKo": "채소 천막 가판대",
+  "nameEn": "Covered Produce Stall",
+  "category": "buildings",
+  "regions": [
+    "village"
+  ],
+  "image": "library/covered-produce-stall/base.png",
+  "width": 89,
+  "height": 91,
+  "pivot": [
+    44,
+    87
+  ],
+  "animations": [],
+  "variants": [],
+  "transitions": [],
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -31,
+    -12,
+    63,
+    13
+  ],
+  "shadow": "library/covered-produce-stall/shadow.png",
+  "editable": [
+    "library/covered-produce-stall/source/structure.png",
+    "library/covered-produce-stall/source/surface.png",
+    "library/covered-produce-stall/source/sunlight.png"
+  ],
+  "method": "Pixel-art study reconstructed on the native grid and edited in separate material/value cels.",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

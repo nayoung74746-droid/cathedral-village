@@ -1,0 +1,36 @@
+{
+  "id": "headland-lighthouse",
+  "planId": "planned-buildings-019",
+  "nameKo": "해안 등대",
+  "nameEn": "Headland Lighthouse",
+  "category": "buildings",
+  "regions": [
+    "harbor"
+  ],
+  "image": "library/headland-lighthouse/base.png",
+  "width": 85,
+  "height": 217,
+  "pivot": [
+    42,
+    215
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/headland-lighthouse/source/shadow-ink.png",
+    "library/headland-lighthouse/source/body-color.png",
+    "library/headland-lighthouse/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -37,
+    -29,
+    74,
+    29
+  ],
+  "shadow": "library/headland-lighthouse/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

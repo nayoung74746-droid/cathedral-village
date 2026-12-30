@@ -1,0 +1,60 @@
+{
+  "id": "sword-afterimage",
+  "planId": "planned-effects-001",
+  "nameKo": "검의 잔상",
+  "nameEn": "Sword Afterimage",
+  "category": "effects",
+  "regions": [
+    "cavern",
+    "ruins"
+  ],
+  "width": 72,
+  "height": 72,
+  "pivot": [
+    36,
+    36
+  ],
+  "image": "library/sword-afterimage/base.png",
+  "animations": [
+    {
+      "name": "release",
+      "frames": [
+        "library/sword-afterimage/frames/00.png",
+        "library/sword-afterimage/frames/01.png",
+        "library/sword-afterimage/frames/02.png",
+        "library/sword-afterimage/frames/03.png",
+        "library/sword-afterimage/frames/04.png",
+        "library/sword-afterimage/frames/05.png",
+        "library/sword-afterimage/frames/06.png",
+        "library/sword-afterimage/frames/07.png",
+        "library/sword-afterimage/frames/08.png",
+        "library/sword-afterimage/frames/09.png"
+      ],
+      "durationsMs": [
+        38,
+        42,
+        48,
+        55,
+        65,
+        74,
+        86,
+        92,
+        104,
+        112
+      ],
+      "loop": false,
+      "sheet": "library/sword-afterimage/sheets/release.png"
+    }
+  ],
+  "variants": [],
+  "transitions": [],
+  "editable": [
+    "library/sword-afterimage/source/key-cel.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "blendMode": "alpha",
+  "method": "Original material-key cell, native clustered pigments and exposure chart with directional and component-specific animation",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

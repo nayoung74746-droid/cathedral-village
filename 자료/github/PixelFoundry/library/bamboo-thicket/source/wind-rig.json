@@ -1,0 +1,290 @@
+{
+  "schema": "PixelFoundry branch rig 1",
+  "imageSize": [
+    105,
+    130
+  ],
+  "medium": "breeze",
+  "cycleMs": 4700,
+  "exposures": 24,
+  "pins": [
+    {
+      "path": [
+        [
+          49,
+          123
+        ],
+        [
+          53,
+          94
+        ],
+        [
+          57,
+          77
+        ]
+      ],
+      "radius": 6.0
+    },
+    {
+      "path": [
+        [
+          25,
+          118
+        ],
+        [
+          23,
+          95
+        ]
+      ],
+      "radius": 3.0
+    },
+    {
+      "path": [
+        [
+          45,
+          115
+        ],
+        [
+          45,
+          83
+        ]
+      ],
+      "radius": 3.0
+    },
+    {
+      "path": [
+        [
+          73,
+          116
+        ],
+        [
+          77,
+          92
+        ]
+      ],
+      "radius": 2.0
+    }
+  ],
+  "branches": [
+    {
+      "name": "long culm",
+      "path": [
+        [
+          45,
+          93
+        ],
+        [
+          44,
+          49
+        ],
+        [
+          40,
+          8
+        ]
+      ],
+      "radius": 7.0,
+      "degrees": 3.3,
+      "lag": 0.015
+    },
+    {
+      "name": " first spur",
+      "path": [
+        [
+          42,
+          31
+        ],
+        [
+          35,
+          18
+        ],
+        [
+          28,
+          25
+        ]
+      ],
+      "radius": 7.0,
+      "degrees": 12.0,
+      "lag": 0.09
+    },
+    {
+      "name": " leading brush",
+      "path": [
+        [
+          41,
+          14
+        ],
+        [
+          45,
+          6
+        ],
+        [
+          52,
+          3
+        ]
+      ],
+      "radius": 6.0,
+      "degrees": 10.0,
+      "lag": 0.077
+    },
+    {
+      "name": " golden cane",
+      "path": [
+        [
+          52,
+          90
+        ],
+        [
+          57,
+          63
+        ],
+        [
+          65,
+          29
+        ]
+      ],
+      "radius": 6.0,
+      "degrees": 2.8,
+      "lag": 0.04
+    },
+    {
+      "name": " broad joint leaves",
+      "path": [
+        [
+          59,
+          48
+        ],
+        [
+          55,
+          43
+        ],
+        [
+          46,
+          52
+        ]
+      ],
+      "radius": 8.0,
+      "degrees": -10.0,
+      "lag": 0.1
+    },
+    {
+      "name": " upper golden tuft",
+      "path": [
+        [
+          65,
+          31
+        ],
+        [
+          70,
+          26
+        ],
+        [
+          78,
+          34
+        ]
+      ],
+      "radius": 9.0,
+      "degrees": 7.0,
+      "lag": 0.07
+    },
+    {
+      "name": " right fan",
+      "path": [
+        [
+          64,
+          42
+        ],
+        [
+          76,
+          34
+        ],
+        [
+          92,
+          41
+        ]
+      ],
+      "radius": 9.0,
+      "degrees": 8.0,
+      "lag": 0.08
+    },
+    {
+      "name": " left cane",
+      "path": [
+        [
+          25,
+          105
+        ],
+        [
+          21,
+          73
+        ],
+        [
+          22,
+          43
+        ]
+      ],
+      "radius": 5.0,
+      "degrees": 3.5,
+      "lag": 0.033
+    },
+    {
+      "name": " left low spray",
+      "path": [
+        [
+          24,
+          68
+        ],
+        [
+          16,
+          59
+        ],
+        [
+          7,
+          65
+        ]
+      ],
+      "radius": 8.0,
+      "degrees": -10.0,
+      "lag": 0.094
+    },
+    {
+      "name": " right juvenile",
+      "path": [
+        [
+          74,
+          108
+        ],
+        [
+          79,
+          85
+        ],
+        [
+          86,
+          72
+        ]
+      ],
+      "radius": 5.0,
+      "degrees": 6.0,
+      "lag": 0.087
+    },
+    {
+      "name": " far sprig",
+      "path": [
+        [
+          83,
+          79
+        ],
+        [
+          91,
+          72
+        ],
+        [
+          98,
+          78
+        ]
+      ],
+      "radius": 6.0,
+      "degrees": 9.0,
+      "lag": 0.1
+    }
+  ]
+}

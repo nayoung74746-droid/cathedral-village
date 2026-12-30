@@ -1,0 +1,29 @@
+{
+  "id": "branching-coral",
+  "planId": "planned-nature-033",
+  "nameKo": "가지산호",
+  "nameEn": "Branching Coral",
+  "category": "nature",
+  "regions": [
+    "underwater"
+  ],
+  "image": "library/branching-coral/base.png",
+  "width": 83,
+  "height": 73,
+  "pivot": [
+    41,
+    68
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/branching-coral/source/shadow-ink.png",
+    "library/branching-coral/source/body-color.png",
+    "library/branching-coral/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

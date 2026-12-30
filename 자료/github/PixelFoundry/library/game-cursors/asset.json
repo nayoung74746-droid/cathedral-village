@@ -1,0 +1,80 @@
+{
+  "id": "game-cursors",
+  "planId": "planned-ui-023",
+  "nameKo": "게임 커서",
+  "nameEn": "Game Cursors",
+  "category": "ui",
+  "regions": [
+    "farm",
+    "village",
+    "forest"
+  ],
+  "width": 20,
+  "height": 22,
+  "pivot": [
+    0,
+    0
+  ],
+  "image": "library/game-cursors/base.png",
+  "animations": [],
+  "variants": [
+    "library/game-cursors/states/interact.png",
+    "library/game-cursors/states/use.png",
+    "library/game-cursors/states/target.png"
+  ],
+  "transitions": [],
+  "editable": [
+    "library/game-cursors/source/backplate.png",
+    "library/game-cursors/source/controls.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "components": {
+    "point": {
+      "image": "library/game-cursors/parts/point.png",
+      "width": 10,
+      "height": 13,
+      "positions": [
+        [
+          1,
+          1
+        ]
+      ]
+    }
+  },
+  "textAreas": {},
+  "slots": {},
+  "cursorStates": {
+    "point": {
+      "image": "library/game-cursors/base.png",
+      "hotspot": [
+        1,
+        1
+      ]
+    },
+    "interact": {
+      "image": "library/game-cursors/states/interact.png",
+      "hotspot": [
+        9,
+        5
+      ]
+    },
+    "use": {
+      "image": "library/game-cursors/states/use.png",
+      "hotspot": [
+        5,
+        11
+      ]
+    },
+    "target": {
+      "image": "library/game-cursors/states/target.png",
+      "hotspot": [
+        9,
+        10
+      ]
+    }
+  },
+  "method": "Native nine-slice materials and silhouettes, individually registered ornaments, separately addressable controls and localized text bounds",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "mountain-refuge",
+  "planId": "planned-buildings-012",
+  "nameKo": "산악 피난소",
+  "nameEn": "Mountain Refuge",
+  "category": "buildings",
+  "regions": [
+    "mountain"
+  ],
+  "image": "library/mountain-refuge/base.png",
+  "width": 168,
+  "height": 115,
+  "pivot": [
+    84,
+    113
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/mountain-refuge/source/shadow-ink.png",
+    "library/mountain-refuge/source/body-color.png",
+    "library/mountain-refuge/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -76,
+    -16,
+    148,
+    16
+  ],
+  "shadow": "library/mountain-refuge/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

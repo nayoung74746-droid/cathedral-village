@@ -1,0 +1,36 @@
+{
+  "id": "desert-cactus",
+  "planId": "planned-nature-038",
+  "nameKo": "사막 선인장",
+  "nameEn": "Desert Cactus",
+  "category": "nature",
+  "regions": [
+    "mountain"
+  ],
+  "image": "library/desert-cactus/base.png",
+  "width": 69,
+  "height": 89,
+  "pivot": [
+    34,
+    84
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/desert-cactus/source/shadow-ink.png",
+    "library/desert-cactus/source/body-color.png",
+    "library/desert-cactus/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -14,
+    -8,
+    12,
+    8
+  ],
+  "shadow": "library/desert-cactus/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

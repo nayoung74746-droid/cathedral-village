@@ -1,0 +1,87 @@
+{
+  "id": "orchard-pear",
+  "planId": "planned-nature-008",
+  "nameKo": "배나무",
+  "nameEn": "Orchard Pear",
+  "category": "nature",
+  "regions": [
+    "farm"
+  ],
+  "image": "library/orchard-pear/base.png",
+  "width": 116,
+  "height": 121,
+  "pivot": [
+    58,
+    116
+  ],
+  "animations": [
+    {
+      "name": "wind",
+      "frames": [
+        "library/orchard-pear/wind/0.png",
+        "library/orchard-pear/wind/1.png",
+        "library/orchard-pear/wind/2.png",
+        "library/orchard-pear/wind/3.png",
+        "library/orchard-pear/wind/4.png",
+        "library/orchard-pear/wind/5.png",
+        "library/orchard-pear/wind/6.png",
+        "library/orchard-pear/wind/7.png",
+        "library/orchard-pear/wind/8.png",
+        "library/orchard-pear/wind/9.png",
+        "library/orchard-pear/wind/10.png",
+        "library/orchard-pear/wind/11.png",
+        "library/orchard-pear/wind/12.png",
+        "library/orchard-pear/wind/13.png",
+        "library/orchard-pear/wind/14.png",
+        "library/orchard-pear/wind/15.png",
+        "library/orchard-pear/wind/16.png",
+        "library/orchard-pear/wind/17.png",
+        "library/orchard-pear/wind/18.png",
+        "library/orchard-pear/wind/19.png"
+      ],
+      "durationsMs": [
+        467,
+        122,
+        184,
+        237,
+        246,
+        246,
+        246,
+        246,
+        246,
+        246,
+        246,
+        246,
+        246,
+        246,
+        245,
+        246,
+        246,
+        237,
+        184,
+        122
+      ],
+      "loop": true,
+      "sheet": "library/orchard-pear/wind-sheet.png",
+      "rig": "library/orchard-pear/source/wind-rig.json"
+    }
+  ],
+  "variants": [],
+  "editable": [
+    "library/orchard-pear/source/shadow-ink.png",
+    "library/orchard-pear/source/body-color.png",
+    "library/orchard-pear/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -16,
+    -11,
+    27,
+    11
+  ],
+  "shadow": "library/orchard-pear/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

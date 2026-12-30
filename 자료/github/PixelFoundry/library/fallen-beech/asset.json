@@ -1,0 +1,36 @@
+{
+  "id": "fallen-beech",
+  "planId": "planned-nature-009",
+  "nameKo": "쓰러진 너도밤나무",
+  "nameEn": "Fallen Beech",
+  "category": "nature",
+  "regions": [
+    "forest"
+  ],
+  "image": "library/fallen-beech/base.png",
+  "width": 133,
+  "height": 63,
+  "pivot": [
+    66,
+    58
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/fallen-beech/source/shadow-ink.png",
+    "library/fallen-beech/source/body-color.png",
+    "library/fallen-beech/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -58,
+    -6,
+    25,
+    6
+  ],
+  "shadow": "library/fallen-beech/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

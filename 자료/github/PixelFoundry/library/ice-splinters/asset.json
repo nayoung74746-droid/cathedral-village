@@ -1,0 +1,60 @@
+{
+  "id": "ice-splinters",
+  "planId": "planned-effects-005",
+  "nameKo": "얼음 파편",
+  "nameEn": "Ice Splinters",
+  "category": "effects",
+  "regions": [
+    "snowfield",
+    "cavern"
+  ],
+  "width": 68,
+  "height": 66,
+  "pivot": [
+    34,
+    63
+  ],
+  "image": "library/ice-splinters/base.png",
+  "animations": [
+    {
+      "name": "release",
+      "frames": [
+        "library/ice-splinters/frames/00.png",
+        "library/ice-splinters/frames/01.png",
+        "library/ice-splinters/frames/02.png",
+        "library/ice-splinters/frames/03.png",
+        "library/ice-splinters/frames/04.png",
+        "library/ice-splinters/frames/05.png",
+        "library/ice-splinters/frames/06.png",
+        "library/ice-splinters/frames/07.png",
+        "library/ice-splinters/frames/08.png",
+        "library/ice-splinters/frames/09.png"
+      ],
+      "durationsMs": [
+        38,
+        42,
+        48,
+        55,
+        65,
+        74,
+        86,
+        92,
+        104,
+        112
+      ],
+      "loop": false,
+      "sheet": "library/ice-splinters/sheets/release.png"
+    }
+  ],
+  "variants": [],
+  "transitions": [],
+  "editable": [
+    "library/ice-splinters/source/key-cel.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "blendMode": "alpha",
+  "method": "Original material-key cell, native clustered pigments and exposure chart with directional and component-specific animation",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

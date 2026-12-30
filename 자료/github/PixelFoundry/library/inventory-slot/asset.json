@@ -1,0 +1,54 @@
+{
+  "id": "inventory-slot",
+  "nameKo": "구리 장식 보관 칸",
+  "nameEn": "Copperbound Inventory Slot",
+  "category": "ui",
+  "regions": [
+    "farm",
+    "forest",
+    "workshop"
+  ],
+  "image": "library/inventory-slot/base.png",
+  "width": 32,
+  "height": 32,
+  "pivot": [
+    0,
+    0
+  ],
+  "animations": [],
+  "variants": [
+    "library/inventory-slot/base.png",
+    "library/inventory-slot/variants/selected.png",
+    "library/inventory-slot/variants/disabled.png"
+  ],
+  "transitions": [],
+  "editable": [
+    "library/inventory-slot/source/disabled-linen.png",
+    "library/inventory-slot/source/disabled-rim.png",
+    "library/inventory-slot/source/normal-linen.png",
+    "library/inventory-slot/source/normal-rim.png",
+    "library/inventory-slot/source/selected-linen.png",
+    "library/inventory-slot/source/selected-rim.png"
+  ],
+  "variantRoles": {
+    "normal": "library/inventory-slot/base.png",
+    "selected": "library/inventory-slot/variants/selected.png",
+    "disabled": "library/inventory-slot/variants/disabled.png"
+  },
+  "nineSlice": {
+    "left": 8,
+    "top": 8,
+    "right": 8,
+    "bottom": 8
+  },
+  "contentPadding": [
+    8,
+    8,
+    8,
+    8
+  ],
+  "licenseStatus": "CC0-1.0",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

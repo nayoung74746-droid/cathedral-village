@@ -1,0 +1,578 @@
+{
+  "id": "abbey-scribe",
+  "planId": "planned-characters-011",
+  "nameKo": "수도원 기록자",
+  "nameEn": "Abbey Scribe",
+  "category": "characters",
+  "regions": [
+    "ruins"
+  ],
+  "image": "library/abbey-scribe/base.png",
+  "width": 64,
+  "height": 64,
+  "pivot": [
+    32,
+    61
+  ],
+  "animations": [
+    {
+      "name": "walk-s",
+      "frames": [
+        "library/abbey-scribe/walk-s/0.png",
+        "library/abbey-scribe/walk-s/1.png",
+        "library/abbey-scribe/walk-s/2.png",
+        "library/abbey-scribe/walk-s/3.png",
+        "library/abbey-scribe/walk-s/4.png",
+        "library/abbey-scribe/walk-s/5.png",
+        "library/abbey-scribe/walk-s/6.png",
+        "library/abbey-scribe/walk-s/7.png"
+      ],
+      "durationsMs": [
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle",
+      "frames": [
+        "library/abbey-scribe/idle/0.png",
+        "library/abbey-scribe/idle/1.png",
+        "library/abbey-scribe/idle/2.png",
+        "library/abbey-scribe/idle/3.png",
+        "library/abbey-scribe/idle/4.png",
+        "library/abbey-scribe/idle/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-se",
+      "frames": [
+        "library/abbey-scribe/walk-se/0.png",
+        "library/abbey-scribe/walk-se/1.png",
+        "library/abbey-scribe/walk-se/2.png",
+        "library/abbey-scribe/walk-se/3.png",
+        "library/abbey-scribe/walk-se/4.png",
+        "library/abbey-scribe/walk-se/5.png",
+        "library/abbey-scribe/walk-se/6.png",
+        "library/abbey-scribe/walk-se/7.png"
+      ],
+      "durationsMs": [
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-se",
+      "frames": [
+        "library/abbey-scribe/idle-se/0.png",
+        "library/abbey-scribe/idle-se/1.png",
+        "library/abbey-scribe/idle-se/2.png",
+        "library/abbey-scribe/idle-se/3.png",
+        "library/abbey-scribe/idle-se/4.png",
+        "library/abbey-scribe/idle-se/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-e",
+      "frames": [
+        "library/abbey-scribe/walk-e/0.png",
+        "library/abbey-scribe/walk-e/1.png",
+        "library/abbey-scribe/walk-e/2.png",
+        "library/abbey-scribe/walk-e/3.png",
+        "library/abbey-scribe/walk-e/4.png",
+        "library/abbey-scribe/walk-e/5.png",
+        "library/abbey-scribe/walk-e/6.png",
+        "library/abbey-scribe/walk-e/7.png"
+      ],
+      "durationsMs": [
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-e",
+      "frames": [
+        "library/abbey-scribe/idle-e/0.png",
+        "library/abbey-scribe/idle-e/1.png",
+        "library/abbey-scribe/idle-e/2.png",
+        "library/abbey-scribe/idle-e/3.png",
+        "library/abbey-scribe/idle-e/4.png",
+        "library/abbey-scribe/idle-e/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-ne",
+      "frames": [
+        "library/abbey-scribe/walk-ne/0.png",
+        "library/abbey-scribe/walk-ne/1.png",
+        "library/abbey-scribe/walk-ne/2.png",
+        "library/abbey-scribe/walk-ne/3.png",
+        "library/abbey-scribe/walk-ne/4.png",
+        "library/abbey-scribe/walk-ne/5.png",
+        "library/abbey-scribe/walk-ne/6.png",
+        "library/abbey-scribe/walk-ne/7.png"
+      ],
+      "durationsMs": [
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-ne",
+      "frames": [
+        "library/abbey-scribe/idle-ne/0.png",
+        "library/abbey-scribe/idle-ne/1.png",
+        "library/abbey-scribe/idle-ne/2.png",
+        "library/abbey-scribe/idle-ne/3.png",
+        "library/abbey-scribe/idle-ne/4.png",
+        "library/abbey-scribe/idle-ne/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-n",
+      "frames": [
+        "library/abbey-scribe/walk-n/0.png",
+        "library/abbey-scribe/walk-n/1.png",
+        "library/abbey-scribe/walk-n/2.png",
+        "library/abbey-scribe/walk-n/3.png",
+        "library/abbey-scribe/walk-n/4.png",
+        "library/abbey-scribe/walk-n/5.png",
+        "library/abbey-scribe/walk-n/6.png",
+        "library/abbey-scribe/walk-n/7.png"
+      ],
+      "durationsMs": [
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-n",
+      "frames": [
+        "library/abbey-scribe/idle-n/0.png",
+        "library/abbey-scribe/idle-n/1.png",
+        "library/abbey-scribe/idle-n/2.png",
+        "library/abbey-scribe/idle-n/3.png",
+        "library/abbey-scribe/idle-n/4.png",
+        "library/abbey-scribe/idle-n/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-nw",
+      "frames": [
+        "library/abbey-scribe/walk-nw/0.png",
+        "library/abbey-scribe/walk-nw/1.png",
+        "library/abbey-scribe/walk-nw/2.png",
+        "library/abbey-scribe/walk-nw/3.png",
+        "library/abbey-scribe/walk-nw/4.png",
+        "library/abbey-scribe/walk-nw/5.png",
+        "library/abbey-scribe/walk-nw/6.png",
+        "library/abbey-scribe/walk-nw/7.png"
+      ],
+      "durationsMs": [
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-nw",
+      "frames": [
+        "library/abbey-scribe/idle-nw/0.png",
+        "library/abbey-scribe/idle-nw/1.png",
+        "library/abbey-scribe/idle-nw/2.png",
+        "library/abbey-scribe/idle-nw/3.png",
+        "library/abbey-scribe/idle-nw/4.png",
+        "library/abbey-scribe/idle-nw/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-w",
+      "frames": [
+        "library/abbey-scribe/walk-w/0.png",
+        "library/abbey-scribe/walk-w/1.png",
+        "library/abbey-scribe/walk-w/2.png",
+        "library/abbey-scribe/walk-w/3.png",
+        "library/abbey-scribe/walk-w/4.png",
+        "library/abbey-scribe/walk-w/5.png",
+        "library/abbey-scribe/walk-w/6.png",
+        "library/abbey-scribe/walk-w/7.png"
+      ],
+      "durationsMs": [
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-w",
+      "frames": [
+        "library/abbey-scribe/idle-w/0.png",
+        "library/abbey-scribe/idle-w/1.png",
+        "library/abbey-scribe/idle-w/2.png",
+        "library/abbey-scribe/idle-w/3.png",
+        "library/abbey-scribe/idle-w/4.png",
+        "library/abbey-scribe/idle-w/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-sw",
+      "frames": [
+        "library/abbey-scribe/walk-sw/0.png",
+        "library/abbey-scribe/walk-sw/1.png",
+        "library/abbey-scribe/walk-sw/2.png",
+        "library/abbey-scribe/walk-sw/3.png",
+        "library/abbey-scribe/walk-sw/4.png",
+        "library/abbey-scribe/walk-sw/5.png",
+        "library/abbey-scribe/walk-sw/6.png",
+        "library/abbey-scribe/walk-sw/7.png"
+      ],
+      "durationsMs": [
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-sw",
+      "frames": [
+        "library/abbey-scribe/idle-sw/0.png",
+        "library/abbey-scribe/idle-sw/1.png",
+        "library/abbey-scribe/idle-sw/2.png",
+        "library/abbey-scribe/idle-sw/3.png",
+        "library/abbey-scribe/idle-sw/4.png",
+        "library/abbey-scribe/idle-sw/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "talk",
+      "frames": [
+        "library/abbey-scribe/talk/0.png",
+        "library/abbey-scribe/talk/1.png",
+        "library/abbey-scribe/talk/2.png",
+        "library/abbey-scribe/talk/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": true
+    },
+    {
+      "name": "sit",
+      "frames": [
+        "library/abbey-scribe/sit/0.png",
+        "library/abbey-scribe/sit/1.png",
+        "library/abbey-scribe/sit/2.png",
+        "library/abbey-scribe/sit/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": false
+    },
+    {
+      "name": "wave",
+      "frames": [
+        "library/abbey-scribe/wave/0.png",
+        "library/abbey-scribe/wave/1.png",
+        "library/abbey-scribe/wave/2.png",
+        "library/abbey-scribe/wave/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": false
+    },
+    {
+      "name": "carry",
+      "frames": [
+        "library/abbey-scribe/carry/0.png",
+        "library/abbey-scribe/carry/1.png",
+        "library/abbey-scribe/carry/2.png",
+        "library/abbey-scribe/carry/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": false
+    },
+    {
+      "name": "write",
+      "frames": [
+        "library/abbey-scribe/write/0.png",
+        "library/abbey-scribe/write/1.png",
+        "library/abbey-scribe/write/2.png",
+        "library/abbey-scribe/write/3.png"
+      ],
+      "durationsMs": [
+        190,
+        160,
+        210,
+        190
+      ],
+      "loop": false
+    }
+  ],
+  "variants": [
+    "library/abbey-scribe/facing/se.png",
+    "library/abbey-scribe/facing/e.png",
+    "library/abbey-scribe/facing/ne.png",
+    "library/abbey-scribe/facing/n.png",
+    "library/abbey-scribe/facing/nw.png",
+    "library/abbey-scribe/facing/w.png",
+    "library/abbey-scribe/facing/sw.png"
+  ],
+  "editable": [
+    "library/abbey-scribe/source/far-arm.png",
+    "library/abbey-scribe/source/far-leg.png",
+    "library/abbey-scribe/source/near-leg.png",
+    "library/abbey-scribe/source/coat.png",
+    "library/abbey-scribe/source/near-arm.png",
+    "library/abbey-scribe/source/head.png",
+    "library/abbey-scribe/source/facing-hair-and-headwear.png",
+    "library/abbey-scribe/source/facing-face.png",
+    "library/abbey-scribe/source/facing-upper-garment.png",
+    "library/abbey-scribe/source/facing-sleeves-and-hands.png",
+    "library/abbey-scribe/source/facing-lower-garment.png",
+    "library/abbey-scribe/source/facing-footwear.png",
+    "library/abbey-scribe/source/idle-poses.png",
+    "library/abbey-scribe/source/gesture-talk.png",
+    "library/abbey-scribe/source/gesture-sit.png",
+    "library/abbey-scribe/source/gesture-wave.png",
+    "library/abbey-scribe/source/gesture-carry.png",
+    "library/abbey-scribe/source/social-contour.png",
+    "library/abbey-scribe/source/social-material.png",
+    "library/abbey-scribe/source/social-light.png",
+    "library/abbey-scribe/source/job-contour.png",
+    "library/abbey-scribe/source/job-material.png",
+    "library/abbey-scribe/source/job-light.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "facing": {
+    "s": "library/abbey-scribe/facing/s.png",
+    "se": "library/abbey-scribe/facing/se.png",
+    "e": "library/abbey-scribe/facing/e.png",
+    "ne": "library/abbey-scribe/facing/ne.png",
+    "n": "library/abbey-scribe/facing/n.png",
+    "nw": "library/abbey-scribe/facing/nw.png",
+    "w": "library/abbey-scribe/facing/w.png",
+    "sw": "library/abbey-scribe/facing/sw.png"
+  },
+  "walkDirections": [
+    "s",
+    "se",
+    "e",
+    "ne",
+    "n",
+    "nw",
+    "w",
+    "sw"
+  ],
+  "walkFrameCount": 8,
+  "stridePixels": 28,
+  "walkSheet": "library/abbey-scribe/walk-sheet.png",
+  "directionalIdle": {
+    "s": "idle",
+    "se": "idle-se",
+    "e": "idle-e",
+    "ne": "idle-ne",
+    "n": "idle-n",
+    "nw": "idle-nw",
+    "w": "idle-w",
+    "sw": "idle-sw"
+  },
+  "roleAction": "write",
+  "collisionRectRelativeToPivot": [
+    -5,
+    -5,
+    10,
+    6
+  ],
+  "method": "Original costume turnaround, segmented native joint poses and occupational key cels",
+  "playable": false,
+  "rig": {
+    "frameSize": [
+      64,
+      64
+    ],
+    "pivot": [
+      32,
+      61
+    ],
+    "directionOrder": [
+      "s",
+      "se",
+      "e",
+      "ne",
+      "n",
+      "nw",
+      "w",
+      "sw"
+    ],
+    "walkFrames": 8,
+    "contacts": [
+      0,
+      4
+    ],
+    "walkingLayerOrder": [
+      "far-arm",
+      "far-leg",
+      "near-leg",
+      "coat",
+      "near-arm",
+      "head"
+    ],
+    "idleColumns": 6,
+    "facingColumns": 8,
+    "heightPx": 54,
+    "bodyType": "tall",
+    "authoredFacingCount": 8,
+    "socialRows": [
+      "talk",
+      "sit",
+      "wave",
+      "carry"
+    ],
+    "socialFrameCount": 4
+  },
+  "shadow": "library/abbey-scribe/shadow.png",
+  "sourceModel": "library/abbey-scribe/source/model.json",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

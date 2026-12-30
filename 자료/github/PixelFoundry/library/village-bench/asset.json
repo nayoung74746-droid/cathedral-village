@@ -1,0 +1,36 @@
+{
+  "id": "village-bench",
+  "nameKo": "장터 참나무 벤치",
+  "nameEn": "Market Oak Bench",
+  "category": "buildings",
+  "regions": [
+    "village"
+  ],
+  "image": "library/village-bench/base.png",
+  "width": 63,
+  "height": 46,
+  "pivot": [
+    31,
+    42
+  ],
+  "animations": [],
+  "variants": [],
+  "transitions": [],
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -24,
+    -7,
+    48,
+    8
+  ],
+  "shadow": "library/village-bench/shadow.png",
+  "editable": [
+    "library/village-bench/source/structure.png",
+    "library/village-bench/source/surface.png",
+    "library/village-bench/source/sunlight.png"
+  ],
+  "method": "Pixel-art study reconstructed on the native grid and edited in separate material/value cels.",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

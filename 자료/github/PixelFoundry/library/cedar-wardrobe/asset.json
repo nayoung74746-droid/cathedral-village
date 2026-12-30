@@ -1,0 +1,36 @@
+{
+  "id": "cedar-wardrobe",
+  "planId": "planned-furniture-007",
+  "nameKo": "옷장",
+  "nameEn": "Cedar Wardrobe",
+  "category": "furniture",
+  "regions": [
+    "residential"
+  ],
+  "image": "library/cedar-wardrobe/base.png",
+  "width": 78,
+  "height": 111,
+  "pivot": [
+    39,
+    109
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/cedar-wardrobe/source/shadow-ink.png",
+    "library/cedar-wardrobe/source/body-color.png",
+    "library/cedar-wardrobe/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -36,
+    -15,
+    72,
+    15
+  ],
+  "shadow": "library/cedar-wardrobe/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

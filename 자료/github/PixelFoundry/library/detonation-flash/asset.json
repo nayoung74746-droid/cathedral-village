@@ -1,0 +1,61 @@
+{
+  "id": "detonation-flash",
+  "planId": "planned-effects-009",
+  "nameKo": "폭발 섬광",
+  "nameEn": "Detonation Flash",
+  "category": "effects",
+  "regions": [
+    "cavern",
+    "ruins"
+  ],
+  "width": 72,
+  "height": 78,
+  "pivot": [
+    36,
+    75
+  ],
+  "image": "library/detonation-flash/base.png",
+  "animations": [
+    {
+      "name": "release",
+      "frames": [
+        "library/detonation-flash/frames/00.png",
+        "library/detonation-flash/frames/01.png",
+        "library/detonation-flash/frames/02.png",
+        "library/detonation-flash/frames/03.png",
+        "library/detonation-flash/frames/04.png",
+        "library/detonation-flash/frames/05.png",
+        "library/detonation-flash/frames/06.png",
+        "library/detonation-flash/frames/07.png",
+        "library/detonation-flash/frames/08.png",
+        "library/detonation-flash/frames/09.png"
+      ],
+      "durationsMs": [
+        38,
+        42,
+        48,
+        55,
+        65,
+        74,
+        86,
+        92,
+        104,
+        112
+      ],
+      "loop": false,
+      "sheet": "library/detonation-flash/sheets/release.png"
+    }
+  ],
+  "variants": [],
+  "transitions": [],
+  "editable": [
+    "library/detonation-flash/source/key-cel.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "lightMask": "library/detonation-flash/source/light-mask.png",
+  "blendMode": "alpha",
+  "method": "Original material-key cell, native clustered pigments and exposure chart with directional and component-specific animation",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

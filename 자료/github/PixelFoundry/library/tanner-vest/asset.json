@@ -1,0 +1,37 @@
+{
+  "id": "tanner-vest",
+  "planId": "planned-items-006",
+  "nameKo": "가죽 조끼",
+  "nameEn": "Tanner’s Vest",
+  "category": "items",
+  "regions": [
+    "workshop"
+  ],
+  "image": "library/tanner-vest/base.png",
+  "animations": [],
+  "variants": [],
+  "licenseStatus": "CC0-1.0",
+  "width": 48,
+  "height": 48,
+  "pivot": [
+    24,
+    24
+  ],
+  "editable": [
+    "library/tanner-vest/source/deep.png",
+    "library/tanner-vest/source/material.png",
+    "library/tanner-vest/source/light.png"
+  ],
+  "method": "Occupied native cells, material-specific indexed palette and editable light planes",
+  "equipped": {
+    "image": "library/tanner-vest/equipped.png",
+    "grip": [
+      8,
+      7
+    ],
+    "slot": "torso"
+  },
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

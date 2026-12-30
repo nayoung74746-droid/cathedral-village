@@ -1,0 +1,29 @@
+{
+  "id": "pearwood-lute",
+  "planId": "planned-furniture-039",
+  "nameKo": "나무 류트",
+  "nameEn": "Pearwood Lute",
+  "category": "furniture",
+  "regions": [
+    "residential"
+  ],
+  "image": "library/pearwood-lute/base.png",
+  "width": 40,
+  "height": 71,
+  "pivot": [
+    20,
+    69
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/pearwood-lute/source/shadow-ink.png",
+    "library/pearwood-lute/source/body-color.png",
+    "library/pearwood-lute/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

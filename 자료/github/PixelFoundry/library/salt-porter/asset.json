@@ -1,0 +1,578 @@
+{
+  "id": "salt-porter",
+  "planId": "planned-characters-020",
+  "nameKo": "소금 짐꾼",
+  "nameEn": "Salt Porter",
+  "category": "characters",
+  "regions": [
+    "harbor"
+  ],
+  "image": "library/salt-porter/base.png",
+  "width": 64,
+  "height": 64,
+  "pivot": [
+    32,
+    61
+  ],
+  "animations": [
+    {
+      "name": "walk-s",
+      "frames": [
+        "library/salt-porter/walk-s/0.png",
+        "library/salt-porter/walk-s/1.png",
+        "library/salt-porter/walk-s/2.png",
+        "library/salt-porter/walk-s/3.png",
+        "library/salt-porter/walk-s/4.png",
+        "library/salt-porter/walk-s/5.png",
+        "library/salt-porter/walk-s/6.png",
+        "library/salt-porter/walk-s/7.png"
+      ],
+      "durationsMs": [
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle",
+      "frames": [
+        "library/salt-porter/idle/0.png",
+        "library/salt-porter/idle/1.png",
+        "library/salt-porter/idle/2.png",
+        "library/salt-porter/idle/3.png",
+        "library/salt-porter/idle/4.png",
+        "library/salt-porter/idle/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-se",
+      "frames": [
+        "library/salt-porter/walk-se/0.png",
+        "library/salt-porter/walk-se/1.png",
+        "library/salt-porter/walk-se/2.png",
+        "library/salt-porter/walk-se/3.png",
+        "library/salt-porter/walk-se/4.png",
+        "library/salt-porter/walk-se/5.png",
+        "library/salt-porter/walk-se/6.png",
+        "library/salt-porter/walk-se/7.png"
+      ],
+      "durationsMs": [
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-se",
+      "frames": [
+        "library/salt-porter/idle-se/0.png",
+        "library/salt-porter/idle-se/1.png",
+        "library/salt-porter/idle-se/2.png",
+        "library/salt-porter/idle-se/3.png",
+        "library/salt-porter/idle-se/4.png",
+        "library/salt-porter/idle-se/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-e",
+      "frames": [
+        "library/salt-porter/walk-e/0.png",
+        "library/salt-porter/walk-e/1.png",
+        "library/salt-porter/walk-e/2.png",
+        "library/salt-porter/walk-e/3.png",
+        "library/salt-porter/walk-e/4.png",
+        "library/salt-porter/walk-e/5.png",
+        "library/salt-porter/walk-e/6.png",
+        "library/salt-porter/walk-e/7.png"
+      ],
+      "durationsMs": [
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-e",
+      "frames": [
+        "library/salt-porter/idle-e/0.png",
+        "library/salt-porter/idle-e/1.png",
+        "library/salt-porter/idle-e/2.png",
+        "library/salt-porter/idle-e/3.png",
+        "library/salt-porter/idle-e/4.png",
+        "library/salt-porter/idle-e/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-ne",
+      "frames": [
+        "library/salt-porter/walk-ne/0.png",
+        "library/salt-porter/walk-ne/1.png",
+        "library/salt-porter/walk-ne/2.png",
+        "library/salt-porter/walk-ne/3.png",
+        "library/salt-porter/walk-ne/4.png",
+        "library/salt-porter/walk-ne/5.png",
+        "library/salt-porter/walk-ne/6.png",
+        "library/salt-porter/walk-ne/7.png"
+      ],
+      "durationsMs": [
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-ne",
+      "frames": [
+        "library/salt-porter/idle-ne/0.png",
+        "library/salt-porter/idle-ne/1.png",
+        "library/salt-porter/idle-ne/2.png",
+        "library/salt-porter/idle-ne/3.png",
+        "library/salt-porter/idle-ne/4.png",
+        "library/salt-porter/idle-ne/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-n",
+      "frames": [
+        "library/salt-porter/walk-n/0.png",
+        "library/salt-porter/walk-n/1.png",
+        "library/salt-porter/walk-n/2.png",
+        "library/salt-porter/walk-n/3.png",
+        "library/salt-porter/walk-n/4.png",
+        "library/salt-porter/walk-n/5.png",
+        "library/salt-porter/walk-n/6.png",
+        "library/salt-porter/walk-n/7.png"
+      ],
+      "durationsMs": [
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-n",
+      "frames": [
+        "library/salt-porter/idle-n/0.png",
+        "library/salt-porter/idle-n/1.png",
+        "library/salt-porter/idle-n/2.png",
+        "library/salt-porter/idle-n/3.png",
+        "library/salt-porter/idle-n/4.png",
+        "library/salt-porter/idle-n/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-nw",
+      "frames": [
+        "library/salt-porter/walk-nw/0.png",
+        "library/salt-porter/walk-nw/1.png",
+        "library/salt-porter/walk-nw/2.png",
+        "library/salt-porter/walk-nw/3.png",
+        "library/salt-porter/walk-nw/4.png",
+        "library/salt-porter/walk-nw/5.png",
+        "library/salt-porter/walk-nw/6.png",
+        "library/salt-porter/walk-nw/7.png"
+      ],
+      "durationsMs": [
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-nw",
+      "frames": [
+        "library/salt-porter/idle-nw/0.png",
+        "library/salt-porter/idle-nw/1.png",
+        "library/salt-porter/idle-nw/2.png",
+        "library/salt-porter/idle-nw/3.png",
+        "library/salt-porter/idle-nw/4.png",
+        "library/salt-porter/idle-nw/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-w",
+      "frames": [
+        "library/salt-porter/walk-w/0.png",
+        "library/salt-porter/walk-w/1.png",
+        "library/salt-porter/walk-w/2.png",
+        "library/salt-porter/walk-w/3.png",
+        "library/salt-porter/walk-w/4.png",
+        "library/salt-porter/walk-w/5.png",
+        "library/salt-porter/walk-w/6.png",
+        "library/salt-porter/walk-w/7.png"
+      ],
+      "durationsMs": [
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-w",
+      "frames": [
+        "library/salt-porter/idle-w/0.png",
+        "library/salt-porter/idle-w/1.png",
+        "library/salt-porter/idle-w/2.png",
+        "library/salt-porter/idle-w/3.png",
+        "library/salt-porter/idle-w/4.png",
+        "library/salt-porter/idle-w/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-sw",
+      "frames": [
+        "library/salt-porter/walk-sw/0.png",
+        "library/salt-porter/walk-sw/1.png",
+        "library/salt-porter/walk-sw/2.png",
+        "library/salt-porter/walk-sw/3.png",
+        "library/salt-porter/walk-sw/4.png",
+        "library/salt-porter/walk-sw/5.png",
+        "library/salt-porter/walk-sw/6.png",
+        "library/salt-porter/walk-sw/7.png"
+      ],
+      "durationsMs": [
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86,
+        86
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-sw",
+      "frames": [
+        "library/salt-porter/idle-sw/0.png",
+        "library/salt-porter/idle-sw/1.png",
+        "library/salt-porter/idle-sw/2.png",
+        "library/salt-porter/idle-sw/3.png",
+        "library/salt-porter/idle-sw/4.png",
+        "library/salt-porter/idle-sw/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "talk",
+      "frames": [
+        "library/salt-porter/talk/0.png",
+        "library/salt-porter/talk/1.png",
+        "library/salt-porter/talk/2.png",
+        "library/salt-porter/talk/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": true
+    },
+    {
+      "name": "sit",
+      "frames": [
+        "library/salt-porter/sit/0.png",
+        "library/salt-porter/sit/1.png",
+        "library/salt-porter/sit/2.png",
+        "library/salt-porter/sit/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": false
+    },
+    {
+      "name": "wave",
+      "frames": [
+        "library/salt-porter/wave/0.png",
+        "library/salt-porter/wave/1.png",
+        "library/salt-porter/wave/2.png",
+        "library/salt-porter/wave/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": false
+    },
+    {
+      "name": "carry",
+      "frames": [
+        "library/salt-porter/carry/0.png",
+        "library/salt-porter/carry/1.png",
+        "library/salt-porter/carry/2.png",
+        "library/salt-porter/carry/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": false
+    },
+    {
+      "name": "hoist",
+      "frames": [
+        "library/salt-porter/hoist/0.png",
+        "library/salt-porter/hoist/1.png",
+        "library/salt-porter/hoist/2.png",
+        "library/salt-porter/hoist/3.png"
+      ],
+      "durationsMs": [
+        190,
+        160,
+        210,
+        190
+      ],
+      "loop": false
+    }
+  ],
+  "variants": [
+    "library/salt-porter/facing/se.png",
+    "library/salt-porter/facing/e.png",
+    "library/salt-porter/facing/ne.png",
+    "library/salt-porter/facing/n.png",
+    "library/salt-porter/facing/nw.png",
+    "library/salt-porter/facing/w.png",
+    "library/salt-porter/facing/sw.png"
+  ],
+  "editable": [
+    "library/salt-porter/source/far-arm.png",
+    "library/salt-porter/source/far-leg.png",
+    "library/salt-porter/source/near-leg.png",
+    "library/salt-porter/source/coat.png",
+    "library/salt-porter/source/near-arm.png",
+    "library/salt-porter/source/head.png",
+    "library/salt-porter/source/facing-hair-and-headwear.png",
+    "library/salt-porter/source/facing-face.png",
+    "library/salt-porter/source/facing-upper-garment.png",
+    "library/salt-porter/source/facing-sleeves-and-hands.png",
+    "library/salt-porter/source/facing-lower-garment.png",
+    "library/salt-porter/source/facing-footwear.png",
+    "library/salt-porter/source/idle-poses.png",
+    "library/salt-porter/source/gesture-talk.png",
+    "library/salt-porter/source/gesture-sit.png",
+    "library/salt-porter/source/gesture-wave.png",
+    "library/salt-porter/source/gesture-carry.png",
+    "library/salt-porter/source/social-contour.png",
+    "library/salt-porter/source/social-material.png",
+    "library/salt-porter/source/social-light.png",
+    "library/salt-porter/source/job-contour.png",
+    "library/salt-porter/source/job-material.png",
+    "library/salt-porter/source/job-light.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "facing": {
+    "s": "library/salt-porter/facing/s.png",
+    "se": "library/salt-porter/facing/se.png",
+    "e": "library/salt-porter/facing/e.png",
+    "ne": "library/salt-porter/facing/ne.png",
+    "n": "library/salt-porter/facing/n.png",
+    "nw": "library/salt-porter/facing/nw.png",
+    "w": "library/salt-porter/facing/w.png",
+    "sw": "library/salt-porter/facing/sw.png"
+  },
+  "walkDirections": [
+    "s",
+    "se",
+    "e",
+    "ne",
+    "n",
+    "nw",
+    "w",
+    "sw"
+  ],
+  "walkFrameCount": 8,
+  "stridePixels": 28,
+  "walkSheet": "library/salt-porter/walk-sheet.png",
+  "directionalIdle": {
+    "s": "idle",
+    "se": "idle-se",
+    "e": "idle-e",
+    "ne": "idle-ne",
+    "n": "idle-n",
+    "nw": "idle-nw",
+    "w": "idle-w",
+    "sw": "idle-sw"
+  },
+  "roleAction": "hoist",
+  "collisionRectRelativeToPivot": [
+    -5,
+    -5,
+    10,
+    6
+  ],
+  "method": "Original costume turnaround, segmented native joint poses and occupational key cels",
+  "playable": false,
+  "rig": {
+    "frameSize": [
+      64,
+      64
+    ],
+    "pivot": [
+      32,
+      61
+    ],
+    "directionOrder": [
+      "s",
+      "se",
+      "e",
+      "ne",
+      "n",
+      "nw",
+      "w",
+      "sw"
+    ],
+    "walkFrames": 8,
+    "contacts": [
+      0,
+      4
+    ],
+    "walkingLayerOrder": [
+      "far-arm",
+      "far-leg",
+      "near-leg",
+      "coat",
+      "near-arm",
+      "head"
+    ],
+    "idleColumns": 6,
+    "facingColumns": 8,
+    "heightPx": 49,
+    "bodyType": "compact",
+    "authoredFacingCount": 8,
+    "socialRows": [
+      "talk",
+      "sit",
+      "wave",
+      "carry"
+    ],
+    "socialFrameCount": 4
+  },
+  "shadow": "library/salt-porter/shadow.png",
+  "sourceModel": "library/salt-porter/source/model.json",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

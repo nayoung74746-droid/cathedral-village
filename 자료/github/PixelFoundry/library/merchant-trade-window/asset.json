@@ -1,0 +1,228 @@
+{
+  "id": "merchant-trade-window",
+  "planId": "planned-ui-006",
+  "nameKo": "상인 거래창",
+  "nameEn": "Merchant Trade Window",
+  "category": "ui",
+  "regions": [
+    "village",
+    "harbor"
+  ],
+  "width": 154,
+  "height": 100,
+  "pivot": [
+    0,
+    0
+  ],
+  "image": "library/merchant-trade-window/base.png",
+  "animations": [],
+  "variants": [
+    "library/merchant-trade-window/states/focused.png",
+    "library/merchant-trade-window/states/disabled.png"
+  ],
+  "transitions": [],
+  "editable": [
+    "library/merchant-trade-window/source/backplate.png",
+    "library/merchant-trade-window/source/controls.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "components": {
+    "balance-emblem": {
+      "image": "library/merchant-trade-window/parts/balance-emblem.png",
+      "width": 23,
+      "height": 22,
+      "positions": [
+        [
+          61,
+          4
+        ]
+      ]
+    },
+    "tray-0": {
+      "image": "library/merchant-trade-window/parts/tray-0.png",
+      "width": 24,
+      "height": 24,
+      "positions": [
+        [
+          10,
+          34
+        ]
+      ]
+    },
+    "wares-0": {
+      "image": "library/merchant-trade-window/parts/wares-0.png",
+      "width": 16,
+      "height": 12,
+      "positions": [
+        [
+          14,
+          38
+        ]
+      ]
+    },
+    "tray-1": {
+      "image": "library/merchant-trade-window/parts/tray-1.png",
+      "width": 24,
+      "height": 24,
+      "positions": [
+        [
+          39,
+          34
+        ]
+      ]
+    },
+    "wares-1": {
+      "image": "library/merchant-trade-window/parts/wares-1.png",
+      "width": 13,
+      "height": 16,
+      "positions": [
+        [
+          43,
+          38
+        ]
+      ]
+    },
+    "tray-2": {
+      "image": "library/merchant-trade-window/parts/tray-2.png",
+      "width": 24,
+      "height": 24,
+      "positions": [
+        [
+          91,
+          34
+        ]
+      ]
+    },
+    "wares-2": {
+      "image": "library/merchant-trade-window/parts/wares-2.png",
+      "width": 16,
+      "height": 8,
+      "positions": [
+        [
+          95,
+          38
+        ]
+      ]
+    },
+    "tray-3": {
+      "image": "library/merchant-trade-window/parts/tray-3.png",
+      "width": 24,
+      "height": 24,
+      "positions": [
+        [
+          120,
+          34
+        ]
+      ]
+    },
+    "wares-3": {
+      "image": "library/merchant-trade-window/parts/wares-3.png",
+      "width": 16,
+      "height": 15,
+      "positions": [
+        [
+          124,
+          38
+        ]
+      ]
+    },
+    "trade": {
+      "image": "library/merchant-trade-window/parts/trade.png",
+      "width": 7,
+      "height": 9,
+      "positions": [
+        [
+          73,
+          42
+        ]
+      ]
+    },
+    "coin": {
+      "image": "library/merchant-trade-window/parts/coin.png",
+      "width": 7,
+      "height": 7,
+      "positions": [
+        [
+          13,
+          68
+        ]
+      ]
+    },
+    "confirm-trade": {
+      "image": "library/merchant-trade-window/parts/confirm-trade.png",
+      "width": 54,
+      "height": 15,
+      "positions": [
+        [
+          51,
+          76
+        ]
+      ]
+    }
+  },
+  "textAreas": {
+    "stock-heading": [
+      10,
+      10,
+      43,
+      8
+    ],
+    "offer-heading": [
+      100,
+      10,
+      42,
+      8
+    ],
+    "trade": [
+      57,
+      80,
+      42,
+      7
+    ]
+  },
+  "slots": {
+    "tray-0": [
+      13,
+      37,
+      18,
+      18
+    ],
+    "tray-1": [
+      42,
+      37,
+      18,
+      18
+    ],
+    "tray-2": [
+      94,
+      37,
+      18,
+      18
+    ],
+    "tray-3": [
+      123,
+      37,
+      18,
+      18
+    ]
+  },
+  "scalableFrame": {
+    "image": "library/merchant-trade-window/parts/scalable-frame.png",
+    "nineSlice": {
+      "left": 7,
+      "top": 7,
+      "right": 7,
+      "bottom": 7
+    },
+    "tileCenter": true
+  },
+  "states": {
+    "normal": "library/merchant-trade-window/base.png",
+    "focused": "library/merchant-trade-window/states/focused.png",
+    "disabled": "library/merchant-trade-window/states/disabled.png"
+  },
+  "method": "Native nine-slice materials and silhouettes, individually registered ornaments, separately addressable controls and localized text bounds",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

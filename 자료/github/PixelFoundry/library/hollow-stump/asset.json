@@ -1,0 +1,35 @@
+{
+  "id": "hollow-stump",
+  "nameKo": "속 빈 그루터기",
+  "nameEn": "Hollow Stump",
+  "category": "nature",
+  "regions": [
+    "forest"
+  ],
+  "image": "library/hollow-stump/base.png",
+  "width": 51,
+  "height": 38,
+  "pivot": [
+    25,
+    37
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/hollow-stump/source/deep.png",
+    "library/hollow-stump/source/material.png",
+    "library/hollow-stump/source/light.png"
+  ],
+  "method": "Pixel-art master, occupied-cell reconstruction, indexed material and lighting cels",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -16,
+    -5,
+    32,
+    5
+  ],
+  "shadow": "library/hollow-stump/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

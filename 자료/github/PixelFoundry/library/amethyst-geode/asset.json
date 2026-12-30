@@ -1,0 +1,36 @@
+{
+  "id": "amethyst-geode",
+  "planId": "planned-nature-030",
+  "nameKo": "자수정 정동",
+  "nameEn": "Amethyst Geode",
+  "category": "nature",
+  "regions": [
+    "cavern"
+  ],
+  "image": "library/amethyst-geode/base.png",
+  "width": 62,
+  "height": 73,
+  "pivot": [
+    31,
+    68
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/amethyst-geode/source/shadow-ink.png",
+    "library/amethyst-geode/source/body-color.png",
+    "library/amethyst-geode/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -20,
+    -7,
+    37,
+    7
+  ],
+  "shadow": "library/amethyst-geode/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

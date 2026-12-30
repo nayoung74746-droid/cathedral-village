@@ -1,0 +1,567 @@
+{
+ "barrel": {
+  "file": "barrel.png",
+  "faces": "barrel_faces.png",
+  "plane": "V",
+  "anchor": [
+   11.0,
+   29.0
+  ],
+  "h": 33,
+  "foot": [
+   0.7,
+   0.7
+  ],
+  "lights": []
+ },
+ "bench_e": {
+  "file": "bench_e.png",
+  "faces": "bench_e_faces.png",
+  "plane": "V",
+  "anchor": [
+   23.0,
+   37.0
+  ],
+  "h": 50,
+  "foot": [
+   0.6,
+   1.7
+  ],
+  "lights": [],
+  "seats": [
+   [
+    0.1,
+    -0.42,
+    0,
+    0.47,
+    "bench"
+   ],
+   [
+    0.1,
+    0.42,
+    0,
+    0.47,
+    "bench"
+   ]
+  ]
+ },
+ "bench_n": {
+  "file": "bench_n.png",
+  "faces": "bench_n_faces.png",
+  "plane": "V",
+  "anchor": [
+   23.0,
+   34.0
+  ],
+  "h": 44,
+  "foot": [
+   1.7,
+   0.6
+  ],
+  "lights": [],
+  "seats": [
+   [
+    -0.42,
+    0.1,
+    90,
+    0.47,
+    "bench"
+   ],
+   [
+    0.42,
+    0.1,
+    90,
+    0.47,
+    "bench"
+   ]
+  ]
+ },
+ "bench_s": {
+  "file": "bench_s.png",
+  "faces": "bench_s_faces.png",
+  "plane": "V",
+  "anchor": [
+   28.0,
+   37.0
+  ],
+  "h": 50,
+  "foot": [
+   1.7,
+   0.6
+  ],
+  "lights": [],
+  "seats": [
+   [
+    -0.42,
+    -0.1,
+    -90,
+    0.47,
+    "bench"
+   ],
+   [
+    0.42,
+    -0.1,
+    -90,
+    0.47,
+    "bench"
+   ]
+  ]
+ },
+ "bench_w": {
+  "file": "bench_w.png",
+  "faces": "bench_w_faces.png",
+  "plane": "V",
+  "anchor": [
+   28.0,
+   34.0
+  ],
+  "h": 44,
+  "foot": [
+   0.6,
+   1.7
+  ],
+  "lights": [],
+  "seats": [
+   [
+    -0.1,
+    -0.42,
+    180,
+    0.47,
+    "bench"
+   ],
+   [
+    -0.1,
+    0.42,
+    180,
+    0.47,
+    "bench"
+   ]
+  ]
+ },
+ "bollard": {
+  "file": "bollard.png",
+  "faces": "bollard_faces.png",
+  "plane": "V",
+  "anchor": [
+   6.0,
+   26.0
+  ],
+  "h": 29,
+  "foot": [
+   0.35,
+   0.35
+  ],
+  "lights": []
+ },
+ "bush": {
+  "file": "bush.png",
+  "faces": "bush_faces.png",
+  "plane": "V",
+  "anchor": [
+   18.0,
+   28.0
+  ],
+  "h": 35,
+  "foot": [
+   1.0,
+   1.0
+  ],
+  "lights": [],
+  "sway": "plant"
+ },
+ "bush_blue": {
+  "file": "bush_blue.png",
+  "faces": "bush_blue_faces.png",
+  "plane": "V",
+  "anchor": [
+   18.0,
+   28.0
+  ],
+  "h": 35,
+  "foot": [
+   1.0,
+   1.0
+  ],
+  "lights": [],
+  "sway": "plant"
+ },
+ "bush_pink": {
+  "file": "bush_pink.png",
+  "faces": "bush_pink_faces.png",
+  "plane": "V",
+  "anchor": [
+   18.0,
+   28.0
+  ],
+  "h": 35,
+  "foot": [
+   1.0,
+   1.0
+  ],
+  "lights": [],
+  "sway": "plant"
+ },
+ "cart": {
+  "file": "cart.png",
+  "faces": "cart_faces.png",
+  "plane": "V",
+  "anchor": [
+   28.0,
+   38.0
+  ],
+  "h": 45,
+  "foot": [
+   1.9,
+   1.0
+  ],
+  "lights": []
+ },
+ "crate_apples": {
+  "file": "crate_apples.png",
+  "faces": "crate_apples_faces.png",
+  "plane": "V",
+  "anchor": [
+   15.0,
+   18.0
+  ],
+  "h": 25,
+  "foot": [
+   0.7,
+   0.7
+  ],
+  "lights": []
+ },
+ "crates": {
+  "file": "crates.png",
+  "faces": "crates_faces.png",
+  "plane": "V",
+  "anchor": [
+   22.0,
+   31.0
+  ],
+  "h": 42,
+  "foot": [
+   1.3,
+   0.8
+  ],
+  "lights": []
+ },
+ "flowerbox_e": {
+  "file": "flowerbox_e.png",
+  "faces": "flowerbox_e_faces.png",
+  "plane": "E",
+  "anchor": [
+   13.0,
+   17.0
+  ],
+  "h": 34,
+  "foot": [
+   0,
+   0
+  ],
+  "lights": [],
+  "sway": "plant"
+ },
+ "flowerbox_s": {
+  "file": "flowerbox_s.png",
+  "faces": "flowerbox_s_faces.png",
+  "plane": "S",
+  "anchor": [
+   22.0,
+   18.0
+  ],
+  "h": 29,
+  "foot": [
+   0,
+   0
+  ],
+  "lights": [],
+  "sway": "plant"
+ },
+ "millstone": {
+  "file": "millstone.png",
+  "faces": "millstone_faces.png",
+  "plane": "V",
+  "anchor": [
+   15.0,
+   33.0
+  ],
+  "h": 35,
+  "foot": [
+   1.0,
+   0.5
+  ],
+  "lights": []
+ },
+ "parasol_table": {
+  "file": "parasol_table.png",
+  "faces": "parasol_table_faces.png",
+  "plane": "V",
+  "anchor": [
+   40.0,
+   75.0
+  ],
+  "h": 87,
+  "foot": [
+   1.9,
+   1.9
+  ],
+  "lights": [],
+  "seats": [
+   [
+    -0.72,
+    0,
+    0,
+    0.45,
+    "chair"
+   ],
+   [
+    0.72,
+    0,
+    180,
+    0.45,
+    "chair"
+   ]
+  ]
+ },
+ "pot_flowers": {
+  "file": "pot_flowers.png",
+  "faces": "pot_flowers_faces.png",
+  "plane": "V",
+  "anchor": [
+   16.0,
+   35.0
+  ],
+  "h": 38,
+  "foot": [
+   0.6,
+   0.6
+  ],
+  "lights": [],
+  "sway": "plant"
+ },
+ "pot_green": {
+  "file": "pot_green.png",
+  "faces": "pot_green_faces.png",
+  "plane": "V",
+  "anchor": [
+   16.0,
+   35.0
+  ],
+  "h": 38,
+  "foot": [
+   0.6,
+   0.6
+  ],
+  "lights": [],
+  "sway": "plant"
+ },
+ "rock_a": {
+  "file": "rock_a.png",
+  "faces": "rock_a_faces.png",
+  "plane": "V",
+  "anchor": [
+   20.0,
+   24.0
+  ],
+  "h": 39,
+  "foot": [
+   1.3,
+   1.1
+  ],
+  "lights": []
+ },
+ "rock_b": {
+  "file": "rock_b.png",
+  "faces": "rock_b_faces.png",
+  "plane": "V",
+  "anchor": [
+   11.0,
+   15.0
+  ],
+  "h": 21,
+  "foot": [
+   0.8,
+   0.7
+  ],
+  "lights": []
+ },
+ "sacks": {
+  "file": "sacks.png",
+  "faces": "sacks_faces.png",
+  "plane": "V",
+  "anchor": [
+   15.0,
+   21.0
+  ],
+  "h": 29,
+  "foot": [
+   1.1,
+   0.7
+  ],
+  "lights": []
+ },
+ "sapling": {
+  "file": "sapling.png",
+  "faces": "sapling_faces.png",
+  "plane": "V",
+  "anchor": [
+   35.0,
+   105.0
+  ],
+  "h": 113,
+  "foot": [
+   0.5,
+   0.5
+  ],
+  "lights": [],
+  "sway": "tree"
+ },
+ "signpost": {
+  "file": "signpost.png",
+  "faces": "signpost_faces.png",
+  "plane": "V",
+  "anchor": [
+   13.0,
+   69.0
+  ],
+  "h": 71,
+  "foot": [
+   0.4,
+   0.4
+  ],
+  "lights": []
+ },
+ "stall": {
+  "file": "stall.png",
+  "faces": "stall_faces.png",
+  "plane": "V",
+  "anchor": [
+   52.0,
+   89.0
+  ],
+  "h": 104,
+  "foot": [
+   2.4,
+   1.2
+  ],
+  "lights": []
+ },
+ "street_lamp": {
+  "file": "street_lamp.png",
+  "faces": "street_lamp_faces.png",
+  "plane": "V",
+  "anchor": [
+   13.0,
+   121.0
+  ],
+  "h": 125,
+  "foot": [
+   0.5,
+   0.5
+  ],
+  "lights": [
+   [
+    13,
+    20,
+    "#ffb861",
+    1.0
+   ]
+  ],
+  "lit": "street_lamp_lit.png"
+ },
+ "tree_pink": {
+  "file": "tree_pink.png",
+  "faces": "tree_pink_faces.png",
+  "plane": "V",
+  "anchor": [
+   82.0,
+   171.0
+  ],
+  "h": 180,
+  "foot": [
+   0.8,
+   0.8
+  ],
+  "lights": [],
+  "sway": "tree"
+ },
+ "tree_round": {
+  "file": "tree_round.png",
+  "faces": "tree_round_faces.png",
+  "plane": "V",
+  "anchor": [
+   101.0,
+   205.0
+  ],
+  "h": 214,
+  "foot": [
+   0.8,
+   0.8
+  ],
+  "lights": [],
+  "sway": "tree"
+ },
+ "tree_tall": {
+  "file": "tree_tall.png",
+  "faces": "tree_tall_faces.png",
+  "plane": "V",
+  "anchor": [
+   44.0,
+   208.0
+  ],
+  "h": 213,
+  "foot": [
+   0.7,
+   0.7
+  ],
+  "lights": [],
+  "sway": "tree"
+ },
+ "wall_lantern_e": {
+  "file": "wall_lantern_e.png",
+  "faces": "wall_lantern_e_faces.png",
+  "plane": "E",
+  "anchor": [
+   0.0,
+   6.0
+  ],
+  "h": 15,
+  "foot": [
+   0,
+   0
+  ],
+  "lights": [
+   [
+    6,
+    9,
+    "#ffb861",
+    0.55
+   ]
+  ],
+  "lit": "wall_lantern_e_lit.png"
+ },
+ "wall_lantern_s": {
+  "file": "wall_lantern_s.png",
+  "faces": "wall_lantern_s_faces.png",
+  "plane": "S",
+  "anchor": [
+   11.0,
+   6.0
+  ],
+  "h": 15,
+  "foot": [
+   0,
+   0
+  ],
+  "lights": [
+   [
+    4,
+    9,
+    "#ffb861",
+    0.55
+   ]
+  ],
+  "lit": "wall_lantern_s_lit.png"
+ }
+}

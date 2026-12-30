@@ -1,0 +1,43 @@
+{
+  "id": "saltwind-cliffs",
+  "planId": "planned-backgrounds-005",
+  "nameKo": "해안 절벽",
+  "nameEn": "Saltwind Cliffs",
+  "category": "backgrounds",
+  "regions": [
+    "harbor"
+  ],
+  "image": "library/saltwind-cliffs/base.png",
+  "animations": [],
+  "variants": [],
+  "licenseStatus": "CC0-1.0",
+  "width": 480,
+  "height": 240,
+  "pivot": [
+    0,
+    0
+  ],
+  "editable": [
+    "library/saltwind-cliffs/source/distance.png",
+    "library/saltwind-cliffs/source/midground.png",
+    "library/saltwind-cliffs/source/foreground.png"
+  ],
+  "parallax": [
+    {
+      "image": "library/saltwind-cliffs/source/distance.png",
+      "scrollFactor": 0.14
+    },
+    {
+      "image": "library/saltwind-cliffs/source/midground.png",
+      "scrollFactor": 0.36
+    },
+    {
+      "image": "library/saltwind-cliffs/source/foreground.png",
+      "scrollFactor": 0.68
+    }
+  ],
+  "method": "Native cluster sampling, indexed color art, contrast-traced depth masks with occlusion extension",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

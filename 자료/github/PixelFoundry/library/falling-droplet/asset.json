@@ -1,0 +1,60 @@
+{
+  "id": "falling-droplet",
+  "planId": "planned-effects-016",
+  "nameKo": "물방울 낙하",
+  "nameEn": "Falling Droplet",
+  "category": "effects",
+  "regions": [
+    "cavern",
+    "forest"
+  ],
+  "width": 54,
+  "height": 68,
+  "pivot": [
+    27,
+    65
+  ],
+  "image": "library/falling-droplet/base.png",
+  "animations": [
+    {
+      "name": "release",
+      "frames": [
+        "library/falling-droplet/frames/00.png",
+        "library/falling-droplet/frames/01.png",
+        "library/falling-droplet/frames/02.png",
+        "library/falling-droplet/frames/03.png",
+        "library/falling-droplet/frames/04.png",
+        "library/falling-droplet/frames/05.png",
+        "library/falling-droplet/frames/06.png",
+        "library/falling-droplet/frames/07.png",
+        "library/falling-droplet/frames/08.png",
+        "library/falling-droplet/frames/09.png"
+      ],
+      "durationsMs": [
+        38,
+        42,
+        48,
+        55,
+        65,
+        74,
+        86,
+        92,
+        104,
+        112
+      ],
+      "loop": false,
+      "sheet": "library/falling-droplet/sheets/release.png"
+    }
+  ],
+  "variants": [],
+  "transitions": [],
+  "editable": [
+    "library/falling-droplet/source/key-cel.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "blendMode": "alpha",
+  "method": "Original material-key cell, native clustered pigments and exposure chart with directional and component-specific animation",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

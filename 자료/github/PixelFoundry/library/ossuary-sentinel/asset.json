@@ -1,0 +1,109 @@
+{
+  "id": "ossuary-sentinel",
+  "planId": "planned-animals-029",
+  "nameKo": "해골 파수꾼",
+  "nameEn": "Ossuary Sentinel",
+  "category": "animals",
+  "regions": [
+    "ruins"
+  ],
+  "image": "library/ossuary-sentinel/base.png",
+  "width": 62,
+  "height": 68,
+  "pivot": [
+    31,
+    66
+  ],
+  "animations": [
+    {
+      "name": "walk",
+      "frames": [
+        "library/ossuary-sentinel/walk/0.png",
+        "library/ossuary-sentinel/walk/1.png",
+        "library/ossuary-sentinel/walk/2.png",
+        "library/ossuary-sentinel/walk/3.png",
+        "library/ossuary-sentinel/walk/4.png",
+        "library/ossuary-sentinel/walk/5.png",
+        "library/ossuary-sentinel/walk/6.png",
+        "library/ossuary-sentinel/walk/7.png",
+        "library/ossuary-sentinel/walk/8.png",
+        "library/ossuary-sentinel/walk/9.png",
+        "library/ossuary-sentinel/walk/10.png",
+        "library/ossuary-sentinel/walk/11.png"
+      ],
+      "durationsMs": [
+        78,
+        79,
+        78,
+        78,
+        79,
+        78,
+        78,
+        79,
+        78,
+        78,
+        79,
+        78
+      ],
+      "loop": true
+    },
+    {
+      "name": "shield-bash",
+      "frames": [
+        "library/ossuary-sentinel/shield-bash/0.png",
+        "library/ossuary-sentinel/shield-bash/1.png",
+        "library/ossuary-sentinel/shield-bash/2.png",
+        "library/ossuary-sentinel/shield-bash/3.png",
+        "library/ossuary-sentinel/shield-bash/4.png",
+        "library/ossuary-sentinel/shield-bash/5.png",
+        "library/ossuary-sentinel/shield-bash/6.png",
+        "library/ossuary-sentinel/shield-bash/7.png",
+        "library/ossuary-sentinel/shield-bash/8.png",
+        "library/ossuary-sentinel/shield-bash/9.png"
+      ],
+      "durationsMs": [
+        90,
+        75,
+        100,
+        130,
+        55,
+        55,
+        115,
+        95,
+        110,
+        130
+      ],
+      "loop": false
+    }
+  ],
+  "variants": [],
+  "editable": [
+    "library/ossuary-sentinel/source/ink-shadows.png",
+    "library/ossuary-sentinel/source/local-material.png",
+    "library/ossuary-sentinel/source/key-light.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "sheet": "library/ossuary-sentinel/sheet.png",
+  "behavior": "shield-bash",
+  "locomotion": "walk",
+  "movable": true,
+  "collisionRectRelativeToPivot": [
+    -8,
+    -5,
+    16,
+    6
+  ],
+  "method": "Native-grid poses with individually registered anatomical landmarks and timed follow-through",
+  "shadow": "library/ossuary-sentinel/shadow.png",
+  "sourceModel": "library/ossuary-sentinel/source/model.json",
+  "motionProfile": {
+    "facing": "e",
+    "stridePixels": 23,
+    "grounded": true,
+    "contacts": [],
+    "restImage": "library/ossuary-sentinel/base.png"
+  },
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

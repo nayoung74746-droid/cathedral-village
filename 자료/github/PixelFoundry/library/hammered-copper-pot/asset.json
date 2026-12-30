@@ -1,0 +1,29 @@
+{
+  "id": "hammered-copper-pot",
+  "planId": "planned-furniture-012",
+  "nameKo": "구리 냄비",
+  "nameEn": "Hammered Copper Pot",
+  "category": "furniture",
+  "regions": [
+    "workshop"
+  ],
+  "image": "library/hammered-copper-pot/base.png",
+  "width": 37,
+  "height": 29,
+  "pivot": [
+    18,
+    27
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/hammered-copper-pot/source/shadow-ink.png",
+    "library/hammered-copper-pot/source/body-color.png",
+    "library/hammered-copper-pot/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

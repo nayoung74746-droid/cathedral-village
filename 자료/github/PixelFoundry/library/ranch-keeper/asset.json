@@ -1,0 +1,578 @@
+{
+  "id": "ranch-keeper",
+  "planId": "planned-characters-008",
+  "nameKo": "목장지기",
+  "nameEn": "Ranch Keeper",
+  "category": "characters",
+  "regions": [
+    "farm"
+  ],
+  "image": "library/ranch-keeper/base.png",
+  "width": 64,
+  "height": 64,
+  "pivot": [
+    32,
+    61
+  ],
+  "animations": [
+    {
+      "name": "walk-s",
+      "frames": [
+        "library/ranch-keeper/walk-s/0.png",
+        "library/ranch-keeper/walk-s/1.png",
+        "library/ranch-keeper/walk-s/2.png",
+        "library/ranch-keeper/walk-s/3.png",
+        "library/ranch-keeper/walk-s/4.png",
+        "library/ranch-keeper/walk-s/5.png",
+        "library/ranch-keeper/walk-s/6.png",
+        "library/ranch-keeper/walk-s/7.png"
+      ],
+      "durationsMs": [
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle",
+      "frames": [
+        "library/ranch-keeper/idle/0.png",
+        "library/ranch-keeper/idle/1.png",
+        "library/ranch-keeper/idle/2.png",
+        "library/ranch-keeper/idle/3.png",
+        "library/ranch-keeper/idle/4.png",
+        "library/ranch-keeper/idle/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-se",
+      "frames": [
+        "library/ranch-keeper/walk-se/0.png",
+        "library/ranch-keeper/walk-se/1.png",
+        "library/ranch-keeper/walk-se/2.png",
+        "library/ranch-keeper/walk-se/3.png",
+        "library/ranch-keeper/walk-se/4.png",
+        "library/ranch-keeper/walk-se/5.png",
+        "library/ranch-keeper/walk-se/6.png",
+        "library/ranch-keeper/walk-se/7.png"
+      ],
+      "durationsMs": [
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-se",
+      "frames": [
+        "library/ranch-keeper/idle-se/0.png",
+        "library/ranch-keeper/idle-se/1.png",
+        "library/ranch-keeper/idle-se/2.png",
+        "library/ranch-keeper/idle-se/3.png",
+        "library/ranch-keeper/idle-se/4.png",
+        "library/ranch-keeper/idle-se/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-e",
+      "frames": [
+        "library/ranch-keeper/walk-e/0.png",
+        "library/ranch-keeper/walk-e/1.png",
+        "library/ranch-keeper/walk-e/2.png",
+        "library/ranch-keeper/walk-e/3.png",
+        "library/ranch-keeper/walk-e/4.png",
+        "library/ranch-keeper/walk-e/5.png",
+        "library/ranch-keeper/walk-e/6.png",
+        "library/ranch-keeper/walk-e/7.png"
+      ],
+      "durationsMs": [
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-e",
+      "frames": [
+        "library/ranch-keeper/idle-e/0.png",
+        "library/ranch-keeper/idle-e/1.png",
+        "library/ranch-keeper/idle-e/2.png",
+        "library/ranch-keeper/idle-e/3.png",
+        "library/ranch-keeper/idle-e/4.png",
+        "library/ranch-keeper/idle-e/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-ne",
+      "frames": [
+        "library/ranch-keeper/walk-ne/0.png",
+        "library/ranch-keeper/walk-ne/1.png",
+        "library/ranch-keeper/walk-ne/2.png",
+        "library/ranch-keeper/walk-ne/3.png",
+        "library/ranch-keeper/walk-ne/4.png",
+        "library/ranch-keeper/walk-ne/5.png",
+        "library/ranch-keeper/walk-ne/6.png",
+        "library/ranch-keeper/walk-ne/7.png"
+      ],
+      "durationsMs": [
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-ne",
+      "frames": [
+        "library/ranch-keeper/idle-ne/0.png",
+        "library/ranch-keeper/idle-ne/1.png",
+        "library/ranch-keeper/idle-ne/2.png",
+        "library/ranch-keeper/idle-ne/3.png",
+        "library/ranch-keeper/idle-ne/4.png",
+        "library/ranch-keeper/idle-ne/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-n",
+      "frames": [
+        "library/ranch-keeper/walk-n/0.png",
+        "library/ranch-keeper/walk-n/1.png",
+        "library/ranch-keeper/walk-n/2.png",
+        "library/ranch-keeper/walk-n/3.png",
+        "library/ranch-keeper/walk-n/4.png",
+        "library/ranch-keeper/walk-n/5.png",
+        "library/ranch-keeper/walk-n/6.png",
+        "library/ranch-keeper/walk-n/7.png"
+      ],
+      "durationsMs": [
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-n",
+      "frames": [
+        "library/ranch-keeper/idle-n/0.png",
+        "library/ranch-keeper/idle-n/1.png",
+        "library/ranch-keeper/idle-n/2.png",
+        "library/ranch-keeper/idle-n/3.png",
+        "library/ranch-keeper/idle-n/4.png",
+        "library/ranch-keeper/idle-n/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-nw",
+      "frames": [
+        "library/ranch-keeper/walk-nw/0.png",
+        "library/ranch-keeper/walk-nw/1.png",
+        "library/ranch-keeper/walk-nw/2.png",
+        "library/ranch-keeper/walk-nw/3.png",
+        "library/ranch-keeper/walk-nw/4.png",
+        "library/ranch-keeper/walk-nw/5.png",
+        "library/ranch-keeper/walk-nw/6.png",
+        "library/ranch-keeper/walk-nw/7.png"
+      ],
+      "durationsMs": [
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-nw",
+      "frames": [
+        "library/ranch-keeper/idle-nw/0.png",
+        "library/ranch-keeper/idle-nw/1.png",
+        "library/ranch-keeper/idle-nw/2.png",
+        "library/ranch-keeper/idle-nw/3.png",
+        "library/ranch-keeper/idle-nw/4.png",
+        "library/ranch-keeper/idle-nw/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-w",
+      "frames": [
+        "library/ranch-keeper/walk-w/0.png",
+        "library/ranch-keeper/walk-w/1.png",
+        "library/ranch-keeper/walk-w/2.png",
+        "library/ranch-keeper/walk-w/3.png",
+        "library/ranch-keeper/walk-w/4.png",
+        "library/ranch-keeper/walk-w/5.png",
+        "library/ranch-keeper/walk-w/6.png",
+        "library/ranch-keeper/walk-w/7.png"
+      ],
+      "durationsMs": [
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-w",
+      "frames": [
+        "library/ranch-keeper/idle-w/0.png",
+        "library/ranch-keeper/idle-w/1.png",
+        "library/ranch-keeper/idle-w/2.png",
+        "library/ranch-keeper/idle-w/3.png",
+        "library/ranch-keeper/idle-w/4.png",
+        "library/ranch-keeper/idle-w/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-sw",
+      "frames": [
+        "library/ranch-keeper/walk-sw/0.png",
+        "library/ranch-keeper/walk-sw/1.png",
+        "library/ranch-keeper/walk-sw/2.png",
+        "library/ranch-keeper/walk-sw/3.png",
+        "library/ranch-keeper/walk-sw/4.png",
+        "library/ranch-keeper/walk-sw/5.png",
+        "library/ranch-keeper/walk-sw/6.png",
+        "library/ranch-keeper/walk-sw/7.png"
+      ],
+      "durationsMs": [
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79,
+        79
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-sw",
+      "frames": [
+        "library/ranch-keeper/idle-sw/0.png",
+        "library/ranch-keeper/idle-sw/1.png",
+        "library/ranch-keeper/idle-sw/2.png",
+        "library/ranch-keeper/idle-sw/3.png",
+        "library/ranch-keeper/idle-sw/4.png",
+        "library/ranch-keeper/idle-sw/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "talk",
+      "frames": [
+        "library/ranch-keeper/talk/0.png",
+        "library/ranch-keeper/talk/1.png",
+        "library/ranch-keeper/talk/2.png",
+        "library/ranch-keeper/talk/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": true
+    },
+    {
+      "name": "sit",
+      "frames": [
+        "library/ranch-keeper/sit/0.png",
+        "library/ranch-keeper/sit/1.png",
+        "library/ranch-keeper/sit/2.png",
+        "library/ranch-keeper/sit/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": false
+    },
+    {
+      "name": "wave",
+      "frames": [
+        "library/ranch-keeper/wave/0.png",
+        "library/ranch-keeper/wave/1.png",
+        "library/ranch-keeper/wave/2.png",
+        "library/ranch-keeper/wave/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": false
+    },
+    {
+      "name": "carry",
+      "frames": [
+        "library/ranch-keeper/carry/0.png",
+        "library/ranch-keeper/carry/1.png",
+        "library/ranch-keeper/carry/2.png",
+        "library/ranch-keeper/carry/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": false
+    },
+    {
+      "name": "coil-rope",
+      "frames": [
+        "library/ranch-keeper/coil-rope/0.png",
+        "library/ranch-keeper/coil-rope/1.png",
+        "library/ranch-keeper/coil-rope/2.png",
+        "library/ranch-keeper/coil-rope/3.png"
+      ],
+      "durationsMs": [
+        190,
+        160,
+        210,
+        190
+      ],
+      "loop": false
+    }
+  ],
+  "variants": [
+    "library/ranch-keeper/facing/se.png",
+    "library/ranch-keeper/facing/e.png",
+    "library/ranch-keeper/facing/ne.png",
+    "library/ranch-keeper/facing/n.png",
+    "library/ranch-keeper/facing/nw.png",
+    "library/ranch-keeper/facing/w.png",
+    "library/ranch-keeper/facing/sw.png"
+  ],
+  "editable": [
+    "library/ranch-keeper/source/far-arm.png",
+    "library/ranch-keeper/source/far-leg.png",
+    "library/ranch-keeper/source/near-leg.png",
+    "library/ranch-keeper/source/coat.png",
+    "library/ranch-keeper/source/near-arm.png",
+    "library/ranch-keeper/source/head.png",
+    "library/ranch-keeper/source/facing-hair-and-headwear.png",
+    "library/ranch-keeper/source/facing-face.png",
+    "library/ranch-keeper/source/facing-upper-garment.png",
+    "library/ranch-keeper/source/facing-sleeves-and-hands.png",
+    "library/ranch-keeper/source/facing-lower-garment.png",
+    "library/ranch-keeper/source/facing-footwear.png",
+    "library/ranch-keeper/source/idle-poses.png",
+    "library/ranch-keeper/source/gesture-talk.png",
+    "library/ranch-keeper/source/gesture-sit.png",
+    "library/ranch-keeper/source/gesture-wave.png",
+    "library/ranch-keeper/source/gesture-carry.png",
+    "library/ranch-keeper/source/social-contour.png",
+    "library/ranch-keeper/source/social-material.png",
+    "library/ranch-keeper/source/social-light.png",
+    "library/ranch-keeper/source/job-contour.png",
+    "library/ranch-keeper/source/job-material.png",
+    "library/ranch-keeper/source/job-light.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "facing": {
+    "s": "library/ranch-keeper/facing/s.png",
+    "se": "library/ranch-keeper/facing/se.png",
+    "e": "library/ranch-keeper/facing/e.png",
+    "ne": "library/ranch-keeper/facing/ne.png",
+    "n": "library/ranch-keeper/facing/n.png",
+    "nw": "library/ranch-keeper/facing/nw.png",
+    "w": "library/ranch-keeper/facing/w.png",
+    "sw": "library/ranch-keeper/facing/sw.png"
+  },
+  "walkDirections": [
+    "s",
+    "se",
+    "e",
+    "ne",
+    "n",
+    "nw",
+    "w",
+    "sw"
+  ],
+  "walkFrameCount": 8,
+  "stridePixels": 28,
+  "walkSheet": "library/ranch-keeper/walk-sheet.png",
+  "directionalIdle": {
+    "s": "idle",
+    "se": "idle-se",
+    "e": "idle-e",
+    "ne": "idle-ne",
+    "n": "idle-n",
+    "nw": "idle-nw",
+    "w": "idle-w",
+    "sw": "idle-sw"
+  },
+  "roleAction": "coil-rope",
+  "collisionRectRelativeToPivot": [
+    -5,
+    -5,
+    10,
+    6
+  ],
+  "method": "Original costume turnaround, segmented native joint poses and occupational key cels",
+  "playable": false,
+  "rig": {
+    "frameSize": [
+      64,
+      64
+    ],
+    "pivot": [
+      32,
+      61
+    ],
+    "directionOrder": [
+      "s",
+      "se",
+      "e",
+      "ne",
+      "n",
+      "nw",
+      "w",
+      "sw"
+    ],
+    "walkFrames": 8,
+    "contacts": [
+      0,
+      4
+    ],
+    "walkingLayerOrder": [
+      "far-arm",
+      "far-leg",
+      "near-leg",
+      "coat",
+      "near-arm",
+      "head"
+    ],
+    "idleColumns": 6,
+    "facingColumns": 8,
+    "heightPx": 56,
+    "bodyType": "tall",
+    "authoredFacingCount": 8,
+    "socialRows": [
+      "talk",
+      "sit",
+      "wave",
+      "carry"
+    ],
+    "socialFrameCount": 4
+  },
+  "shadow": "library/ranch-keeper/shadow.png",
+  "sourceModel": "library/ranch-keeper/source/model.json",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

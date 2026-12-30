@@ -1,0 +1,578 @@
+{
+  "id": "seed-merchant",
+  "planId": "planned-characters-004",
+  "nameKo": "종자상 주인",
+  "nameEn": "Seed Merchant",
+  "category": "characters",
+  "regions": [
+    "village"
+  ],
+  "image": "library/seed-merchant/base.png",
+  "width": 64,
+  "height": 64,
+  "pivot": [
+    32,
+    61
+  ],
+  "animations": [
+    {
+      "name": "walk-s",
+      "frames": [
+        "library/seed-merchant/walk-s/0.png",
+        "library/seed-merchant/walk-s/1.png",
+        "library/seed-merchant/walk-s/2.png",
+        "library/seed-merchant/walk-s/3.png",
+        "library/seed-merchant/walk-s/4.png",
+        "library/seed-merchant/walk-s/5.png",
+        "library/seed-merchant/walk-s/6.png",
+        "library/seed-merchant/walk-s/7.png"
+      ],
+      "durationsMs": [
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle",
+      "frames": [
+        "library/seed-merchant/idle/0.png",
+        "library/seed-merchant/idle/1.png",
+        "library/seed-merchant/idle/2.png",
+        "library/seed-merchant/idle/3.png",
+        "library/seed-merchant/idle/4.png",
+        "library/seed-merchant/idle/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-se",
+      "frames": [
+        "library/seed-merchant/walk-se/0.png",
+        "library/seed-merchant/walk-se/1.png",
+        "library/seed-merchant/walk-se/2.png",
+        "library/seed-merchant/walk-se/3.png",
+        "library/seed-merchant/walk-se/4.png",
+        "library/seed-merchant/walk-se/5.png",
+        "library/seed-merchant/walk-se/6.png",
+        "library/seed-merchant/walk-se/7.png"
+      ],
+      "durationsMs": [
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-se",
+      "frames": [
+        "library/seed-merchant/idle-se/0.png",
+        "library/seed-merchant/idle-se/1.png",
+        "library/seed-merchant/idle-se/2.png",
+        "library/seed-merchant/idle-se/3.png",
+        "library/seed-merchant/idle-se/4.png",
+        "library/seed-merchant/idle-se/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-e",
+      "frames": [
+        "library/seed-merchant/walk-e/0.png",
+        "library/seed-merchant/walk-e/1.png",
+        "library/seed-merchant/walk-e/2.png",
+        "library/seed-merchant/walk-e/3.png",
+        "library/seed-merchant/walk-e/4.png",
+        "library/seed-merchant/walk-e/5.png",
+        "library/seed-merchant/walk-e/6.png",
+        "library/seed-merchant/walk-e/7.png"
+      ],
+      "durationsMs": [
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-e",
+      "frames": [
+        "library/seed-merchant/idle-e/0.png",
+        "library/seed-merchant/idle-e/1.png",
+        "library/seed-merchant/idle-e/2.png",
+        "library/seed-merchant/idle-e/3.png",
+        "library/seed-merchant/idle-e/4.png",
+        "library/seed-merchant/idle-e/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-ne",
+      "frames": [
+        "library/seed-merchant/walk-ne/0.png",
+        "library/seed-merchant/walk-ne/1.png",
+        "library/seed-merchant/walk-ne/2.png",
+        "library/seed-merchant/walk-ne/3.png",
+        "library/seed-merchant/walk-ne/4.png",
+        "library/seed-merchant/walk-ne/5.png",
+        "library/seed-merchant/walk-ne/6.png",
+        "library/seed-merchant/walk-ne/7.png"
+      ],
+      "durationsMs": [
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-ne",
+      "frames": [
+        "library/seed-merchant/idle-ne/0.png",
+        "library/seed-merchant/idle-ne/1.png",
+        "library/seed-merchant/idle-ne/2.png",
+        "library/seed-merchant/idle-ne/3.png",
+        "library/seed-merchant/idle-ne/4.png",
+        "library/seed-merchant/idle-ne/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-n",
+      "frames": [
+        "library/seed-merchant/walk-n/0.png",
+        "library/seed-merchant/walk-n/1.png",
+        "library/seed-merchant/walk-n/2.png",
+        "library/seed-merchant/walk-n/3.png",
+        "library/seed-merchant/walk-n/4.png",
+        "library/seed-merchant/walk-n/5.png",
+        "library/seed-merchant/walk-n/6.png",
+        "library/seed-merchant/walk-n/7.png"
+      ],
+      "durationsMs": [
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-n",
+      "frames": [
+        "library/seed-merchant/idle-n/0.png",
+        "library/seed-merchant/idle-n/1.png",
+        "library/seed-merchant/idle-n/2.png",
+        "library/seed-merchant/idle-n/3.png",
+        "library/seed-merchant/idle-n/4.png",
+        "library/seed-merchant/idle-n/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-nw",
+      "frames": [
+        "library/seed-merchant/walk-nw/0.png",
+        "library/seed-merchant/walk-nw/1.png",
+        "library/seed-merchant/walk-nw/2.png",
+        "library/seed-merchant/walk-nw/3.png",
+        "library/seed-merchant/walk-nw/4.png",
+        "library/seed-merchant/walk-nw/5.png",
+        "library/seed-merchant/walk-nw/6.png",
+        "library/seed-merchant/walk-nw/7.png"
+      ],
+      "durationsMs": [
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-nw",
+      "frames": [
+        "library/seed-merchant/idle-nw/0.png",
+        "library/seed-merchant/idle-nw/1.png",
+        "library/seed-merchant/idle-nw/2.png",
+        "library/seed-merchant/idle-nw/3.png",
+        "library/seed-merchant/idle-nw/4.png",
+        "library/seed-merchant/idle-nw/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-w",
+      "frames": [
+        "library/seed-merchant/walk-w/0.png",
+        "library/seed-merchant/walk-w/1.png",
+        "library/seed-merchant/walk-w/2.png",
+        "library/seed-merchant/walk-w/3.png",
+        "library/seed-merchant/walk-w/4.png",
+        "library/seed-merchant/walk-w/5.png",
+        "library/seed-merchant/walk-w/6.png",
+        "library/seed-merchant/walk-w/7.png"
+      ],
+      "durationsMs": [
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-w",
+      "frames": [
+        "library/seed-merchant/idle-w/0.png",
+        "library/seed-merchant/idle-w/1.png",
+        "library/seed-merchant/idle-w/2.png",
+        "library/seed-merchant/idle-w/3.png",
+        "library/seed-merchant/idle-w/4.png",
+        "library/seed-merchant/idle-w/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "walk-sw",
+      "frames": [
+        "library/seed-merchant/walk-sw/0.png",
+        "library/seed-merchant/walk-sw/1.png",
+        "library/seed-merchant/walk-sw/2.png",
+        "library/seed-merchant/walk-sw/3.png",
+        "library/seed-merchant/walk-sw/4.png",
+        "library/seed-merchant/walk-sw/5.png",
+        "library/seed-merchant/walk-sw/6.png",
+        "library/seed-merchant/walk-sw/7.png"
+      ],
+      "durationsMs": [
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84,
+        84
+      ],
+      "loop": true
+    },
+    {
+      "name": "idle-sw",
+      "frames": [
+        "library/seed-merchant/idle-sw/0.png",
+        "library/seed-merchant/idle-sw/1.png",
+        "library/seed-merchant/idle-sw/2.png",
+        "library/seed-merchant/idle-sw/3.png",
+        "library/seed-merchant/idle-sw/4.png",
+        "library/seed-merchant/idle-sw/5.png"
+      ],
+      "durationsMs": [
+        670,
+        180,
+        190,
+        100,
+        185,
+        275
+      ],
+      "loop": true
+    },
+    {
+      "name": "talk",
+      "frames": [
+        "library/seed-merchant/talk/0.png",
+        "library/seed-merchant/talk/1.png",
+        "library/seed-merchant/talk/2.png",
+        "library/seed-merchant/talk/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": true
+    },
+    {
+      "name": "sit",
+      "frames": [
+        "library/seed-merchant/sit/0.png",
+        "library/seed-merchant/sit/1.png",
+        "library/seed-merchant/sit/2.png",
+        "library/seed-merchant/sit/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": false
+    },
+    {
+      "name": "wave",
+      "frames": [
+        "library/seed-merchant/wave/0.png",
+        "library/seed-merchant/wave/1.png",
+        "library/seed-merchant/wave/2.png",
+        "library/seed-merchant/wave/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": false
+    },
+    {
+      "name": "carry",
+      "frames": [
+        "library/seed-merchant/carry/0.png",
+        "library/seed-merchant/carry/1.png",
+        "library/seed-merchant/carry/2.png",
+        "library/seed-merchant/carry/3.png"
+      ],
+      "durationsMs": [
+        160,
+        135,
+        185,
+        270
+      ],
+      "loop": false
+    },
+    {
+      "name": "measure",
+      "frames": [
+        "library/seed-merchant/measure/0.png",
+        "library/seed-merchant/measure/1.png",
+        "library/seed-merchant/measure/2.png",
+        "library/seed-merchant/measure/3.png"
+      ],
+      "durationsMs": [
+        190,
+        160,
+        210,
+        190
+      ],
+      "loop": false
+    }
+  ],
+  "variants": [
+    "library/seed-merchant/facing/se.png",
+    "library/seed-merchant/facing/e.png",
+    "library/seed-merchant/facing/ne.png",
+    "library/seed-merchant/facing/n.png",
+    "library/seed-merchant/facing/nw.png",
+    "library/seed-merchant/facing/w.png",
+    "library/seed-merchant/facing/sw.png"
+  ],
+  "editable": [
+    "library/seed-merchant/source/far-arm.png",
+    "library/seed-merchant/source/far-leg.png",
+    "library/seed-merchant/source/near-leg.png",
+    "library/seed-merchant/source/coat.png",
+    "library/seed-merchant/source/near-arm.png",
+    "library/seed-merchant/source/head.png",
+    "library/seed-merchant/source/facing-hair-and-headwear.png",
+    "library/seed-merchant/source/facing-face.png",
+    "library/seed-merchant/source/facing-upper-garment.png",
+    "library/seed-merchant/source/facing-sleeves-and-hands.png",
+    "library/seed-merchant/source/facing-lower-garment.png",
+    "library/seed-merchant/source/facing-footwear.png",
+    "library/seed-merchant/source/idle-poses.png",
+    "library/seed-merchant/source/gesture-talk.png",
+    "library/seed-merchant/source/gesture-sit.png",
+    "library/seed-merchant/source/gesture-wave.png",
+    "library/seed-merchant/source/gesture-carry.png",
+    "library/seed-merchant/source/social-contour.png",
+    "library/seed-merchant/source/social-material.png",
+    "library/seed-merchant/source/social-light.png",
+    "library/seed-merchant/source/job-contour.png",
+    "library/seed-merchant/source/job-material.png",
+    "library/seed-merchant/source/job-light.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "facing": {
+    "s": "library/seed-merchant/facing/s.png",
+    "se": "library/seed-merchant/facing/se.png",
+    "e": "library/seed-merchant/facing/e.png",
+    "ne": "library/seed-merchant/facing/ne.png",
+    "n": "library/seed-merchant/facing/n.png",
+    "nw": "library/seed-merchant/facing/nw.png",
+    "w": "library/seed-merchant/facing/w.png",
+    "sw": "library/seed-merchant/facing/sw.png"
+  },
+  "walkDirections": [
+    "s",
+    "se",
+    "e",
+    "ne",
+    "n",
+    "nw",
+    "w",
+    "sw"
+  ],
+  "walkFrameCount": 8,
+  "stridePixels": 28,
+  "walkSheet": "library/seed-merchant/walk-sheet.png",
+  "directionalIdle": {
+    "s": "idle",
+    "se": "idle-se",
+    "e": "idle-e",
+    "ne": "idle-ne",
+    "n": "idle-n",
+    "nw": "idle-nw",
+    "w": "idle-w",
+    "sw": "idle-sw"
+  },
+  "roleAction": "measure",
+  "collisionRectRelativeToPivot": [
+    -5,
+    -5,
+    10,
+    6
+  ],
+  "method": "Original costume turnaround, segmented native joint poses and occupational key cels",
+  "playable": false,
+  "rig": {
+    "frameSize": [
+      64,
+      64
+    ],
+    "pivot": [
+      32,
+      61
+    ],
+    "directionOrder": [
+      "s",
+      "se",
+      "e",
+      "ne",
+      "n",
+      "nw",
+      "w",
+      "sw"
+    ],
+    "walkFrames": 8,
+    "contacts": [
+      0,
+      4
+    ],
+    "walkingLayerOrder": [
+      "far-arm",
+      "far-leg",
+      "near-leg",
+      "coat",
+      "near-arm",
+      "head"
+    ],
+    "idleColumns": 6,
+    "facingColumns": 8,
+    "heightPx": 47,
+    "bodyType": "compact",
+    "authoredFacingCount": 8,
+    "socialRows": [
+      "talk",
+      "sit",
+      "wave",
+      "carry"
+    ],
+    "socialFrameCount": 4
+  },
+  "shadow": "library/seed-merchant/shadow.png",
+  "sourceModel": "library/seed-merchant/source/model.json",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

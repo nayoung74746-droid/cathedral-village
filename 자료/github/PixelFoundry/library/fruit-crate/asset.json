@@ -1,0 +1,35 @@
+{
+  "id": "fruit-crate",
+  "nameKo": "수확용 나무상자",
+  "nameEn": "Harvest Crate",
+  "category": "furniture",
+  "regions": [
+    "farm"
+  ],
+  "image": "library/fruit-crate/base.png",
+  "width": 40,
+  "height": 32,
+  "pivot": [
+    20,
+    31
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/fruit-crate/source/deep.png",
+    "library/fruit-crate/source/material.png",
+    "library/fruit-crate/source/light.png"
+  ],
+  "method": "Pixel-art master, occupied-cell reconstruction, indexed material and lighting cels",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -12,
+    -4,
+    25,
+    4
+  ],
+  "shadow": "library/fruit-crate/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

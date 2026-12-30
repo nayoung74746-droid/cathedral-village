@@ -1,0 +1,41 @@
+{
+  "id": "alpine-guide-portrait",
+  "planId": "planned-portraits-018",
+  "nameKo": "산악 안내인 표정",
+  "nameEn": "Alpine Guide Expressions",
+  "category": "portraits",
+  "regions": [
+    "snowfield"
+  ],
+  "image": "library/alpine-guide-portrait/base.png",
+  "width": 128,
+  "height": 128,
+  "pivot": [
+    64,
+    125
+  ],
+  "animations": [],
+  "variants": [
+    "library/alpine-guide-portrait/laughing.png",
+    "library/alpine-guide-portrait/determined.png",
+    "library/alpine-guide-portrait/embarrassed.png"
+  ],
+  "editable": [
+    "library/alpine-guide-portrait/source/collar-and-costume.png",
+    "library/alpine-guide-portrait/source/head-and-face.png",
+    "library/alpine-guide-portrait/source/lit-details.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "subjectId": "alpine-guide",
+  "expressions": {
+    "base": "library/alpine-guide-portrait/base.png",
+    "laughing": "library/alpine-guide-portrait/laughing.png",
+    "determined": "library/alpine-guide-portrait/determined.png",
+    "embarrassed": "library/alpine-guide-portrait/embarrassed.png"
+  },
+  "method": "Four separate bust expressions, registered to a shared native pixel palette",
+  "sourceModel": "library/alpine-guide-portrait/source/model.json",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

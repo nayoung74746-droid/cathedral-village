@@ -1,0 +1,43 @@
+{
+  "id": "ember-quay",
+  "planId": "planned-backgrounds-007",
+  "nameKo": "노을진 부두",
+  "nameEn": "Ember Quay",
+  "category": "backgrounds",
+  "regions": [
+    "harbor"
+  ],
+  "image": "library/ember-quay/base.png",
+  "animations": [],
+  "variants": [],
+  "licenseStatus": "CC0-1.0",
+  "width": 480,
+  "height": 240,
+  "pivot": [
+    0,
+    0
+  ],
+  "editable": [
+    "library/ember-quay/source/distance.png",
+    "library/ember-quay/source/midground.png",
+    "library/ember-quay/source/foreground.png"
+  ],
+  "parallax": [
+    {
+      "image": "library/ember-quay/source/distance.png",
+      "scrollFactor": 0.14
+    },
+    {
+      "image": "library/ember-quay/source/midground.png",
+      "scrollFactor": 0.36
+    },
+    {
+      "image": "library/ember-quay/source/foreground.png",
+      "scrollFactor": 0.68
+    }
+  ],
+  "method": "Native cluster sampling, indexed color art, contrast-traced depth masks with occlusion extension",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

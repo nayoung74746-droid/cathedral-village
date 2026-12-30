@@ -1,0 +1,9 @@
+# Local debug / intermediate raw NB3 generations (keep GitHub repo lean)
+scratch_qc/
+samples/*/raw/
+
+# Python & OS clutter
+__pycache__/
+*.py[cod]
+.DS_Store
+*.swp

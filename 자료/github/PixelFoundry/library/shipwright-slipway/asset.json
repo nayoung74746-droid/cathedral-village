@@ -1,0 +1,36 @@
+{
+  "id": "shipwright-slipway",
+  "planId": "planned-buildings-022",
+  "nameKo": "수리 조선대",
+  "nameEn": "Shipwright Slipway",
+  "category": "buildings",
+  "regions": [
+    "harbor"
+  ],
+  "image": "library/shipwright-slipway/base.png",
+  "width": 198,
+  "height": 126,
+  "pivot": [
+    99,
+    124
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/shipwright-slipway/source/shadow-ink.png",
+    "library/shipwright-slipway/source/body-color.png",
+    "library/shipwright-slipway/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -60,
+    -17,
+    121,
+    17
+  ],
+  "shadow": "library/shipwright-slipway/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

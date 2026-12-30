@@ -1,0 +1,29 @@
+{
+  "id": "dish-rack",
+  "planId": "planned-furniture-014",
+  "nameKo": "그릇 선반",
+  "nameEn": "Dish Rack",
+  "category": "furniture",
+  "regions": [
+    "residential"
+  ],
+  "image": "library/dish-rack/base.png",
+  "width": 72,
+  "height": 53,
+  "pivot": [
+    36,
+    51
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/dish-rack/source/shadow-ink.png",
+    "library/dish-rack/source/body-color.png",
+    "library/dish-rack/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "sailor-brooch",
+  "planId": "planned-items-064",
+  "nameKo": "선원 브로치",
+  "nameEn": "Sailor’s Brooch",
+  "category": "items",
+  "regions": [
+    "ruins"
+  ],
+  "image": "library/sailor-brooch/base.png",
+  "animations": [],
+  "variants": [],
+  "licenseStatus": "CC0-1.0",
+  "width": 40,
+  "height": 40,
+  "pivot": [
+    20,
+    20
+  ],
+  "editable": [
+    "library/sailor-brooch/source/deep.png",
+    "library/sailor-brooch/source/material.png",
+    "library/sailor-brooch/source/light.png"
+  ],
+  "method": "Occupied native cells, material-specific indexed palette and editable light planes",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

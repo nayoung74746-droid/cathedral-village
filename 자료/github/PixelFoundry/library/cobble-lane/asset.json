@@ -1,0 +1,99 @@
+{
+  "id": "cobble-lane",
+  "nameKo": "종자 골목 돌길",
+  "nameEn": "Seed Market Setts",
+  "category": "terrain",
+  "regions": [
+    "village"
+  ],
+  "image": "library/cobble-lane/base.png",
+  "width": 32,
+  "height": 32,
+  "pivot": [
+    0,
+    0
+  ],
+  "animations": [],
+  "variants": [
+    "library/cobble-lane/variants/setts-1.png",
+    "library/cobble-lane/variants/setts-2.png",
+    "library/cobble-lane/variants/setts-3.png",
+    "library/cobble-lane/variants/drain.png",
+    "library/cobble-lane/variants/field-0-0.png",
+    "library/cobble-lane/variants/field-1-0.png",
+    "library/cobble-lane/variants/field-2-0.png",
+    "library/cobble-lane/variants/field-3-0.png",
+    "library/cobble-lane/variants/field-0-1.png",
+    "library/cobble-lane/variants/field-1-1.png",
+    "library/cobble-lane/variants/field-2-1.png",
+    "library/cobble-lane/variants/field-3-1.png",
+    "library/cobble-lane/variants/field-0-2.png",
+    "library/cobble-lane/variants/field-1-2.png",
+    "library/cobble-lane/variants/field-2-2.png",
+    "library/cobble-lane/variants/field-3-2.png",
+    "library/cobble-lane/variants/field-0-3.png",
+    "library/cobble-lane/variants/field-1-3.png",
+    "library/cobble-lane/variants/field-2-3.png",
+    "library/cobble-lane/variants/field-3-3.png"
+  ],
+  "transitions": [
+    "library/cobble-lane/transitions/0.png",
+    "library/cobble-lane/transitions/1.png",
+    "library/cobble-lane/transitions/2.png",
+    "library/cobble-lane/transitions/3.png",
+    "library/cobble-lane/transitions/4.png",
+    "library/cobble-lane/transitions/5.png",
+    "library/cobble-lane/transitions/6.png",
+    "library/cobble-lane/transitions/7.png",
+    "library/cobble-lane/transitions/8.png",
+    "library/cobble-lane/transitions/9.png",
+    "library/cobble-lane/transitions/10.png",
+    "library/cobble-lane/transitions/11.png",
+    "library/cobble-lane/transitions/12.png",
+    "library/cobble-lane/transitions/13.png",
+    "library/cobble-lane/transitions/14.png",
+    "library/cobble-lane/transitions/15.png"
+  ],
+  "licenseStatus": "CC0-1.0",
+  "variantRoles": {
+    "setts-1": "library/cobble-lane/variants/setts-1.png",
+    "setts-2": "library/cobble-lane/variants/setts-2.png",
+    "setts-3": "library/cobble-lane/variants/setts-3.png",
+    "drain": "library/cobble-lane/variants/drain.png"
+  },
+  "cornerBits": [
+    "NW",
+    "NE",
+    "SW",
+    "SE"
+  ],
+  "editable": [
+    "library/cobble-lane/source/grout.png",
+    "library/cobble-lane/source/hand-cut-setts.png",
+    "library/cobble-lane/source/moss-and-wear.png"
+  ],
+  "macroSize": 4,
+  "macroCells": {
+    "0,0": "library/cobble-lane/variants/field-0-0.png",
+    "1,0": "library/cobble-lane/variants/field-1-0.png",
+    "2,0": "library/cobble-lane/variants/field-2-0.png",
+    "3,0": "library/cobble-lane/variants/field-3-0.png",
+    "0,1": "library/cobble-lane/variants/field-0-1.png",
+    "1,1": "library/cobble-lane/variants/field-1-1.png",
+    "2,1": "library/cobble-lane/variants/field-2-1.png",
+    "3,1": "library/cobble-lane/variants/field-3-1.png",
+    "0,2": "library/cobble-lane/variants/field-0-2.png",
+    "1,2": "library/cobble-lane/variants/field-1-2.png",
+    "2,2": "library/cobble-lane/variants/field-2-2.png",
+    "3,2": "library/cobble-lane/variants/field-3-2.png",
+    "0,3": "library/cobble-lane/variants/field-0-3.png",
+    "1,3": "library/cobble-lane/variants/field-1-3.png",
+    "2,3": "library/cobble-lane/variants/field-2-3.png",
+    "3,3": "library/cobble-lane/variants/field-3-3.png"
+  },
+  "patternSource": "library/cobble-lane/source/pavement-chart.png",
+  "macroEdgePattern": "library/cobble-lane/field-edges/{x}-{y}-{mask}.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

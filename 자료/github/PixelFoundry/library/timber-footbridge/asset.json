@@ -1,0 +1,29 @@
+{
+  "id": "timber-footbridge",
+  "planId": "planned-buildings-025",
+  "nameKo": "나무 보행교",
+  "nameEn": "Timber Footbridge",
+  "category": "buildings",
+  "regions": [
+    "forest"
+  ],
+  "image": "library/timber-footbridge/base.png",
+  "width": 151,
+  "height": 61,
+  "pivot": [
+    75,
+    59
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/timber-footbridge/source/shadow-ink.png",
+    "library/timber-footbridge/source/body-color.png",
+    "library/timber-footbridge/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

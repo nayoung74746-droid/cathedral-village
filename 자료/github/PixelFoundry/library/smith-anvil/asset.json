@@ -1,0 +1,36 @@
+{
+  "id": "smith-anvil",
+  "planId": "planned-furniture-018",
+  "nameKo": "대장간 모루",
+  "nameEn": "Smith Anvil",
+  "category": "furniture",
+  "regions": [
+    "workshop"
+  ],
+  "image": "library/smith-anvil/base.png",
+  "width": 58,
+  "height": 51,
+  "pivot": [
+    29,
+    49
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/smith-anvil/source/shadow-ink.png",
+    "library/smith-anvil/source/body-color.png",
+    "library/smith-anvil/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -19,
+    -7,
+    39,
+    7
+  ],
+  "shadow": "library/smith-anvil/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

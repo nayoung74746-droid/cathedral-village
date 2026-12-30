@@ -1,0 +1,88 @@
+{
+  "id": "kelp-grove",
+  "planId": "planned-nature-032",
+  "nameKo": "해조 숲",
+  "nameEn": "Kelp Grove",
+  "category": "nature",
+  "regions": [
+    "underwater"
+  ],
+  "image": "library/kelp-grove/base.png",
+  "width": 97,
+  "height": 110,
+  "pivot": [
+    48,
+    105
+  ],
+  "animations": [
+    {
+      "name": "wind",
+      "frames": [
+        "library/kelp-grove/wind/0.png",
+        "library/kelp-grove/wind/1.png",
+        "library/kelp-grove/wind/2.png",
+        "library/kelp-grove/wind/3.png",
+        "library/kelp-grove/wind/4.png",
+        "library/kelp-grove/wind/5.png",
+        "library/kelp-grove/wind/6.png",
+        "library/kelp-grove/wind/7.png",
+        "library/kelp-grove/wind/8.png",
+        "library/kelp-grove/wind/9.png",
+        "library/kelp-grove/wind/10.png",
+        "library/kelp-grove/wind/11.png",
+        "library/kelp-grove/wind/12.png",
+        "library/kelp-grove/wind/13.png",
+        "library/kelp-grove/wind/14.png",
+        "library/kelp-grove/wind/15.png",
+        "library/kelp-grove/wind/16.png",
+        "library/kelp-grove/wind/17.png",
+        "library/kelp-grove/wind/18.png",
+        "library/kelp-grove/wind/19.png",
+        "library/kelp-grove/wind/20.png",
+        "library/kelp-grove/wind/21.png",
+        "library/kelp-grove/wind/22.png",
+        "library/kelp-grove/wind/23.png"
+      ],
+      "durationsMs": [
+        219,
+        219,
+        218,
+        219,
+        219,
+        218,
+        219,
+        219,
+        219,
+        219,
+        218,
+        219,
+        219,
+        218,
+        219,
+        219,
+        219,
+        219,
+        218,
+        219,
+        219,
+        218,
+        219,
+        219
+      ],
+      "loop": true,
+      "sheet": "library/kelp-grove/wind-sheet.png",
+      "rig": "library/kelp-grove/source/wind-rig.json"
+    }
+  ],
+  "variants": [],
+  "editable": [
+    "library/kelp-grove/source/shadow-ink.png",
+    "library/kelp-grove/source/body-color.png",
+    "library/kelp-grove/source/highlights.png"
+  ],
+  "method": "Original isolated pixel-art master, native cell-color reconstruction and three editable value layers.",
+  "licenseStatus": "CC0-1.0",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}

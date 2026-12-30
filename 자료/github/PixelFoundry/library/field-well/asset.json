@@ -1,0 +1,35 @@
+{
+  "id": "field-well",
+  "nameKo": "농가 돌우물",
+  "nameEn": "Garden Well",
+  "category": "buildings",
+  "regions": [
+    "farm"
+  ],
+  "image": "library/field-well/base.png",
+  "width": 68,
+  "height": 78,
+  "pivot": [
+    34,
+    77
+  ],
+  "animations": [],
+  "variants": [],
+  "editable": [
+    "library/field-well/source/deep.png",
+    "library/field-well/source/material.png",
+    "library/field-well/source/light.png"
+  ],
+  "method": "Pixel-art master, occupied-cell reconstruction, indexed material and lighting cels",
+  "licenseStatus": "CC0-1.0",
+  "collisionRectRelativeToPivot": [
+    -21,
+    -10,
+    42,
+    10
+  ],
+  "shadow": "library/field-well/shadow.png",
+  "codeLicense": "MIT",
+  "rightsHolder": "PixelFoundry contributors",
+  "version": "1.0.0"
+}
