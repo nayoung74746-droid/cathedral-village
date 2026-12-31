@@ -153,7 +153,9 @@
     if (!ok) { if (shown) { box.classList.remove("on"); shown = false; } return; }
     if (box.parentNode !== col) { col.appendChild(box); if (getComputedStyle(col).position === "static") col.style.position = "relative"; }
     box.querySelector(".ls").style.height = ROWS * ROW_H + "px";
-    var cr = col.getBoundingClientRect(), mb = main.getBoundingClientRect().bottom;
+    /* (2026-12-31) 운영자 요청: 아래 끝 = 왼쪽 「접속중인 멤버」 칸(#members) 아래 끝 (없으면 가운데 큰 틀) */
+    var mem = document.getElementById("members"), mr = mem && mem.getClientRects().length ? mem.getBoundingClientRect() : null;
+    var cr = col.getBoundingClientRect(), mb = mr && mr.height ? mr.bottom : main.getBoundingClientRect().bottom;
     var top = Math.round(mb - cr.top - HQX);
     if (box.style.top !== top + "px") box.style.top = top + "px";
     fitChat(chat, cr.top + top);
