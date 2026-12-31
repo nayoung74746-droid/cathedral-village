@@ -29,7 +29,7 @@
     ".pn-t.out{opacity:0;transform:translateY(8px)}" +
     "@keyframes pnin{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}" +
     /* (2026-12-31) 운영자 요청: 소리 단추는 탭 옆이 아니라 채팅창 오른쪽 아래 구석 */
-    "#pn-snd{position:absolute;right:4px;top:calc(100% + 6px);bottom:auto;z-index:6;width:26px;height:26px;transition:none;margin:0;padding:0;border:1px solid #6a4a3a;border-radius:50%;background:#1a0b11e6;color:#e7d9c4;cursor:pointer;font-size:13px;line-height:1;box-shadow:0 2px 6px #0008}#chat.cw-min #pn-snd{display:none}#pn-snd:hover{border-color:#c9a45c}#pn-snd.pn-in{top:auto;bottom:-3px;right:34px;width:22px;height:22px;font-size:11px}" +
+    "#pn-snd{position:absolute;right:-32px;bottom:2px;top:auto;z-index:6;width:26px;height:26px;transition:none;margin:0;padding:0;border:1px solid #6a4a3a;border-radius:50%;background:#1a0b11e6;color:#e7d9c4;cursor:pointer;font-size:13px;line-height:1;box-shadow:0 2px 6px #0008}#chat.cw-min #pn-snd{display:none}#pn-snd:hover{border-color:#c9a45c}#pn-snd.pn-in{top:auto;bottom:-3px;right:34px;width:22px;height:22px;font-size:11px}" +
     "#pn-snd.off{opacity:.55}" +
     /* (2026-12-31) 운영자 요청: 채팅창 스크롤 막대는 안 보이게 (휠·터치로는 그대로 올리고 내릴 수 있다) */
     "#log,#pm-list{scrollbar-width:none!important;-ms-overflow-style:none}#log::-webkit-scrollbar,#pm-list::-webkit-scrollbar{display:none!important;width:0!important;height:0!important}" +
@@ -125,7 +125,8 @@
     chat.appendChild(b);
     var room = function () {
       if (b.parentNode !== chat) chat.appendChild(b);
-      var r = chat.getBoundingClientRect(), inside = r.bottom + 34 > innerHeight;
+      /* (2026-12-31) 운영자 요청: 채팅창 오른쪽 아래 모서리 바로 옆(바깥). 오른쪽에 자리가 없으면 채팅창 오른쪽 아래 테두리 위 */
+      var r = chat.getBoundingClientRect(), inside = r.right + 34 > innerWidth;
       if (b.classList.contains("pn-in") !== inside) b.classList.toggle("pn-in", inside);
     };
     room(); setInterval(room, 1000); addEventListener("resize", room);

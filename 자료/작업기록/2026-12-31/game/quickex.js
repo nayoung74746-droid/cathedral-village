@@ -11,7 +11,7 @@
 (function () {
   "use strict";
   if (/[?&]qx=0\b/.test(location.search)) return;
-  var ROWS = 4, ROW_H = 46, POLL = 10000, GAP = 34, CHAT_MIN = 260;
+  var ROWS = 4, ROW_H = 46, POLL = 10000, GAP = 8, CHAT_MIN = 260;   /* (2026-12-31) 🔔 가 채팅창 옆으로 가서 틈을 좁힘 */
   var CATS = [["all", "전체"], ["potion", "물약"], ["food", "음식"], ["weapon", "무기"], ["wear", "의복"], ["mat", "재료"], ["acc", "장신구"]];
   function B() { return window.__LIBIDO_BOOT || {}; }
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
