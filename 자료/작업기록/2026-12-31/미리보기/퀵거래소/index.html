@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>퀵 거래소 미리보기</title>
+<meta name="claude:search" content="게임 오른쪽 채팅창 아래에 붙는 작은 퀵 거래소 칸 미리보기. 다른 사람이 거래소에 올린 물건이 실시간으로 위에서 하나씩 올라오고, 종류별로 거르고 바로 사기 버튼으로 살 수 있어요. 고딕 다크 레드 게임 UI 모양.">
+<link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#07050a;color:#e7d9c4;font:15px/1.55 system-ui,sans-serif;overflow-x:clip}
+main{max-width:1100px;margin:0 auto;padding:24px 16px 60px;display:grid;grid-template-columns:330px minmax(0,1fr);gap:28px;align-items:start}
+@media(max-width:780px){main{grid-template-columns:minmax(0,1fr)}}
+h1{font:700 30px/1.15 'Nanum Myeongjo',serif;margin:0 0 8px;color:#f1e2c8}
+.lead{color:#bba893;margin:0 0 16px}
+.col{display:flex;flex-direction:column;gap:12px}
+.frame{border:3px solid #3a2a22;outline:1px solid #6a4a3a;outline-offset:-6px;background:#2a0a12;border-radius:4px;padding:10px;box-shadow:0 8px 24px #000a}
+/* 채팅창 자리 (흐리게) */
+.chat{height:250px;display:flex;flex-direction:column;gap:6px;opacity:.55}
+.chat .b{align-self:flex-start;background:#2c1a22;padding:6px 10px;border-radius:3px 12px 12px 12px;font-size:13px}
+.chat .b.me{align-self:flex-end;background:#7a2a3e}
+.chat .in{margin-top:auto;border:1px solid #6a4a3a;padding:8px;font-size:13px;color:#8a7a6a}
+.bell{align-self:flex-end;width:26px;height:26px;border-radius:50%;border:1px solid #6a4a3a;display:grid;place-items:center;font-size:13px;margin:-6px 4px 0 0}
+/* 퀵 거래소 */
+.qx{padding:0;overflow:hidden}
+.qh{display:flex;align-items:center;gap:8px;padding:9px 11px;border-bottom:1px solid #4a2a30;background:linear-gradient(#3a1018,#2a0a12)}
+.qh b{font:700 15px 'Nanum Myeongjo',serif;color:#f1d8a8;flex:1}
+.live{display:flex;align-items:center;gap:5px;font-size:11px;color:#f3a0b4}
+.live i{width:7px;height:7px;border-radius:50%;background:#e0283e;box-shadow:0 0 6px #e0283e;animation:bl 1.4s infinite}
+@keyframes bl{50%{opacity:.25}}
+.more{background:none;border:1px solid #6a4a3a;color:#c9b08a;font:12px system-ui;padding:4px 8px;border-radius:3px;cursor:pointer}
+.ft{display:flex;gap:4px;padding:7px 8px;border-bottom:1px solid #3a2228;overflow-x:auto}
+.ft button{flex:none;background:#120a0e;border:1px solid #4a2e38;color:#cdbcab;font:12px system-ui;padding:5px 9px;border-radius:12px;cursor:pointer}
+.ft button.on{background:#7a2236;border-color:#d07a8a;color:#fff}
+.list{height:256px;overflow-y:auto;scrollbar-width:none;scroll-snap-type:y proximity}
+.list::-webkit-scrollbar{display:none}
+.it{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:8px;align-items:center;height:64px;padding:0 10px;border-bottom:1px solid #2e1a20;scroll-snap-align:start}
+.it.new{animation:in .5s ease;background:#3a1622}
+@keyframes in{from{opacity:0;transform:translateY(-14px);background:#5a1a2a}to{opacity:1;transform:none}}
+.ic{width:34px;height:34px;border-radius:4px;background:#120a0e;border:1px solid #5a3a3a;display:grid;place-items:center;font-size:18px}
+.nm{font-size:13px;font-weight:700;color:#f1e2c8;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nm small{font-weight:400;color:#c9b08a;margin-left:4px}
+.sub{font-size:11px;color:#9c8b7c;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sub em{font-style:normal;color:#8fd0a0}
+.sub em.hi{color:#f3a0a0}
+.buy{display:flex;flex-direction:column;align-items:flex-end;gap:3px}
+.pr{font:700 13px system-ui;color:#f8d878;white-space:nowrap}
+.bb{background:#8a2438;border:1px solid #d07a8a;color:#fff;font:700 12px system-ui;padding:5px 10px;border-radius:4px;cursor:pointer;min-width:54px}
+.bb:hover{background:#a02c44}
+.bb[disabled]{background:#2a1a20;border-color:#4a3a3a;color:#8a7a6a;cursor:default}
+.it.mine .bb{background:#2a1a20;border-color:#6a4a3a;color:#c9b08a}
+.qf{display:flex;justify-content:space-between;align-items:center;padding:8px 11px;font-size:12px;color:#c9b08a;border-top:1px solid #4a2a30;background:#1f070d}
+.qf b{color:#f8d878}
+/* 사기 확인 */
+.ov{position:fixed;inset:0;background:#000a;display:none;place-items:center;z-index:9}
+.ov.show{display:grid}
+.dlg{width:min(320px,92vw);background:#2a1018;border:2px solid #c9a45c;border-radius:6px;padding:16px;text-align:center}
+.dlg h3{margin:0 0 6px;font:700 17px 'Nanum Myeongjo',serif;color:#f1d8a8}
+.dlg p{margin:0 0 12px;font-size:14px;color:#e7d9c4}
+.dlg .row{display:flex;gap:8px;justify-content:center}
+.dlg button{min-height:40px;padding:0 16px;border-radius:4px;font:700 14px system-ui;cursor:pointer}
+.dlg .ok{background:#8a2438;border:1px solid #d07a8a;color:#fff}
+.dlg .no{background:#120a0e;border:1px solid #6a4a3a;color:#e7d9c4}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#2a1520f2;border:1px solid #c9a45c;border-radius:8px;padding:10px 14px;font-size:14px;display:none;z-index:10}
+.toast.show{display:block;animation:in .3s}
+/* 설명 */
+.cards{display:grid;gap:12px}
+.card{background:#1d1116;border:1px solid #3a2830;border-radius:10px;padding:14px 16px}
+.card h2{margin:0 0 4px;font:700 17px 'Nanum Myeongjo',serif;color:#f1d8a8}
+.card p{margin:0;color:#bba893;font-size:14px}
+.ctl{display:flex;gap:8px;flex-wrap:wrap;margin:4px 0 14px}
+.ctl button{background:#2a1820;color:#e7d9c4;border:1px solid #5a3a46;border-radius:8px;padding:10px 14px;font:inherit;cursor:pointer;min-height:44px}
+.note{font-size:13px;color:#8f7d70}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style></head><body><main>
+<div class="col">
+<div class="frame chat"><div class="b">거래 왔나요 혹시</div><div class="b me">오 네!!</div><div class="b">와 이렇게 하는거구나</div><div class="in">메시지 입력</div></div>
+<div class="bell">🔔</div>
+<section class="frame qx" aria-label="퀵 거래소">
+<div class="qh"><b>⚖ 퀵 거래소</b><span class="live"><i></i>실시간</span><button class="more" type="button" id="more">전체 보기</button></div>
+<div class="ft" id="ft"></div>
+<div class="list" id="list"></div>
+<div class="qf"><span>내 골드 <b id="gold">1,240</b> G</span><span id="cnt"></span></div>
+</section>
+</div>
+<div>
+<h1>퀵 거래소 미리보기</h1>
+<p class="lead">채팅창 밑 빈 칸에 붙는 작은 거래소예요. 누가 거래소에 물건을 올리면 맨 위에 바로 올라오고, [사기]를 누르면 그 자리에서 살 수 있어요.</p>
+<div class="ctl"><button type="button" id="add">📦 누가 새로 올리기</button><button type="button" id="auto">⏸ 저절로 올라오기 멈추기</button></div>
+<div class="cards">
+<div class="card"><h2>바로바로 올라와요</h2><p>새로 올라온 물건은 맨 위에 반짝이며 나타나요. 몇 초마다 저절로 새로 확인해요. 칸에는 4개씩 보이고, 아래로 내리면 더 볼 수 있어요. 미리보기에서는 6초마다 하나씩 올라와요.</p></div>
+<div class="card"><h2>바로 사기</h2><p>[사기] → 확인 한 번이면 끝이에요. 골드가 모자라면 단추가 흐려져요. 내가 올린 물건에는 [내 물건]이 보이고, 누르면 내릴 수 있어요.</p></div>
+<div class="card"><h2>싸다·비싸다 표시</h2><p>최근 7일 평균값과 비교해서 <span style="color:#8fd0a0">평균보다 싸요</span> / <span style="color:#f3a0a0">평균보다 비싸요</span>를 작게 보여 줘요.</p></div>
+<div class="card"><h2>종류별로 거르기</h2><p>전체 · 혈액 · 음식 · 재료 · 장비 · 꾸미기. [전체 보기]를 누르면 지금 있는 큰 거래소 창이 열려요.</p></div>
+<p class="note">물건 이름·값·파는 사람은 예시예요. 실제로는 지금 쓰는 거래소에 올라온 물건이 그대로 보여요.</p>
+</div>
+</div>
+</main>
+<div class="ov" id="ov"><div class="dlg"><h3 id="dt"></h3><p id="dp"></p><div class="row"><button class="no" type="button" id="dno">그만두기</button><button class="ok" type="button" id="dok">사기</button></div></div></div>
+<div class="toast" id="toast"></div>
+<script>
+{
+const $=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const CATS=["전체","혈액","음식","재료","장비","꾸미기"];
+const POOL=[["푸른 혈액팩","혈액","🩸",120],["얼음 혈액 팩","혈액","🧊",180],["장미 꽃잎","재료","🌹",35],["양초 향유","재료","🕯",50],["제단 포도주","음식","🍷",90],["버섯 스튜","음식","🍲",70],["은빛 묵주","장비","📿",900],["검은 레이스 장갑","꾸미기","🧤",420],["달빛 리본","꾸미기","🎀",260],["성수","재료","💧",80],["뼈 브로치","장비","🦴",600],["까마귀 깃털","재료","🪶",40]];
+const SELL=["세라핀","루시안","마델린","에드거","라파엘","노엘"];
+let cat="전체",gold=1240,auto=true,seq=0,items=[];
+function mk(mine){const p=POOL[Math.floor(Math.random()*POOL.length)],q=1+Math.floor(Math.random()*5),f=.75+Math.random()*.55;return{id:++seq,n:p[0],c:p[1],ic:p[2],q,pr:Math.max(5,Math.round(p[3]*f/5)*5),avg:p[3],who:mine?"나":SELL[Math.floor(Math.random()*SELL.length)],t:Date.now(),mine:!!mine,fresh:true}}
+for(let i=0;i<7;i++){const x=mk(i===4);x.t=Date.now()-(i+1)*97000;x.fresh=false;items.push(x)}
+function ago(t){const s=Math.floor((Date.now()-t)/1000);return s<10?"방금":s<60?s+"초 전":Math.floor(s/60)+"분 전"}
+function tag(x){const r=x.pr/x.avg;return r<.9?'<em>평균보다 싸요</em>':r>1.12?'<em class="hi">평균보다 비싸요</em>':''}
+function render(){
+  $("ft").innerHTML=CATS.map(c=>`<button type="button" class="${c===cat?"on":""}" data-c="${c}">${c}</button>`).join("");
+  const v=items.filter(x=>cat==="전체"||x.c===cat);
+  $("list").innerHTML=v.length?v.map(x=>`<div class="it ${x.fresh?"new":""} ${x.mine?"mine":""}" data-id="${x.id}"><span class="ic">${x.ic}</span><div><div class="nm">${esc(x.n)}<small>×${x.q}</small></div><div class="sub">${esc(x.who)} · ${ago(x.t)} ${tag(x)}</div></div><div class="buy"><span class="pr">${x.pr.toLocaleString("ko-KR")} G</span>${x.mine?`<button class="bb" type="button" data-down="${x.id}">내 물건</button>`:`<button class="bb" type="button" data-buy="${x.id}" ${x.pr>gold?"disabled":""}>사기</button>`}</div></div>`).join(""):'<p style="padding:20px;text-align:center;color:#8a7a6a;font-size:13px">이 종류는 지금 올라온 게 없어요.</p>';
+  items.forEach(x=>x.fresh=false);
+  $("gold").textContent=gold.toLocaleString("ko-KR");$("cnt").textContent=v.length+"개 올라와 있어요";
+}
+function toast(t){const e=$("toast");e.textContent=t;e.classList.remove("show");void e.offsetWidth;e.classList.add("show");clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove("show"),2400)}
+let pick=null;
+$("list").onclick=e=>{
+  const b=e.target.closest("[data-buy]"),d=e.target.closest("[data-down]");
+  if(b){pick=items.find(x=>x.id==b.dataset.buy);if(!pick)return;$("dt").textContent=pick.ic+" "+pick.n+" ×"+pick.q;$("dp").textContent=pick.who+"님에게서 "+pick.pr.toLocaleString("ko-KR")+" 골드에 살까요?";$("ov").classList.add("show")}
+  if(d){items=items.filter(x=>x.id!=d.dataset.down);render();toast("📦 내 물건을 내렸어요. 가방으로 돌아왔어요.")}
+};
+$("dno").onclick=()=>$("ov").classList.remove("show");
+$("dok").onclick=()=>{$("ov").classList.remove("show");if(!pick)return;if(pick.pr>gold){toast("골드가 모자라요.");return}gold-=pick.pr;items=items.filter(x=>x!==pick);render();toast("✅ "+pick.n+" ×"+pick.q+"을(를) 샀어요! 가방을 확인해 보세요.");pick=null};
+$("ft").onclick=e=>{const b=e.target.closest("[data-c]");if(b){cat=b.dataset.c;render()}};
+$("more").onclick=()=>toast("지금 쓰는 큰 거래소 창이 열려요.");
+function add(){items.unshift(mk(false));if(items.length>30)items.pop();render()}
+$("add").onclick=add;
+let timer=setInterval(()=>{if(auto)add()},6000);
+$("auto").onclick=()=>{auto=!auto;$("auto").textContent=auto?"⏸ 저절로 올라오기 멈추기":"▶ 저절로 올라오기 다시"};
+setInterval(()=>{document.querySelectorAll(".it .sub").forEach((s,i)=>{const id=s.closest(".it").dataset.id,x=items.find(y=>y.id==id);if(x)s.innerHTML=esc(x.who)+" · "+ago(x.t)+" "+tag(x)})},5000);
+render();
+}
+</script></body></html>

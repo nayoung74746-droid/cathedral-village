@@ -29,7 +29,7 @@
     ".pn-t.out{opacity:0;transform:translateY(8px)}" +
     "@keyframes pnin{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}" +
     /* (2026-12-31) 운영자 요청: 소리 단추는 탭 옆이 아니라 채팅창 오른쪽 아래 구석 */
-    "#pn-snd{position:fixed;z-index:2147482000;width:26px;height:26px;padding:0;border:1px solid #6a4a3a;border-radius:50%;background:#1a0b11e6;color:#e7d9c4;cursor:pointer;font-size:13px;line-height:1;box-shadow:0 2px 6px #0008}#chat.cw-min~#pn-snd,#chat.cw-min #pn-snd{display:none}#pn-snd:hover{border-color:#c9a45c}" +
+    "#pn-snd{position:absolute;right:4px;top:calc(100% + 6px);bottom:auto;z-index:6;width:26px;height:26px;transition:none;margin:0;padding:0;border:1px solid #6a4a3a;border-radius:50%;background:#1a0b11e6;color:#e7d9c4;cursor:pointer;font-size:13px;line-height:1;box-shadow:0 2px 6px #0008}#chat.cw-min #pn-snd{display:none}#pn-snd:hover{border-color:#c9a45c}#pn-snd.pn-in{top:auto;bottom:-3px;right:34px;width:22px;height:22px;font-size:11px}" +
     "#pn-snd.off{opacity:.55}" +
     /* (2026-12-31) 운영자 요청: 채팅창 스크롤 막대는 안 보이게 (휠·터치로는 그대로 올리고 내릴 수 있다) */
     "#log,#pm-list{scrollbar-width:none!important;-ms-overflow-style:none}#log::-webkit-scrollbar,#pm-list::-webkit-scrollbar{display:none!important;width:0!important;height:0!important}" +
@@ -119,16 +119,16 @@
     var set = function () { var on = soundOn(); b.textContent = on ? "🔔" : "🔕"; b.classList.toggle("off", !on); b.title = on ? "1:1 알림 소리 켜짐 (누르면 끄기)" : "1:1 알림 소리 꺼짐 (누르면 켜기)"; b.setAttribute("aria-label", b.title); };
     b.onclick = function (e) { e.stopPropagation(); try { localStorage.setItem(SKEY, soundOn() ? "0" : "1"); } catch (x) {} set(); if (soundOn()) ding(); };
     set();
-    /* 채팅창(UI 칸) 바로 밑 오른쪽 — 화면 아래가 모자라면 화면 안 가장 아래 */
-    document.body.appendChild(b);
-    var place = function () {
-      var chat = document.getElementById("chat");
-      if (!chat || chat.classList.contains("cw-min") || !chat.offsetParent) { b.style.display = "none"; return; }
-      var r = chat.getBoundingClientRect(); b.style.display = "";
-      var top = Math.min(r.bottom + 6, innerHeight - 30), left = Math.min(r.right - 30, innerWidth - 30);
-      b.style.top = Math.round(top) + "px"; b.style.left = Math.round(left) + "px";
+    /* 채팅창(UI 칸) 바로 밑 오른쪽. (2026-12-31) 채팅창 안에 붙여서 채팅창과 한 덩어리로 움직인다 — 예전에는 0.4초마다 자리를 재서 따라가서 드르륵 흔들렸다.
+       채팅창 밑에 자리가 없으면(화면 맨 아래까지 닿으면) 채팅창 오른쪽 아래 테두리 위 */
+    var chat = document.getElementById("chat"); if (!chat) return;
+    chat.appendChild(b);
+    var room = function () {
+      if (b.parentNode !== chat) chat.appendChild(b);
+      var r = chat.getBoundingClientRect(), inside = r.bottom + 34 > innerHeight;
+      if (b.classList.contains("pn-in") !== inside) b.classList.toggle("pn-in", inside);
     };
-    place(); setInterval(place, 400); addEventListener("resize", place); addEventListener("scroll", place, true);
+    room(); setInterval(room, 1000); addEventListener("resize", room);
   }
 
   function check() {
