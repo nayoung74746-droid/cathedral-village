@@ -135,7 +135,8 @@
   });
 
   /* 자리: 오른쪽 줄(채팅창이 들어 있는 .col) 안, 아래 끝 = 가운데 큰 틀(#main) 아래 끝. 줄 안에 붙어 있어서 채팅창과 따로 논다 */
-  var shown = false, HQX = 34 + ROWS * ROW_H + 24 + 6, CH = null;
+  var shown = false, HQX = 34 + ROWS * ROW_H + 24 + 6, CH = null, LOCK = null, LW = innerWidth + "x" + innerHeight;
+  addEventListener("resize", function () { var k = innerWidth + "x" + innerHeight; if (k !== LW) { LW = k; LOCK = null; } });
   function fitChat(chat, qTop) {
     /* 제자리 채팅창만: 거래소 윗줄 - GAP 보다 아래로 내려오면 그만큼 세로를 줄인다 (끌어서 띄운 창은 손대지 않음) */
     if (chat.classList.contains("cw-float") || chat.classList.contains("cw-min")) {
@@ -157,6 +158,11 @@
     /* (2026-12-31) 왜쪽 「의뢰 진행」을 접으면 멤버 칸이 올라가도 거래소는 그대로 — 멤버 칸을 따라가지 않고,
        가운데 큰 틀 아래 끝에서 멤버 칸 자리(펼친 때)만큼 위 = 틀 아래 장식 줄 (19px) */
     var cr = col.getBoundingClientRect(), mb = main.getBoundingClientRect().bottom - 19;
+    /* (2026-12-31) 왜쪽 칸이 가장 길 때는 「의뢰 진행」을 접으면 한 줄 전체가 짧아져 큰 틀도 짧아진다 → 거래소가 올라가고 채팅창도 줄었다.
+       줄 안에서 가장 아래로 갔던 자리를 기억해 두고 위로는 안 올라간다 (창 크기가 바뀜 때만 다시 잰다) */
+    var want = Math.round(mb - cr.top - HQX);
+    if (LOCK === null || want > LOCK) LOCK = want;
+    mb = cr.top + LOCK + HQX;
     var top = Math.round(mb - cr.top - HQX);
     if (box.style.top !== top + "px") box.style.top = top + "px";
     fitChat(chat, cr.top + top);
