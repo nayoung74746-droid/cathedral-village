@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>1:1 알림 미리보기</title>
+<meta name="claude:search" content="게임 채팅창에 새 1:1 메시지가 왔을 때 알려 주는 방법 네 가지를 눌러 보며 비교하는 미리보기. 빨간 숫자, 브라우저 탭 제목 깜빡임, 알림 소리, 화면 작은 알림을 하나씩 켜고 끌 수 있어요. 고딕 다크 레드 게임 화면 모양.">
+<link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#120a0e;color:#e7d9c4;font:15px/1.55 system-ui,sans-serif;overflow-x:clip}
+main{max-width:1180px;margin:0 auto;padding:24px 16px 60px}
+h1{font:700 30px/1.15 'Nanum Myeongjo',serif;margin:0 0 6px;color:#f1e2c8}
+.lead{margin:0 0 18px;color:#bba893}
+.top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:18px}
+.send{background:#8a2438;color:#fff3e6;border:1px solid #d07a8a;border-radius:8px;padding:11px 18px;font:700 15px/1 system-ui;cursor:pointer;min-height:44px}
+.send:hover{background:#a02c44}
+.reset{background:#2a1820;color:#e7d9c4;border:1px solid #5a3a46;border-radius:8px;padding:11px 16px;font:inherit;cursor:pointer;min-height:44px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts label{display:flex;align-items:center;gap:7px;background:#22141a;border:1px solid #4a2e38;border-radius:8px;padding:8px 12px;cursor:pointer;min-height:44px}
+.opts input{width:18px;height:18px;accent-color:#c9475f}
+.grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:18px}
+@media(max-width:860px){.grid{grid-template-columns:minmax(0,1fr)}}
+/* 가짜 브라우저 */
+.br{border:1px solid #3a2830;border-radius:10px;overflow:hidden;background:#1b1015;box-shadow:0 10px 30px #0008}
+.tabs{display:flex;gap:2px;background:#0d080b;padding:6px 8px 0}
+.tab{display:flex;align-items:center;gap:7px;padding:7px 12px;border-radius:8px 8px 0 0;background:#1f141a;color:#9c8b7c;font-size:13px;max-width:240px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tab.cur{background:#2a1a21;color:#e7d9c4}
+.tab i{width:14px;height:14px;border-radius:3px;background:#8a2438;flex:none}
+.tab.game.flash{background:#5a1a2a;color:#ffd6de}
+.scr{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:12px;padding:14px;min-height:420px;background:radial-gradient(ellipse at 30% 0,#2a0f1a,transparent 60%),#160b10}
+@media(max-width:560px){.scr{grid-template-columns:minmax(0,1fr)}.feed{display:none}}
+.feed{border:1px solid #4a2a34;border-radius:6px;background:#1d0d13;padding:12px;color:#a8958a;font-size:13px}
+.feed b{display:block;color:#e7d9c4;font:700 15px 'Nanum Myeongjo',serif;margin-bottom:8px}
+.feed p{margin:0 0 8px;padding:8px;border-radius:4px;background:#26121a}
+.chat{border:1px solid #6a4a3a;border-radius:6px;background:#1a0b11;display:flex;flex-direction:column;overflow:hidden}
+.chat h3{margin:0;padding:8px 10px;font:600 12px system-ui;color:#c9b08a;border-bottom:1px solid #3a2228}
+.ct{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:8px}
+.ct button{position:relative;background:#120a0e;color:#e7d9c4;border:1px solid #4a2e38;padding:9px 0;font:inherit;cursor:pointer;border-radius:3px}
+.ct button.on{border-color:#c9475f;background:#2a1018}
+.badge{position:absolute;top:-7px;right:-7px;min-width:20px;height:20px;padding:0 5px;border-radius:10px;background:#e0283e;color:#fff;font:700 12px/20px system-ui;box-shadow:0 0 0 2px #1a0b11;display:none}
+.badge.show{display:block;animation:pop .3s}
+@keyframes pop{0%{transform:scale(.3)}70%{transform:scale(1.2)}100%{transform:scale(1)}}
+.list{flex:1;padding:4px 8px 10px;overflow:auto}
+.row{display:flex;align-items:center;gap:8px;padding:8px;border-radius:4px;cursor:pointer}
+.row:hover{background:#26121a}
+.av{width:30px;height:30px;border-radius:50%;background:#3a2436;flex:none;display:grid;place-items:center;font-size:13px;color:#e8c8d0}
+.row .nm{flex:1;font-size:14px}
+.row .nm small{display:block;color:#9c8b7c;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row .dot{min-width:20px;height:20px;border-radius:10px;background:#e0283e;color:#fff;font:700 12px/20px system-ui;text-align:center;padding:0 5px;display:none}
+.row.new .dot{display:block}
+.row.new .nm{font-weight:700}
+.row.new .nm small{color:#f3b0bc}
+.msgs{padding:10px;display:none;flex-direction:column;gap:6px}
+.msgs.show{display:flex}
+.bub{align-self:flex-start;background:#2c1a22;padding:7px 11px;border-radius:3px 14px 14px 14px;max-width:85%}
+.toastbox{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column-reverse;gap:8px;z-index:5;width:min(330px,90%)}
+.toast{display:flex;gap:10px;align-items:center;background:#2a1520f2;border:1px solid #c9a45c;border-radius:8px;padding:10px 12px;box-shadow:0 6px 18px #000a;cursor:pointer;animation:tin .35s ease}
+.toast .av{background:#5a2a3a}
+.toast b{display:block;font-size:13px;color:#f1d8a8}
+.toast span{font-size:13px;color:#e7d9c4}
+@keyframes tin{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.toast.out{opacity:0;transform:translateY(-8px);transition:.3s}
+/* 설명 */
+.cards{display:grid;gap:12px;align-content:start}
+.card{background:#1d1116;border:1px solid #3a2830;border-radius:10px;padding:14px 16px}
+.card h2{margin:0 0 4px;font:700 17px 'Nanum Myeongjo',serif;color:#f1d8a8}
+.card p{margin:0;color:#bba893;font-size:14px}
+.card .tag{display:inline-block;margin-left:6px;font:600 12px system-ui;color:#ffd6de;background:#7a2236;border-radius:4px;padding:1px 7px;vertical-align:2px}
+.card.off{opacity:.45}
+.note{margin-top:14px;font-size:13px;color:#8f7d70}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body><main>
+<h1>새 1:1 메시지 알림 미리보기</h1>
+<p class="lead">아래 [새 1:1 받기]를 누르면 다른 사람이 1:1을 보낸 것처럼 보여요. 오른쪽 체크로 방법을 하나씩 켜고 끄며 비교해 보세요.</p>
+<div class="top">
+<button class="send" id="send" type="button">💌 새 1:1 받기</button>
+<button class="reset" id="reset" type="button">처음으로</button>
+<div class="opts">
+<label><input type="checkbox" id="o1" checked> ① 빨간 숫자</label>
+<label><input type="checkbox" id="o2" checked> ② 탭 제목 깜빡임</label>
+<label><input type="checkbox" id="o3"> ③ 알림 소리</label>
+<label><input type="checkbox" id="o4" checked> ④ 화면 작은 알림</label>
+</div>
+</div>
+<div class="grid">
+<div class="br">
+<div class="tabs"><div class="tab game" id="gtab"><i></i><span id="gtitle">리비도</span></div><div class="tab cur"><i style="background:#4a5a7a"></i>다른 사이트 보는 중</div></div>
+<div class="scr">
+<div class="toastbox" id="toasts"></div>
+<div class="feed"><b>캐릭터 게시판</b><p>밤이 깊었네요. 광장 분수 옆에서 기다릴게요.</p><p>오늘 성당 종소리 들은 사람?</p><p>주점가 새 메뉴 맛있어요 🍷</p></div>
+<div class="chat">
+<h3>⠿ 채팅 · 끌어서 옮기기</h3>
+<div class="ct"><button type="button" id="t1">1:1<span class="badge" id="badge"></span></button><button type="button" class="on" id="t2">전체</button></div>
+<div class="list" id="list"></div>
+<div class="msgs" id="msgs"></div>
+</div>
+</div>
+</div>
+<div class="cards">
+<div class="card" id="c1"><h2>① 빨간 숫자 <span class="tag">추천</span></h2><p>채팅창 「1:1」 탭과 보낸 사람 이름 옆에 안 읽은 개수가 떠요. 그 대화를 열면 사라져요.</p></div>
+<div class="card" id="c2"><h2>② 탭 제목 깜빡임 <span class="tag">추천</span></h2><p>다른 탭을 보고 있을 때 게임 탭 제목이 「(1) 새 1:1 · 리비도」로 바뀌며 깜빡여요. 게임으로 돌아오면 원래대로 돌아와요. 위 가짜 브라우저의 왼쪽 탭을 보세요.</p></div>
+<div class="card" id="c3"><h2>③ 알림 소리</h2><p>짧은 「띵」 소리가 나요. 싫은 사람은 끌 수 있게 만들어요. 켜고 [새 1:1 받기]를 눌러 들어 보세요.</p></div>
+<div class="card" id="c4"><h2>④ 화면 작은 알림</h2><p>화면 아래쪽에 「누가 · 메시지 앞부분」이 4초 동안 떠 있다가 사라져요. 누르면 그 대화가 바로 열려요.</p></div>
+<p class="note">이름과 메시지는 예시예요. 실제 게임에서는 전체 채팅이 아니라 1:1 메시지에만 알림이 와요.</p>
+</div>
+</div>
+</main>
+<script>
+{
+const $=i=>document.getElementById(i);
+const PEOPLE=[["세라핀","오늘 밤 광장에서 볼래요?"],["루시안","편지 잘 받았어요. 고마워요"],["마델린","성당에서 같이 기도해요 🙏"],["에드거","지난번 거래 고마웠어요!"]];
+let unread={},order=["세라핀","루시안"],open=null,n=0,flashT=0,ac=null;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const last={"세라핀":"안녕하세요!","루시안":"내일 봐요"};
+function total(){return Object.values(unread).reduce((a,b)=>a+b,0)}
+function render(){
+  const on1=$("o1").checked,t=total();
+  const b=$("badge");b.textContent=t;b.classList.toggle("show",on1&&t>0);
+  $("list").innerHTML=order.map(nm=>{const u=unread[nm]||0;return `<div class="row ${on1&&u?"new":""}" data-nm="${esc(nm)}"><span class="av">${esc(nm[0])}</span><span class="nm">${esc(nm)}<small>${esc(last[nm]||"")}</small></span><span class="dot">${u}</span></div>`}).join("");
+  ["1","2","3","4"].forEach(k=>$("c"+k).classList.toggle("off",!$("o"+k).checked));
+  title();
+}
+function title(){
+  clearInterval(flashT);const t=total(),tab=$("gtab");
+  if(!$("o2").checked||!t){$("gtitle").textContent="리비도";tab.classList.remove("flash");return}
+  let s=0;const a="("+t+") 새 1:1 · 리비도";$("gtitle").textContent=a;tab.classList.add("flash");
+  flashT=setInterval(()=>{s=!s;$("gtitle").textContent=s?"💌 "+a:a;tab.classList.toggle("flash",!s)},900);
+}
+function ding(){
+  try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();const t=ac.currentTime;
+    [[880,0],[1320,.09]].forEach(([f,d])=>{const o=ac.createOscillator(),g=ac.createGain();o.type="sine";o.frequency.value=f;g.gain.setValueAtTime(0,t+d);g.gain.linearRampToValueAtTime(.18,t+d+.01);g.gain.exponentialRampToValueAtTime(.001,t+d+.35);o.connect(g).connect(ac.destination);o.start(t+d);o.stop(t+d+.4)})}catch(e){}
+}
+function toast(nm,tx){
+  const el=document.createElement("div");el.className="toast";el.innerHTML=`<span class="av">${esc(nm[0])}</span><div><b>💌 ${esc(nm)}님의 1:1</b><span>${esc(tx.length>24?tx.slice(0,24)+"…":tx)}</span></div>`;
+  el.onclick=()=>{openPM(nm);el.remove()};$("toasts").prepend(el);
+  while($("toasts").children.length>3)$("toasts").lastChild.remove();
+  setTimeout(()=>{el.classList.add("out");setTimeout(()=>el.remove(),300)},4000);
+}
+function openPM(nm){
+  open=nm;unread[nm]=0;$("t1").classList.add("on");$("t2").classList.remove("on");
+  $("list").style.display="none";const m=$("msgs");m.classList.add("show");
+  m.innerHTML=`<div style="font-size:13px;color:#c9b08a;margin-bottom:4px">← ${esc(nm)}</div><div class="bub">${esc(last[nm]||"")}</div>`;
+  m.firstChild.style.cursor="pointer";m.firstChild.onclick=back;render();
+}
+function back(){open=null;$("list").style.display="";$("msgs").classList.remove("show");render()}
+$("send").onclick=()=>{
+  const [nm,tx]=PEOPLE[n++%PEOPLE.length];last[nm]=tx;order=[nm,...order.filter(x=>x!==nm)];
+  if(open===nm){openPM(nm);return}
+  unread[nm]=(unread[nm]||0)+1;
+  if($("o3").checked)ding();
+  if($("o4").checked)toast(nm,tx);
+  render();
+};
+$("list").onclick=e=>{const r=e.target.closest(".row");if(r)openPM(r.dataset.nm)};
+$("t1").onclick=()=>{$("t1").classList.add("on");$("t2").classList.remove("on");if(open)back()};
+$("t2").onclick=()=>{$("t2").classList.add("on");$("t1").classList.remove("on")};
+$("reset").onclick=()=>{unread={};n=0;open=null;order=["세라핀","루시안"];last["세라핀"]="안녕하세요!";last["루시안"]="내일 봐요";$("toasts").innerHTML="";back()};
+["o1","o2","o3","o4"].forEach(k=>$(k).onchange=render);
+render();
+}
+</script></body></html>
