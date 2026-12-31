@@ -21,13 +21,18 @@
     "#t1{position:relative}#cw-mini .pn-b{top:-2px;right:-4px}" +
     ".pmrow .pn-d{flex:none;min-width:18px;height:18px;padding:0 5px;border-radius:9px;background:#e0283e;color:#fff;font:700 11px/18px system-ui,sans-serif;text-align:center;margin-left:6px}" +
     ".pmrow.pn-new>span{font-weight:700;color:#ffe4ea}" +
+    /* pmlist.js 의 두 줄 칸(.pmx): 숫자는 오른쪽 아래(시간 밑), 미리보기 글은 그만큼 짧게 */
+    "#pm-list .pmrow.pmx>span.pn-d{grid-column:3!important;grid-row:2!important;justify-self:end;margin-left:0}#pm-list .pmrow.pmx.pn-new>.pmp{grid-column:2!important;color:#f3b0bc;opacity:1}" +
     "#pn-toasts{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);z-index:2147483000;display:flex;flex-direction:column-reverse;gap:8px;width:min(340px,92vw);pointer-events:none}" +
     ".pn-t{pointer-events:auto;display:flex;gap:10px;align-items:center;background:#2a1520f2;border:1px solid #c9a45c;border-radius:8px;padding:10px 12px;box-shadow:0 6px 18px #000a;cursor:pointer;color:#e7d9c4;font:13px/1.4 system-ui,sans-serif;animation:pnin .35s ease;transition:opacity .3s,transform .3s}" +
     ".pn-t b{display:block;color:#f1d8a8;font-size:13px}.pn-t i{font-style:normal;font-size:18px}" +
     ".pn-t.out{opacity:0;transform:translateY(8px)}" +
     "@keyframes pnin{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}" +
-    "#pn-snd{margin-left:6px;flex:none;width:30px;min-height:30px;padding:0;border:1px solid #4a2e38;border-radius:3px;background:#120a0e;color:#e7d9c4;cursor:pointer;font-size:14px;line-height:1}" +
+    /* (2026-12-31) 운영자 요청: 소리 단추는 탭 옆이 아니라 채팅창 오른쪽 아래 구석 */
+    "#pn-snd{position:absolute;right:34px;bottom:-3px;z-index:4;width:22px;height:22px;padding:0;border:1px solid #6a4a3a;border-radius:50%;background:#1a0b11e6;color:#e7d9c4;cursor:pointer;font-size:11px;line-height:1;box-shadow:0 2px 6px #0008}#pn-snd:hover{border-color:#c9a45c}" +
     "#pn-snd.off{opacity:.55}" +
+    /* (2026-12-31) 운영자 요청: 채팅창 스크롤 막대는 안 보이게 (휠·터치로는 그대로 올리고 내릴 수 있다) */
+    "#log,#pm-list{scrollbar-width:none!important;-ms-overflow-style:none}#log::-webkit-scrollbar,#pm-list::-webkit-scrollbar{display:none!important;width:0!important;height:0!important}" +
     "@media(prefers-reduced-motion:reduce){.pn-b,.pn-t{animation:none}}";
   document.head.appendChild(st);
 
@@ -114,8 +119,9 @@
     var set = function () { var on = soundOn(); b.textContent = on ? "🔔" : "🔕"; b.classList.toggle("off", !on); b.title = on ? "1:1 알림 소리 켜짐 (누르면 끄기)" : "1:1 알림 소리 꺼짐 (누르면 켜기)"; b.setAttribute("aria-label", b.title); };
     b.onclick = function (e) { e.stopPropagation(); try { localStorage.setItem(SKEY, soundOn() ? "0" : "1"); } catch (x) {} set(); if (soundOn()) ding(); };
     set();
-    var tabs = t1.parentNode; tabs.style.display = tabs.style.display || ""; tabs.appendChild(b);
-    if (getComputedStyle(tabs).display === "grid") tabs.style.gridTemplateColumns = "1fr 1fr auto";
+    var chat = document.getElementById("chat") || t1.parentNode;
+    if (getComputedStyle(chat).position === "static") chat.style.position = "relative";
+    chat.appendChild(b);
   }
 
   function check() {
@@ -162,11 +168,20 @@
     check();
     setInterval(function () { var v = viewing(); if (v) markRead(v); }, 2000);
     setInterval(check, 15000);
+    /* (2026-12-31) 운영자 요청: 채팅을 보내면 맨 아래(최근)로 고정 — 보낸 뒤 프로필 그림·말풍선 꾸미기가 늦게 들어와 길이가 늘면 아래가 잘렸다.
+       맨 아래를 보고 있었거나 방금 보냈으면(2.5초) 내용이 바뀔 때마다 맨 아래로. 위로 올려 옛 글을 보는 중이면 건드리지 않는다 */
+    var lg = document.getElementById("log"), atB = true, mutT = 0, stick = 0;
+    if (lg) {
+      var keep = function () { if (Date.now() < stick || atB) lg.scrollTop = lg.scrollHeight; };
+      lg.addEventListener("scroll", function () { if (Date.now() - mutT > 350 && Date.now() > stick) atB = lg.scrollHeight - lg.scrollTop - lg.clientHeight < 40; }, { passive: true });
+      new MutationObserver(function () { mutT = Date.now(); keep(); }).observe(lg, { childList: true, subtree: true });
+      lg.addEventListener("load", function () { mutT = Date.now(); keep(); }, true);
+    }
     /* 내가 1:1 을 보내면 그 대화는 읽은 것 */
     var of = window.fetch;
     window.fetch = function (input) {
       var pr = of.apply(this, arguments);
-      try { var u = typeof input === "string" ? input : input && input.url; if (/_mutate\/game(%3A|:)say/.test(u || "")) pr.then(function () { setTimeout(function () { var v = viewing(); if (v) markRead(v); check(); }, 700); }, function () {}); } catch (e) {}
+      try { var u = typeof input === "string" ? input : input && input.url; if (/_mutate\/game(%3A|:)say/.test(u || "")) { stick = Date.now() + 2500; atB = true; } if (/_mutate\/game(%3A|:)say/.test(u || "")) pr.then(function () { stick = Date.now() + 2500; if (lg) lg.scrollTop = lg.scrollHeight; }, function () {}), pr.then(function () { setTimeout(function () { var v = viewing(); if (v) markRead(v); check(); }, 700); }, function () {}); } catch (e) {}
       return pr;
     };
   })();
