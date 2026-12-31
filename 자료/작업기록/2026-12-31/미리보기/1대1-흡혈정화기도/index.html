@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>리비도 미리보기 · 1:1 흡혈·정화·기도 + 알림 빨간 점</title>
+<style>
+@import url('https://cdn.jsdelivr.net/npm/galmuri@latest/dist/galmuri.css');
+:root{--bg:#0d0a10;--pan:#1a1219;--pan2:#231822;--line:#3b2735;--ink:#eadfcf;--dim:#a8968c;--gold:#d8b46a;--red:#c0344a;--blue:#7fa8d8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.55 'Galmuri11','Nanum Myeongjo',serif;min-height:100vh}
+header{display:flex;align-items:center;gap:14px;padding:14px 20px;border-bottom:1px solid var(--line);background:#120d13;position:relative}
+header h1{margin:0;font:700 17px 'Galmuri11',serif;color:var(--gold);letter-spacing:.5px}
+header p{margin:0;color:var(--dim);font-size:12.5px}
+.bell{margin-left:auto;position:relative;width:40px;height:40px;border:0;background:none;cursor:pointer;font-size:26px;line-height:40px;padding:0}
+.bell.ring{animation:ring 1.4s ease-in-out infinite;transform-origin:50% 10%}
+@keyframes ring{0%,60%,100%{transform:rotate(0)}10%{transform:rotate(14deg)}20%{transform:rotate(-12deg)}30%{transform:rotate(8deg)}40%{transform:rotate(-5deg)}}
+.dot{position:absolute;right:-4px;top:-2px;min-width:18px;height:18px;padding:0 4px;border-radius:9px;background:var(--red);color:#fff;border:1px solid #2a0a10;font:700 11px/16px 'Galmuri11',sans-serif;text-align:center;box-shadow:0 0 0 2px #120d13,0 0 10px #c0344a99}
+.dot.hide{display:none}
+.wrap{display:grid;grid-template-columns:290px 1fr;gap:18px;max-width:1180px;margin:18px auto;padding:0 18px}
+@media(max-width:860px){.wrap{grid-template-columns:1fr}}
+.side{background:var(--pan);border:1px solid var(--line);border-radius:6px;padding:14px}
+.side h2{margin:0 0 8px;font-size:14px;color:var(--gold)}
+.side label{display:block;margin:8px 0 4px;color:var(--dim);font-size:12.5px}
+.seg{display:flex;gap:6px}
+.seg button{flex:1;padding:7px 4px;background:var(--pan2);border:1px solid var(--line);color:var(--ink);font:inherit;font-size:13px;border-radius:4px;cursor:pointer}
+.seg button.on{border-color:var(--gold);color:var(--gold);background:#2d1f22}
+.note{margin-top:14px;padding:10px;border:1px dashed var(--line);border-radius:5px;color:var(--dim);font-size:12.5px}
+.note b{color:var(--ink)}
+.reset{margin-top:12px;width:100%;padding:7px;background:none;border:1px solid var(--line);color:var(--dim);font:inherit;font-size:12.5px;border-radius:4px;cursor:pointer}
+.main{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:1100px){.main{grid-template-columns:1fr}}
+.chat{background:var(--pan);border:1px solid var(--line);border-radius:6px;display:flex;flex-direction:column;height:560px;overflow:hidden}
+.chat .tabs{display:flex;border-bottom:1px solid var(--line);background:#150f15}
+.chat .tabs span{padding:8px 14px;font-size:13px;color:var(--dim)}
+.chat .tabs span.on{color:var(--gold);border-bottom:2px solid var(--gold)}
+.who{display:flex;align-items:center;gap:8px;padding:8px 12px;border-bottom:1px solid var(--line);background:var(--pan2)}
+.who .av{width:30px;height:30px;border-radius:4px;display:grid;place-items:center;font-size:16px;background:#2f2230;border:1px solid var(--line)}
+.who b{font-size:14px}
+.who small{color:var(--dim);font-size:11.5px}
+.acts{margin-left:auto;display:flex;gap:6px}
+.act{padding:5px 10px;border-radius:4px;border:1px solid;cursor:pointer;font:700 12.5px 'Galmuri11',serif;background:#1b1117;white-space:nowrap}
+.act.v{color:#f0a3ad;border-color:#7b2d3a}
+.act.v:hover{background:#3a1520}
+.act.p{color:#cfe0f5;border-color:#3e5a7c}
+.act.p:hover{background:#17263a}
+.act:disabled{opacity:.45;cursor:default;background:#1b1117}
+.log{flex:1;overflow:auto;padding:12px;display:flex;flex-direction:column;gap:8px}
+.m{max-width:78%;display:flex;flex-direction:column}
+.m.me{align-self:flex-end;align-items:flex-end}
+.m .bub{padding:6px 10px;border-radius:8px;background:#2a1d27;border:1px solid var(--line)}
+.m.me .bub{background:#3a2430}
+.m small{color:var(--dim);font-size:11px;margin-top:2px}
+.sys{align-self:center;text-align:center;max-width:92%;padding:7px 12px;border-radius:6px;font-size:12.5px;animation:pop .35s ease-out}
+.sys.v{background:#2b0f17;border:1px solid #6b2433;color:#f3c3c9}
+.sys.p{background:#0f1c2b;border:1px solid #33506f;color:#d3e3f6}
+.sys em{display:block;font-style:normal;color:var(--dim);font-size:11.5px;margin-top:2px}
+@keyframes pop{from{transform:scale(.92);opacity:0}to{transform:none;opacity:1}}
+.inp{display:flex;gap:6px;padding:8px;border-top:1px solid var(--line)}
+.inp input{flex:1;background:#120c12;border:1px solid var(--line);color:var(--ink);padding:7px 9px;font:inherit;border-radius:4px}
+.inp button{padding:0 12px;background:var(--pan2);border:1px solid var(--line);color:var(--ink);font:inherit;border-radius:4px}
+.cap{font-size:12px;color:var(--gold);margin:0 0 6px}
+.pub .log .sys{opacity:1}
+.empty{align-self:center;color:var(--dim);font-size:12.5px;margin-top:30px;text-align:center}
+.panel{position:absolute;right:14px;top:58px;width:340px;background:#1a1219;border:1px solid var(--gold);border-radius:6px;box-shadow:0 10px 30px #000c;z-index:20;display:none}
+.panel.open{display:block}
+.panel .pt{display:flex;flex-wrap:wrap;gap:4px;padding:8px;border-bottom:1px solid var(--line)}
+.panel .pt span{position:relative;padding:4px 9px;border:1px solid var(--line);border-radius:12px;font-size:12px;color:var(--dim);cursor:pointer}
+.panel .pt span.on{color:var(--gold);border-color:var(--gold)}
+.panel .pt span i{position:absolute;right:-3px;top:-3px;width:9px;height:9px;border-radius:50%;background:var(--red);box-shadow:0 0 0 2px #1a1219}
+.panel ul{list-style:none;margin:0;padding:6px 8px;max-height:260px;overflow:auto}
+.panel li{padding:7px 6px;border-bottom:1px solid #2a1e28;font-size:12.5px;position:relative;padding-left:16px}
+.panel li.new::before{content:"";position:absolute;left:3px;top:12px;width:7px;height:7px;border-radius:50%;background:var(--red)}
+.panel li small{display:block;color:var(--dim);font-size:11px}
+.panel .none{padding:16px;text-align:center;color:var(--dim);font-size:12.5px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#2a1d27;border:1px solid var(--gold);padding:8px 14px;border-radius:6px;font-size:13px;opacity:0;transition:opacity .25s;pointer-events:none}
+.toast.show{opacity:1}
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>미리보기 · 1:1 흡혈·정화·기도</h1>
+    <p>아직 실제 게임에는 넣지 않았어요. 버튼을 눌러 보세요. 오른쪽 위 🔔은 당한 사람(카일)의 알림이에요. (이름은 예시예요)</p>
+  </div>
+  <button class="bell" id="bell" title="알림">🔔<span class="dot hide" id="dot">0</span></button>
+  <div class="panel" id="panel">
+    <div class="pt" id="ptabs"></div>
+    <ul id="plist"></ul>
+  </div>
+</header>
+
+<div class="wrap">
+  <aside class="side">
+    <h2>설정해 보기</h2>
+    <label>내 직업</label>
+    <div class="seg" id="myjob"><button data-v="v" class="on">🩸 뱀파이어</button><button data-v="p">✝ 성직자</button></div>
+    <label>1:1 상대 직업</label>
+    <div class="seg" id="tojob"><button data-v="p" class="on">✝ 성직자</button><button data-v="v">🩸 뱀파이어</button></div>
+    <div class="note" id="rule"></div>
+    <div class="note">
+      <b>바뀌는 점</b><br>
+      · 1:1 대화창 위에 상대 직업에 맞는 버튼이 생겨요.<br>
+      · 1:1에서 한 흡혈·정화·기도는 <b>그 1:1 대화에만</b> 표시돼요. 전체 채팅에는 안 떠요. (뱀파이어끼리 흡혈도 1:1에서 하면 1:1에만)<br>
+      · 하루 한 번(같은 사람), 30초 대기 같은 규칙은 지금과 똑같아요.<br>
+      · 오른쪽 위 🔔에 새 알림이 오면 빨간 동그라미 + 숫자, 종이 흔들려요. 알림 창 안에서도 새 것이 있는 분류 칸과 줄에 빨간 점이 붙어요.
+    </div>
+    <button class="reset" id="reset">처음부터 다시</button>
+  </aside>
+
+  <section class="main">
+    <div>
+      <p class="cap">내 화면 (세라)</p>
+      <div class="chat">
+        <div class="tabs"><span>전체</span><span class="on">1:1</span></div>
+        <div class="who"><div class="av" id="toav">✝</div><div><b id="tonm">카일</b><br><small id="tojb">성직자</small></div><div class="acts" id="acts"></div></div>
+        <div class="log" id="mylog"></div>
+        <div class="inp"><input placeholder="1:1 메시지를 입력하세요" id="myin"><button id="mysend">보내기</button></div>
+      </div>
+    </div>
+    <div>
+      <p class="cap">상대 화면 (카일)</p>
+      <div class="chat">
+        <div class="tabs"><span>전체</span><span class="on">1:1</span></div>
+        <div class="who"><div class="av" id="meav">🩸</div><div><b>세라</b><br><small id="mejb">뱀파이어</small></div><div class="acts" id="acts2"></div></div>
+        <div class="log" id="tolog"></div>
+        <div class="inp"><input placeholder="1:1 메시지를 입력하세요" disabled><button disabled>보내기</button></div>
+      </div>
+      <p class="cap" style="margin-top:12px">전체 채팅 (모두가 보는 곳)</p>
+      <div class="chat pub" style="height:150px">
+        <div class="log" id="publog"><div class="m"><div class="bub">밤 산책 가실 분~</div><small>밤까마귀 · 23:02</small></div></div>
+      </div>
+    </div>
+  </section>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+  var MY='v', TO='p', done={}, notes=[], seenTab={}, TABS=[['all','전체'],['act','흡혈·정화'],['cmt','댓글'],['quest','의뢰']];
+  var JN={v:'뱀파이어',p:'성직자'}, IC={v:'🩸',p:'✝'};
+  var $=function(i){return document.getElementById(i)};
+  function now(){var d=new Date();return ('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2)}
+  function toast(t){var e=$('toast');e.textContent=t;e.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(function(){e.classList.remove('show')},2200)}
+  function kind(){ if(MY==='v') return TO==='p'?'suck':'suckv'; return TO==='v'?'purify':'pray'; }
+  var K={
+    suck:{btn:'🩸 흡혈하기',c:'v',me:'🩸 카일님의 피를 마셨어요',meFx:'갈증 −30 · 이성 +30',to:'🩸 세라님이 당신의 피를 마셨어요',toFx:'혈액 −30 · 정신력 −30',rule:'뱀파이어 → 성직자: <b>흡혈하기</b>'},
+    suckv:{btn:'🩸 흡혈하기',c:'v',me:'🩸 같은 뱀파이어 카일님의 피를 마셨어요',meFx:'갈증 −10 · 이성 +10',to:'🩸 세라님이 당신의 피를 마셨어요. 같은 뱀파이어에게 피를 빼앗기다니… 지독히 모욕적이에요.',toFx:'능력치 변화 없음',rule:'뱀파이어 → 뱀파이어: <b>흡혈하기</b><br>지금은 전체 채팅에 「모욕」 글이 올라가지만, 1:1에서 하면 1:1에만 떠요.'},
+    purify:{btn:'✝ 정화하기',c:'p',me:'✝ 카일님을 정화했어요',meFx:'정신력 +30 · 신앙심 +10 · 두려움 −10 · 배덕감 −10',to:'✝ 세라님이 당신을 정화했어요',toFx:'이성 −30 · 갈증 +30',rule:'성직자 → 뱀파이어: <b>정화하기</b>'},
+    pray:{btn:'🙏 함께 기도',c:'p',me:'🙏 카일님과 함께 기도했어요',meFx:'정신력 +10 · 신앙심 +10',to:'🙏 세라님과 함께 기도했어요',toFx:'정신력 +10 · 신앙심 +10',rule:'성직자 → 성직자: <b>함께 기도</b> (두 사람 묶음으로 하루 한 번)'}
+  };
+  function msg(log,me,t){var d=document.createElement('div');d.className='m'+(me?' me':'');d.innerHTML='<div class="bub"></div><small>'+now()+'</small>';d.firstChild.textContent=t;$(log).appendChild(d);$(log).scrollTop=1e9}
+  function sys(log,c,t,fx){var d=document.createElement('div');d.className='sys '+c;d.innerHTML='<span></span><em></em>';d.firstChild.textContent=t;d.lastChild.textContent=fx+' · '+now();$(log).appendChild(d);$(log).scrollTop=1e9}
+  function draw(){
+    var k=kind(),A=K[k];
+    $('toav').textContent=IC[TO];$('tojb').textContent=JN[TO];$('meav').textContent=IC[MY];$('mejb').textContent=JN[MY];
+    var used=done[k];
+    $('acts').innerHTML='<button class="act '+A.c+'" id="doact"'+(used?' disabled':'')+'>'+(used?'오늘은 했어요':A.btn)+'</button>';
+    $('acts2').innerHTML='';
+    $('rule').innerHTML=A.rule+'<br><span style="font-size:11.5px">버튼은 1:1 상대와 직업이 맞을 때만 보여요.</span>';
+    $('doact').onclick=function(){
+      done[k]=1; sys('mylog',A.c,A.me,A.meFx); sys('tolog',A.c,A.to,A.toFx);
+      notes.unshift({tab:'act',t:A.to.replace(/^\S+\s/,'').replace(/\..*$/,''),ic:A.to.split(' ')[0],ts:Date.now(),fresh:1});
+      seenTab.act=0; paintBell(); toast('1:1 대화에만 표시됐어요 · 전체 채팅에는 안 떠요'); draw();
+    };
+  }
+  function unread(){return notes.filter(function(n){return n.fresh}).length}
+  function paintBell(){var n=unread();$('dot').textContent=n>9?'9+':n;$('dot').classList.toggle('hide',!n);$('bell').classList.toggle('ring',n>0);$('bell').title=n?'새 알림 '+n+'개':'알림'}
+  var VIEW='all';
+  function paintPanel(){
+    $('ptabs').innerHTML=TABS.map(function(t){var has=notes.some(function(n){return n.fresh&&(t[0]==='all'||n.tab===t[0])});return '<span data-t="'+t[0]+'" class="'+(VIEW===t[0]?'on':'')+'">'+t[1]+(has?'<i></i>':'')+'</span>'}).join('');
+    var L=notes.filter(function(n){return VIEW==='all'||n.tab===VIEW});
+    $('plist').innerHTML=L.length?L.map(function(n){return '<li class="'+(n.fresh?'new':'')+'">'+n.ic+' '+n.t.replace(/</g,'&lt;')+'<small>방금 · 1:1 대화에서</small></li>'}).join(''):'<div class="none">새 알림이 없어요</div>';
+    Array.prototype.forEach.call($('ptabs').children,function(s){s.onclick=function(){VIEW=s.dataset.t;notes.forEach(function(n){if(VIEW==='all'||n.tab===VIEW)n.fresh=0});paintPanel();paintBell()}});
+  }
+  $('bell').onclick=function(e){e.stopPropagation();var p=$('panel');p.classList.toggle('open');if(p.classList.contains('open')){paintPanel();}else{notes.forEach(function(n){n.fresh=0});paintBell()}};
+  document.addEventListener('click',function(e){if(!$('panel').contains(e.target)&&$('panel').classList.contains('open')){$('panel').classList.remove('open');notes.forEach(function(n){n.fresh=0});paintBell()}});
+  function seg(id,set){Array.prototype.forEach.call($(id).children,function(b){b.onclick=function(){Array.prototype.forEach.call($(id).children,function(x){x.classList.toggle('on',x===b)});set(b.dataset.v);draw()}})}
+  seg('myjob',function(v){MY=v});seg('tojob',function(v){TO=v});
+  $('mysend').onclick=function(){var v=$('myin').value.trim();if(!v)return;msg('mylog',1,v);msg('tolog',0,v);$('myin').value=''};
+  $('myin').onkeydown=function(e){if(e.key==='Enter')$('mysend').click()};
+  function seed(){$('mylog').innerHTML='';$('tolog').innerHTML='';msg('mylog',1,'오늘 밤 성당 앞에서 봐요');msg('tolog',0,'오늘 밤 성당 앞에서 봐요');msg('mylog',0,'좋아요, 조심해서 와요');msg('tolog',1,'좋아요, 조심해서 와요')}
+  $('reset').onclick=function(){done={};notes=[];seed();paintBell();draw()};
+  seed();draw();paintBell();
+})();
+</script>
+</body>
+</html>

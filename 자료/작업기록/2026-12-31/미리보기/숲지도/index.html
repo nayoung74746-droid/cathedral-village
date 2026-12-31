@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>리비도 미리보기 · 숲 탐험 지도 새 도트</title>
+<style>
+@import url('https://cdn.jsdelivr.net/npm/galmuri@latest/dist/galmuri.css');
+body{margin:0;background:#0d0a10;color:#eadfcf;font:14px/1.6 'Galmuri11',serif}
+header{padding:14px 20px;border-bottom:1px solid #3b2735;background:#120d13}
+h1{margin:0;font-size:17px;color:#d8b46a}p{margin:4px 0 0;color:#a8968c;font-size:12.5px}
+.bar{display:flex;gap:8px;justify-content:center;margin:14px 0 8px;flex-wrap:wrap}
+.bar button{padding:7px 16px;background:#231822;border:1px solid #3b2735;color:#eadfcf;font:inherit;border-radius:4px;cursor:pointer}
+.bar button.on{border-color:#d8b46a;color:#d8b46a;background:#2d1f22}
+.wrap{max-width:920px;margin:0 auto 30px;padding:0 10px}
+.hd{background:linear-gradient(#b8301c,#7a160c);color:#ffe08a;text-align:center;font-weight:700;padding:4px;border:3px solid #6a4a2a;border-bottom:0}
+canvas{display:block;width:100%;image-rendering:pixelated;border:3px solid #6a4a2a;box-shadow:0 0 0 2px #000}
+.note{max-width:900px;margin:0 auto 30px;padding:0 14px;color:#a8968c;font-size:12.5px}
+.note b{color:#eadfcf}
+</style></head><body>
+<header><h1>미리보기 · 숲 탐험 지도 새 도트</h1><p>아직 실제 게임에는 넣지 않았어요. 위 단추로 지금 그림과 바꿔 보세요. 동그라미·이름표·화살표는 게임이 그리는 그대로예요.</p></header>
+<div class="bar"><button data-v="new" class="on">새 그림</button><button data-v="old">지금 그림</button><button data-v="bare">새 그림만 (동그라미 없이)</button></div>
+<div class="wrap"><div class="hd">진행 중인 탐험</div><canvas id="cv" width="896" height="704"></canvas></div>
+<div class="note"><b>바뀐 점</b> · 그림 전체를 코드로 새로 찍었어요 (한 칸 = 한 픽셀, 외곽선은 검정 대신 짙은 초록·갈색·자주) · 구역 자리는 그대로 · 길은 가까운 구역끼리 갈래길로 이어져요 (레벨 순서는 지금처럼 점선 화살표) · 위 왼쪽 예배당 묘역은 묘비·십자가·마른 나무, 가운데는 안개 늪과 갈대, 오른쪽 아래는 붉은 숲의 심장, 반딧불 늪엔 반딧불</div>
+<script>
+var Z=[["gate","숲 입구",1],["s1","오솔길",1],["s2","개울가",2],["mire","안개 늪",3],["s3","갈대밭",3],["quarantine","판자 바리케이드",3],["s4","진료소 뒤뜰",4],["s5","쓰러진 고목",4],["s6","가시덤불",5],["chapel","무너진 예배당",6,1],["s7","묘비 언덕",6],["ossuary","해골 벽감 회랑",6],["s8","마른 우물",7],["s9","옛 지하 수로",7],["s10","까마귀 둥지",8],["s11","버려진 사냥막",8],["s12","문양의 제단",9],["catacomb","카타콤 입구",9],["s13","반딧불 늪",10],["heart","숲의 심장",11,1]];
+var FP={gate:[96,636],s1:[200,564],s2:[320,624],mire:[444,524],s3:[332,444],quarantine:[488,392],s4:[196,412],s5:[100,304],s6:[232,248],chapel:[376,200],s7:[256,104],ossuary:[110,150],s8:[424,80],s9:[540,176],s10:[660,88],s11:[792,192],s12:[652,308],catacomb:[700,452],s13:[792,412],heart:[600,572]};
+var MDI=Z.map(function(z){return z[0]}),I={},n=0,V='new';
+['new','old','medals'].forEach(function(k){var i=new Image();i.onload=function(){if(++n===3)paint()};i.src=k+'.png';I[k]=i});
+function paint(){
+ var cv=document.getElementById('cv'),g=cv.getContext('2d');g.imageSmoothingEnabled=false;
+ g.drawImage(I[V==='old'?'old':'new'],0,0,896,704);if(V==='bare')return;
+ g.textAlign='center';g.font="bold 15px 'Galmuri11',serif";
+ [["성문 밖 오솔길",250,694],["안개 늪지",300,330],["예배당 묘역",90,24],["검은 소나무숲",760,24],["숲의 심장",560,694]].forEach(function(a){g.fillStyle='#000c';g.fillText(a[0],a[1]+2,a[2]+2);g.fillStyle='#e8d8b0';g.fillText(a[0],a[1],a[2])});
+ Z.forEach(function(z1,k){if(!k)return;var A0=FP[Z[k-1][0]],B0=FP[z1[0]],dx=B0[0]-A0[0],dy=B0[1]-A0[1],L=Math.hypot(dx,dy),ux=dx/L,uy=dy/L,r0=(Z[k-1][3]?32:27)+8,r1=(z1[3]?32:27)+8,col=k===1?'#ffe08a':'#a8a0b0',x0=A0[0]+ux*r0,y0=A0[1]+uy*r0,x1=B0[0]-ux*r1,y1=B0[1]-uy*r1;
+  g.lineCap='round';g.setLineDash([2,9]);g.lineWidth=7;g.strokeStyle='#120a08';g.beginPath();g.moveTo(x0,y0);g.lineTo(x1,y1);g.stroke();g.lineWidth=4;g.strokeStyle=col;g.stroke();g.setLineDash([]);
+  g.save();g.translate((x0+x1)/2,(y0+y1)/2);g.rotate(Math.atan2(dy,dx));g.fillStyle='#120a08';g.beginPath();g.moveTo(9,0);g.lineTo(-6,-8);g.lineTo(-6,8);g.fill();g.fillStyle=col;g.beginPath();g.moveTo(6,0);g.lineTo(-4,-5);g.lineTo(-4,5);g.fill();g.restore()});
+ Z.forEach(function(z,i){var p=FP[z[0]],x=p[0],y=p[1],r=z[3]?32:27,here=i===0,LK=i>0,ring=here?'#8fe060':'#6a6670';
+  if(here)for(var q=3;q>0;q--){g.fillStyle='rgba(180,255,120,'+(.1*q)+')';g.beginPath();g.arc(x,y,r+4+q*5,0,7);g.fill()}
+  g.save();g.beginPath();g.arc(x,y,r,0,7);g.clip();if(LK)g.filter='grayscale(1) brightness(.9)';g.drawImage(I.medals,MDI.indexOf(z[0])*28,0,28,28,x-r,y-r,r*2,r*2);g.filter='none';if(LK){g.fillStyle='#0008';g.fillRect(x-r,y-r,r*2,r*2)}g.restore();
+  g.lineWidth=6;g.strokeStyle='#120a08';g.beginPath();g.arc(x,y,r+2,0,7);g.stroke();g.lineWidth=3;g.strokeStyle=ring;g.beginPath();g.arc(x,y,r+1,0,7);g.stroke();
+  if(z[3]){g.fillStyle=ring;[[0,-r-6],[0,r+6],[-r-6,0],[r+6,0]].forEach(function(d){g.save();g.translate(x+d[0],y+d[1]);g.rotate(Math.PI/4);g.fillRect(-3,-3,6,6);g.restore()})}
+  if(LK){var lx=x+r-8,ly0=y+r-12,M=["..XXX..",".X...X.",".X...X.","XXXXXXX","XXX.XXX","XXX.XXX","XXXXXXX"];g.fillStyle='#120a08';g.fillRect(lx-2,ly0-2,18,18);g.fillStyle='#c8c2cc';M.forEach(function(row,j){for(var k=0;k<7;k++)if(row[k]==='X')g.fillRect(lx+k*2,ly0+j*2,2,2)})}
+  var lab=(i+1)+'. '+z[1],sub=here?'탐험 중':'Lv.'+z[2];g.font="bold 12px 'Galmuri11',serif";var tw=Math.max(g.measureText(lab).width,g.measureText(sub).width)+18,ly=y+r+7;
+  g.fillStyle='#120a08';g.fillRect(x-tw/2-2,ly-2,tw+4,34);g.fillStyle=LK?'#2c2a30':'#3a5a22';g.fillRect(x-tw/2,ly,tw,30);
+  g.beginPath();g.moveTo(x-tw/2-2,ly-2);g.lineTo(x-tw/2-9,ly+15);g.lineTo(x-tw/2-2,ly+32);g.fillStyle='#120a08';g.fill();g.beginPath();g.moveTo(x+tw/2+2,ly-2);g.lineTo(x+tw/2+9,ly+15);g.lineTo(x+tw/2+2,ly+32);g.fill();
+  g.textAlign='center';g.fillStyle=LK?'#9a949e':'#f3e2bc';g.fillText(lab,x,ly+13);g.font="11px 'Galmuri11',sans-serif";g.fillStyle=here?'#c8ff9a':'#b8b0a8';g.fillText(sub,x,ly+26)});
+}
+document.querySelectorAll('.bar button').forEach(function(b){b.onclick=function(){V=b.dataset.v;document.querySelectorAll('.bar button').forEach(function(x){x.classList.toggle('on',x===b)});paint()}});
+</script></body></html>
