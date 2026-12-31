@@ -6,7 +6,7 @@
    - 종류: 전체 · 물약 · 음식 · 무기 · 의복 · 재료 · 장신구 / [전체 보기] = 큰 거래소 창 (LibidoShop.open("ex"))
    - (2026-12-31 운영자 요청) 자리는 오른쪽 줄 맨 아래 고정 — 아래 끝을 가운데 큰 틀(#main) 아래 끝에 맞춘다. 채팅창을 끌어 옮기거나 접어도 거래소는 움직이지 않는다.
      채팅창(제자리일 때)이 거래소에 닿으면 채팅창 세로만 그만큼 줄인다 (가장 작게 260px). 🔔 소리 단추는 둘 사이
-   - 폰처럼 좁은 화면이면 안 보인다
+   - (2026-12-31) 휴대폰(폭 700px 아래)에서는 한 줄로 쌓인 화면이라 채팅창 바로 밑에 그냥 이어 붙인다 (고정 자리 계산·채팅창 줄이기 없음)
    - 10초마다(창이 보일 때만) 새로 확인. 주소에 ?qx=0 을 붙이면 끈다 */
 (function () {
   "use strict";
@@ -23,7 +23,7 @@
   var css = document.createElement("style");
   css.textContent =
     "#qx{position:absolute;left:0;right:0;margin:0;z-index:6;display:none;flex-direction:column;border:3px solid #3a2a22;outline:1px solid #6a4a3a;outline-offset:-6px;background:#2a0a12;border-radius:4px;box-shadow:0 8px 24px #000a;color:#e7d9c4;font:13px/1.4 system-ui,sans-serif;overflow:hidden}" +
-    "#qx.on{display:flex}#qx *{box-sizing:border-box;min-width:0}" +
+    "#qx.on{display:flex}#qx.qx-mob{position:relative;top:auto!important;left:auto;right:auto;margin:10px 0 0;z-index:1}#qx.qx-mob .it{height:60px}#qx.qx-mob .by{gap:4px}#qx.qx-mob .bb{min-height:28px;min-width:56px}#qx.qx-mob .ft{height:28px;max-width:96px}#qx.qx-mob .mo{min-height:28px}#qx *{box-sizing:border-box;min-width:0}" +
     "#qx .qh{display:flex;align-items:center;gap:5px;padding:5px 8px;height:34px;flex:none;border-bottom:1px solid #4a2a30;background:linear-gradient(#3a1018,#2a0a12)}" +
     "#qx .qh b{font:700 13px 'Nanum Myeongjo',serif;color:#f1d8a8;flex:1;white-space:nowrap}" +
     "#qx .lv{display:flex;align-items:center;gap:4px;font-size:10px;color:#f3a0b4;white-space:nowrap}#qx .lv i{width:6px;height:6px;border-radius:50%;background:#e0283e;box-shadow:0 0 6px #e0283e;animation:qxbl 1.4s infinite}" +
@@ -150,8 +150,18 @@
   function place() {
     var chat = document.getElementById("chat"), main = document.getElementById("main"), b = B();
     var col = chat && chat.parentElement;
-    var ok = chat && main && col && b.token && innerWidth > 720 && main.getClientRects().length;
+    var ok = chat && col && b.token;
     if (!ok) { if (shown) { box.classList.remove("on"); shown = false; } return; }
+    if (innerWidth < 700) {
+      if (box.previousElementSibling !== chat) col.insertBefore(box, chat.nextSibling);
+      if (!box.classList.contains("qx-mob")) { box.classList.add("qx-mob"); box.style.top = ""; LOCK = null; }
+      if (CH !== null) { CH = null; chat.style.removeProperty("height"); chat.style.removeProperty("max-height"); }
+      box.querySelector(".ls").style.height = ROWS * 60 + "px";
+      if (!shown) { box.classList.add("on"); shown = true; if (!X || Date.now() - lastLoad > POLL) load(); else draw(); }
+      return;
+    }
+    if (box.classList.contains("qx-mob")) box.classList.remove("qx-mob");
+    if (!main || !main.getClientRects().length) { if (shown) { box.classList.remove("on"); shown = false; } return; }
     if (box.parentNode !== col) { col.appendChild(box); if (getComputedStyle(col).position === "static") col.style.position = "relative"; }
     box.querySelector(".ls").style.height = ROWS * ROW_H + "px";
     /* (2026-12-31) 운영자 요청: 아래 끝 = 왼쪽 「접속중인 멤버」 칸(#members) 아래 끝 (없으면 가운데 큰 틀) */
