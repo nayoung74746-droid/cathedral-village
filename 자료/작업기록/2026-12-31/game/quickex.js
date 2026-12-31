@@ -154,8 +154,9 @@
     if (box.parentNode !== col) { col.appendChild(box); if (getComputedStyle(col).position === "static") col.style.position = "relative"; }
     box.querySelector(".ls").style.height = ROWS * ROW_H + "px";
     /* (2026-12-31) 운영자 요청: 아래 끝 = 왼쪽 「접속중인 멤버」 칸(#members) 아래 끝 (없으면 가운데 큰 틀) */
-    var mem = document.getElementById("members"), mr = mem && mem.getClientRects().length ? mem.getBoundingClientRect() : null;
-    var cr = col.getBoundingClientRect(), mb = mr && mr.height ? mr.bottom : main.getBoundingClientRect().bottom;
+    /* (2026-12-31) 왜쪽 「의뢰 진행」을 접으면 멤버 칸이 올라가도 거래소는 그대로 — 멤버 칸을 따라가지 않고,
+       가운데 큰 틀 아래 끝에서 멤버 칸 자리(펼친 때)만큼 위 = 틀 아래 장식 줄 (19px) */
+    var cr = col.getBoundingClientRect(), mb = main.getBoundingClientRect().bottom - 19;
     var top = Math.round(mb - cr.top - HQX);
     if (box.style.top !== top + "px") box.style.top = top + "px";
     fitChat(chat, cr.top + top);
