@@ -9,7 +9,7 @@
 |---|---|---|
 | 메뉴 열 때 깜빡임 없애기 (불러온 내용 3분 기억) | `game/fastq.js` | 주소 뒤 `?fq=0` |
 | [전체 비우기]는 전체 채팅만 지움 (1:1 그대로) | `game/postfix.js` | |
-| 1:1 메시지 수정 (마우스 올리면 「수정」, 우클릭 [수정·복사], 「(수정됨)」) | `game/pmedit.js` · `_naru/mutations/pmedit.js` · `_naru/queries/pmedit.js` | `?pe=0` |
+| 1:1 메시지 수정 (2026-12-31 고침: 고친 뒤 바로 보낸 새 메시지가 윗 메시지 글로 보이던 것) (마우스 올리면 「수정」, 우클릭 [수정·복사], 「(수정됨)」) | `game/pmedit.js` · `_naru/mutations/pmedit.js` · `_naru/queries/pmedit.js` | `?pe=0` |
 | 1:1 수정 안내 카드 (계정당 한 번) | `game/plus.js` (pmedit) · 표 `pm_tip` | |
 | 뱀파이어끼리 흡혈도 🔔 알림에 뜸 | `_naru/queries/notice.js` | |
 | 🔔 [전체] 칸에서 봐도 「확인함」 | `game/bell.js` | |
@@ -30,8 +30,8 @@
 
 ## 다음에 이어서 할 때 알아 둘 것
 
-- 스크립트 캐시 번호: `game/avatar.js` 의 `V = "c47"` — game/*.js 를 고치면 하나 올리기
-- 다음 마이그레이션 번호: **0162** (`_naru/migrations/`)
+- 스크립트 캐시 번호: `game/avatar.js` 의 `V = "c48"` — game/*.js 를 고치면 하나 올리기
+- 다음 마이그레이션 번호: **0164** (`_naru/migrations/`)
 - 시험은 임시 계정(초대코드 마이그레이션 → register → join)으로 하고, 끝나면 삭제 마이그레이션으로 지우기
 - 출처 확인 남은 것:
   - 마이룸 넥서스 가구 모드(PlatinumCats 등)는 2026-11-26 그림 교체 뒤 안 쓰는 것 같음 → 다시 넣은 적 없으면 출처에서 빼도 됨

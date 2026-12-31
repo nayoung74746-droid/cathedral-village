@@ -35,20 +35,24 @@
   /* 서버의 메시지 번호를 화면 말풍선에 붙인다 (뒤에서부터 맞춘다 — 둘 다 최근 100개) */
   function load(force) {
     var p = peer(); if (!p || busy) return Promise.resolve();
-    if (!force && ST.peer === p && Date.now() - ST.t < 4000) { apply(); return Promise.resolve(); }
+    /* (2026-12-31) 새 말풍선이 생기면(말풍선 수·마지막 글이 바뀜) 기억한 번호를 버리고 다시 묻는다 — 예전에는 4초 안에 보낸 새 메시지가 윗 메시지 번호·고친 글로 바뀌었다 */
+    if (!force && ST.peer === p && Date.now() - ST.t < 4000 && ST.sig === sig()) { apply(); return Promise.resolve(); }
     var b = B(); if (!b.naru) return Promise.resolve();
     busy = true;
     return b.naru.query("pmedit:state", { token: b.token, to: p }).then(function (rows) {
       busy = false; if (peer() !== p) return;
-      ST = { peer: p, rows: (rows || []).slice().reverse(), t: Date.now() }; apply();
+      ST = { peer: p, rows: (rows || []).slice().reverse(), t: Date.now(), sig: sig() }; apply();
     }, function () { busy = false; });
   }
+  function sig() { var ms = msgs(), l = ms[ms.length - 1], bb = l && $(".pmbub", l); return ms.length + "|" + (bb ? bb.textContent : ""); }
   function apply() {
     var rows = ST.rows; if (!rows || ST.peer !== peer()) return;
     var ms = msgs(), me = String((B().player || {}).member || ""), n = Math.min(ms.length, rows.length);
     for (var i = 1; i <= n; i++) {
       var m = ms[ms.length - i], r = rows[rows.length - i];
       if ((String(r.a) === me) !== m.classList.contains("mine")) break;   /* 순서가 어긋나면 멈춘다 (다음에 다시) */
+      var bb0 = $(".pmbub", m);
+      if (!r.e && r.t != null && bb0 && m !== editing && bb0.textContent.trim() !== String(r.t).trim()) { ST.t = 0; break; }   /* 글이 다르면 어긋난 것 — 번호를 붙이지 않고 다음에 다시 */
       m.setAttribute("data-pe-id", r.id);
       if (r.e && m !== editing) {
         var bub = $(".pmbub", m), tm = $(".pmtm", m);
