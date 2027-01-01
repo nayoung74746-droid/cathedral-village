@@ -101,7 +101,9 @@
     "html.lr-fit body .room-shell.lroom-on{position:absolute!important;inset:0!important;max-width:none!important;width:auto!important;height:auto!important;margin:0!important;transform:none!important;box-sizing:border-box!important;min-height:0!important;overflow:auto;scrollbar-width:thin;display:flex;flex-direction:column}" +
     "body .room-shell.lroom-on{display:flex;flex-direction:column}body .room-shell.lroom-on .room-actions{order:-1;margin:0 0 8px;justify-content:flex-start}" +
     "body .room-shell.lroom-on>.lroom{flex:1 1 auto;min-height:0}" +
-    "html.lr-fit .lr-cv{margin:0 auto}";
+    "html.lr-fit .lr-cv{margin:0 auto}" +
+    /* (2027-01-02) 운영자 요청: 광장 운영진 줄(광장 편집·NPC 부르기…)을 「← 지도로」 줄로 올려 한 줄 아끼기 → 지도·말하기 칸·대화 기록이 그만큼 위로 (넓은 화면만) */
+    "@media(min-width:900px){.room-shell[data-pz] .pz-top:not([hidden]){margin-top:-46px;margin-left:130px;min-height:38px;position:relative;z-index:3}}";
   document.head.appendChild(css);
 
   /* ---------- 방 창 꽉 채우기: 방 창 = 가운데 칸 크기, 그림 = 남는 자리에 맞춰 (가로세로 비율 그대로) ---------- */
@@ -123,6 +125,7 @@
     });
     /* 방 꾸미기 상자가 열려 있으면 그 아래로 스크롤해서 보게 둔다 */
     /* (2026-12-23) 페이지 맨 위 기준(문서 좌표)으로 잰다 — 화면 좌표로 재면 휠로 스크롤할 때마다 크기가 바뀌었다 */
+    if (innerWidth >= 900 && sh.matches("[data-pz]") && sh.querySelector(".pz-top:not([hidden])")) below += 46;   /* 위로 올린 운영진 줄만큼 지도는 그대로 두고 아래 칸이 올라오게 */
     bottom = Math.min(bottom, window.innerHeight - 24); /* 화면(배율 100%)에 지도와 그 아래 채팅 칸이 스크롤 없이 함께 보이게 */
     var top = el.getBoundingClientRect().top + sy, availH = bottom - top - below - 4, availW = parent.clientWidth;
     var w = Math.max(240, Math.min(availW, availH * ratio));
