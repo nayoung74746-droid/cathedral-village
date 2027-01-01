@@ -42,11 +42,11 @@ h3{margin:0 0 8px;font:700 15px Cinzel,"Nanum Myeongjo",serif;letter-spacing:.08
 #menu .mbtn[data-m="의뢰소"] .ico{width:22px;height:22px;background:url("/assets/pixel-atlas-486686-quest-question-marker.png") center/contain no-repeat!important;background-color:transparent!important;border:0!important;box-shadow:none!important;border-radius:0!important}
 #menu .mbtn[data-m="우편함"] .ico{width:22px;height:22px;background:url("/assets/pixel-atlas-319181-folded-letter.png") center/contain no-repeat!important;background-color:transparent!important;border:0!important;box-shadow:none!important;border-radius:0!important}
 #gold{display:flex;align-items:center;justify-content:flex-end;gap:8px;font-size:15px;color:#d9b86a;padding:3px 12px}#gold .ico{width:20px;height:20px}
-#members{flex:1;min-height:260px;overflow:auto}
+#members{flex:1;min-height:260px;overflow:auto;display:flex;flex-direction:column}   /* (2027-01-02) 목록이 상자 높이를 꽉 채우게 (상자는 긴데 목록만 짧게 스크롤되던 것) */
 .mi{display:flex;align-items:center;gap:8px;padding:6px 2px;border-bottom:1px solid #1d1520}
 .av{width:32px;height:32px;border-radius:50%;background:#2a1d33 center/cover;border:1px solid var(--gold);display:grid;place-items:center;font-size:13px;color:var(--gold);flex:none;image-rendering:pixelated}
 .dot{width:7px;height:7px;border-radius:50%;background:#3fae6a;margin-left:auto;box-shadow:0 0 6px #3fae6a}.dot.idle{background:#e0b83a;box-shadow:0 0 6px #e0b83a}
-#mlist{max-height:290px;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#4a2a3a #120c16}
+#mlist{flex:1 1 0;min-height:150px;max-height:none;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#4a2a3a #120c16}
 .msb{float:right;margin:0;padding:2px 9px;font-size:11px;border:1px solid #5a3a4a;background:#1a1220;color:#d8c0c8;border-radius:10px;cursor:pointer}.msb:hover{background:#2a1a2e}
 #msearch{position:relative;padding:2px 0 8px}.mqi{position:absolute;left:9px;top:9px;font-size:11px;opacity:.7;pointer-events:none}
 #mq{width:100%;box-sizing:border-box;padding:7px 10px 7px 28px;background:#0e0a12;border:1px solid #4a2a3a;border-radius:16px;color:#eee;font-size:12px;outline:none}#mq:focus{border-color:#8a4a62}#mq::placeholder{color:#7a6a70}
@@ -337,6 +337,8 @@ h3{margin:0 0 8px;font:700 15px Cinzel,"Nanum Myeongjo",serif;letter-spacing:.08
 #avatarEditor{max-height:340px;overflow:auto}#avatarEditor[hidden]{display:none}
 .pv img{width:100%;height:100%;object-fit:contain;image-rendering:pixelated}
 .av img{display:block}
+/* (2027-01-02) 동그라미 프로필은 그림이 동그라미를 꽉 채우게 (네모가 동그라미 위에 겹쳐 보이던 것) */
+.av{overflow:hidden}.av img{width:100%!important;height:100%!important;object-fit:cover!important;object-position:50% 25%!important;border-radius:50%}
 @media(max-width:560px){.avatar-editor{grid-template-columns:1fr}.avatar-editor-preview img{height:110px}.avatar-editor-fields{grid-template-columns:1fr 1fr}}
 
 

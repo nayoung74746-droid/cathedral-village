@@ -51,7 +51,7 @@
   css.textContent = ".ch-scene{display:grid;gap:8px;align-content:start}" +
     ".ch-stage{position:relative;margin:0 auto;width:100%;max-width:843px}.ch-cv{display:block;width:100%;height:auto;image-rendering:pixelated;touch-action:none;background:#000;border-radius:3px}" +
     ".ch-ov{position:absolute;inset:0;pointer-events:none;overflow:hidden}" +
-    ".ch-name{position:absolute;transform:translate(-50%,0);font:9px/1.2 " + DOT + ";padding:0 3px 1px;background:rgba(12,5,9,.66);border-radius:3px;z-index:4;color:#fbebcf;text-shadow:0 1px 0 #000,1px 0 0 #000,-1px 0 0 #000,0 -1px 0 #000;white-space:nowrap;pointer-events:none}" +
+    "/* (2027-01-02) 갈무리11 은 11px 글꼴 — 9px 로 줄이면 한글이 깨져 보였다 */.ch-name{position:absolute;transform:translate(-50%,0);font:11px/1.15 " + DOT + ";-webkit-font-smoothing:none;padding:0 3px 1px;background:rgba(12,5,9,.66);border-radius:3px;z-index:4;color:#fbebcf;text-shadow:0 1px 0 #000,1px 0 0 #000,-1px 0 0 #000,0 -1px 0 #000;white-space:nowrap;pointer-events:none}" +
     ".ch-name.me{box-shadow:0 0 0 1px rgba(255,226,160,.45)}.ch-name.v{color:#ff9aa8}.ch-name.p{color:#ffe2a0}" +
     ".ch-bub{position:absolute;transform:translate(-50%,-100%);max-width:min(46%,220px);padding:4px 8px;background:#fbebcf;color:#2a1418;border:2px solid #2a1418;box-shadow:0 2px 0 #00000088;font:12px/1.4 " + DOT + ";word-break:keep-all;overflow-wrap:anywhere;text-align:center;transition:opacity .8s ease;pointer-events:none;z-index:2}" +
     ".ch-bub::after{content:'';position:absolute;left:50%;bottom:-7px;margin-left:-4px;border:4px solid transparent;border-top:5px solid #2a1418}.ch-bub.out{opacity:0}" +

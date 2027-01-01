@@ -10,7 +10,7 @@
   "use strict";
   /* (2026-12-15) 머리 위 닉네임을 더 잘 보이게 (성당·카타콤·광장·주점가·마이룸 공통) */
   (function () { if (document.getElementById("meet-name-css")) return; var s = document.createElement("style"); s.id = "meet-name-css";
-    s.textContent = ".ch-name{font-size:9px!important;line-height:1.2!important;padding:0 3px 1px;background:rgba(12,5,9,.66);border-radius:3px;z-index:4}.ch-name.ft{transform:translate(-50%,0)!important}.ch-name.me{box-shadow:0 0 0 1px rgba(255,226,160,.45)}" +
+    s.textContent = ".ch-name{font-size:11px!important;line-height:1.15!important;padding:0 3px 1px;-webkit-font-smoothing:none;background:rgba(12,5,9,.66);border-radius:3px;z-index:4}.ch-name.ft{transform:translate(-50%,0)!important}.ch-name.me{box-shadow:0 0 0 1px rgba(255,226,160,.45)}" +
     ".ch-chn{position:absolute;top:4px;left:4px;z-index:6;display:flex;gap:3px;align-items:center;pointer-events:auto;font:11px/1.2 sans-serif}.ch-chn button{font:inherit;color:#efe3d6;background:rgba(20,10,16,.82);border:1px solid #6a4a52;border-radius:3px;padding:3px 8px;cursor:pointer}.ch-chn button:hover{border-color:#d6b36a}.ch-chn button.on{border-color:#d6b36a;color:#ffe2a0;background:rgba(58,18,32,.92)}.ch-chn span{color:#d9cbb8;background:rgba(12,5,9,.66);border-radius:3px;padding:3px 6px}";
     document.head.appendChild(s); })();
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
