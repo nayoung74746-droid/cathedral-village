@@ -140,6 +140,7 @@
   window.__relTier = relTier;
 
   /* ---------- 사진 고르기 (작게 줄인 data 주소) ---------- */
+  var PHOTO_MAX = 56000;
   function readImg(f, maxSide, maxLen) {
     return new Promise(function (ok, no) {
       if (!/^image\//.test(f.type)) return no(new Error("그림 파일(PNG·JPG·WEBP)만 쓸 수 있어요."));
@@ -148,14 +149,16 @@
       r.onload = function () {
         var im = new Image(); im.onerror = function () { no(new Error("그림을 열지 못했어요.")); };
         im.onload = function () {
-          var sizes = [maxSide, Math.round(maxSide * .8), Math.round(maxSide * .65), Math.round(maxSide * .5)];
+          /* (2027-01-02) 나루가 한 번에 받는 요청이 64KB 까지라 사진은 PHOTO_MAX 안으로 — 더 작게·더 낮은 화질까지 줄이고, webp 를 못 만드는 브라우저(사파리)는 jpeg 로 */
+          var sizes = [maxSide, Math.round(maxSide * .8), Math.round(maxSide * .65), Math.round(maxSide * .5), Math.round(maxSide * .38), Math.round(maxSide * .28)];
           for (var i = 0; i < sizes.length; i++) {
             var w = im.naturalWidth, h = im.naturalHeight, s = Math.min(1, sizes[i] / Math.max(w, h)), c = document.createElement("canvas");
             c.width = Math.max(1, Math.round(w * s)); c.height = Math.max(1, Math.round(h * s));
             var g = c.getContext("2d"); g.imageSmoothingEnabled = s < 1 && Math.max(w, h) > 128; g.drawImage(im, 0, 0, c.width, c.height);
             var out = c.toDataURL("image/png"); if (out.length <= maxLen) return ok(out);
             var wb = c.toDataURL("image/webp", .9); if (wb.indexOf("data:image/webp") === 0 && wb.length <= maxLen) return ok(wb);
-            wb = c.toDataURL("image/webp", .78); if (wb.indexOf("data:image/webp") === 0 && wb.length <= maxLen) return ok(wb);
+            var qs = [.78, .62, .48], ty = ["image/webp", "image/jpeg"];
+            for (var t = 0; t < ty.length; t++) for (var q = 0; q < qs.length; q++) { wb = c.toDataURL(ty[t], qs[q]); if (wb.indexOf("data:" + ty[t]) === 0 && wb.length <= maxLen) return ok(wb); }
           }
           no(new Error("그림이 너무 커서 줄여도 저장할 수 없어요. 더 작은 그림을 골라 주세요."));
         };
@@ -442,7 +445,9 @@
       if (t.hasAttribute("data-save")) {
         if (st.tpl === "image" && !st.photo) { $("[data-msg]").textContent = "프로필 그림을 먼저 골라 주세요."; return; }
         t.disabled = true; $("[data-msg]").textContent = "저장하는 중…";
-        b.naru.mutate("rel:saveProfile", { token: b.token, tpl: st.tpl, data: st.data, photo: st.photo }).then(function () {
+        /* (2027-01-02) 예전에 저장한 큰 사진(64KB 넘음)이면 저장할 때 다시 줄인다 — 안 그러면 글만 고쳐도 요청이 거절됐다 */
+        (st.photo && st.photo.length > PHOTO_MAX ? fetch(st.photo).then(function (r) { return r.blob(); }).then(function (bl) { return readImg(bl, st.tpl === "image" ? 900 : 360, PHOTO_MAX); }).then(function (u) { st.photo = u; }) : Promise.resolve())
+        .then(function () { return b.naru.mutate("rel:saveProfile", { token: b.token, tpl: st.tpl, data: st.data, photo: st.photo }); }).then(function () {
           w.close(); toast("프로필을 등록했어요. 다른 사람에게 이 모습으로 보여요."); if (document.querySelector("#panel.rel-panel")) render();
         }).catch(function (x) { t.disabled = false; $("[data-msg]").textContent = "⚠ " + (x && x.message || "저장하지 못했어요."); });
       }
@@ -450,7 +455,7 @@
     $("[data-file]").addEventListener("change", function (e) {
       var f = e.target.files[0]; e.target.value = ""; if (!f) return; $("[data-msg]").textContent = "그림을 줄이는 중…";
       var img = st.tpl === "image";
-      readImg(f, img ? 900 : 360, img ? 390000 : 88000).then(function (u) { st.photo = u; $("[data-msg]").textContent = ""; pv(); }).catch(function (x) { $("[data-msg]").textContent = "⚠ " + x.message; });
+      readImg(f, img ? 900 : 360, PHOTO_MAX).then(function (u) { st.photo = u; $("[data-msg]").textContent = ""; pv(); }).catch(function (x) { $("[data-msg]").textContent = "⚠ " + x.message; });
     });
     pv();
   }
@@ -556,7 +561,7 @@
         var f = e.target.files[0]; e.target.value = ""; if (!f) return; $("[data-msg]").textContent = "그림 올리는 중…";
         naru().then(function (nn) { return nn.auth.session(); }).then(function (S) {
           if (S && S.media && S.media.upload) return S.media.upload(f).then(function (r) { return r.url; });
-          return readImg(f, 360, 88000);
+          return readImg(f, 360, PHOTO_MAX);
         }).then(function (u) { n.img = u; $("[data-msg]").textContent = ""; lst(); pv(); }).catch(function (x) { $("[data-msg]").textContent = "⚠ " + (x && x.message || "올리지 못했어요."); });
       };
       pv();
