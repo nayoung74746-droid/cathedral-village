@@ -412,7 +412,7 @@
     window.fetch = function (input) {
       var pr = of.apply(this, arguments);
       try { var u = typeof input === "string" ? input : input && input.url;
-        if (/\/_mutate\/game(%3A|:)act\b/.test(u || "")) pr.then(function (r) { if (r && r.ok) setTimeout(function () { try { pull(); } catch (e) {} }, 500); }, function () {}); } catch (e) {}
+        if (/\/_mutate\/game(%3A|:)(act|move)\b/.test(u || ""))   /* (2027-01-01) move: 지도에서 숲·무덤가로 옮겨도 「○○에 있음」이 바로 바뀌게 */ pr.then(function (r) { if (r && r.ok) setTimeout(function () { try { pull(); } catch (e) {} }, 500); }, function () {}); } catch (e) {}
       return pr;
     };
   })();
