@@ -271,7 +271,9 @@
   }
   function draw(panel) {
     var me = CH.me, pr = me.profile, pic = (pr && pr.tpl !== "image" && pr.photo) || avUrl(me.avatar);
-    var lov = CH.people.filter(function (p) { return p.status === "lover"; }), rest = CH.people.filter(function (p) { return p.status !== "lover"; });
+    /* (2027-01-02) 모욕을 준 이 (나를 10번 넘게 흡혈한 뱀파이어 · queries/rel.js insult) — 연인이 아니면 이 묶음에만 */
+    var ins = CH.people.filter(function (p) { return p.insult && p.status !== "lover"; });
+    var lov = CH.people.filter(function (p) { return p.status === "lover"; }), rest = CH.people.filter(function (p) { return p.status !== "lover" && !p.insult; });
     var kn = rest.filter(function (p) { return p.status !== "chat" && !relTier(p.pct); }), tk = rest.filter(function (p) { return p.status === "chat" && !relTier(p.pct); });
     /* 하트로 오른 관계(친한·편한·특별한 사이): 친구든 1:1 대화만 한 사이든 하트 %로 묶는다 */
     var up = TIERS.map(function (t) { return { name: t[1], list: rest.filter(function (p) { return relTier(p.pct) === t[1]; }) }; });
@@ -290,6 +292,7 @@
       "<div class='rl-grp love' data-g><b>연인</b><div class='rl-row'>" + (lov.length ? lov.map(card).join("") : "<div class='rl-empty'>아직 없어요</div>") + "</div></div>" +
       up.map(function (g) { return g.list.length ? "<div class='rl-grp tier' data-g><b>" + g.name + "</b><div class='rl-row'>" + g.list.map(card).join("") + "</div></div>" : ""; }).join("") +
       "<div class='rl-grp know' data-g><b>아는 사이</b><div class='rl-row'>" + (kn.length ? kn.map(card).join("") : "<div class='rl-empty'>아직 없어요<br>다른 사람 프로필에서 [친구 신청]을 해 보세요</div>") + "</div></div></div>" +
+      (ins.length ? "<div class='rl-grp insult' style='margin-left:9%;margin-right:9%'><b style='color:#ff6b7f'>🩸 모욕을 준</b><div class='rl-row'>" + ins.map(card).join("") + "</div></div>" : "") +
       "<div class='rl-grp chat' style='margin-left:9%;margin-right:9%'><b>대화한 사이</b><div class='rl-row'>" + (tk.length ? tk.map(card).join("") : "<div class='rl-empty'>아직 없어요<br>1:1 대화를 하면 여기에 올라와요</div>") + "</div></div>" +
       "<div class='rl-legend'><span>♡ 대화를 많이 나누면 자연스레 하트가 차올라요</span><span>서로의 글에 마음을 남기는 것도 좋아요</span><span>가끔은 작은 선물이 거리를 좁혀 줘요</span><span>하트가 차오를수록 사이도 깊어져요…</span></div></div>";
     wires(panel);
@@ -320,7 +323,7 @@
       var acts = "";
       if (p.self) acts = "<button type='button' class='b gold' data-edit>✎ 내 프로필 수정</button>";
       else {
-        var rel = p.rel === "lover" ? "<span class='rl-tag'>" + dh(1) + " 연인</span>" : p.rel ? "<span class='rl-tag k'>" + (relTier(h) || "아는 사이") + "</span>" : relTier(h) ? "<span class='rl-tag k'>" + relTier(h) + "</span>" : "";
+        var rel = (p.insult ? "<span class='rl-tag' style='background:#4a0d18;border-color:#ff6b7f;color:#ffb3bd'>🩸 모욕을 준</span>" : "") + (p.rel === "lover" ? "<span class='rl-tag'>" + dh(1) + " 연인</span>" : p.rel ? "<span class='rl-tag k'>" + (relTier(h) || "아는 사이") + "</span>" : relTier(h) ? "<span class='rl-tag k'>" + relTier(h) + "</span>" : "");
         var gotF = (p.got || []).filter(function (x) { return x.kind === "friend"; })[0], gotL = (p.got || []).filter(function (x) { return x.kind === "lover"; })[0];
         acts = rel;
         if (!p.rel) acts += gotF ? "<button type='button' class='b go' data-ans='" + gotF.id + "'>🤝 친구 신청 수락</button>" : (p.sent || []).indexOf("friend") >= 0 ? "<button type='button' class='b' disabled>친구 신청 보냄</button>" : "<button type='button' class='b go' data-req='friend'>🤝 친구 신청하기</button>";
