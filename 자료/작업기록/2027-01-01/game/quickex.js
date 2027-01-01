@@ -156,6 +156,7 @@
     CH = h;
     if (h !== null) { chat.style.setProperty("height", h + "px", "important"); chat.style.setProperty("max-height", h + "px", "important"); }
   }
+  var CLOCK = null;
   function place() {
     var chat = document.getElementById("chat"), main = document.getElementById("main"), b = B();
     var col = chat && chat.parentElement;
@@ -184,6 +185,10 @@
        이제 「의뢰 진행」을 펼쳤을 때는 늘 지금 줄에 맞추고, 접었을 때만 펼친 때의 자리보다 위로 안 올라간다 */
     var folded = false; try { folded = localStorage.getItem("libido_todo_open") === "0"; } catch (e) {}
     if (!folded || LOCK === null) LOCK = want; else if (want > LOCK) LOCK = want;
+    /* (2027-01-02) 운영자 요청: 게시판에서 댓글을 펼치면 가운데 틀이 길어져 거래소가 아래로 내려가던 것 —
+       댓글이 하나라도 펼쳐져 있으면 펼치기 전 자리(CLOCK)에 그대로 둔다. 모두 접으면 다시 지금 줄에 맞춘다 */
+    var openC = false; try { openC = [].some.call(document.querySelectorAll("#main .ctoggle"), function (x) { return /접기/.test(x.textContent); }); } catch (e) {}
+    if (openC && CLOCK !== null) LOCK = Math.min(LOCK, CLOCK); else CLOCK = LOCK;
     mb = cr.top + LOCK + HQX;
     var top = Math.round(mb - cr.top - HQX);
     if (box.style.top !== top + "px") box.style.top = top + "px";
