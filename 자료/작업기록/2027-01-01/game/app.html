@@ -1,0 +1,1721 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Nanum+Myeongjo:wght@400;700&display=swap" rel="stylesheet"><title>리비도</title>
+<style>
+/* HeirofLightRegular · 본문 가독성 우선 */
+@font-face{font-family:"HeirofLight";src:url("/assets/HeirofLightRegular.ttf") format("truetype");font-style:normal;font-weight:400 700;font-display:swap}
+@font-face{font-family:"HeirofLightBold";src:url("/assets/HeirofLightBold.ttf") format("truetype");font-weight:700;font-display:swap}
+html,body,body *{font-family:"HeirofLight",sans-serif!important}
+h1,h2,h3,h4,.map-heading,.quest-board-head{font-family:"HeirofLightBold","HeirofLight",sans-serif!important}
+body{font-size:15px;line-height:1.55}
+small,.small,.dim{font-size:13px}
+
+:root{--bg:#07060c;--line:#4a2630;--gold:#a8823c;--blood:#8c1d2c;--ink:#d9d0c4;--dim:#8a7f8f;color-scheme:dark;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+html,body{margin:0;background:radial-gradient(ellipse at 50% -10%,#2a0f1a 0,transparent 55%),var(--bg) fixed;color:var(--ink);font-family:"Nanum Myeongjo","Batang","Noto Serif KR",serif;font-size:14px}
+h3{margin:0 0 8px;font:700 15px Cinzel,"Nanum Myeongjo",serif;letter-spacing:.08em;color:var(--gold);border-bottom:1px solid var(--line);padding-bottom:6px}
+.wrap{max-width:1500px;margin:0 auto;padding:12px;display:grid;grid-template-columns:320px minmax(0,1fr) 280px;gap:12px}
+.col{display:flex;flex-direction:column;gap:10px;min-width:0}
+.box{background:linear-gradient(#150f1c,#0d0a12);border:1px solid var(--line);box-shadow:inset 0 0 0 3px #0a0710,inset 0 0 0 4px #3a2a2e,0 0 14px rgba(120,20,40,.2);padding:12px;position:relative}
+#date{height:56px;background:#150f1c center/100% 100% no-repeat;border:2px solid var(--gold);box-shadow:inset 0 0 0 3px #0a0710,inset 0 0 0 4px #5a4220;color:#d9b86a;display:flex;align-items:center;justify-content:center;font:700 28px Cinzel,serif}
+#date small{font-size:12px;margin-left:6px;align-self:flex-end;margin-bottom:10px;color:var(--gold)}
+.pst{display:grid;grid-template-columns:110px 1fr;gap:8px}.pcol{grid-row:1;grid-column:1;min-width:0}#status{grid-row:1;grid-column:2}#common{grid-row:2;grid-column:1/3;padding:6px 8px}#gold{grid-row:3;grid-column:1/3}.pcap{text-align:center;font-size:12px;padding-top:5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--ink)}
+#profile{aspect-ratio:1;padding:0;cursor:pointer;display:grid;place-items:center;text-align:center;color:var(--dim);background-size:cover;background-position:center;overflow:hidden}
+#status{padding:8px}
+.job{font:700 13px "Nanum Myeongjo",serif;color:#e6c9a0;margin-bottom:4px;display:flex;align-items:center;gap:6px}
+.brow{display:flex;align-items:center;gap:5px}.brow .bar{flex:1}
+.bar{height:28px;background:#07050b;border:1px solid var(--line);margin:6px 0;position:relative;overflow:hidden}
+.bar i{position:absolute;inset:0 auto 0 0;display:block}
+.bar span{position:relative;float:right;padding-right:6px;font-size:13px;line-height:26px}
+.bar b{position:relative;padding-left:6px;font-size:13px;line-height:26px;font-weight:400}
+.chips{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;font-size:11px;color:var(--dim)}.chip{display:flex;flex-direction:column;align-items:center;gap:3px;text-align:center}.chips em{font-style:normal;color:var(--ink);font-size:15px}
+.ico{width:28px;height:28px;background:#2a1d33 center/cover;border:1px solid #3a2a2e;image-rendering:pixelated;display:inline-block;flex:none}
+.ico.sm{width:26px;height:26px}.ico.xs{width:14px;height:14px;vertical-align:middle}
+/* 지도 메뉴 아이콘: 업로드된 Pixel Atlas 에셋을 타일 상자 없이 표시 */
+#menu .mbtn[data-m="지도"] .ico{width:22px;height:22px;background:url("/assets/pixel-atlas-224469-map.png") center/contain no-repeat!important;background-color:transparent!important;border:0!important;box-shadow:none!important;border-radius:0!important}
+/* 메뉴별 Pixel Atlas 아이콘: 텍스트 왼쪽, 타일 배경 제거 */
+#menu .mbtn[data-m="상점"] .ico{width:22px;height:22px;background:url("/assets/pixel-atlas-482313-storefront.png") center/contain no-repeat!important;background-color:transparent!important;border:0!important;box-shadow:none!important;border-radius:0!important}
+#menu .mbtn[data-m="가방"] .ico{width:22px;height:22px;background:url("/assets/pixel-atlas-2623-doctor-s-bag.png") center/contain no-repeat!important;background-color:transparent!important;border:0!important;box-shadow:none!important;border-radius:0!important}
+#menu .mbtn[data-m="관계도"] .ico{width:22px;height:22px;background:url("/assets/pixel-atlas-57028-heart-padlock.png") center/contain no-repeat!important;background-color:transparent!important;border:0!important;box-shadow:none!important;border-radius:0!important}
+#menu .mbtn[data-m="의뢰소"] .ico{width:22px;height:22px;background:url("/assets/pixel-atlas-486686-quest-question-marker.png") center/contain no-repeat!important;background-color:transparent!important;border:0!important;box-shadow:none!important;border-radius:0!important}
+#menu .mbtn[data-m="우편함"] .ico{width:22px;height:22px;background:url("/assets/pixel-atlas-319181-folded-letter.png") center/contain no-repeat!important;background-color:transparent!important;border:0!important;box-shadow:none!important;border-radius:0!important}
+#gold{display:flex;align-items:center;justify-content:flex-end;gap:8px;font-size:15px;color:#d9b86a;padding:3px 12px}#gold .ico{width:20px;height:20px}
+#members{flex:1;min-height:260px;overflow:auto}
+.mi{display:flex;align-items:center;gap:8px;padding:6px 2px;border-bottom:1px solid #1d1520}
+.av{width:32px;height:32px;border-radius:50%;background:#2a1d33 center/cover;border:1px solid var(--gold);display:grid;place-items:center;font-size:13px;color:var(--gold);flex:none;image-rendering:pixelated}
+.dot{width:7px;height:7px;border-radius:50%;background:#3fae6a;margin-left:auto;box-shadow:0 0 6px #3fae6a}.dot.idle{background:#e0b83a;box-shadow:0 0 6px #e0b83a}
+#mlist{max-height:290px;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#4a2a3a #120c16}
+.msb{float:right;margin:0;padding:2px 9px;font-size:11px;border:1px solid #5a3a4a;background:#1a1220;color:#d8c0c8;border-radius:10px;cursor:pointer}.msb:hover{background:#2a1a2e}
+#msearch{position:relative;padding:2px 0 8px}.mqi{position:absolute;left:9px;top:9px;font-size:11px;opacity:.7;pointer-events:none}
+#mq{width:100%;box-sizing:border-box;padding:7px 10px 7px 28px;background:#0e0a12;border:1px solid #4a2a3a;border-radius:16px;color:#eee;font-size:12px;outline:none}#mq:focus{border-color:#8a4a62}#mq::placeholder{color:#7a6a70}
+.mi.mq-hide{display:none}
+#weather{padding:0;overflow:hidden;aspect-ratio:1040/270;background:#000;width:100%}
+#weather canvas{width:100%;height:100%;display:block;image-rendering:pixelated;object-fit:contain}
+#weather{position:relative;cursor:default}
+#weather-admin-menu{position:fixed;z-index:10050;min-width:180px;padding:8px;background:#160d1a;border:1px solid #b58a55;box-shadow:0 8px 28px #000b}
+#weather-admin-menu strong{display:block;color:#d9b86a;font-size:12px;padding:5px 8px 8px}
+#weather-admin-menu button{display:block;width:100%;padding:9px 12px;text-align:left;background:#211321;border:1px solid #493044;color:#eadde1;font:inherit;cursor:pointer;margin-top:4px}
+#weather-admin-menu button:hover{background:#48202d;border-color:#b58a55}
+#weather-admin-menu .wclose{color:#bdaab6;font-size:11px;text-align:center;background:#100b13}
+#main{flex:1;min-height:max(900px,calc(100vh - 300px));border-color:#7a5a2c;padding:0;display:flex;flex-direction:column;overflow:hidden}
+#feed{display:flex;flex-direction:column;flex:1;min-height:0}
+#panel{flex:1;display:grid;place-items:center;color:#4a3a4e}
+#panel[hidden],#feed[hidden]{display:none}
+.fbar{padding:10px 12px;border-bottom:1px solid var(--line)}
+.fbar input,.comp textarea,.card textarea,.card input.fld,.inp input{width:100%;background:#07050b;color:var(--ink);border:1px solid var(--line);padding:8px;font:inherit}
+.comp{padding:12px;border-bottom:1px solid var(--line)}
+.comp textarea{height:130px;resize:none}
+.crow{display:flex;justify-content:space-between;align-items:center;margin-top:8px}
+#fprev img{max-height:70px;margin-top:6px;border:1px solid var(--line)}
+.btn{padding:6px 14px;background:linear-gradient(#3a1018,#220a10);color:#e6c9a0;border:1px solid var(--blood);cursor:pointer;font:inherit}
+.btn:hover{filter:brightness(1.3)}.btn:disabled{opacity:.4;cursor:default}
+.sbar{padding:8px 12px;display:flex;justify-content:space-between;border-bottom:1px solid var(--line);color:var(--dim)}
+.sbar select{background:#07050b;color:var(--ink);border:1px solid var(--line);font:inherit}
+#plist{flex:1;overflow:auto;padding:0 12px}
+.post{padding:14px 0;border-bottom:1px solid #1d1520}
+.ph{display:flex;align-items:center;gap:10px}.pd{font-size:12px;color:var(--dim)}
+.pdel{margin-left:auto;background:none;border:0;color:var(--dim);cursor:pointer;font-size:18px}
+.pt{margin:10px 0;white-space:pre-wrap;line-height:1.6}
+.post img{max-width:100%;border:1px solid var(--line)}
+.empty{color:var(--dim);text-align:center;margin-top:40px}
+#band{display:grid;place-items:center;height:46px;padding:0;color:#e6c9a0;text-decoration:none;background-size:100% 100%;font:700 15px "Nanum Myeongjo",serif}
+#band:hover{filter:brightness(1.3)}
+#menu{display:flex;flex-direction:column;gap:5px;padding:8px;background:#0b080f;border:1px solid var(--line)}
+.mbtn{display:flex;align-items:center;gap:10px;height:46px;padding:0 10px;background:linear-gradient(#2a1418,#150a10) center/100% 100%;border:1px solid #7a5a2c;box-shadow:inset 0 0 0 2px #0a0710;color:#e6d3a8;font:700 16px "Nanum Myeongjo",serif;cursor:pointer}
+.mbtn:hover,.mbtn.on{filter:brightness(1.4);border-color:#d9b86a}
+.mbtn:last-child{background:linear-gradient(#25204e,#14102e) center/100% 100%}
+.mbtn span:last-child{flex:1;text-align:center}
+#chat{display:flex;flex-direction:column;height:340px;padding:8px}
+.tabs{display:flex;gap:6px}
+.tabs button{flex:1;padding:7px;background:#07050b;color:var(--ink);border:1px solid var(--line);cursor:pointer;font:inherit}
+.tabs button.on{background:#2a1018;border-color:var(--blood)}
+#pm-list{max-height:116px;overflow:auto;border-bottom:1px solid var(--line);margin-top:7px}
+.pmrow{display:flex;align-items:center;gap:8px;width:100%;padding:7px 6px;text-align:left;background:#100b14;color:var(--ink);border:0;border-bottom:1px solid #241827;cursor:pointer;font:inherit}
+.pmrow.on{background:#2b1420;border-left:2px solid var(--gold)}
+.pmrow small{margin-left:auto;color:var(--dim);font-size:10px}
+.pmrow .av{width:25px;height:25px}
+.pmempty{padding:12px 7px;color:var(--dim);font-size:12px}
+#log{flex:1;overflow:auto;margin:8px 0;font-size:13px;line-height:1.5;min-height:70px}#log div{margin-bottom:3px}#log .sys{color:var(--dim)}
+.pmhead{padding:5px 7px;margin-bottom:8px;color:var(--gold);border-bottom:1px solid var(--line);font-weight:bold}
+.pmact{display:block;width:fit-content;max-width:92%;margin:8px auto;padding:6px 12px;border-radius:6px;text-align:center;font-size:12.5px;line-height:1.5}
+.pmact.v{background:#2b0f17;border:1px solid #6b2433;color:#f3c3c9}
+.pmact.p{background:#0f1c2b;border:1px solid #33506f;color:#d3e3f6}
+.pmact em{display:block;font-style:normal;opacity:.7;font-size:11.5px}
+.pmmsg{padding:5px 7px;margin:3px 0;border-radius:3px;background:#17101c}
+.pmmsg.mine{margin-left:18px;background:#24121c}
+.pmmsg small{display:block;color:var(--dim);font-size:10px;margin-bottom:2px}
+
+.inp{display:flex;gap:4px}.inp input{flex:1;min-width:0}.inp button{padding:0 12px;background:#2a1018;color:var(--ink);border:1px solid var(--blood);cursor:pointer;font:inherit}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.75);display:none;place-items:center;z-index:20}.modal.show{display:grid}
+.card{background:#110d17;border:1px solid var(--gold);box-shadow:inset 0 0 0 3px #0a0710;padding:18px;width:min(340px,92vw)}
+.pv{width:140px;height:140px;margin:0 auto 10px;background:#07050b center/cover;border:1px solid var(--line);display:grid;place-items:center;color:var(--dim)}
+.card textarea{height:80px;resize:none}.card p{margin:10px 0 4px;color:var(--dim)}
+.row{display:flex;gap:6px;margin-top:8px;justify-content:flex-end}
+#ctx{position:fixed;display:none;background:#1a1220;border:1px solid var(--gold);padding:4px;z-index:30}
+#ctx button{display:block;background:none;color:var(--ink);border:0;padding:6px 12px;cursor:pointer;font:inherit}#ctx button:hover{background:#3a1018}
+.dev{grid-column:1/-1;font-size:12px;color:var(--dim);text-align:center}.dev button{margin:0 3px}
+.locrow{display:flex;align-items:center;gap:6px;margin-bottom:8px;color:var(--gold)}.locrow select{background:#07050b;color:var(--ink);border:1px solid var(--line);font:inherit}.hint{color:var(--dim);font-size:11px}
+.ploc{display:inline-block;color:#d9b86a;font-weight:700;border:1px solid #5a4220;padding:1px 8px;margin-bottom:8px;background:#1a1220;font-size:13px}
+.pa{cursor:pointer}.pa:hover{filter:brightness(1.3)}.jb{color:var(--dim);font-size:11px;margin-left:4px}
+.pimg{max-width:100%;max-height:360px;cursor:zoom-in;border:1px solid var(--line)}
+.etext{width:100%;height:100px;background:#07050b;color:var(--ink);border:1px solid var(--blood);padding:8px;font:inherit;margin:8px 0;resize:vertical}
+.eimg img{max-height:90px;border:1px solid var(--line)}
+.mi{cursor:pointer}.mi small{color:var(--dim);font-size:11px}.mi:hover{background:#1a1220}
+#lb{background:rgba(0,0,0,.9);cursor:zoom-out}#lb img{max-width:94vw;max-height:94vh;box-shadow:0 0 30px #000}
+#toast{position:fixed;left:50%;bottom:30px;transform:translateX(-50%);background:#1a1220;border:1px solid var(--gold);color:var(--ink);padding:10px 18px;opacity:0;pointer-events:none;transition:opacity .3s;z-index:40}#toast.show{opacity:1}
+.jtxt{display:flex;flex-direction:column;line-height:1.25}.jtxt small{font-size:10px;color:var(--gold);letter-spacing:.1em;font-weight:400}.jtxt b{font-size:14px;color:#e6c9a0}
+#common{display:flex;align-items:center;min-height:100px}#common .chips{width:100%}.chip{font-size:12px;gap:8px}.chip .ico.xs{width:22px;height:22px}.chips em{font-size:20px}
+
+
+
+.map-shell{max-width:1200px;border:10px solid #302019;background:linear-gradient(135deg,#2a1b19,#110d12);padding:12px}
+.map-view{border:5px solid #96724a;box-shadow:inset 0 0 0 3px #20130e,0 0 0 2px #160e0c}
+.map-heading{font-size:20px;text-shadow:0 2px #000}
+.map-hud{font-size:13px}
+.map-enter{border:2px solid #d4b579;background:linear-gradient(#3c2028,#170e15);box-shadow:0 0 0 2px #2c1a18,0 6px 14px #000b}
+.map-room-panel{display:block!important;overflow:auto!important;padding:14px!important;background:#09070b!important}
+.room-shell{position:relative;max-width:980px;min-height:590px;margin:auto;padding:18px;border:10px solid #3b281e;outline:2px solid #987349;background:linear-gradient(135deg,#21151b,#0c0a0e);box-shadow:inset 0 0 0 3px #0a0709,0 12px 30px #000}
+.room-title{text-align:center;color:#ddc18c;font:700 23px Cinzel,serif;letter-spacing:.12em;margin:2px 0 14px}
+.room-scene{position:relative;min-height:470px;overflow:hidden;border:5px solid #765638;background:repeating-linear-gradient(90deg,#4a3025 0 48px,#57392a 48px 96px);box-shadow:inset 0 0 0 4px #1b1110}
+.room-wall{height:64%;position:absolute;inset:0 0 auto;background:repeating-linear-gradient(0deg,#2c2428 0 28px,#3b3030 28px 31px),repeating-linear-gradient(90deg,transparent 0 88px,#171216 88px 94px);border-bottom:10px solid #21140f}
+.room-floor{position:absolute;inset:64% 0 0;background:repeating-linear-gradient(0deg,#553a2a 0 8px,#38251d 8px 10px),repeating-linear-gradient(90deg,transparent 0 72px,#211713 72px 75px)}
+.room-window{position:absolute;top:42px;left:12%;width:118px;height:160px;border:10px solid #4b3022;background:linear-gradient(#28283a,#6e3442);box-shadow:inset 0 0 0 4px #a17b50,0 5px 12px #000}
+.room-window:before,.room-window:after{content:"";position:absolute;background:#b28c56}.room-window:before{left:50%;top:0;bottom:0;width:5px}.room-window:after{top:50%;left:0;right:0;height:5px}
+.room-bed{position:absolute;right:12%;bottom:16%;width:210px;height:128px;background:#6d2938;border:8px solid #39231c;box-shadow:inset 0 0 0 4px #c1a06c}
+.room-bed:before{content:"";position:absolute;left:10px;right:10px;top:10px;height:36px;background:#d6c5a5;border:3px solid #8c6c4a}
+.room-bed:after{content:"";position:absolute;left:0;right:0;bottom:0;height:24px;background:#3a1a27}
+.room-desk{position:absolute;left:10%;bottom:18%;width:170px;height:22px;background:#68452d;border:4px solid #2b1b14;box-shadow:0 30px 0 -7px #3b261a}
+.room-desk:before{content:"";position:absolute;left:55px;top:-24px;width:34px;height:22px;background:#a33b42;border:3px solid #32201a}
+.room-candle{position:absolute;left:47%;top:35%;width:9px;height:46px;background:#d9c99f;box-shadow:0 0 16px 8px #d79a4c55}
+.room-candle:before{content:"";position:absolute;top:-12px;left:-2px;width:13px;height:14px;background:#f2bd64;clip-path:polygon(50% 0,100% 65%,50% 100%,0 65%)}
+.room-rug{position:absolute;left:34%;bottom:8%;width:240px;height:80px;background:#48202d;border:5px double #a17a4c;transform:perspective(120px) rotateX(12deg)}
+.room-avatar{position:absolute;left:50%;bottom:19%;width:64px;height:76px;transform:translateX(-50%);image-rendering:pixelated;filter:drop-shadow(0 3px 3px #000)}
+.room-actions{display:flex;justify-content:space-between;gap:8px;margin-top:12px}
+.room-actions button{padding:9px 15px;background:#29151c;border:1px solid #987349;color:#ead8b6;font:inherit;cursor:pointer}
+.room-note{text-align:center;color:#a99a87;font-size:12px;margin-top:8px}
+.room-warning{max-width:460px;width:94%;padding:22px;background:linear-gradient(145deg,#21121a,#100b12);border:3px double #a3434b;box-shadow:0 12px 32px #000;color:#eee0d4}
+.room-warning h3{color:#df6972;text-align:center;font-size:20px}
+.room-warning p{line-height:1.7;text-align:center}
+.room-warning .warning-actions{display:flex;justify-content:center;gap:8px;margin-top:16px}
+.room-warning button{padding:9px 16px;background:#35151d;color:#f0d8cf;border:1px solid #b45a60;cursor:pointer;font:inherit}
+.room-warning button.cancel{background:#171019;border-color:#66505b}
+
+/* 카타콤 경고 · 픽셀 RPG 시스템 알림창 */
+.room-warning.warning-pixel{position:relative;width:min(390px,92%);padding:0 20px 18px;background:#21131a;border:4px solid #b18a57;border-radius:0;box-shadow:inset 0 0 0 3px #100b10,inset 0 0 0 5px #684638,6px 6px 0 #090609,10px 10px 0 #0009;color:#e7d9c4;image-rendering:pixelated}
+.warning-pixel .warning-pixel-top{height:32px;margin:0 -16px 12px;padding:0 12px;display:flex;align-items:center;justify-content:space-between;background:#4a2029;border-bottom:3px solid #120b10;color:#d9b87b;font:10px monospace;letter-spacing:2px}
+.warning-pixel .warning-pixel-mark{width:18px;height:18px;display:grid;place-items:center;background:#d4b16d;color:#351c20;font:bold 14px monospace;box-shadow:2px 2px 0 #160b0e}
+.warning-pixel h3{margin:0 0 12px;padding:0;border:0;text-align:center;color:#e4c17d;font:bold 25px monospace;letter-spacing:3px;text-shadow:2px 2px 0 #5a2730}
+.warning-pixel p{margin:0;padding:0 4px;text-align:center;color:#d2c2ae;font:12px/1.9 "Galmuri11","Nanum Myeongjo",monospace;word-break:keep-all}
+.warning-pixel p strong{color:#f0c879;font-size:13px;font-weight:700}
+.warning-pixel .warning-pixel-rule{height:4px;margin:16px 0 14px;background:repeating-linear-gradient(90deg,#876443 0 8px,#342029 8px 12px)}
+.warning-pixel .warning-actions{display:flex;justify-content:center;gap:10px;margin:0}
+.warning-pixel button{min-width:112px;padding:9px 12px;border:3px solid #b18a57;border-radius:0;background:#54252d;color:#f0dfc5;font:bold 12px monospace;box-shadow:3px 3px 0 #10090d;cursor:pointer}
+.warning-pixel button.cancel{background:#28202a;border-color:#78624f;color:#c7b9a6}
+.warning-pixel button:hover{filter:brightness(1.2);transform:translate(-1px,-1px);box-shadow:4px 4px 0 #10090d}
+.warning-pixel button:active{transform:translate(2px,2px);box-shadow:1px 1px 0 #10090d}
+@media(max-width:700px){.room-scene{min-height:410px}.room-window{width:82px;height:120px}.room-bed{width:150px;height:100px}.room-desk{width:120px}.room-rug{width:160px}}
+/* 리비도 2D 월드맵 */
+#panel.map-panel{display:block;overflow:auto;padding:12px;background:#08070b;color:#e7d9c2}
+.map-shell{max-width:1100px;margin:auto;border:8px solid #38251c;outline:2px solid #94704a;background:#171018;box-shadow:inset 0 0 0 3px #09070b,0 12px 30px #000b;padding:10px}
+.map-heading{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:6px 8px 12px;color:#d9bd87;font:700 18px Cinzel,"Nanum Myeongjo",serif;letter-spacing:.12em}
+.map-heading small{font:11px "Nanum Myeongjo",serif;color:#a9957b;letter-spacing:0}
+.map-view{position:relative;border:4px solid #5d4028;background:#18251a;box-shadow:inset 0 0 0 2px #0a0b08;overflow:hidden}
+#world-map-canvas{display:block;width:100%;height:auto;image-rendering:pixelated;touch-action:none}
+.map-hud{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding:10px 4px 2px;color:#cbb991;font-size:12px}
+.map-hud strong{color:#e6c98f}
+.map-enter{display:none;position:absolute;left:50%;bottom:14px;transform:translateX(-50%);padding:9px 18px;background:#24151aee;border:2px solid #b38a50;color:#f0d9ad;font:700 14px "Nanum Myeongjo",serif;cursor:pointer;white-space:nowrap;box-shadow:0 4px 12px #000a}
+.map-enter.show{display:block}
+.map-overlay{position:absolute;inset:0;display:none;place-items:center;background:#050308c9;padding:18px}
+.map-overlay.show{display:grid}
+.map-place-card{width:min(380px,94%);padding:22px;background:linear-gradient(145deg,#211521,#100c13);border:3px double #9a7447;box-shadow:0 12px 32px #000;color:#e9ddc7;text-align:center}
+.map-place-card h3{font:700 22px Cinzel,"Nanum Myeongjo",serif;color:#d6b77e;border-bottom:1px solid #6c4a37;padding-bottom:10px}
+.map-place-card p{line-height:1.7;color:#c4b6a1}
+.map-place-card button{margin-top:12px;padding:8px 18px;background:#38221f;color:#f0d9ad;border:1px solid #a47b48;cursor:pointer;font:inherit}
+.map-dpad{display:none;gap:5px;align-items:center;justify-content:center;margin:10px auto 0}
+.map-dpad button{width:42px;height:38px;background:#1c1219;color:#e7d2aa;border:1px solid #775637;font-size:18px;touch-action:none}
+@media(max-width:700px){.map-shell{padding:6px;border-width:5px}.map-heading{font-size:15px}.map-dpad{display:flex}.map-hud{font-size:11px}}
+/* 리비도 의뢰소 - 낡은 목재 게시판과 겹쳐 붙인 양피지 */
+#panel.quest-panel{display:block;place-items:unset;padding:clamp(10px,2vw,24px);overflow:auto;color:#2b2118;background:#0b080d}
+.quest-board{position:relative;min-height:660px;padding:clamp(22px,4vw,46px);border:12px solid #382318;outline:2px solid #94704a;box-shadow:inset 0 0 0 4px #1a100c,0 14px 34px #000b;background:
+ repeating-linear-gradient(0deg,rgba(45,24,12,.16) 0 2px,transparent 2px 46px),
+ repeating-linear-gradient(90deg,rgba(255,210,145,.08) 0 1px,transparent 1px 100px),
+ linear-gradient(180deg,#9b6a3e,#70472b 22%,#98683d 48%,#65402a 74%,#986b42);
+}
+.quest-board:before{content:"";position:absolute;inset:8px;border:2px solid #3c281b;box-shadow:inset 0 0 0 2px #c08b51;pointer-events:none}
+.quest-board-head{position:relative;text-align:center;color:#e8d3a8;text-shadow:1px 2px #24150e;margin:0 0 24px;font:700 clamp(20px,3vw,30px) Cinzel,"Nanum Myeongjo",serif;letter-spacing:.16em}
+.quest-board-sub{display:block;margin-top:5px;font:12px "Nanum Myeongjo",serif;letter-spacing:.08em;color:#d7bd92}
+.quest-papers{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 20px;align-items:start}
+.quest-note{position:relative;min-height:170px;padding:22px 15px 16px;background:linear-gradient(135deg,#e5d4a9,#cdbb8e 55%,#e6d6ad);color:#34281b;border:1px solid #76603e;box-shadow:3px 7px 9px #24150e99;cursor:pointer;text-align:center;transform:rotate(var(--tilt,-1deg));transition:transform .16s ease,box-shadow .16s ease,outline-color .16s ease;overflow:visible}
+.quest-note:before{content:"";position:absolute;top:7px;left:50%;transform:translateX(-50%);width:12px;height:12px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#d7c39b,#65513a 65%,#302419);box-shadow:0 1px 2px #24150e}
+.quest-note:after{content:"";position:absolute;inset:5px;border:1px dashed #8c7956;pointer-events:none;opacity:.6}
+.quest-note:hover,.quest-note:focus-visible{z-index:4;transform:rotate(0) scale(1.075);outline:3px solid #f0d48c;outline-offset:3px;box-shadow:0 12px 24px #160d08cc,0 0 0 5px #4b2b1a;filter:brightness(1.08)}
+.quest-note.is-accepted{outline:2px solid #8e2938;outline-offset:1px}
+/* 메인 퀘스트는 다른 의뢰보다 한 톤 짙은 양피지 */
+.quest-note.is-main{background:linear-gradient(135deg,#cbb58a,#b49a6d 55%,#d0b98d);border:2px solid #60452b;box-shadow:3px 8px 12px #160d08bb,inset 0 0 0 2px #e0c99a}
+.quest-note.is-main:after{border:1px solid #765735;opacity:.85}
+.quest-note.is-main small{color:#65452c;font-weight:700}
+.quest-note.is-main strong{color:#2b1b12}
+.quest-note.is-main p{color:#38291d}
+.quest-note.is-main:hover,.quest-note.is-main:focus-visible{outline-color:#e7c47b;filter:brightness(1.12)}
+
+.quest-note small{display:block;font-size:10px;letter-spacing:.12em;color:#775d3b;margin:2px 0 9px}
+.quest-note strong{display:block;font:700 19px Cinzel,"Nanum Myeongjo",serif;margin:0 0 9px;color:#38271b}
+.quest-note p{font-size:12px;line-height:1.55;margin:0;color:#493a29}
+.quest-note .quest-reward{display:block;margin-top:12px;padding-top:7px;border-top:1px solid #9b8966;font-size:11px;color:#7c332d}
+.quest-note .quest-stamp{position:absolute;right:9px;bottom:7px;font:700 10px Cinzel,serif;color:#8c2834;transform:rotate(-12deg);border:1px solid #8c2834;padding:3px 5px}
+.quest-board-foot{position:relative;text-align:center;margin:24px 0 0;color:#e2c89c;font-size:12px;text-shadow:1px 1px #25170f}
+.quest-detail-shade{position:fixed;inset:0;z-index:100;background:#050308d9;display:grid;place-items:center;padding:16px}
+.quest-detail{width:min(480px,94vw);max-height:88vh;overflow:auto;padding:28px 25px 22px;background:linear-gradient(135deg,#eadbb7,#cdb98c);color:#34281b;border:8px double #68472b;box-shadow:0 20px 60px #000d;position:relative}
+.quest-detail:before{content:"";position:absolute;inset:7px;border:1px dashed #91764e;pointer-events:none}
+.quest-detail h3{color:#4a3020;border-color:#98784d;font:700 22px Cinzel,"Nanum Myeongjo",serif;letter-spacing:.08em}
+.quest-detail .qd-meta{font-size:11px;color:#7c6341;letter-spacing:.08em}
+.quest-detail .qd-body{white-space:pre-wrap;line-height:1.9;margin:18px 0;color:#3b3023}
+.quest-detail .qd-reward{padding:12px;border-top:1px solid #9b835d;border-bottom:1px solid #9b835d;color:#73313a;font-weight:700}
+.quest-detail .qd-actions{display:flex;justify-content:flex-end;gap:8px;margin-top:18px}
+.quest-detail button{position:relative;padding:9px 15px;background:#38251d;color:#f0dfb8;border:1px solid #765537;cursor:pointer;font:inherit}
+.quest-detail button.primary{background:#702b34;border-color:#9d6650}
+@media(max-width:760px){.quest-papers{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 12px}.quest-note{min-height:158px;padding:20px 10px 14px}.quest-note strong{font-size:16px}}
+@media(max-width:430px){.quest-papers{grid-template-columns:1fr}.quest-note{min-height:130px}}
+
+@media(max-width:1000px){.wrap{grid-template-columns:1fr}#weather{width:100%}}
+/* 프로필·상태 카드 */
+.pst{display:flex;flex-direction:column;gap:10px}
+.pst .box{border:2px solid #6e4b6e;border-radius:8px;background:linear-gradient(#1c1026,#120a18);box-shadow:inset 0 0 0 1px #2c1b33,0 0 12px rgba(0,0,0,.4)}
+#idcard{display:flex;align-items:center;gap:14px;padding:14px}
+#profile{flex:none;width:100px;aspect-ratio:1;border:2px solid #8a5a86;background-color:#2a1630;background-size:cover;background-position:center;cursor:pointer;display:grid;place-items:center;text-align:center;color:var(--dim);overflow:hidden;font-size:13px}
+#status{flex:1;min-width:0;padding:0}
+.job{display:block;margin:0 0 10px}
+.job b{display:block;font-size:22px;color:#fff;line-height:1.15}
+.jline{display:flex;align-items:center;gap:5px;font-size:13px;color:#a590b8;margin-top:3px}
+.srow{margin-bottom:10px}.srow:last-child{margin-bottom:0}
+.slab{display:flex;align-items:center;gap:5px;font-size:14px;color:#efe6f4;margin-bottom:4px;white-space:nowrap}.slab b{font-weight:400;margin-left:2px}
+.bar{height:10px;margin:0;background:#0b0710;border:1px solid #3a2a42;border-radius:2px}
+.bar i::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 10px,rgba(0,0,0,.4) 10px 12px)}
+.ico.g{background-color:transparent;border:0;display:inline-grid;place-items:center;color:#f3e8fa;font-size:15px;width:20px;height:20px}
+.ico.g::before{content:attr(data-g)}.ico.g.has::before{content:none}
+#common{display:block;min-height:0;padding:18px 20px}
+.chips{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(3,auto);grid-auto-flow:column;gap:14px 26px}
+.chip{display:flex;flex-direction:row;justify-content:space-between;align-items:center;gap:6px;font-size:16px;color:#f1eaf5;text-align:left}
+.chip .cl{display:flex;align-items:center;gap:8px}
+.chips em{font-style:normal;font-weight:700;font-size:19px;color:#ff5a78}
+.chip[data-k="신앙심"] em{color:#6ab0ff}.chip[data-k="포만감"] em{color:#e8c46a}
+.chip .ico.g{width:22px;height:22px;font-size:17px}
+#gold{padding:8px 14px}
+
+/* 리비도 게시글 답글/비밀 답글 */
+.comments{margin-top:14px;padding-top:10px;border-top:1px solid #382936}
+.ctoggle{font-size:11px}
+.cbody{margin-top:10px}
+.clist{display:grid;gap:8px}
+.citem{padding:9px 10px;border-left:2px solid #674052;background:#120d17}
+.citem.nested{margin-left:18px;border-left-color:#8a5967}
+.chead{display:flex;align-items:center;gap:7px;font-size:11px;color:#c8b6c1}
+.chead small{color:#817583}
+.ctext{white-space:pre-wrap;overflow-wrap:anywhere;margin:7px 0;color:#eee3e8;font-size:12px;line-height:1.65}
+.cimg{display:block;max-width:min(100%,360px);max-height:260px;object-fit:contain;cursor:zoom-in;margin:7px 0;border:1px solid #493344}
+.csecret{color:#d98b9b;font-size:10px}
+.replybtn{border:0;background:transparent;color:#c59aaa;font-size:11px;padding:3px 0;cursor:pointer}
+.cwrite{margin-top:10px;padding:10px;background:#0e0a12;border:1px solid #392b3a}
+.cwrite textarea{width:100%;min-height:58px;resize:vertical;background:#09070d;color:#eee;border:1px solid #493943;padding:8px;font:inherit;font-size:12px}
+.cwrite .crow{justify-content:space-between;align-items:center;flex-wrap:wrap;margin-top:7px}
+.cwrite label{font-size:11px;color:#c7aeba}
+.cwrite .hint{font-size:10px;color:#a58f9c;margin:0 0 6px}
+.cpreview img{max-width:120px;max-height:90px;object-fit:contain;margin-top:6px}
+#band{color:inherit;font:inherit;cursor:pointer;text-align:center}
+
+
+.cmanage{display:flex;gap:8px;margin-top:4px}
+.cmanage button{border:0;background:transparent;color:#9e8292;font-size:10px;padding:2px 0;cursor:pointer}
+.cedit{margin-top:8px;padding:9px;background:#0b0810;border:1px solid #654253}
+.cedit textarea{width:100%;min-height:54px;background:#09070d;color:#eee;border:1px solid #493943;padding:8px;font:inherit;font-size:12px}
+.cedit .crow{display:flex;gap:8px;justify-content:flex-end;margin-top:7px}
+
+/* 리비도 우편함 */
+#panel.mail-panel{display:block;place-items:unset;padding:14px;overflow:auto;color:var(--ink)}
+.mail-wrap{max-width:900px;margin:0 auto}.mail-title{font:700 20px Cinzel,"Nanum Myeongjo",serif;color:#d9b86a;margin:2px 0 14px}
+.mail-tabs{display:flex;gap:6px;margin-bottom:10px}.mail-tabs button{flex:1;padding:9px 6px;background:#100b14;border:1px solid #493044;color:#d9cbd4;cursor:pointer;font:inherit}
+.mail-tabs button.on{background:#3a1725;border-color:#b58a55;color:#f3d8a0}.mail-list{border:1px solid #493044;background:#0d0911;max-height:320px;overflow:auto}
+.mail-row{display:block;width:100%;padding:11px 12px;text-align:left;background:transparent;border:0;border-bottom:1px solid #2a1d2d;color:var(--ink);cursor:pointer;font:inherit}
+.mail-row:hover,.mail-row.on{background:#211321}.mail-row b{color:#e6c9a0}.mail-row small{display:block;color:var(--dim);font-size:11px;margin-top:4px}
+.mail-row.unread b:before{content:"● ";color:#c35a70;font-size:9px}.mail-empty{padding:24px;text-align:center;color:var(--dim)}
+.mail-detail{margin-top:10px;padding:14px;background:#120d17;border:1px solid #493044}.mail-detail h4{margin:0 0 10px;color:#e6c9a0;font-size:16px}
+.mail-detail p{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.8;margin:12px 0}
+.mail-compose{margin-top:18px;padding:14px;background:linear-gradient(#17101d,#0d0911);border:1px solid #785b45;box-shadow:inset 0 0 0 2px #0a0710}
+.mail-compose h3{margin-bottom:12px}.mail-field{position:relative;margin:10px 0}.mail-field label{display:block;color:#c5a9b6;font-size:12px;margin-bottom:5px}
+.mail-field input,.mail-field textarea{width:100%;background:#07050b;border:1px solid #493044;color:var(--ink);padding:10px;font:inherit}
+.mail-field textarea{min-height:150px;resize:vertical;line-height:1.7}.mail-suggest{position:absolute;left:0;right:0;top:100%;z-index:12;background:#1a1220;border:1px solid #8a5a65;max-height:180px;overflow:auto}
+.mail-suggest button{display:block;width:100%;padding:9px 10px;text-align:left;background:none;border:0;border-bottom:1px solid #382536;color:var(--ink);cursor:pointer;font:inherit}
+.mail-suggest button:hover{background:#3a1725}.mail-compose .crow{align-items:center}.mail-help{font-size:11px;color:var(--dim);margin-top:6px}
+@media(max-width:600px){.mail-tabs button{font-size:12px;padding:8px 3px}.mail-compose{padding:10px}}
+
+
+/* 리비도 상점 픽셀 장면 */
+#weather{position:relative}
+#libido-shop-scene{position:absolute;inset:0;width:100%;height:100%;display:none;image-rendering:pixelated;pointer-events:none}
+#weather.shop-scene #cv{visibility:hidden}
+#weather.shop-scene #libido-shop-scene{display:block}
+#weather.shop-scene{aspect-ratio:1040/270; height:auto; min-height:0}
+
+/* 리비도 도트 아바타 제작기 */
+#profile img{width:100%;height:100%;object-fit:contain;image-rendering:pixelated}
+.avatar-editor{display:grid;grid-template-columns:120px minmax(0,1fr);gap:12px;align-items:start;margin:14px 0;padding:12px;background:#0b0810;border:1px solid #493044}
+.avatar-editor-preview{display:flex;flex-direction:column;align-items:center;gap:5px;padding:8px;background:#17101c;border:1px solid #4a3448}
+.avatar-editor-preview img{width:104px;height:122px;object-fit:contain;image-rendering:pixelated;filter:drop-shadow(0 3px 2px #000)}
+.avatar-editor-preview small{font:10px monospace;letter-spacing:2px;color:#b58a55}
+.avatar-editor-fields{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.avatar-editor-fields label{display:flex;flex-direction:column;gap:4px;color:#c9b7c5;font-size:11px}
+.avatar-editor-fields select{width:100%;min-width:0;padding:7px;background:#130d18;color:#eee0e8;border:1px solid #493044;font:inherit}
+.first-avatar{width:min(620px,96vw);max-height:94vh;overflow:auto;padding:22px;border:1px solid #a8823c;background:#150f1c;color:#eee5d8;text-align:center;box-shadow:0 12px 40px #000}
+.first-avatar h2{color:#d9b86a;margin:0 0 8px}.first-avatar>p{color:#b9aab7}
+.first-avatar .avatar-editor{max-width:560px;margin:16px auto;text-align:left}
+.avatar-step{display:flex;justify-content:center;margin-top:12px}
+.avatar-confirm img{width:100px;height:116px;image-rendering:pixelated;background:#0b0810;border:1px solid #8a5a65;margin:10px}
+.first-avatar button[data-job]{min-width:130px;margin:8px;padding:10px 18px}
+#avatarEditor{max-height:340px;overflow:auto}#avatarEditor[hidden]{display:none}
+.pv img{width:100%;height:100%;object-fit:contain;image-rendering:pixelated}
+.av img{display:block}
+@media(max-width:560px){.avatar-editor{grid-template-columns:1fr}.avatar-editor-preview img{height:110px}.avatar-editor-fields{grid-template-columns:1fr 1fr}}
+
+
+/* 리비도 월드맵 · 업로드한 픽셀 지형을 사용하고 전체 명도를 낮춤 */
+.map-shell{background:linear-gradient(145deg,#1b111a,#09070d);border-color:#39242a;outline-color:#876642}
+.map-view{background:#121018;border-color:#5a3d36}
+#world-map-canvas{image-rendering:pixelated}
+.map-heading{color:#d3b17a}
+.map-place-card{background:linear-gradient(145deg,#21151f,#0d0a12);border-color:#8d6846}
+.map-enter{background:#1a1018f2;border-color:#9c7045;color:#ead5ad}
+.map-dpad button{background:#171019;border-color:#72503e;color:#e1c99e}
+
+/* 의뢰소: 업로드한 픽셀 게시판 장식 + 어두운 양피지 */
+#panel.quest-panel{background:#09070c;color:#e0d0b6}
+.quest-board{
+ border:10px solid #2c1b19;outline:2px solid #896746;
+ background:
+  url("/assets/sheet/BulletinBoard_1.png") no-repeat right 18px top 14px / 82px auto,
+  repeating-linear-gradient(0deg,rgba(8,5,7,.13) 0 2px,transparent 2px 38px),
+  linear-gradient(145deg,#463126,#2a1c1a 48%,#38241e);
+ box-shadow:inset 0 0 0 3px #120d10,inset 0 0 0 5px #725238,0 16px 38px #000d;
+}
+.quest-board:before{border-color:#7d5a3d;box-shadow:inset 0 0 0 2px #241619}
+.quest-board-head{color:#e0c99d;text-shadow:2px 2px #10090c,0 0 12px #6e2430}
+.quest-board-sub{color:#b59a79}
+.quest-papers{gap:22px 18px}
+.quest-note{
+ background:linear-gradient(145deg,#766044,#51402f 60%,#68523b);
+ color:#e5d5b8;border:1px solid #9b7b50;
+ box-shadow:3px 7px 12px #080509d9,inset 0 0 0 2px rgba(27,16,13,.4);
+}
+.quest-note:after{border-color:#b4976b;opacity:.45}
+.quest-note:before{background:radial-gradient(circle at 35% 30%,#d9c49a,#7b5638 65%,#2c1b18)}
+.quest-note small{color:#d0b58a}
+.quest-note strong{color:#f0dfc1}
+.quest-note p{color:#dfceb0}
+.quest-note .quest-reward{border-color:#9d7951;color:#e0a0a0}
+.quest-note.is-main{background:linear-gradient(145deg,#61333b,#3a2029 60%,#542c34);border-color:#a16d55;box-shadow:3px 8px 14px #090509,inset 0 0 0 2px #9b7250}
+.quest-note.is-main small,.quest-note.is-main strong,.quest-note.is-main p{color:#f0d9c0}
+.quest-note.is-main:after{border-color:#c69a73}
+.quest-note.is-accepted{outline:2px solid #c04b54}
+.quest-note:hover,.quest-note:focus-visible{filter:brightness(1.12)}
+.quest-board-foot{color:#d7c09a}
+.quest-detail{background:linear-gradient(145deg,#4d382b,#24191a);color:#e6d6bd;border-color:#94704c}
+.quest-detail:before{border-color:#a1815a}
+.quest-detail h3,.quest-detail strong{color:#e5c99a}
+.map-view{max-width:760px;margin:0 auto}
+
+/* 의뢰소 본문 가독성 보정 */
+#panel.quest-panel{display:block!important;overflow:auto!important;padding:clamp(10px,2vw,24px)!important;background:#09070c!important;color:#eee2d0!important}
+.quest-board{min-height:620px;padding:clamp(20px,3vw,38px)!important;border:10px solid #302027!important;outline:2px solid #8b6847!important;background:linear-gradient(rgba(10,7,12,.36),rgba(10,7,12,.58)),url("/assets/sheet/BulletinBoard_1.png") no-repeat center 16px/96px 64px,linear-gradient(145deg,#382a28,#171219 58%,#29202a)!important;box-shadow:inset 0 0 0 3px #0b080d,inset 0 0 0 5px #76543b,0 16px 40px #000c!important}
+.quest-board:before{border-color:#8b6847!important}
+.quest-board-head{color:#f0dcb9!important;text-shadow:2px 2px #08060a!important;font-size:clamp(22px,3vw,30px)!important;margin:6px 0 24px!important}
+.quest-board-sub{color:#c7ad8d!important;font-size:14px!important}
+.quest-papers{grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr))!important;gap:18px!important}
+.quest-note{min-height:190px!important;padding:26px 16px 18px!important;background:linear-gradient(145deg,#30232b,#17121b 72%,#251a23)!important;color:#eee2d0!important;border:1px solid #886b50!important;box-shadow:4px 7px 14px #000b,inset 0 0 0 2px #0b080d!important;text-align:left!important;transform:none!important}
+.quest-note:before{background:radial-gradient(circle at 35% 30%,#e2c58e,#805b3c 65%,#21151a)!important}
+.quest-note:after{border:1px dashed #96754e!important;opacity:.45!important}
+.quest-note small{color:#d0b58c!important;font-size:13px!important}
+.quest-note strong{color:#f3dfbd!important;font-size:20px!important;line-height:1.4!important;margin:6px 0 10px!important}
+.quest-note p{color:#e3d8ca!important;font-size:15px!important;line-height:1.65!important}
+.quest-note .quest-reward{color:#e9b7a7!important;border-color:#715344!important;font-size:13px!important}
+.quest-note .quest-stamp{color:#f0b3ad!important;border-color:#b56b69!important}
+.quest-note.is-main{background:linear-gradient(145deg,#4b202b,#24131e 76%,#311a26)!important;border-color:#b17b5c!important}
+.quest-note.is-main strong,.quest-note.is-main p,.quest-note.is-main small{color:#f5e4cd!important}
+.quest-note:hover,.quest-note:focus-visible{outline:2px solid #d0a66e!important;outline-offset:2px!important;filter:brightness(1.12)}
+.quest-note.is-accepted{outline:2px solid #bd5961!important;outline-offset:2px!important}
+.quest-board-foot{color:#d6c3a7!important;font-size:14px!important}
+.quest-detail{background:linear-gradient(145deg,#251b26,#110d15)!important;color:#f0e5d7!important;border:6px double #92704d!important}
+.quest-detail:before{border-color:#87694d!important}
+.quest-detail h3{color:#f0d7ad!important;border-color:#76533e!important;font-size:24px!important}
+.quest-detail .qd-meta{color:#d0b48f!important;font-size:14px!important}
+.quest-detail .qd-body{color:#f0e5d7!important;font-size:16px!important;line-height:1.9!important}
+.quest-detail .qd-reward{color:#f0b9ad!important;border-color:#76533e!important;font-size:15px!important}
+.quest-detail .qd-actions button{font-family:"HeirofLight",sans-serif!important;font-size:15px!important}
+/* 픽셀 필드 */
+.map-shell{max-width:900px;margin:0 auto;background:linear-gradient(145deg,#21151e,#09070c)!important;border:5px solid #533c34!important;outline:1px solid #9b7650!important;padding:12px!important;box-shadow:0 14px 38px #000b,inset 0 0 0 2px #0b080c!important}
+.map-view{border:3px solid #72543b!important;background:#151b17!important}
+#world-map-canvas{display:block;width:100%;height:auto;image-rendering:pixelated}
+.map-heading{font-size:20px!important;color:#ead3ad!important}.map-heading small{font-size:13px!important;color:#c2a98c!important}
+.map-hud{font-size:14px!important;color:#e0d1bd!important}
+.map-place-card{background:linear-gradient(145deg,#241923,#100c13)!important;border:3px double #a27a4d!important;color:#f0e3cf!important}
+.map-place-card h3{font-size:23px!important;color:#f0d4a5!important}.map-place-card p{font-size:16px!important;line-height:1.7!important}
+.map-enter{font-size:15px!important;background:#29151c!important;border:2px solid #b18a57!important;color:#f4dfbb!important}
+.map-dpad button{background:#1c131a!important;border:1px solid #8a6648!important;color:#f0d8b1!important}
+.avatar-editor-preview{background:transparent!important;border:0!important;box-shadow:none!important}
+.pv{border:0!important;background:transparent!important;box-shadow:none!important}
+.avatar-editor-preview img{filter:drop-shadow(0 4px 4px #000b)!important}
+.avatar-confirm img,.pv img,.av img{background:transparent!important;border:0!important;outline:0!important;box-shadow:none!important}
+
+/* 선택형 리비도 월드맵 · 중앙 광장과 방사형 구역 */
+#panel.map-panel{display:block!important;overflow:auto!important;padding:14px!important;background:#09070b!important}
+.map-shell-select{max-width:1160px;margin:0 auto;padding:12px;border:7px solid #302019;outline:2px solid #92704a;background:#171018;box-shadow:inset 0 0 0 3px #09070b,0 14px 34px #000c}
+.map-shell-select .map-heading{font-size:19px;color:#e1c58d;padding:6px 8px 14px}
+.map-shell-select .map-heading small{font-size:12px;color:#b5a184}
+.map-view-select{position:relative;border:4px solid #765637;background:#1b241b;overflow:hidden}
+.map-board{position:relative;isolation:isolate;min-height:660px;display:grid;grid-template-columns:1fr 1.12fr 1fr;grid-template-rows:1fr 1.08fr 1fr;gap:18px;padding:30px;overflow:hidden;background-color:#293427;background-image:linear-gradient(rgba(8,8,10,.52),rgba(8,8,10,.52)),url("/assets/sheet/Ground.png");background-size:auto,256px 192px;background-repeat:repeat}
+.map-board:before{content:"";position:absolute;inset:12px;border:2px solid rgba(190,153,99,.42);box-shadow:inset 0 0 0 5px rgba(8,8,10,.28);pointer-events:none;z-index:0}
+.map-road{position:absolute;z-index:0;background-color:#625444;background-image:repeating-linear-gradient(0deg,rgba(25,19,17,.24) 0 2px,transparent 2px 18px),repeating-linear-gradient(90deg,rgba(226,204,164,.12) 0 1px,transparent 1px 28px);border:2px solid #9a8060;box-shadow:inset 0 0 0 3px rgba(20,15,15,.35),0 3px 7px #090609}
+.road-v{width:74px;height:78%;left:calc(50% - 37px);top:11%;border-radius:2px}
+.road-h{height:74px;width:78%;left:11%;top:calc(50% - 37px);border-radius:2px}
+.road-diag-a,.road-diag-b{height:54px;width:35%;top:calc(50% - 27px);left:12%;transform:rotate(42deg);opacity:.75}
+.road-diag-b{left:auto;right:12%;transform:rotate(-42deg)}
+.map-district-slot{position:relative;z-index:2;display:grid;place-items:center;min-width:0;min-height:0}
+.slot-church{grid-column:2;grid-row:1}
+.slot-cemetery{grid-column:3;grid-row:1}
+.slot-catacomb{grid-column:3;grid-row:2}
+.slot-tavern{grid-column:2;grid-row:3}
+.slot-forest{grid-column:1;grid-row:2}
+.map-district{position:relative;width:min(100%,230px);min-height:174px;padding:9px 9px 12px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:7px;background:linear-gradient(145deg,#2b2020f2,#100e13f5);border:3px solid #6c5239;box-shadow:0 7px 13px #070507c9,inset 0 0 0 2px #171016;color:#e7d7bd;cursor:pointer;text-align:center;transition:transform .16s ease,border-color .16s ease,box-shadow .16s ease,filter .16s ease;image-rendering:pixelated}
+.map-district:hover,.map-district:focus-visible{z-index:5;transform:translateY(-5px) scale(1.035);border-color:#e6c47c;outline:3px solid #e6c47c;outline-offset:3px;box-shadow:0 12px 25px #000d,0 0 18px #c58a4b77;filter:brightness(1.12)}
+.map-district.selected{border-color:#c58b55;outline:3px solid #d9b36e;outline-offset:2px;box-shadow:0 0 0 5px #28151b,0 0 22px #a13d4b88}
+.district-art{position:relative;display:block;width:100%;height:102px;background-position:center bottom;background-repeat:no-repeat;background-size:contain;filter:brightness(.72) saturate(.72) contrast(1.05);image-rendering:pixelated;transition:filter .16s ease}
+.map-district:hover .district-art,.map-district.selected .district-art{filter:brightness(.9) saturate(.88) contrast(1.05)}
+.district-art.church{background-image:url("/assets/sheet/고딕6/Exterior.png");background-size:205px 205px;background-position:left top}
+.district-art.cemetery{background-image:url("/assets/sheet/Cemetery_B.png");background-size:250px 250px;background-position:left -88px}
+.district-art.catacomb{background-image:url("/assets/sheet/House_1_Wood_Base_Blue.png");background-size:contain}
+.district-art.tavern{background-image:url("/assets/sheet/House_Hay_3.png");background-size:contain}
+.district-art.forest{background-image:url("/assets/sheet/Oak_Tree.png");background-size:contain}
+.district-caption{display:flex;flex-direction:column;align-items:center;gap:2px;line-height:1.3}
+.district-caption small{font-size:10px;color:#c1a77d;letter-spacing:.08em}
+.district-caption b{font-size:17px;color:#f0dfc4}
+.district-caption em{font-style:normal;font-size:11px;color:#a99b8a}
+.district-focus{position:absolute;right:7px;top:7px;padding:2px 7px;background:#27141b;border:1px solid #94613e;color:#e8c78a;font-size:10px;opacity:0;transition:opacity .15s}
+.map-district:hover .district-focus,.map-district.selected .district-focus{opacity:1}
+.map-square{grid-column:2;grid-row:2;align-self:center;justify-self:center;z-index:3;position:relative;width:min(100%,250px);height:190px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;background-color:#635747;background-image:repeating-linear-gradient(0deg,transparent 0 22px,rgba(27,21,18,.26) 22px 24px),repeating-linear-gradient(90deg,transparent 0 28px,rgba(27,21,18,.24) 28px 30px),linear-gradient(145deg,#95836a,#4b4038);border:5px double #b99b6b;box-shadow:0 0 0 5px #261b19,0 9px 18px #000c,inset 0 0 0 3px #41352e;color:#f2e1c4;cursor:pointer;transition:transform .16s,border-color .16s,box-shadow .16s}
+.map-square:hover,.map-square:focus-visible{transform:scale(1.04);border-color:#f1d58d;outline:3px solid #e6c47c;outline-offset:4px;box-shadow:0 0 0 6px #2b171d,0 0 22px #d5a65c99}
+.map-square.selected{border-color:#e2bb72;outline:3px solid #c98b55;outline-offset:3px}
+.map-square b{font-size:22px;text-shadow:2px 2px #201712}
+.map-square small{font-size:11px;color:#ead0a0}
+.map-square em{font-style:normal;font-size:11px;color:#d2c1a5}
+.square-well{width:34px;height:34px;border:5px solid #b4a181;border-radius:50%;background:radial-gradient(circle,#263d42 0 36%,#6c5d49 40% 65%,#30251e 70%);box-shadow:0 3px 0 #241a17,0 0 10px #e6c47c55}
+.map-board-ornament{position:absolute;z-index:1;color:#d3ad6d;text-shadow:0 2px #1c1112;font-size:22px;opacity:.7;pointer-events:none}
+.ornament-n{top:10px;left:50%;transform:translateX(-50%)}
+.ornament-s{bottom:10px;left:50%;transform:translateX(-50%)}
+.map-selection{position:relative;z-index:4;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 18px;background:linear-gradient(90deg,#160e15,#24141a);border-top:3px solid #765637}
+.selection-copy small{color:#c49b62;font-size:11px;letter-spacing:.08em}
+.selection-copy h3{margin:3px 0 4px;color:#ead0a0;font-size:22px;border:0;padding:0}
+.selection-copy p{margin:0;color:#c5b7a5;font-size:13px;line-height:1.5}
+#map-enter-selected{flex:none;padding:11px 20px;background:linear-gradient(#71313b,#35151e);border:2px solid #b58a55;box-shadow:inset 0 0 0 2px #251016,3px 4px 0 #080609;color:#f1dfc0;font:inherit;cursor:pointer}
+#map-enter-selected:hover{filter:brightness(1.2);transform:translateY(-1px)}
+#map-enter-selected:disabled{opacity:.5;cursor:default;filter:none;transform:none}
+.map-shell-select .map-hud{padding:10px 5px 2px;color:#b8a78e;font-size:12px}
+.map-view-select .map-overlay{z-index:10}
+@media(max-width:760px){.map-board{min-height:580px;padding:18px 10px;gap:10px}.map-district{min-height:145px;padding:6px}.district-art{height:78px}.district-caption b{font-size:15px}.district-caption em{font-size:10px}.map-square{height:155px}.map-square b{font-size:18px}.map-selection{padding:12px;align-items:flex-start;flex-direction:column}.map-selection button{width:100%}}
+@media(max-width:480px){.map-board{min-height:520px;grid-template-columns:1fr 1.1fr 1fr;grid-template-rows:1fr 1fr 1fr;padding:16px 6px;gap:7px}.map-district{min-height:126px;padding:5px 3px}.district-art{height:63px}.district-caption small{font-size:9px}.district-caption b{font-size:13px}.district-caption em{display:none}.map-square{width:100%;height:130px}.map-square b{font-size:16px}.map-square em{font-size:9px}.road-v{width:40px;left:calc(50% - 20px)}.road-h{height:40px;top:calc(50% - 20px)}.road-diag-a,.road-diag-b{height:30px;top:calc(50% - 15px)}}
+
+
+/* 지도 에셋 크기 통일 + 고딕 지형 타일로 교체 */
+.map-board{
+ background-color:#283127!important;
+ background-image:linear-gradient(rgba(8,9,10,.48),rgba(8,9,10,.48)),url("/assets/sheet/고딕1/Ground.png")!important;
+ background-size:auto,288px 96px!important;
+ background-repeat:repeat!important;
+}
+.map-road{
+ background-color:#625747!important;
+ background-image:linear-gradient(rgba(25,18,17,.25),rgba(25,18,17,.25)),url("/assets/sheet/고딕6/Walls_street.png")!important;
+ background-size:auto,336px 240px!important;
+ background-position:center!important;
+ border:0!important;
+ box-shadow:0 3px 8px #08060999!important;
+}
+.map-district{
+ width:200px!important;
+ height:190px!important;
+ min-height:190px!important;
+ display:flex!important;
+ align-items:center!important;
+ justify-content:flex-end!important;
+ gap:5px!important;
+ padding:6px 4px 8px!important;
+}
+.district-art{
+ width:180px!important;
+ height:142px!important;
+ min-height:142px!important;
+ flex:0 0 142px!important;
+ background-repeat:no-repeat!important;
+ background-position:center center!important;
+ background-size:contain!important;
+}
+.district-art.church{background-image:url("/assets/sheet/고딕6/Exterior.png")!important;background-size:180px 142px!important;background-position:center!important}
+.district-art.cemetery{background-image:url("/assets/sheet/Cemetery_B.png")!important;background-size:205px 205px!important;background-position:left -80px!important}
+.district-art.catacomb{background-image:url("/assets/sheet/Cemetery_B.png")!important;background-size:205px 205px!important;background-position:right top!important}
+.district-art.tavern{background-image:url("/assets/sheet/House_Hay_4_Purple.png")!important;background-size:142px 142px!important}
+.district-art.forest{background-image:url("/assets/sheet/Oak_Tree.png")!important;background-size:142px 142px!important}
+.district-caption{padding:0!important;background:none!important;min-height:26px;display:flex;align-items:center;justify-content:center}
+.district-caption b{font-size:18px!important;line-height:1.2;color:#f0dfc4!important;text-shadow:0 2px 4px #000,1px 1px #000}
+.district-caption small,.district-caption em,.district-focus{display:none!important}
+.slot-church,.slot-cemetery,.slot-catacomb,.slot-tavern,.slot-forest{display:grid;place-items:center}
+@media(max-width:760px){
+ .map-district{width:100%!important;height:160px!important;min-height:160px!important}
+ .district-art{width:100%!important;height:116px!important;min-height:116px!important;flex-basis:116px!important}
+ .district-art.church{background-size:150px 116px!important}
+}
+@media(max-width:480px){
+ .map-district{height:136px!important;min-height:136px!important}
+ .district-art{height:94px!important;min-height:94px!important;flex-basis:94px!important}
+ .district-caption b{font-size:15px!important}
+}
+
+
+/* 장소 이미지: 버튼 외곽 프레임 제거, 스프라이트 시트에서 건물만 보이도록 크롭 */
+.map-district,
+.map-district:hover,
+.map-district:focus-visible,
+.map-district.selected{
+  background:transparent!important;
+  border:0!important;
+  outline:0!important;
+  box-shadow:none!important;
+  border-radius:0!important;
+}
+.map-district{
+  padding:6px 4px 8px!important;
+  transform:none!important;
+  filter:none!important;
+  overflow:visible!important;
+}
+.map-district:hover{transform:translateY(-3px)!important}
+.map-district:focus-visible .district-art{
+  outline:2px solid #e6c47c;
+  outline-offset:5px;
+}
+.map-district.selected .district-art,
+.map-district:hover .district-art{
+  filter:brightness(1.02) saturate(.88) drop-shadow(0 0 8px #d6a65b99)!important;
+}
+.district-art{
+  background-repeat:no-repeat!important;
+  background-color:transparent!important;
+  border:0!important;
+  box-shadow:none!important;
+  image-rendering:pixelated!important;
+  background-size:contain!important;
+}
+/* Exterior.png의 왼쪽 첫 번째 성당만 잘라 표시 */
+.district-art.church{
+  background-image:url("/assets/sheet/고딕6/Exterior.png")!important;
+  background-size:228px 228px!important;
+  background-position:left top!important;
+}
+/* 무덤가는 묘비 단일 에셋 */
+.district-art.cemetery{
+  background-image:url("/assets/sheet/Gravestone_01.png")!important;
+  background-size:118px 118px!important;
+  background-position:center 72%!important;
+}
+/* Cemetery_B.png 왼쪽 아래 영묘만 잘라 카타콤 입구로 사용 */
+.district-art.catacomb{
+  background-image:url("/assets/sheet/Cemetery_B.png")!important;
+  background-size:900px 600px!important;
+  background-position:0 -300px!important;
+}
+/* 주점은 단일 건물 이미지, 밝기는 낮춰 기존 톤 유지 */
+.district-art.tavern{
+  background-image:url("/assets/sheet/House_Hay_3.png")!important;
+  background-size:142px 142px!important;
+  background-position:center!important;
+  filter:brightness(.68) saturate(.58) contrast(1.06)!important;
+}
+.district-art.forest{
+  background-image:url("/assets/sheet/Oak_Tree.png")!important;
+  background-size:142px 142px!important;
+  background-position:center!important;
+}
+@media(max-width:760px){
+ .district-art.church{background-size:186px 186px!important}
+ .district-art.catacomb{background-size:740px 493px!important;background-position:0 -247px!important}
+}
+
+
+/* 월드맵 전용 배경은 개별 타일 레이어로 구성. 공통 UI(.box/.card/.btn)는 기존 테마를 유지 */
+.map-board{
+ background:#273127!important;
+ background-image:none!important;
+ image-rendering:pixelated!important;
+}
+.map-road{display:none!important}
+
+/* 리비도 월드맵: 실제 타일과 건물 스프라이트를 조립한 지도 레이아웃 */
+#panel.map-panel{padding:14px!important;background:#09080a!important}
+.map-shell-select{max-width:1160px!important;margin:0 auto!important;padding:12px!important}
+.map-view-select{border:0!important;background:transparent!important;overflow:visible!important}
+.map-board{
+ position:relative!important;display:block!important;width:100%!important;
+ min-height:0!important;height:auto!important;aspect-ratio:4/3!important;
+ padding:0!important;gap:0!important;overflow:hidden!important;
+ background:#202b20 url("/assets/libido-world-map.svg") center/100% 100% no-repeat!important;
+ image-rendering:pixelated!important;
+}
+.map-board:before{display:none!important}
+.map-road{display:none!important}
+.map-district-slot{
+ position:absolute!important;z-index:4!important;display:block!important;
+ min-width:0!important;min-height:0!important;place-items:unset!important;
+}
+.slot-church{left:36%!important;top:2%!important;width:27%!important;height:25%!important}
+.slot-cemetery{left:72%!important;top:14%!important;width:24%!important;height:25%!important}
+.slot-catacomb{left:72%!important;top:55%!important;width:24%!important;height:25%!important}
+.slot-tavern{left:36%!important;top:74%!important;width:27%!important;height:25%!important}
+.slot-forest{left:2%!important;top:41%!important;width:25%!important;height:28%!important}
+.map-district{
+ width:100%!important;height:100%!important;min-height:0!important;
+ padding:0!important;display:flex!important;align-items:flex-end!important;justify-content:center!important;
+ background:transparent!important;border:0!important;outline:0!important;box-shadow:none!important;
+ color:#f1e4c9!important;cursor:pointer!important;transform:none!important;
+}
+.map-district:hover,.map-district:focus-visible,.map-district.selected{
+ background:transparent!important;border:0!important;outline:0!important;box-shadow:none!important;
+ transform:translateY(-2px)!important;filter:none!important;
+}
+.map-district .district-art{display:none!important}
+.district-caption{
+ display:inline-flex!important;align-items:center!important;justify-content:center!important;
+ min-width:68px!important;padding:4px 10px!important;margin-bottom:2px!important;
+ background:rgba(13,10,12,.82)!important;border:1px solid rgba(177,143,96,.68)!important;
+ box-shadow:0 2px 5px #000b!important;line-height:1.2!important;
+}
+.district-caption b{font-size:16px!important;color:#f1e4c9!important;text-shadow:1px 2px #080609!important}
+.map-district:hover .district-caption,.map-district.selected .district-caption{
+ border-color:#e3c17c!important;color:#fff2d7!important;
+ box-shadow:0 0 0 2px #3b2a1b,0 0 14px #d6a65c99!important;
+}
+.map-square{
+ position:absolute!important;left:50%!important;top:50%!important;transform:translate(-50%,-50%)!important;
+ z-index:5!important;width:20%!important;height:23%!important;min-height:0!important;
+ display:flex!important;align-items:center!important;justify-content:center!important;gap:8px!important;
+ padding:0!important;background:transparent!important;border:0!important;outline:0!important;box-shadow:none!important;
+ color:#fff0d2!important;cursor:pointer!important;
+}
+.map-square:hover,.map-square:focus-visible,.map-square.selected{
+ background:transparent!important;border:0!important;outline:0!important;box-shadow:none!important;
+ transform:translate(-50%,-52%)!important;
+}
+.map-square b{
+ padding:5px 14px!important;background:rgba(16,11,12,.86)!important;
+ border:2px solid #b18b59!important;color:#fff0d2!important;font-size:20px!important;
+ text-shadow:1px 2px #080609!important;box-shadow:0 3px 6px #000a!important;
+}
+.square-well{
+ display:inline-block!important;width:34px!important;height:34px!important;flex:0 0 34px!important;
+ border:5px solid #bca47b!important;border-radius:50%!important;
+ background:radial-gradient(circle,#171719 0 28%,#776b58 30% 44%,#252528 46%)!important;
+ box-shadow:0 0 0 3px #171313,0 3px 7px #000b!important;
+}
+.map-selection{margin-top:12px!important}
+@media(max-width:760px){
+ #panel.map-panel{padding:6px!important}
+ .map-shell-select{padding:5px!important}
+ .map-board{min-height:0!important;aspect-ratio:4/3!important}
+ .district-caption{min-width:0!important;padding:3px 6px!important}
+ .district-caption b{font-size:12px!important}
+ .map-square b{font-size:14px!important;padding:4px 8px!important}
+ .square-well{width:22px!important;height:22px!important;flex-basis:22px!important;border-width:3px!important}
+}
+
+</style>
+<!-- (2026-12-31) avatar.js 가 읽히기 전(0.1~0.7초)에도 꼾미기 전 옛 화면이 보이지 않게 처음부터 가린다. avatar.js 의 덮개가 걷힐 때 같이 없어진다 · 못 걷혀도 9초 뒤엔 저절로 -->
+<style id="lb-pre">body>*:not(#lb-cover){visibility:hidden!important}</style>
+<script>setTimeout(function(){var s=document.getElementById('lb-pre');if(s)s.remove()},9000)</script>
+</head><body>
+<div class="wrap">
+ <div class="col">
+  <div id="date" data-slot="date"><span id="dmd">1/18</span><small id="dwk">sun</small></div>
+  <div class="pst">
+   <div class="box" id="idcard">
+    <div id="profile" data-slot="profile" title="클릭: 프로필">프로필<br>사진</div>
+    <div id="status"><div class="job" id="job"></div><div id="bars"></div></div>
+   </div>
+   <div class="box" id="common"><div class="chips" id="chips"></div></div>
+   <div class="box" id="gold"><span class="ico g" data-slot="gold" data-g="🪙"></span><b id="goldv">1000</b><span>골드</span></div>
+  </div>
+  <div class="box" id="members"><h3>접속중인 멤버 <span id="mcnt"></span></h3><div id="msearch"><span class="mqi">🔍</span><input id="mq" type="search" maxlength="12" placeholder="닉네임 검색" autocomplete="off" aria-label="닉네임 검색"></div><div id="mlist"></div></div>
+ </div>
+ <div class="col">
+  <div class="box" id="weather"><canvas id="cv" width="1040" height="270"></canvas></div>
+  <div class="box" id="main">
+   <div id="feed">
+    
+    <div class="comp"><div class="locrow">📍 현재 위치 <select id="floc"></select></div><textarea id="ftext" maxlength="1000" placeholder="새로운 소식을 남겨보세요."></textarea><div id="fprev"></div>
+     <div class="crow"><button class="btn" id="fimgb" title="사진첨부">사진첨부</button><button class="btn" id="fpost">게시</button></div>
+     <input type="file" id="fimg" accept="image/png,image/jpeg" hidden></div>
+    <div class="sbar"><select id="fsort"><option value="new">최신순</option><option value="old">오래된순</option></select><span>캐릭터 게시판</span></div>
+    <div id="plist"></div>
+   </div>
+   <div id="panel" hidden></div>
+  </div>
+ </div>
+ <div class="col">
+  <button class="box" id="band" data-slot="band-bg" type="button">메인화면으로 돌아가기</button>
+  <div id="menu"></div>
+  <div class="box" id="chat">
+   <div class="tabs"><button id="t1"><span class="ico xs" data-slot="tab-1v1"></span> 1:1</button><button id="t2" class="on"><span class="ico xs" data-slot="tab-all"></span> 전체</button></div>
+   <div id="pm-list" hidden></div>
+   <div id="log"></div>
+   <div class="inp"><input id="cin" maxlength="200" placeholder="메시지 입력"><button id="csend">입력</button></div>
+  </div>
+ </div>
+ <div class="dev">미리보기: 직업 <button class="btn" data-j="뱀파이어">뱀파이어</button><button class="btn" data-j="성직자">성직자</button> · 우클릭 편집은 관리자 전용 (<label><input type="checkbox" id="adm" checked> 관리자 모드</label>) <button class="btn" id="resetall">아이콘 전체 초기화</button></div>
+</div>
+
+<div class="modal" id="lb"><img id="lbimg" alt=""></div><div id="toast"></div><input type="file" id="eimg" accept="image/png,image/jpeg" hidden>
+<div class="modal" id="pm"><div class="card">
+ <h3>프로필</h3>
+ <div class="pv" id="pv">도트 아바타</div>
+ <p>이름</p><input class="fld" id="pname" maxlength="12" readonly>
+ <div id="avatarEditor" hidden></div>
+ <!-- (2026-12-23) 프로필 상태(100자)는 남에게 보이는 곳이 없어 숨김 — 자기소개는 관계도 프로필 카드가 맡는다. 코드가 #bio·#pedit 를 참조하므로 지우지 않고 숨긴다 -->
+ <p style="display:none">프로필 상태 (100자 이내) <span id="cnt">0/100</span></p>
+ <textarea id="bio" maxlength="100" readonly style="display:none"></textarea>
+ <div class="row"><button class="btn" id="pedit" disabled style="display:none">외형·상태 수정</button><button class="btn" id="pclose">닫기</button></div>
+</div></div>
+<div id="ctx"></div>
+<input type="file" id="icf" accept="image/png,image/jpeg" hidden>
+
+<script src="avatar.js"></script>
+<script type="module">
+import { createNaru } from "https://sdk.naru.pub/sdk/1.1.0/naru.js";
+window.__LIBIDO_READY=(async()=>{
+const token=localStorage.getItem("night-sanctuary-token");
+function showError(message){
+ document.body.innerHTML='<main style="min-height:100vh;display:grid;place-items:center;padding:24px;background:#080609;color:#eee5d8;text-align:center"><section style="max-width:440px;border:1px solid #6b4550;padding:28px;background:#150f1c"><h2 style="color:#d9b86a">리비도 입장 확인</h2><p id="bootError"></p><a href="./index.html" style="color:#e6c9a0">로그인 화면으로 돌아가기</a></section></main>';
+ document.querySelector("#bootError").textContent=message;
+}
+if(!token){location.replace("./index.html");throw new Error("로그인이 필요합니다.");}
+const naru=createNaru({site:"444"});
+const waitFor=(promise,label,ms=15000)=>Promise.race([promise,new Promise((_,reject)=>setTimeout(()=>reject(new Error(label+" 응답이 지연되고 있습니다. 잠시 후 다시 입장해 주세요.")),ms))]);
+try{
+ const auth=await waitFor(naru.query("game:authSession",{token}),"로그인 확인");
+ if(!auth || !auth.ok) throw new Error("로그인 정보가 확인되지 않습니다. 다시 로그인해 주세요.");
+ let player=await waitFor(naru.query("game:me",{token}),"캐릭터 정보");
+ if(!player){
+  const veil=document.createElement("div");
+  veil.style.cssText="position:fixed;inset:0;z-index:99999;display:grid;place-items:center;background:#050409ee;padding:20px;color:#eee5d8";
+  let avatarDraft=window.LibidoAvatar.clean(null);
+  veil.innerHTML='<section class="first-avatar"><h2>나만의 도트 아바타</h2><p>먼저 리비도에서 사용할 캐릭터의 외형을 만들어 주세요.</p>'+window.LibidoAvatar.editor("signup",avatarDraft)+'<div class="avatar-step"><button type="button" id="avatarNext" class="btn">외형을 정하고 소속 선택</button></div><p id="joinMsg"></p></section>';
+  document.body.append(veil);
+  avatarDraft=window.LibidoAvatar.bind(veil,avatarDraft);
+  await new Promise(resolve=>veil.querySelector("#avatarNext").addEventListener("click",resolve,{once:true}));
+  veil.querySelector(".first-avatar").innerHTML='<h2>소속 선택</h2><p>성직자 또는 뱀파이어 중 하나를 선택해 주세요.</p><div class="avatar-confirm"><img src="'+window.LibidoAvatar.url(avatarDraft)+'" alt="내 도트 아바타"></div><button data-job="성직자" class="btn">✝ 성직자</button><button data-job="뱀파이어" class="btn">🦇 뱀파이어</button><p id="joinMsg"></p>';
+  const job=await new Promise(resolve=>veil.querySelectorAll("button[data-job]").forEach(b=>b.addEventListener("click",()=>resolve(b.dataset.job),{once:true})));
+  veil.querySelectorAll("button").forEach(b=>b.disabled=true);
+  veil.querySelector("#joinMsg").textContent="캐릭터를 기록하고 있습니다…";
+  await waitFor(naru.mutate("game:join",{token,job,avatar:JSON.stringify(avatarDraft)}),"캐릭터 생성");
+  player=await waitFor(naru.query("game:me",{token}),"캐릭터 정보");
+  if(!player) throw new Error("캐릭터 생성 후 정보를 불러오지 못했습니다.");
+  veil.remove();
+ }
+ localStorage.setItem("uid",player.member);
+ localStorage.setItem("nick",player.nick);
+ localStorage.setItem("job",player.job);
+ localStorage.setItem("loc",player.loc);
+ localStorage.setItem("gold",String(player.gold));
+ const stats={};
+ const map={혈액:"blood",정신력:"mind",이성:"reason",갈증:"thirst",신앙심:"faith",취기:"drunk",두려움:"fear",배덕감:"sin",포만감:"sated"};
+ for(const k of Object.keys(map)) stats[k]=player[map[k]];
+ localStorage.setItem("stats",JSON.stringify({[player.job]:stats}));
+ const [rows,members]=await Promise.all([
+  waitFor(naru.query("game:posts",{token}),"게시글 목록"),
+  waitFor(naru.query("game:players",{token}),"접속자 목록")
+ ]);
+ /* (2026-12-31) 나루 SDK 객체는 얼려 있어(Object.freeze) mutate 를 갈아끼울 수 없다 → feedplus.js(사진 2·3번·함께한 캐릭터)·drunk.js(딸꾹)·fun.js(잉크)·postfix.js(/clear)가 조용히 안 붙었다.
+    고칠 수 있는 복사본을 두고, 함수는 원래 객체에서 부른다 */
+ const naruW={};for(const k in naru){const v=naru[k];naruW[k]=typeof v==='function'?v.bind(naru):v}
+ window.__LIBIDO_BOOT={naru:naruW,token:token,player:player,posts:(rows||[]).map(p=>({id:p.id,uid:p.author,name:p.nick||"이름없는 자",job:p.job||"",avatar:p.avatar||null,av_cut:p.av_cut,loc:p.loc,text:p.text,img:p.img,img_cut:p.img_cut,img_key:p.img_key,edited:p.edited,ts:p.ts})),members:members||[]};
+}catch(error){
+ console.error("리비도 입장 오류",error);
+ if(error?.code==="AUTH_REQUIRED"||/로그인이 필요|로그인 시간이 만료|로그인 정보가 확인되지/.test(error?.message||""))localStorage.removeItem("night-sanctuary-token");
+ showError(error && error.message ? error.message : "리비도 정보를 불러오지 못했습니다.");
+ throw error;
+}
+
+})();
+await window.__LIBIDO_READY;</script>
+
+<script type="module">await window.__LIBIDO_READY;
+if(!window.__LIBIDO_BOOT) throw new Error("리비도 초기 정보가 준비되지 않았습니다. 로그인 화면으로 돌아가 다시 입장해 주세요.");
+
+const $=s=>document.querySelector(s);
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){alert('저장 공간 부족: 더 작은 이미지를 사용하세요')}}};
+const isAdmin=()=>$('#adm').checked;
+
+/* 날짜: 월/일/요일 */
+function tick(){const d=new Date();$('#dmd').textContent=(d.getMonth()+1)+'/'+d.getDate();$('#dwk').textContent=['sun','mon','tue','wed','thu','fri','sat'][d.getDay()]}
+tick();setInterval(tick,30000);
+
+/* 직업별 상태 */
+const JOBS={'성직자':{bars:[['혈액','#e0405a'],['정신력','#7a78e8']],faith:100},'뱀파이어':{bars:[['이성','#7a78e8'],['갈증','#e0405a']],faith:-100}};
+const DEF=j=>({혈액:100,정신력:100,이성:100,갈증:100,신앙심:JOBS[j].faith,취기:100,두려움:100,배덕감:100,포만감:100});
+let ST={};try{ST=JSON.parse(store.get('stats')||'{}')}catch(e){}
+const stat=j=>ST[j]||(ST[j]=DEF(j));
+const GL={혈액:'🩸',정신력:'🧠',이성:'🧠',갈증:'💧',신앙심:'✥',취기:'◉',두려움:'❄',배덕감:'✺',포만감:'🍖',성직자:'✝',뱀파이어:'🦇'};
+function setJob(j){
+ $('#job').innerHTML=`<b id="pnick"></b><span class="jline"><span class="ico xs g" data-slot="job-${j}" data-g="${GL[j]}"></span>${j}</span>`;$('#pnick').textContent=store.get('nick')||'이름없는 자';
+ $('#bars').innerHTML=JOBS[j].bars.map(b=>`<div class="srow"><div class="slab"><span class="ico sm g" data-slot="bar-${b[0]}" data-g="${GL[b[0]]}"></span><span>${b[0]}</span><b>${stat(j)[b[0]]} / 100</b></div><div class="bar"><i style="width:${stat(j)[b[0]]}%;background:${b[1]}"></i></div></div>`).join('');
+ const c=['신앙심','취기','두려움','배덕감','포만감'].map(k=>[k,stat(j)[k]]);
+ $('#chips').innerHTML=c.map(x=>`<span class="chip" data-k="${x[0]}"><span class="cl"><span class="ico xs g" data-slot="chip-${x[0]}" data-g="${GL[x[0]]}"></span>${x[0]}</span><em>${x[1]}</em></span>`).join('');
+ store.set('job',j);applyAll();
+}
+document.querySelectorAll('[data-j]').forEach(b=>b.onclick=()=>{setJob(b.dataset.j);renderMembers();renderFeed()});
+setJob(store.get('job')||'뱀파이어');
+
+
+/* ===== 원본 픽셀아트 주점 이미지 + 촛불 애니메이션 ===== */
+const shopSceneCanvas=document.createElement('canvas');
+shopSceneCanvas.id='libido-shop-scene';shopSceneCanvas.width=1040;shopSceneCanvas.height=270;
+$('#weather').appendChild(shopSceneCanvas);
+const shopG=shopSceneCanvas.getContext('2d');
+const shopBg=new Image();shopBg.src='./shop-bar.webp';
+let shopSceneActive=false,shopSceneRAF=0,shopSceneStart=0;
+function shopRect(c,x,y,w,h){shopG.fillStyle=c;shopG.fillRect(Math.round(x*2),Math.round(y*2),Math.round(w*2),Math.round(h*2))}
+function drawShopScene(now){
+ if(!shopSceneActive)return;
+ if(!shopSceneStart)shopSceneStart=now;
+ if(!shopBg.complete||!shopBg.naturalWidth){shopSceneRAF=requestAnimationFrame(drawShopScene);return}
+ const t=(now-shopSceneStart)/1000,g=shopG,R=(c,x,y,w,h)=>shopRect(c,x,y,w,h);
+ g.setTransform(1,0,0,1,0,0);g.clearRect(0,0,1040,270);
+ g.imageSmoothingEnabled=false;
+ /* 사용자가 직접 만든 원본 바룸 이미지를 날씨 UI 비율에 맞춰 표시 */
+ g.drawImage(shopBg,0,-60,1040,390);
+ /* 원본 촛불 위에 픽셀 불꽃을 겹쳐 흔들림을 표현 */
+ const sway=Math.round(Math.sin(t*8.5)*1.2+Math.sin(t*13)*.55);
+ const flameX=367+sway,flameY=61+Math.sin(t*10)*1.1;
+ g.globalCompositeOperation='lighter';
+ R('rgba(255,126,48,.12)',flameX-4,flameY-5,10,14);
+ R('rgba(255,181,91,.18)',flameX-2,flameY-3,6,10);
+ g.globalCompositeOperation='source-over';
+ R('#a9342b',flameX,flameY+2,3,6);
+ R('#f07b36',flameX+1,flameY,2,7);
+ R('#ffd18a',flameX+1,flameY+2,1,4);
+ R('#fff0c7',flameX+1,flameY+3,1,2);
+ shopSceneRAF=requestAnimationFrame(drawShopScene);
+}
+function setShopScene(on){
+ shopSceneActive=!!on;
+ $('#weather').classList.toggle('shop-scene',shopSceneActive);
+ if(shopSceneActive){if(!shopSceneRAF){shopSceneStart=0;shopSceneRAF=requestAnimationFrame(drawShopScene)}}
+ else{if(shopSceneRAF)cancelAnimationFrame(shopSceneRAF);shopSceneRAF=0;shopSceneStart=0;shopG.setTransform(1,0,0,1,0,0);shopG.clearRect(0,0,1040,270)}
+}
+
+/* ===== 의뢰소 게시판 ===== */
+const QUESTS=[
+ {id:"q-main",kind:"메인 퀘스트",title:"메인 퀘스트",summary:"리비도의 첫 번째 주요 의뢰",body:"메인 퀘스트의 내용은 추후 설정됩니다.",level:"진행 예정",tilt:"-1deg",main:true},
+ {id:"q01",kind:"수색 의뢰",title:"사라진 순찰자",summary:"북쪽 묘지에서 실종된 순찰자를 찾아주세요.",body:"어젯밤 북쪽 묘지를 순찰하던 경비가 돌아오지 않았습니다.\n마지막 목격 장소는 낡은 예배당 뒤편입니다.\n\n흔적을 발견하면 주점가 게시판 관리인에게 보고해 주세요. 단독 행동은 권장하지 않습니다.",reward:"은화 120 · 평판 +10",level:"초급",tilt:"-2deg"},
+ {id:"q02",kind:"채집 의뢰",title:"검은 약초 수집",summary:"숲 가장자리에서 검은 잎 약초를 모아주세요.",body:"성당 약제실에서 사용할 검은 잎 약초가 부족합니다.\n숲 안쪽 깊이 들어갈 필요는 없으며, 오래된 돌담 주변에서 자라는 개체만 가져오면 됩니다.\n\n상태가 온전한 약초 5개를 전달해 주세요.",reward:"은화 80 · 약제실 물품 교환권",level:"초급",tilt:"1.5deg"},
+ {id:"q03",kind:"호위 의뢰",title:"해 질 녘의 마차",summary:"성당에서 광장까지 물품 운송을 호위합니다.",body:"성당의 구호 물품을 광장 창고까지 옮길 예정입니다.\n최근 뒷골목에서 물품이 사라지는 일이 잦아 호위 인원을 모집합니다.\n\n해가 지기 전 성당 정문에 모여 주세요.",reward:"은화 180 · 신뢰도 +15",level:"보통",tilt:"-1deg"},
+ {id:"q04",kind:"조사 의뢰",title:"닫힌 지하문",summary:"카타콤 외곽에서 발견된 문양을 조사해 주세요.",body:"카타콤 외곽의 막힌 통로에서 낯선 표식이 발견되었습니다.\n문을 억지로 열지 말고, 표식과 주변 흔적을 기록해 주세요.\n\n조사 기록은 카타콤 관리인에게 제출 바랍니다.",reward:"은화 150 · 기록 보관소 열람권",level:"보통",tilt:"2deg"},
+ {id:"q05",kind:"배달 의뢰",title:"봉인된 편지",summary:"수신인에게 봉인된 편지를 전달해 주세요.",body:"붉은 밀랍으로 봉인된 편지입니다.\n봉인을 훼손하지 말고, 광장 서쪽의 검은 문 앞에 있는 수신인에게 직접 전달해 주세요.\n\n전달 후 확인 서명을 받아오면 의뢰가 완료됩니다.",reward:"은화 100 · 소모품 꾸러미",level:"초급",tilt:"-1.5deg"},
+ {id:"q06",kind:"토벌 의뢰",title:"무덤가의 짐승",summary:"묘지 주변을 배회하는 짐승을 몰아내 주세요.",body:"최근 무덤가 주변에서 묘역을 파헤치는 짐승이 목격되었습니다.\n묘역을 훼손하지 않도록 주의하고, 짐승을 안전한 숲 방향으로 몰아내 주세요.\n\n위험할 경우 즉시 철수해도 됩니다.",reward:"은화 220 · 무기 수리권",level:"위험",tilt:"1deg"}
+];
+const questAccepted=()=>{try{return JSON.parse(localStorage.getItem("libido-accepted-quests")||"[]")}catch(e){return[]}};
+function renderQuestBoard(){
+ const accepted=questAccepted();
+ $("#panel").classList.add("quest-panel");
+ $("#panel").innerHTML='<section class="quest-board"><h2 class="quest-board-head">의뢰 게시판<span class="quest-board-sub">THE NOTICE BOARD · 주점가 게시판</span></h2><div class="quest-papers">'+QUESTS.map((q,i)=>'<button type="button" class="quest-note '+(q.main?'is-main ':'')+(accepted.includes(q.id)?'is-accepted':'')+'" style="--tilt:'+q.tilt+'" data-quest="'+q.id+'"><small>'+q.kind+' · '+q.level+'</small><strong>'+q.title+'</strong><p>'+q.summary+'</p>'+(q.reward?'<span class="quest-reward">'+q.reward+'</span>':'')+(accepted.includes(q.id)?'<span class="quest-stamp">수락함</span>':'')+'</button>').join("")+'</div><p class="quest-board-foot">메모를 선택하면 의뢰의 상세 내용을 확인할 수 있습니다.</p></section>';
+ $("#panel").onclick=e=>{
+  const note=e.target.closest("[data-quest]");
+  if(note){openQuestDetail(note.dataset.quest);return}
+  if(e.target.matches("[data-quest-close]")){$(".quest-detail-shade")?.remove();return}
+  if(e.target.matches("[data-quest-accept]")){const id=e.target.dataset.questAccept;const list=questAccepted();if(!list.includes(id))list.push(id);localStorage.setItem("libido-accepted-quests",JSON.stringify(list));openQuestDetail(id);renderQuestBoard();return}
+ };
+}
+function openQuestDetail(id){
+ const q=QUESTS.find(x=>x.id===id);if(!q)return;
+ const accepted=questAccepted().includes(id);
+ $(".quest-detail-shade")?.remove();
+ const shade=document.createElement("div");shade.className="quest-detail-shade";
+ shade.innerHTML='<article class="quest-detail" role="dialog" aria-modal="true"><div class="qd-meta">'+q.kind+' · 난이도 '+q.level+'</div><h3>'+q.title+'</h3><div class="qd-body">'+q.body.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")+'</div>'+(q.reward?'<div class="qd-reward">보상 · '+q.reward+'</div>':'')+'<div class="qd-actions"><button type="button" data-quest-close>닫기</button><button type="button" class="primary" data-quest-accept="'+q.id+'" '+(accepted?'disabled':'')+'>'+(accepted?'수락한 의뢰':'의뢰 수락')+'</button></div></article>';
+ document.body.appendChild(shade);
+ shade.addEventListener("click",e=>{if(e.target===shade||e.target.closest("[data-quest-close]"))shade.remove();if(e.target.closest("[data-quest-accept]")){const list=questAccepted();if(!list.includes(q.id))list.push(q.id);localStorage.setItem("libido-accepted-quests",JSON.stringify(list));shade.remove();renderQuestBoard();}});
+}
+
+
+/* ===== 리비도 2D 월드맵 ===== */
+/* 리비도 장소 선택형 월드맵 · 이동 캐릭터 제거 */
+const MAP_PLACES=[
+ {id:'church',name:'성당',desc:'성직자들이 머무는 고딕 양식의 오래된 성당입니다.'},
+ {id:'cemetery',name:'무덤가',desc:'낡은 철문과 묘비가 늘어선 고요한 공동묘지입니다.'},
+ {id:'catacomb',name:'카타콤',desc:'뱀파이어들이 거주하는 지하 주거 구역입니다.'},
+ {id:'tavern',name:'주점가',desc:'사람들이 모여 소식을 나누고 물건을 거래하는 거리입니다.'},
+ {id:'forest',name:'숲',desc:'오래된 나무와 풀숲 사이에서 여러 재료를 찾을 수 있습니다.'}
+];
+let mapActive=false,mapSelected='square',mapFrame=0,mapNear=null,mapHeld={};
+function stopWorldMap(){mapActive=false;mapHeld={};mapNear=null;}
+function mapSelectPlace(id){
+ const p=MAP_PLACES.find(x=>x.id===id)||{id:'square',name:'광장',desc:'리비도의 중심. 여러 갈래의 길이 이곳에서 시작됩니다.'};
+ mapSelected=p.id;
+ document.querySelectorAll('[data-map-place]').forEach(el=>el.classList.toggle('selected',el.dataset.mapPlace===id));
+ const name=document.querySelector('#map-selected-name'),desc=document.querySelector('#map-selected-desc'),btn=document.querySelector('#map-enter-selected'),status=document.querySelector('#map-location-status');
+ if(name)name.textContent=p.name;
+ if(desc)desc.textContent=p.desc;
+ if(btn){btn.disabled=p.id==='square';btn.textContent=p.id==='square'?'광장에 머무르기':'이 장소로 이동';}
+ if(status)status.textContent='선택한 장소 · '+p.name;
+}
+async function mapEnterPlace(){
+ const p=MAP_PLACES.find(x=>x.id===mapSelected);
+ if(!p){toast('이동할 장소를 선택해 주세요.');return}
+ if(p.name==='카타콤'&&window.__LIBIDO_BOOT.player.job==='성직자'){openCatacombWarning();return}
+ if(p.name==='성당'||p.name==='카타콤'){await enterMyRoom(p.name);return}
+ $('#floc').value=p.name;store.set('loc',p.name);
+ try{await window.__LIBIDO_BOOT.naru.mutate('game:move',{token:window.__LIBIDO_BOOT.token,loc:p.name});}
+ catch(e){toast(e.message||'위치를 저장하지 못했습니다.');return}
+ const status=document.querySelector('#map-location-status');
+ if(status)status.textContent='현재 위치 · '+p.name;
+ const btn=document.querySelector('#map-enter-selected');if(btn)btn.textContent='이동 완료 · '+p.name;
+ toast(p.name+'에 도착했습니다.');
+}
+
+function closeMapPlace(){document.querySelector('.map-overlay')?.classList.remove('show')}
+async function openCatacombWarning(){
+ const shade=document.createElement('div');shade.className='map-overlay show';shade.style.zIndex='20';
+ shade.innerHTML='<article class="room-warning warning-pixel" role="alertdialog" aria-modal="true" aria-labelledby="catacomb-warning-title"><div class="warning-pixel-top"><span class="warning-pixel-mark">!</span><span class="warning-pixel-label">SYSTEM MESSAGE</span><span class="warning-pixel-mark">!</span></div><h3 id="catacomb-warning-title">경고!</h3><p>성직자가 카타콤에 발을 들일 경우<br><strong>정신력이 30 소모됩니다.</strong></p><div class="warning-pixel-rule"></div><div class="warning-actions"><button type="button" data-warning-cancel class="cancel">돌아가기</button><button type="button" data-warning-confirm>입장하기</button></div></article>';
+ document.querySelector('.map-view').append(shade);
+ shade.addEventListener('click',async e=>{
+  if(e.target.closest('[data-warning-cancel]')){shade.remove();return}
+  const ok=e.target.closest('[data-warning-confirm]');if(!ok)return;
+  ok.disabled=true;
+  try{
+   const result=await window.__LIBIDO_BOOT.naru.mutate('game:enterCatacomb',{token:window.__LIBIDO_BOOT.token});
+   window.__LIBIDO_BOOT.player.mind=result.mind;
+   const stats=JSON.parse(localStorage.getItem('stats')||'{}');stats['성직자']=stats['성직자']||{};stats['성직자']['정신력']=result.mind;localStorage.setItem('stats',JSON.stringify(stats));
+   setJob('성직자');$('#floc').value='카타콤';store.set('loc','카타콤');shade.remove();await enterMyRoom('카타콤');
+   toast('카타콤 입장 · 정신력 -30');
+  }catch(err){ok.disabled=false;toast(err.message||'입장 처리에 실패했습니다.')}
+ });
+}
+async function enterMyRoom(place){
+ const loc=place==='성당'?'성당':'카타콤';
+ try{await window.__LIBIDO_BOOT.naru.mutate('game:move',{token:window.__LIBIDO_BOOT.token,loc});window.__LIBIDO_BOOT.player.loc=loc;$('#floc').value=loc;store.set('loc',loc)}catch(err){toast(err.message||'위치 저장 실패');return}
+ stopWorldMap();renderMyRoom(loc);
+}
+function renderMyRoom(loc){
+ const clergy=loc==='성당',p=window.__LIBIDO_BOOT.player;
+ $('#panel').classList.remove('map-panel');$('#panel').classList.add('map-room-panel');
+ const roomTitle=clergy?'성당 · 성직자의 마이룸':'카타콤 · 뱀파이어의 마이룸';
+ const roomText=clergy?'낡은 책상과 침대, 창 너머로 스며드는 희미한 빛. 조용히 머물며 개인 공간을 정돈할 수 있습니다.':'두꺼운 석벽과 짙은 커튼으로 둘러싸인 방. 붉은 침구와 양초가 어둠 속에 놓여 있습니다.';
+ const img=window.LibidoAvatar.url(p.avatar);
+ $('#panel').innerHTML='<section class="room-shell"><h2 class="room-title">'+roomTitle+'</h2><div class="room-scene"><div class="room-wall"></div><div class="room-floor"></div><div class="room-window"></div><div class="room-rug"></div><div class="room-desk"></div><div class="room-bed"></div><div class="room-candle"></div><img class="room-avatar" src="'+img+'" alt="내 도트 아바타"></div><div class="room-note">'+roomText+'</div><div class="room-actions"><button type="button" data-room-map>← 지도</button><button type="button" data-room-profile>프로필 외형 수정</button></div></section>';
+ $('#panel').querySelector('[data-room-map]').onclick=()=>{renderWorldMap();document.querySelectorAll('.mbtn').forEach(x=>x.classList.toggle('on',x.dataset.m==='지도'))};
+ $('#panel').querySelector('[data-room-profile]').onclick=()=>$('#profile').click();
+}
+function renderWorldMap(){
+ $('#panel').classList.add('map-panel');mapActive=true;mapHeld={};mapSelected='square';
+ const places=[
+  {id:'church',name:'성당',art:'church'},
+  {id:'cemetery',name:'무덤가',art:'cemetery'},
+  {id:'catacomb',name:'카타콤',art:'catacomb'},
+  {id:'tavern',name:'주점가',art:'tavern'},
+  {id:'forest',name:'숲',art:'forest'}
+ ];
+ const card=(p)=>'<button type="button" class="map-district '+p.art+'" data-map-place="'+p.id+'" aria-label="'+p.name+' 선택"><span class="district-caption"><b>'+p.name+'</b></span></button>';
+ $('#panel').innerHTML=
+ '<section class="map-shell map-shell-select">'+
+  '<header class="map-heading"><span>리비도</span><small>장소를 선택하세요</small></header>'+
+  '<div class="map-view map-view-select">'+
+   '<div class="map-board">'+
+    '<div class="map-road road-v"></div><div class="map-road road-h"></div><div class="map-road road-diag-a"></div><div class="map-road road-diag-b"></div>'+
+    '<div class="map-district-slot slot-church">'+card(places[0])+'</div>'+
+    '<div class="map-district-slot slot-cemetery">'+card(places[1])+'</div>'+
+    '<div class="map-district-slot slot-catacomb">'+card(places[2])+'</div>'+
+    '<div class="map-district-slot slot-tavern">'+card(places[3])+'</div>'+
+    '<div class="map-district-slot slot-forest">'+card(places[4])+'</div>'+
+    '<button type="button" class="map-square selected" data-map-place="square"><span class="square-well"></span><b>광장</b></button>'+
+   '</div>'+
+   '<div class="map-selection"><div class="selection-copy"><small id="map-location-status">선택한 장소 · 광장</small><h3 id="map-selected-name">광장</h3><p id="map-selected-desc">리비도의 중심</p></div><button type="button" id="map-enter-selected" disabled>광장에 머무르기</button></div>'+
+   '<div class="map-overlay"><article class="map-place-card"><h3></h3><p></p><button type="button" data-map-leave>지도에 머무르기</button></article></div>'+
+  '</div>'+
+  '<div class="map-hud"><span>장소에 마우스를 올리거나 클릭해 선택하세요.</span></div>'+
+ '</section>';
+ $('#panel').querySelectorAll('[data-map-place]').forEach(b=>b.addEventListener('click',()=>mapSelectPlace(b.dataset.mapPlace)));
+ $('#panel').querySelector('#map-enter-selected').onclick=mapEnterPlace;
+ $('#panel').querySelector('[data-map-leave]').onclick=closeMapPlace;
+ mapSelectPlace('square');
+}
+/* 메뉴 버튼 */
+const MENU=['지도','상점','가방','관계도','의뢰소','우편함'];
+$('#menu').innerHTML=MENU.map(m=>`<div class="mbtn" data-m="${m}" data-slot="menubg-${m}"><span class="ico" data-slot="menu-${m}"></span><span>${m}</span></div>`).join('');
+document.querySelectorAll('.mbtn').forEach(b=>b.onclick=()=>{const wasOn=b.classList.contains('on');document.querySelectorAll('.mbtn').forEach(x=>x.classList.remove('on'));stopWorldMap();setShopScene(false);if(wasOn){$('#feed').hidden=false;$('#panel').hidden=true;$('#panel').classList.remove('mail-panel','quest-panel','map-panel');return}b.classList.add('on');$('#feed').hidden=true;$('#panel').hidden=false;if(b.dataset.m==='우편함'){renderMailbox();return}$('#panel').classList.remove('mail-panel','quest-panel','map-panel');if(b.dataset.m==='지도'){renderWorldMap();return}if(b.dataset.m==='상점'){setShopScene(true);$('#panel').textContent='상점 · 준비 중';return}if(b.dataset.m==='의뢰소'){renderQuestBoard();return}$('#panel').textContent='('+b.dataset.m+' 화면 – 추후 구현, 다시 누르면 게시판)'});
+
+
+function openMailComposer(memberId,name){
+ document.querySelectorAll('.mbtn').forEach(x=>x.classList.toggle('on',x.dataset.m==='우편함'));
+ $('#feed').hidden=true;$('#panel').hidden=false;
+ renderMailbox().then(()=>{$('#mail-to').value=name||'';mailRecipient=memberId?{id:String(memberId),nick:name}:null;$('#mail-subject').focus()});
+}
+/* ===== 우편함 ===== */
+let mailFolder='received',mailRows=[],selectedMail=null,mailRecipient=null,mailSuggestTimer=null;
+const mailToken=()=>window.__LIBIDO_BOOT.token;
+function mailboxFrame(){
+ $('#panel').classList.add('mail-panel');
+ $('#panel').innerHTML=`<div class="mail-wrap">
+  <div class="mail-title">✉ 우편함</div>
+  <div class="mail-tabs"><button type="button" data-mail-folder="received">받은 우편</button><button type="button" data-mail-folder="sent">보낸 우편</button><button type="button" data-mail-folder="all">전체</button></div>
+  <div class="mail-list" id="mail-list"><div class="mail-empty">우편을 불러오는 중…</div></div>
+  <div id="mail-detail"></div>
+  <section class="mail-compose"><h3>편지 쓰기</h3>
+   <div class="mail-field"><label for="mail-to">받는 사람</label><input id="mail-to" autocomplete="off" maxlength="12" placeholder="닉네임을 입력하세요"><div class="mail-suggest" id="mail-suggest" hidden></div><div class="mail-help">닉네임을 입력하면 받는 사람을 선택할 수 있습니다.</div></div>
+   <div class="mail-field"><label for="mail-subject">제목</label><input id="mail-subject" maxlength="80" placeholder="편지 제목"></div>
+   <div class="mail-field"><label for="mail-body">내용</label><textarea id="mail-body" maxlength="5000" placeholder="전하고 싶은 말을 적어주세요."></textarea></div>
+   <div class="crow"><span class="mail-help">최대 5,000자</span><button class="btn" id="mail-send" type="button">편지 보내기</button></div>
+  </section></div>`;
+ $('#panel').querySelectorAll('[data-mail-folder]').forEach(b=>{b.classList.toggle('on',b.dataset.mailFolder===mailFolder);b.onclick=()=>{mailFolder=b.dataset.mailFolder;selectedMail=null;loadMailbox()}});
+ $('#mail-to').oninput=()=>{const val=$('#mail-to').value.trim();mailRecipient=null;clearTimeout(mailSuggestTimer);if(!val){$('#mail-suggest').hidden=true;return}mailSuggestTimer=setTimeout(()=>searchMailRecipients(val),220)};
+ $('#mail-to').onblur=()=>setTimeout(()=>{$('#mail-suggest').hidden=true},180);
+ $('#mail-suggest').onmousedown=e=>e.preventDefault();
+ $('#mail-suggest').onclick=e=>{const b=e.target.closest('[data-recipient]');if(!b)return;mailRecipient={id:b.dataset.recipient,nick:b.dataset.nick};$('#mail-to').value=mailRecipient.nick;$('#mail-suggest').hidden=true};
+ $('#mail-send').onclick=sendMail;
+}
+async function searchMailRecipients(q){
+ try{const rows=await window.__LIBIDO_BOOT.naru.query('game:mailSearch',{token:mailToken(),q});const box=$('#mail-suggest');if(!box)return;
+  if(!rows.length){box.innerHTML='<div class="mail-empty">일치하는 닉네임이 없습니다.</div>';box.hidden=false;return}
+  box.innerHTML=rows.map(x=>`<button type="button" data-recipient="${esc(x.member)}" data-nick="${esc(x.nick)}"><b>${esc(x.nick)}</b> <small>${esc(x.job||'')}</small></button>`).join('');box.hidden=false;
+ }catch(e){toast(e.message||'받는 사람을 검색하지 못했습니다.')}
+}
+async function loadMailbox(){
+ $('#panel').querySelectorAll('[data-mail-folder]').forEach(b=>b.classList.toggle('on',b.dataset.mailFolder===mailFolder));
+ $('#mail-list').innerHTML='<div class="mail-empty">우편을 불러오는 중…</div>';
+ try{mailRows=await window.__LIBIDO_BOOT.naru.query('game:mailList',{token:mailToken(),folder:mailFolder})||[];
+  $('#mail-list').innerHTML=mailRows.length?mailRows.map(x=>{const incoming=x.recipient===myId,other=incoming?(x.sender_nick||'알 수 없는 발신자'):(x.recipient_nick||'알 수 없는 수신자');return `<button type="button" class="mail-row ${incoming&&!x.read_at?'unread':''} ${selectedMail===x.id?'on':''}" data-mail-id="${x.id}"><b>${esc(x.title)}</b><small>${incoming?'보낸 사람':'받는 사람'}: ${esc(other)} · ${fmt(x.ts)}</small></button>`}).join(''):'<div class="mail-empty">표시할 편지가 없습니다.</div>';
+  $('#mail-list').onclick=e=>{const b=e.target.closest('[data-mail-id]');if(b)openMail(Number(b.dataset.mailId))};
+  if(selectedMail&&mailRows.some(x=>x.id===selectedMail))await openMail(selectedMail);else $('#mail-detail').innerHTML='';
+ }catch(e){$('#mail-list').innerHTML='<div class="mail-empty">우편함을 불러오지 못했습니다.</div>';toast(e.message||'우편함을 불러오지 못했습니다.')}
+}
+async function openMail(id){
+ try{const x=await window.__LIBIDO_BOOT.naru.query('game:mailRead',{token:mailToken(),id});selectedMail=id;const incoming=x.recipient===myId;if(incoming&&!x.read_at){await window.__LIBIDO_BOOT.naru.mutate('game:mailMarkRead',{token:mailToken(),id});x.read_at=Date.now()}const other=incoming?(x.sender_nick||'알 수 없는 발신자'):(x.recipient_nick||'알 수 없는 수신자');
+  $('#mail-detail').innerHTML=`<article class="mail-detail"><h4>${esc(x.title)}</h4><div class="mail-help">${incoming?'보낸 사람':'받는 사람'}: ${esc(other)} · ${fmt(x.ts)}</div><p>${esc(x.body)}</p>${incoming?'<button type="button" class="mail-del" style="margin-top:10px;padding:4px 10px;cursor:pointer">🗑 편지 삭제</button>':''}</article>`;
+  /* (2026-12-23) 읽은 받은 편지 지우기 (서버 mail:del — 안 받은 선물이 있으면 거절된다) */
+  const delBtn=$('#mail-detail').querySelector('.mail-del');
+  if(delBtn)delBtn.onclick=async()=>{if(!confirm('이 편지를 삭제할까요? 되돌릴 수 없어요.'))return;delBtn.disabled=true;
+   try{await window.__LIBIDO_BOOT.naru.mutate('mail:del',{token:mailToken(),id});selectedMail=null;mailRows=mailRows.filter(r=>r.id!==id);$('#mail-list').querySelector('[data-mail-id="'+id+'"]')?.remove();if(!mailRows.length)$('#mail-list').innerHTML='<div class="mail-empty">표시할 편지가 없습니다.</div>';$('#mail-detail').innerHTML='';toast('편지를 삭제했습니다.');try{window.LibidoMailUI&&window.LibidoMailUI.refresh()}catch(_){}}
+   catch(err){delBtn.disabled=false;toast(err.message||'편지를 삭제하지 못했습니다.')}};
+  $('#mail-list').querySelectorAll('[data-mail-id]').forEach(b=>b.classList.toggle('on',Number(b.dataset.mailId)===id));
+  if(incoming&&!x.read_at){const row=mailRows.find(r=>r.id===id);if(row)row.read_at=x.ts;$('#mail-list').querySelector('[data-mail-id="'+id+'"]')?.classList.remove('unread')}
+ }catch(e){toast(e.message||'편지를 열 수 없습니다.')}
+}
+async function sendMail(){
+ const to=mailRecipient?.id,title=$('#mail-subject').value.trim(),body=$('#mail-body').value.trim(),btn=$('#mail-send');
+ if(!to){toast('받는 사람을 닉네임 검색 결과에서 선택해 주세요.');$('#mail-to').focus();return}
+ if(!title){toast('편지 제목을 입력해 주세요.');$('#mail-subject').focus();return}
+ if(!body){toast('편지 내용을 입력해 주세요.');$('#mail-body').focus();return}
+ btn.disabled=true;try{await window.__LIBIDO_BOOT.naru.mutate('game:mailSend',{token:mailToken(),to,title,body});$('#mail-to').value='';$('#mail-subject').value='';$('#mail-body').value='';$('#mail-suggest').hidden=true;mailRecipient=null;mailFolder='sent';selectedMail=null;await loadMailbox();toast('편지를 보냈습니다.')}
+ catch(e){toast(e.message||'편지를 보내지 못했습니다.')}finally{btn.disabled=false}
+}
+async function renderMailbox(){mailFolder='received';selectedMail=null;mailboxFrame();await loadMailbox()}
+
+/* 아이콘 우클릭 수정 (관리자 전용) */
+let slot=null;
+function slotUrl(s){return store.get('icon:'+s)||(s==='profile'?store.get('pimg'):null)}
+function applyAll(){document.querySelectorAll('[data-slot]').forEach(e=>{const s=e.dataset.slot,u=slotUrl(s);e.style.backgroundImage=u?`url(${u})`:'';e.classList.toggle('has',!!u);if(s==='profile')e.innerHTML=u?'':'프로필<br>사진'})}
+function applySlot(){applyAll()}
+function resetSlot(s){try{localStorage.removeItem('icon:'+s)}catch(x){}applyAll()}
+applyAll();
+$('#resetall').onclick=()=>{if(!confirm('모든 아이콘을 처음 상태로 되돌릴까요?'))return;try{Object.keys(localStorage).filter(k=>k.startsWith('icon:')).forEach(k=>localStorage.removeItem(k))}catch(x){}applyAll()};
+function showCtx(e,title,items){const cx=$('#ctx');cx.innerHTML='';const h=document.createElement('div');h.textContent=title;h.style.cssText='padding:4px 12px;font-size:11px;color:var(--dim)';cx.appendChild(h);items.forEach(([t,f])=>{const b=document.createElement('button');b.textContent=t;b.onclick=()=>{cx.style.display='none';f()};cx.appendChild(b)});cx.style.display='block';cx.style.left=Math.min(e.clientX,innerWidth-170)+'px';cx.style.top=Math.min(e.clientY,innerHeight-130)+'px'}
+document.addEventListener('contextmenu',e=>{
+ const el=e.target.closest('[data-slot]');
+ if(!isAdmin()||!el){$('#ctx').style.display='none';return}
+ e.preventDefault();
+ const s=el.dataset.slot,band=s==='band-bg',items=[];
+ items.push([band?'배경 이미지 수정':'아이콘 수정',()=>{slot=s;$('#icf').click()}]);
+ if(store.get('icon:'+s))items.push(['↺ 처음으로 초기화',()=>resetSlot(s)]);
+ showCtx(e,s,items);
+});
+document.addEventListener('click',()=>$('#ctx').style.display='none');
+$('#icf').onchange=e=>{const f=e.target.files[0];if(!f||!slot)return;const r=new FileReader();r.onload=()=>{store.set('icon:'+slot,r.result);applySlot(slot,r.result)};r.readAsDataURL(f);e.target.value=''};
+$('#band').onclick=()=>goHome();
+$('#weather').onclick=()=>goHome();
+
+/* 프로필 · 도트 아바타 */
+let editing=false,avatarDraft=window.LibidoAvatar.clean(window.__LIBIDO_BOOT.player.avatar),avatarCurrent=window.LibidoAvatar.clean(window.__LIBIDO_BOOT.player.avatar);
+function renderP(){
+ const p=window.__LIBIDO_BOOT.player;
+ $('#pv').innerHTML='<img alt="내 도트 아바타" src="'+window.LibidoAvatar.url(editing?avatarDraft:avatarCurrent)+'">';$('#profile').innerHTML='<img alt="내 도트 아바타" src="'+window.LibidoAvatar.url(avatarCurrent)+'">';
+ $('#pname').value=p.nick||'';$('#bio').value=p.bio||'';$('#bio').readOnly=!editing;$('#cnt').textContent=$('#bio').value.length+'/100';
+ $('#pedit').disabled=false;$('#pedit').textContent=editing?'저장':'외형·상태 수정';
+ const editor=$('#avatarEditor');editor.hidden=!editing;
+ if(editing){editor.innerHTML=window.LibidoAvatar.editor('profile',avatarDraft);avatarDraft=window.LibidoAvatar.bind(editor,avatarDraft)}
+ renderMembers();renderFeed();
+ (async()=>{try{const counts=await window.__LIBIDO_BOOT.naru.query('game:commentCounts',{token:window.__LIBIDO_BOOT.token});for(const [id,n] of Object.entries(counts||{}))commentCounts.set(Number(id),Number(n));renderFeed()}catch(e){console.warn('댓글 수를 불러오지 못했습니다.',e)}})();
+ if(window.__LIBIDO_BOOT){$('#goldv').textContent=Number(p.gold||0).toLocaleString('ko-KR');$('#floc').value=p.loc||LOCS[0];$('#pnick').textContent=p.nick;const a=window.__LIBIDO_BOOT.members||[];MEMBERS.splice(0,MEMBERS.length,...a.filter(x=>x.member!==uid).map(x=>({member:x.member,name:x.nick,job:x.job,avatar:x.avatar,av_cut:x.av_cut,bio:x.bio,loc:x.loc,idle:x.idle})));renderMembers();}
+ applyAll();
+}
+$('#profile').onclick=()=>{$('#pm').classList.add('show');editing=false;avatarDraft=window.LibidoAvatar.clean(avatarCurrent);renderP()};
+$('#pclose').onclick=()=>{editing=false;$('#pm').classList.remove('show')};
+$('#pedit').onclick=async()=>{
+ if(!editing){editing=true;avatarDraft=window.LibidoAvatar.clean(avatarCurrent);renderP();$('#bio').focus();return}
+ const b=$('#pedit');b.disabled=true;
+ try{
+  const bio=$('#bio').value.slice(0,100),avatar=JSON.stringify(avatarDraft);
+  await window.__LIBIDO_BOOT.naru.mutate('game:profile',{token:window.__LIBIDO_BOOT.token,bio,avatar});
+  window.__LIBIDO_BOOT.player.bio=bio;window.__LIBIDO_BOOT.player.avatar=avatar;avatarCurrent=window.LibidoAvatar.clean(avatar);
+  editing=false;renderP();toast('프로필과 도트 아바타를 저장했습니다.');
+ }catch(e){toast(e.message||'프로필을 저장하지 못했습니다.')}
+ finally{b.disabled=false}
+};
+$('#bio').oninput=()=>$('#cnt').textContent=$('#bio').value.length+'/100';
+
+/* 채팅: 전체 대화와 상대별 1:1 대화를 서버에 저장 */
+const logs={all:[['sys','전체 채팅 – 서버에 가입한 모든 유저가 볼 수 있습니다.']]};
+let tab='all',selectedPeer=null,pmRows=[],pmList=[];
+const myId=window.__LIBIDO_BOOT.player.member;
+function showAllLog(){
+ $('#pm-list').hidden=true;
+ $('#log').innerHTML=logs.all.map(l=>`<div class="${l[0]==='sys'?'sys':''}">${l[1]}</div>`).join('');
+ $('#log').scrollTop=1e9;
+ $('#cin').disabled=false;$('#cin').placeholder='전체 메시지 입력';
+}
+function renderPMList(){
+ $('#pm-list').hidden=false;
+ const rows=pmList.slice();
+ if(selectedPeer&&!rows.some(x=>x.peer===selectedPeer.id))rows.unshift({peer:selectedPeer.id,nick:selectedPeer.name,job:selectedPeer.job,text:'새 대화',ts:0});
+ if(!rows.length){$('#pm-list').innerHTML='<div class="pmempty">아직 1:1 대화가 없습니다. 접속자 목록에서 상대를 선택해 대화를 시작하세요.</div>';return}
+ $('#pm-list').innerHTML=rows.map(x=>`<button type="button" class="pmrow ${selectedPeer&&selectedPeer.id===x.peer?'on':''}" data-peer="${esc(String(x.peer))}">${avatar(x.nick||'?',false)}<span>${esc(x.nick||'알 수 없는 상대')}</span><small>${x.ts?fmt(x.ts):'새 대화'}</small></button>`).join('');
+}
+async function loadPMList(){
+ try{pmList=await window.__LIBIDO_BOOT.naru.query('game:chatList',{token:window.__LIBIDO_BOOT.token})||[];renderPMList()}
+ catch(e){toast(e.message||'1:1 대화 목록을 불러오지 못했습니다.')}
+}
+async function loadPMHistory(){
+ if(!selectedPeer)return;
+ $('#log').innerHTML='<div class="sys">대화 내용을 불러오는 중…</div>';
+ try{
+  pmRows=await window.__LIBIDO_BOOT.naru.query('game:chat',{token:window.__LIBIDO_BOOT.token,to:selectedPeer.id})||[];
+  pmRows.reverse();
+  renderPMHistory();
+  $('#log').scrollTop=$('#log').scrollHeight;
+ }catch(e){$('#log').textContent='대화 내용을 불러오지 못했습니다.';toast(e.message||'대화 내용을 불러오지 못했습니다.')}
+}
+/* (2026-12-31) 1:1 대화창에서 한 흡혈·정화·기도 줄 ('⟦act:종류|내 변화|상대 변화⟧' · mutations/game.js act pm) → 말풍선 사이 가운데 줄 */
+function pmActHtml(x){
+ const m=/^⟦act:(\w+)\|([^|]*)\|([^⟧]*)⟧$/.exec(x.text||'');if(!m)return '';
+ const mine=x.a===myId,peer=esc(selectedPeer.name||'상대'),who=esc(x.nick||selectedPeer.name||'상대'),k=m[1];
+ const T={suck:mine?`🩸 ${peer}님의 피를 마셨어요`:`🩸 ${who}님이 당신의 피를 마셨어요`,
+  suckv:mine?`🩸 같은 뱀파이어 ${peer}님의 피를 마셨어요`:`🩸 ${who}님이 당신의 피를 마셨어요. 같은 뱀파이어에게 피를 빼앗기다니… 지독히 모욕적이에요.`,
+  purify:mine?`✝ ${peer}님을 정화했어요`:`✝ ${who}님이 당신을 정화했어요`,
+  pray:mine?`🙏 ${peer}님과 함께 기도했어요`:`🙏 ${who}님과 함께 기도했어요`}[k];
+ if(!T)return '';
+ const fx=mine?m[2]:m[3];
+ return `<div class="pmact ${k==='suck'||k==='suckv'?'v':'p'}"><span>${T}</span><em>${fx?esc(fx)+' · ':''}${new Date(Number(x.ts)).toLocaleTimeString('ko-KR',{hour:'numeric',minute:'2-digit'})}</em></div>`;
+}
+function renderPMHistory(){
+ $('#log').innerHTML='<div class="pmhead">'+esc(selectedPeer.name)+' 님과의 대화</div>'+
+  (pmRows.length?pmRows.map(x=>String(x.text||'').startsWith('⟦act:')?pmActHtml(x):`<div class="pmmsg ${x.a===myId?'mine':''}"><small>${esc(x.a===myId?'나':(x.nick||selectedPeer.name))} · ${fmt(x.ts)}</small><span>${esc(x.text||'')}</span></div>`).join(''):'<div class="sys">아직 대화가 없습니다. 첫 메시지를 보내보세요.</div>');
+}
+async function openPMInternal(id,name,job=''){
+ if(!id){toast('상대의 계정 정보를 찾을 수 없습니다.');return}
+ selectedPeer={id,name,job};tab='pm';showLog();renderPMList();await loadPMList();renderPMList();
+}
+function showLog(){
+ $('#t1').classList.toggle('on',tab==='pm');$('#t2').classList.toggle('on',tab==='all');
+ if(tab==='pm'){renderPMList();if(selectedPeer)loadPMHistory();else{$('#log').innerHTML='<div class="sys">대화 목록에서 상대를 선택해 주세요.</div>';$('#cin').disabled=true;$('#cin').placeholder='상대를 선택해 주세요'}}
+ else showAllLog();
+}
+$('#t1').onclick=()=>{tab='pm';selectedPeer=null;showLog();loadPMList()};
+$('#t2').onclick=()=>{tab='all';showLog()};
+$('#pm-list').addEventListener('click',e=>{
+ const b=e.target.closest('[data-peer]');if(!b)return;
+ const id=b.dataset.peer,entry=pmList.find(x=>x.peer===id)||{peer:id,nick:'이름없는 자'};
+ selectedPeer={id:entry.peer,name:entry.nick,job:entry.job||''};renderPMList();$('#cin').disabled=false;$('#cin').placeholder=selectedPeer.name+'에게 메시지 입력';loadPMHistory();
+});
+async function send(){
+ const v=$('#cin').value.trim();if(!v)return;
+ const to=tab==='pm'?(selectedPeer&&selectedPeer.id):null;
+ if(tab==='pm'&&!to){toast('먼저 1:1 대화 상대를 선택해 주세요.');return}
+ try{
+  const sr=await window.__LIBIDO_BOOT.naru.mutate('game:say',{token:window.__LIBIDO_BOOT.token,text:v,...(to?{to}:{})});
+  $('#cin').value='';
+  if(tab==='pm'){await loadPMHistory();await loadPMList();renderPMList()}
+  else{if(window.LibidoLive)window.LibidoLive.chat((sr&&sr.text)||v);logs.all.push(['me','<b>나</b>: '+esc((sr&&sr.text)||v)]);showAllLog()}   /* (2026-12-24) /주사위·/동전은 서버가 굴린 결과로 */
+ }catch(e){toast(e.message||'메시지 전송 실패')}
+}
+$('#csend').onclick=send;$('#cin').onkeydown=e=>{if(e.key==='Enter')send()};
+showLog();
+/* (2026-12-23) 1:1 자동 갱신: 1:1 탭을 보고 있으면(채팅창 최소화·다른 탭이면 쉼) 5초마다 대화 목록 한 번만 묻고,
+   새 대화가 생겼으면 목록을, 보고 있는 상대에게 새 메시지가 왔으면 그 대화만 다시 불러온다 */
+let pmPolling=false;
+async function pollPM(){
+ if(pmPolling||tab!=='pm'||document.hidden||$('#log').closest('.cw-min'))return;
+ pmPolling=true;
+ try{
+  const B=window.__LIBIDO_BOOT;
+  const list=await B.naru.query('game:chatList',{token:B.token})||[];
+  if(tab!=='pm')return;
+  const key=l=>l.map(x=>x.peer+':'+x.id).join('|');
+  if(key(list)!==key(pmList)){pmList=list;renderPMList()}
+  const peer=selectedPeer;if(!peer)return;
+  const top=list.find(x=>x.peer===peer.id);
+  const lastId=pmRows.length?pmRows[pmRows.length-1].id:0;
+  if(!top||top.id===lastId)return;
+  const rows=(await B.naru.query('game:chat',{token:B.token,to:peer.id})||[]).reverse();
+  if(tab!=='pm'||selectedPeer!==peer)return;
+  const log=$('#log'),atBottom=log.scrollHeight-log.scrollTop-log.clientHeight<60;
+  pmRows=rows;renderPMHistory();
+  if(atBottom)log.scrollTop=log.scrollHeight;
+ }catch(e){}
+ finally{pmPolling=false}
+}
+setInterval(pollPM,5000);
+function openPMConversation(id,name,job=''){return openPMInternal(id,name,job)}
+
+/* ===== CONFIG ===== */
+const CONFIG={autoWeather:false,dtMax:.05,tWrap:1e6,maxRain:560,maxSplash:150,maxSpark:120,autoMin:180,autoMax:480,labelSec:6};
+const PRE={
+ clear:{rainIntensity:0,cloudCover:0,windSpeed:.1,windDirection:-1,fogDensity:.2,lightning:0,flicker:.25},
+ cloudy:{rainIntensity:0,cloudCover:.75,windSpeed:.25,windDirection:1,fogDensity:.35,lightning:0,flicker:.4},
+ rain:{rainIntensity:.6,cloudCover:.85,windSpeed:.2,windDirection:1,fogDensity:.35,lightning:0,flicker:.5},
+ thunder:{rainIntensity:1,cloudCover:1,windSpeed:.7,windDirection:-1,fogDensity:.25,lightning:.5,flicker:.9},
+ fog:{rainIntensity:.05,cloudCover:.5,windSpeed:.05,windDirection:1,fogDensity:.95,lightning:0,flicker:.4}};
+const KO={clear:'맑음',cloudy:'흐림',rain:'비',thunder:'천둥',fog:'안개'};
+const WEIGHT={clear:1,cloudy:1,rain:1.2,thunder:.25,fog:1};
+const NAMES=Object.keys(PRE);
+/* ===== palette ===== */
+const C={far:'#0a1234',pine:'#0c1640',gnd:'#0a0f2c',gnd2:'#121a44',st0:'#141e50',st1:'#1d2a68',st2:'#2a3b8a',dk:'#070a20',ice:'#8fd8ff',ice2:'#4a90e0',moon:'#f4e8b4',moon2:'#d8c88a',warm:'#ff9a30',warm2:'#ffd070',cream:'#e8dcb4',wax:'#fff4d0',bone:'#c8c0a4',bone2:'#8a846e',rust:'#4a2f3a',wood:'#080b20',pud:'#1a3478',stone:'#26346e',path:'#1a2e6e',fog:'#5870b8'};
+const W=480,H=270,SW=1040,OX=280;
+const cv=$('#cv'),g=cv.getContext('2d');g.imageSmoothingEnabled=false;
+const mk=()=>{const c=document.createElement('canvas');c.width=SW;c.height=H;return c};
+const skyC=mk(),fgC=mk(),vigC=mk();
+let q=g,sd=7;const rnd=()=>(sd=(sd*16807)%2147483647)/2147483647;
+const R=(c,x,y,w,h)=>{q.fillStyle=c;q.fillRect(Math.round(x),Math.round(y),Math.round(w),Math.round(h))};
+function disk(c,cx,cy,r){for(let dy=-r;dy<=r;dy++){const dx=Math.sqrt(r*r-dy*dy)|0;R(c,cx-dx,cy+dy,dx*2+1,1)}}
+function ln(x0,y0,x1,y1,c,t){const n=Math.max(1,Math.max(Math.abs(x1-x0),Math.abs(y1-y0))|0);for(let i=0;i<=n;i++)R(c,x0+(x1-x0)*i/n-(t>>1),y0+(y1-y0)*i/n-(t>>1),t,t)}
+function br(x0,y0,a,l,d){if(d<0||l<3)return;const x1=x0+Math.cos(a)*l,y1=y0+Math.sin(a)*l;ln(x0,y0,x1,y1,C.wood,d>2?3:d>0?2:1);br(x1,y1,a-.5-rnd()*.3,l*.72,d-1);br(x1,y1,a+.5+rnd()*.3,l*.72,d-1)}
+function archWin(x,y,w,h,c){const hf=w>>1;for(let r=0;r<hf;r++){const ww=Math.min(w,2*(r+1));R(c,x+((w-ww)>>1),y+r,ww,1)}R(c,x,y+hf,w,h-hf)}
+function wall(x,y,w,h){R(C.st1,x,y,w,h);for(let j=0;j<h;j+=6){R(C.st0,x,y+j,w,1);for(let i=((j/6)&1)*5;i<w;i+=10)R(C.st0,x+i,y+j,1,6)}R(C.st2,x,y,1,h);R(C.st0,x+w-2,y,2,h)}
+function spire(cx,top,base,hw){for(let y=top;y<base;y++){const w=((y-top)/(base-top))*hw;R(C.st1,cx-w,y,w,1);R(C.st0,cx,y,w,1);R(C.st2,cx-w,y,1,1)}}
+const WIN=[[234,72,12,22],[168,102,8,18],[303,102,8,18],[194,152,7,20],[207,152,7,20],[267,152,7,20],[281,152,7,20]];
+const PUD=[[40,260,16,3],[130,244,13,2],[214,248,12,2],[270,262,14,3],[400,260,17,3],[458,240,12,2],[345,244,11,2]];
+const GROUPS=[{s:[126,254],c:[[112,256],[140,252]]},{s:[183,255],c:[[167,258],[191,252],[198,257]]},{s:[272,255],c:[[258,257],[284,253]]},{s:[437,255],c:[[422,257],[447,251],[453,258]]}];
+const CANDLES=GROUPS.flatMap(o=>o.c),SK=GROUPS.map(o=>o.s);
+/* ===== scene draw (static, offscreen) ===== */
+q=skyC.getContext('2d');
+['#050818','#07102a','#0a1238','#0e1a4a','#101c52','#16255e'].forEach((c,i)=>R(c,0,i*45,SW,45));
+q=fgC.getContext('2d');q.translate(OX,0);
+for(let x=-OX;x<W+OX;x++){const h=14+Math.sin(x*.02)*8+Math.sin(x*.05+1)*4;R(C.far,x,196-h,1,h+20)}
+R(C.far,-OX,196,SW,20);
+for(const p of [14,30,46,64,82,100,118,342,358,374,392,414,462,474]){const h=16+(p*7%12);for(let r=0;r<h;r+=2){const w=2+(r>>1);R(C.pine,p-(w>>1),196-h+r,w,2)}}
+R(C.gnd,-OX,205,SW,65);
+for(let i=0;i<150;i++)R(C.gnd2,rnd()*SW-OX,208+rnd()*60,6+rnd()*18,1);
+br(52,208,-1.57,34,5);br(442,208,-1.57,32,5);
+wall(132,140,10,77);wall(338,140,10,77);
+wall(140,120,200,97);wall(190,100,100,22);wall(218,66,44,60);wall(158,92,34,125);wall(290,92,34,125);
+spire(240,20,66,24);spire(175,56,92,18);spire(307,56,92,18);
+R(C.st2,239,6,2,14);R(C.st2,236,9,8,2);R(C.st2,174,44,2,12);R(C.st2,171,47,8,2);R(C.st2,306,44,2,12);R(C.st2,303,47,8,2);
+ln(137,152,158,128,C.st1,2);ln(343,152,322,128,C.st1,2);R(C.st2,134,136,6,4);R(C.st2,340,136,6,4);
+for(const x of [152,194,288,326]){R(C.st2,x,128,6,3);R(C.dk,x+1,129,2,1)}
+disk(C.st2,240,150,18);disk(C.dk,240,150,16);
+for(const w of WIN)archWin(w[0]-1,w[1]-1,w[2]+2,w[3]+2,C.dk);
+archWin(229,183,22,34,C.st2);archWin(231,186,18,31,'#04061a');
+R(C.dk,225,190,2,7);R(C.dk,253,190,2,7);
+for(let y=216;y<270;y++){const w=22+(y-216)*64/54;R(y%7==0?C.st1:C.path,240-w/2,y,w,1)}
+for(let i=0;i<7;i++)R(C.st2,232-i,217+i*2,16+i*2,1);
+for(const p of PUD){for(let dy=-p[3];dy<=p[3];dy++){const w=Math.round(p[2]*Math.sqrt(1-(dy/p[3])**2));R(C.pud,p[0]-w,p[1]+dy,w*2,1)}R('#2a4aa0',p[0]-p[2]/2,p[1]-p[3],p[2],1)}
+for(const [a,b] of [[-274,136],[344,754]]){for(let x=a;x<b;x+=4){R(C.rust,x,216,1,16);R(C.rust,x-1,214,3,2)}R(C.rust,a,219,b-a,1);R(C.rust,a,228,b-a,1)}
+function stone(x,y,h,t){R(C.stone,x+t,y,6,2);R(C.stone,x,y+2,8,h-2);R('#3a4c9a',x+1,y+2,1,h-4)}
+for(const [x,y] of [[24,246],[46,236],[66,252],[92,240],[105,254],[150,246],[300,238],[320,252],[352,240],[372,252],[392,238],[412,246],[462,250],[470,238]])stone(x,y,12,Math.round(rnd()*2-1));
+for(const [x,y] of [[166,232],[445,236]]){R(C.stone,x,y,2,12);R(C.stone,x-3,y+3,8,2)}
+for(const [x,y] of [[72,230],[322,236]]){R(C.stone,x-2,y+18,10,4);R(C.stone,x,y+6,6,12);R(C.stone,x+1,y+2,4,4);R(C.stone,x-3,y+6,3,8);R(C.stone,x+6,y+6,3,8)}
+for(const [x,y] of SK){R(C.bone,x-3,y-5,7,5);R(C.bone,x-2,y,5,2);R(C.bone2,x-3,y-1,1,1);R(C.dk,x-2,y-3,2,2);R(C.dk,x+1,y-3,2,2);R(C.dk,x,y-1,1,1)}
+for(const [x,y] of CANDLES){R('#b8a888',x-3,y,7,1);R(C.cream,x-1,y-7,3,7);R(C.wax,x-1,y-7,3,1);R(C.wax,x+1,y-5,1,3);R(C.dk,x,y-8,1,1)}
+R(C.dk,399,194,3,42);R(C.dk,396,236,9,3);R(C.dk,394,182,12,2);R(C.dk,395,184,10,10);R(C.dk,398,177,5,3);R(C.dk,400,172,1,5);R(C.dk,391,194,9,1);R(C.dk,391,191,2,4);R(C.dk,404,194,9,1);R(C.dk,411,191,2,4);
+function pinef(p){const h=16+(Math.abs(p)*7%14);for(let r=0;r<h;r+=2){const w=2+(r>>1);R(C.pine,p-(w>>1),196-h+r,w,2)}}
+for(let p=-278;p<0;p+=17)pinef(p);for(let p=490;p<762;p+=17)pinef(p);
+br(-205,208,-1.57,36,5);br(-95,208,-1.57,28,4);br(585,208,-1.57,34,5);br(695,208,-1.57,30,5);
+for(const [x,y] of [[-262,244],[-240,234],[-218,252],[-196,240],[-174,250],[-150,236],[-128,248],[-104,240],[-80,254],[-56,238],[-30,250],[-6,238],[500,246],[522,236],[546,252],[570,240],[596,250],[620,236],[644,248],[668,240],[694,254],[718,238],[742,250]])stone(x,y,12,Math.round(rnd()*2-1));
+for(const [x,y] of [[-120,232],[612,236]]){R(C.stone,x,y,2,12);R(C.stone,x-3,y+3,8,2)}
+for(const p of [[-200,258,18,3],[-110,246,14,2],[-40,262,16,3],[520,262,16,3],[600,246,14,2],[690,258,18,3]]){for(let dy=-p[3];dy<=p[3];dy++){const w=Math.round(p[2]*Math.sqrt(1-(dy/p[3])**2));R(C.pud,p[0]-w,p[1]+dy,w*2,1)}R('#2a4aa0',p[0]-p[2]/2,p[1]-p[3],p[2],1)}
+q=vigC.getContext('2d');q.setTransform(SW/W,0,0,1,0,0);{const gr=q.createRadialGradient(240,135,100,240,135,300);gr.addColorStop(0,'rgba(0,0,10,0)');gr.addColorStop(1,'rgba(0,0,10,.7)');q.fillStyle=gr;q.fillRect(0,0,W,H)}
+function glowSpr(r,rgb){const c=document.createElement('canvas');c.width=c.height=r*2;const x=c.getContext('2d'),d=x.createImageData(r*2,r*2);for(let j=0;j<r*2;j++)for(let i=0;i<r*2;i++){const dd=Math.hypot(i-r+.5,j-r+.5)/r;if(dd<1){const p=(j*r*2+i)*4;d.data[p]=rgb[0];d.data[p+1]=rgb[1];d.data[p+2]=rgb[2];d.data[p+3]=Math.floor((1-dd)*5)/5*128}}x.putImageData(d,0,0);return c}
+const GLIGHT=glowSpr(34,[255,150,50]),GWs=glowSpr(10,[255,150,50]),GB=glowSpr(40,[70,130,255]),GBs=glowSpr(12,[90,160,255]),GM=glowSpr(44,[240,220,140]);
+const gl=(s,x,y,a)=>{g.globalAlpha=a;g.drawImage(s,Math.round(x-s.width/2),Math.round(y-s.height/2))};
+/* ===== weather ===== */
+const weather={...PRE.rain};let wf,wto=null,wt=0,wd=1,cur=2,label='',labT=99,autoT=240;
+function setWeather(n,sec=4){if(!PRE[n])return;wf={...weather};wto=PRE[n];wt=0;wd=Math.max(sec,.001);cur=NAMES.indexOf(n);label=n;labT=0;if(n==='thunder')setTimeout(strike,900)}
+
+window.setWeather=setWeather;
+/* 관리자 전용 날씨 설정: Naru 사이트 소유자 세션만 허용 */
+let weatherAdmin=false,weatherMenu=null;
+/* 관리자 인증을 직접 제공하고, 우클릭과 화면 버튼 두 경로로 날씨 메뉴 열기 */
+const ownerNaru=window.__LIBIDO_BOOT.naru;
+const weatherButton=document.createElement('button');
+weatherButton.type='button';
+weatherButton.id='weather-admin-trigger';
+weatherButton.textContent='관리자 로그인';
+weatherButton.style.cssText='position:absolute;right:8px;top:8px;z-index:10051;padding:6px 9px;background:#211321;border:1px solid #b58a55;color:#eadde1;font:11px monospace;cursor:pointer;display:none';
+$('#weather').append(weatherButton);
+$('#weather').style.position='relative';
+function weatherControlVisible(){return weatherAdmin && isAdmin()}
+function syncWeatherButton(){weatherButton.style.display=weatherControlVisible()?'block':'none';if(!weatherControlVisible())closeWeatherMenu()}
+function closeWeatherMenu(){if(weatherMenu){weatherMenu.remove();weatherMenu=null}}
+function openWeatherMenu(x,y){
+ if(!weatherAdmin)return;
+ closeWeatherMenu();
+ const menu=document.createElement('div');menu.id='weather-admin-menu';
+ menu.innerHTML='<strong>리비도 · 날씨 설정</strong>'+
+  '<button data-weather="clear">☾ 맑음</button>'+
+  '<button data-weather="cloudy">☁ 흐림</button>'+
+  '<button data-weather="rain">☂ 비</button>'+
+  '<button data-weather="thunder">ϟ 천둥</button>'+
+  '<button data-weather="fog">霧 안개</button>'+
+  '<button class="wclose" data-weather-close>닫기</button>';
+ document.body.append(menu);weatherMenu=menu;
+ menu.style.left=Math.max(8,Math.min(x,window.innerWidth-200))+'px';
+ menu.style.top=Math.max(8,Math.min(y,window.innerHeight-260))+'px';
+ menu.addEventListener('click',ev=>{
+  const b=ev.target.closest('[data-weather]');
+  if(b){setWeather(b.dataset.weather,4);closeWeatherMenu()}
+  if(ev.target.closest('[data-weather-close]'))closeWeatherMenu();
+ });
+}
+async function refreshWeatherAdmin(){
+ try{weatherAdmin=!!(await ownerNaru.auth.session())}
+ catch(e){weatherAdmin=false;console.warn('날씨 관리자 세션 확인 실패',e)}
+ weatherButton.textContent='날씨 설정';
+ weatherButton.title='관리자 모드에서 날씨 설정 열기';
+ $('#weather').title=weatherControlVisible()?'관리자: 우클릭 또는 버튼으로 날씨 설정':'리비도';
+ syncWeatherButton();
+}
+weatherButton.addEventListener('click',e=>{
+ e.stopPropagation();
+ if(!weatherControlVisible())return;
+ const r=weatherButton.getBoundingClientRect();openWeatherMenu(r.left,r.bottom+6);
+});
+$('#adm').addEventListener('change',syncWeatherButton);
+$('#weather').addEventListener('contextmenu',e=>{
+ if(!weatherControlVisible())return;
+ e.preventDefault();openWeatherMenu(e.clientX,e.clientY);
+});
+refreshWeatherAdmin();
+document.addEventListener('click',e=>{if(weatherMenu&&!weatherMenu.contains(e.target)&&e.target!==weatherButton)closeWeatherMenu()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeWeatherMenu()});
+
+/* ===== particles ===== */
+const RN=CONFIG.maxRain,rx=new Float32Array(RN),ry=new Float32Array(RN),rv=new Float32Array(RN),rl=new Uint8Array(RN);
+const SN=CONFIG.maxSplash,sx=new Float32Array(SN),sy=new Float32Array(SN),sl=new Float32Array(SN);
+const KN=CONFIG.maxSpark,px=new Float32Array(KN),py=new Float32Array(KN),pvx=new Float32Array(KN),pvy=new Float32Array(KN),pl=new Float32Array(KN);
+for(let i=0;i<RN;i++){rl[i]=i%3;rv[i]=150+rl[i]*70+Math.random()*40;rx[i]=Math.random()*SW;ry[i]=Math.random()*H}
+const LAYG=[205,238,264];let si=0,pi=0;
+const spl=(x,y)=>{sx[si]=x;sy[si]=y;sl[si]=.3;si=(si+1)%SN};
+const spk=(x,y)=>{px[pi]=x;py[pi]=y;pvx[pi]=(Math.random()-.5)*6;pvy[pi]=-(14+Math.random()*16);pl[pi]=1+Math.random()*1.2;pi=(pi+1)%KN};
+const SRC=[[400,184,1.5],[226,186,1],[254,186,1],...CANDLES.map(c=>[c[0],c[1]-9,.2])];
+const STARS=[];for(let i=0;i<120;i++)STARS.push([rnd()*SW|0,rnd()*100|0]);
+const CLOUDS=[];for(let i=0;i<7;i++)CLOUDS.push({x:i*150-40,y:8+rnd()*70,w:60+rnd()*70,h:14+rnd()*8,m:.6+rnd()*.8});
+const BATS=[];for(let i=0;i<9;i++)BATS.push({x:i*115+rnd()*30,by:20+rnd()*90,sp:(14+rnd()*22)*(i%2?1:-1),ph:rnd()*6,s:i%3==0?2:1,y:0});
+let T=0,wv=0,wOff=-1,wTimer=2,flash=0,boltX=0,wTrem=false,strikeT=9,BOLT=null;const bj=new Int8Array(14);
+const pulse=t=>t<.06?1:t<.12?.25:t<.2?.9:t<1.1?Math.max(0,.45*(1-(t-.2)/.9)):0;
+function strike(){strikeT=0;let bx=100+Math.random()*(SW-200),y=0;const m=[[bx|0,0]];while(y<192){y+=7+Math.random()*9;bx+=Math.random()*20-10;m.push([bx|0,Math.min(y,196)|0])}
+ const br=[];for(let n=0;n<3;n++){const i=2+(Math.random()*(m.length-4)|0),d=Math.random()<.5?-1:1;let x=m[i][0],yy=m[i][1];const b=[[x,yy]];for(let k=0;k<4;k++){x+=d*(5+Math.random()*8);yy+=6+Math.random()*9;b.push([x|0,yy|0])}br.push(b)}
+ BOLT={m,br}}
+const nz=(t,s)=>(Math.sin(t*1.7+s*12.9)+Math.sin(t*2.9+s*7.3)*.6+Math.sin(t*5.3+s*3.1)*.4)/2;
+const L=s=>Math.max(.15,Math.min(1,.82+.4*weather.flicker*nz(T,s)));
+function update(dt){
+ T+=dt;if(T>CONFIG.tWrap)T-=CONFIG.tWrap;
+ if(wto){wt+=dt;const k=Math.min(wt/wd,1),s=k*k*(3-2*k);for(const key in wto)weather[key]=wf[key]+(wto[key]-wf[key])*s;if(k>=1)wto=null}
+ labT+=dt;
+ if(CONFIG.autoWeather&&!wto&&(autoT-=dt)<=0){let n;do{let r=Math.random()*4.45;n=NAMES[4];for(const k of NAMES){r-=WEIGHT[k];if(r<0){n=k;break}}}while(n===NAMES[cur]);setWeather(n,8+Math.random()*4);autoT=CONFIG.autoMin+Math.random()*(CONFIG.autoMax-CONFIG.autoMin)}
+ wv=weather.windSpeed*weather.windDirection;
+ const n=Math.floor(RN*weather.rainIntensity);
+ for(let i=0;i<n;i++){ry[i]+=rv[i]*dt;rx[i]+=rv[i]*wv*.7*dt;if(ry[i]>LAYG[rl[i]]+(i*7%12)){if(rl[i]>0&&rx[i]>0&&rx[i]<SW)spl(rx[i],ry[i]);ry[i]=-5;rx[i]=Math.random()*(SW+120)-60}}
+ for(let i=0;i<SN;i++)if(sl[i]>0)sl[i]-=dt;
+ for(const s of SRC)if(Math.random()<s[2]*dt)spk(s[0]+Math.random()*2-1,s[1]);
+ for(let i=0;i<KN;i++)if(pl[i]>0){pl[i]-=dt;pvx[i]+=wv*25*dt;px[i]+=pvx[i]*dt;py[i]+=pvy[i]*dt}
+ if((wTimer-=dt)<=0){if(wOff<0){if(Math.random()<weather.flicker*.7+.1){wOff=Math.random()*WIN.length|0;wTrem=Math.random()<.4;wTimer=.15+Math.random()*.6}else wTimer=1+Math.random()*3}else{wOff=-1;wTimer=(2+Math.random()*5)*(1.2-weather.flicker)}}
+ if(strikeT>=1.2&&Math.random()<weather.lightning*.35*dt)strike();
+ strikeT+=dt;flash=strikeT<1.2?pulse(strikeT):0;
+ for(const b of BATS){b.x+=b.sp*dt;if(b.x>SW+20)b.x=-20;if(b.x<-20)b.x=SW+20;b.y=b.by+Math.sin(T*1.2+b.ph)*10+Math.sin(T*.5+b.ph*2)*6}
+ for(const c of CLOUDS){c.x+=(4+weather.windSpeed*30)*weather.windDirection*c.m*dt;if(c.x>SW+60)c.x=-c.w;if(c.x<-c.w-60)c.x=SW+60}
+}
+function drawRain(l){const n=Math.floor(RN*weather.rainIntensity),sl_=wv*.7,len=3+l*2;g.globalAlpha=1;g.fillStyle=['rgba(90,120,200,.35)','rgba(120,150,225,.55)','rgba(170,200,255,.7)'][l];for(let i=0;i<n;i++)if(rl[i]===l)for(let k=0;k<len;k++)g.fillRect(Math.round(rx[i]-sl_*k),Math.round(ry[i]-k),1,1)}
+function bat(b){const f=Math.sin(T*9+b.ph),s=b.s,x=Math.round(b.x),y=Math.round(b.y),o=f>.4?-s:f<-.4?s:0,c='#04061a';R(c,x,y,s,s*2);R(c,x+s,y+o,s*2,s);R(c,x+s*3,y+2*o,s*2,s);R(c,x-s*2,y+o,s*2,s);R(c,x-s*4,y+2*o,s*2,s)}
+function draw(){
+ q=g;g.globalCompositeOperation='source-over';g.globalAlpha=1;g.drawImage(skyC,0,0);
+ const cc=weather.cloudCover,sa=Math.max(0,1-cc*1.2)*(1-weather.fogDensity*.4);
+ if(sa>.02)for(let i=0;i<STARS.length;i++){g.globalAlpha=sa*(.3+.7*(.5+.5*Math.sin(T*(1+i%5*.4)+i)));R('#cfe0ff',STARS[i][0],STARS[i][1],1,1)}
+ const ma=(.25+.75*(1-cc*.85))*(1-weather.fogDensity*.45);g.translate(OX,0);gl(GM,92,45,ma*.7);g.globalAlpha=ma;disk(C.moon,92,45,10);R(C.moon2,88,42,3,3);R(C.moon2,95,49,2,2);g.translate(-OX,0);
+ CLOUDS.forEach((c,i)=>{const ca=i<3?.1+cc*.65:cc*.8;if(ca<.02)return;const ry_=Math.max(3,c.h/2|0),rx_=c.w/2,cy=c.y+ry_,cx=c.x+rx_;g.globalAlpha=ca;for(let dy=-ry_;dy<=ry_;dy++){const hw=Math.round(rx_*Math.sqrt(1-(dy/ry_)**2));R(dy<-ry_+2?'#1c2a66':'#0d1640',cx-hw,cy+dy,hw*2,1)}});
+ if(flash>0){g.globalCompositeOperation='lighter';for(let y=0;y<150;y+=5){g.globalAlpha=flash*.32*(1-y/170);R('#7f9fff',0,y,SW,5)}g.globalCompositeOperation='source-over';
+  if(BOLT&&strikeT<.24&&(strikeT<.06||strikeT>.12)){const dr=(pt,c,t,a)=>{g.globalAlpha=a;for(let i=1;i<pt.length;i++)ln(pt[i-1][0],pt[i-1][1],pt[i][0],pt[i][1],c,t)};dr(BOLT.m,'#5a80ff',6,.3);for(const b of BOLT.br)dr(b,'#5a80ff',4,.25);dr(BOLT.m,'#eaf4ff',2,1);for(const b of BOLT.br)dr(b,'#cfe0ff',1,.9)}}
+ drawRain(0);
+ g.globalAlpha=1;g.drawImage(fgC,0,0);
+ if(flash>0){g.globalCompositeOperation='lighter';g.globalAlpha=flash*.06;R('#4a6cc0',0,0,SW,H);g.globalCompositeOperation='source-over'}
+ drawRain(1);
+ /* windows & lights */
+ g.translate(OX,0);
+ g.globalAlpha=1;
+ WIN.forEach((w,i)=>{const a=(i===wOff?(wTrem&&Math.sin(T*50)>0?.7:0):L(i+1))*(i===0?.6:1);g.globalAlpha=a;archWin(w[0],w[1],w[2],w[3],C.ice);g.globalAlpha=a*.8;R('#2b5fb0',w[0]+(w[2]>>1),w[1]+5,1,w[3]-5)});
+ const ar=L(9);g.globalAlpha=ar;disk('#6ab8ff',240,150,14);g.globalAlpha=1;for(let k=0;k<8;k++){const a=k*Math.PI/4;ln(240,150,240+Math.cos(a)*14,150+Math.sin(a)*14,'#1c3a88',1)}for(let a=0;a<6.28;a+=.12)R('#1c3a88',240+Math.cos(a)*8,150+Math.sin(a)*8,1,1);R('#cdeeff',239,149,3,3);
+ g.globalAlpha=L(10)*.9;R(C.ice,240,196,1,20);
+ g.globalAlpha=L(20);R(C.warm2,397,186,6,6);
+ for(const [x,y] of [[226,188],[254,188]]){const h=2+Math.floor(L(x)*2.99);g.globalAlpha=1;R(C.warm,x,y-h+1,2,h);R(C.warm2,x,y-h+2,1,h-1)}
+ for(let i=0;i<CANDLES.length;i++){const [x,y]=CANDLES[i],h=2+Math.floor(L(30+i)*2.99);g.globalAlpha=1;R(C.warm,x,y-8-h,1,h);R(C.warm2,x,y-9,1,1)}
+ for(let i=0;i<SK.length;i++){g.globalAlpha=L(50+i)*.9;R(C.warm,SK[i][0]-2,SK[i][1]-3,1,1);R(C.warm,SK[i][0]+1,SK[i][1]-3,1,1)}
+ g.globalCompositeOperation='lighter';
+ gl(GB,240,150,.28*L(11));WIN.forEach((w,i)=>{if(i!==wOff)gl(GBs,w[0]+w[2]/2,w[1]+w[3]/2,.35*L(i+1))});
+ gl(GBs,240,205,.5*L(12));gl(GB,240,238,.22*L(13));
+ gl(GLIGHT,400,188,.8*L(20));for(const x of [226,254])gl(GWs,x,186,.8*L(x));
+ for(let i=0;i<CANDLES.length;i++)gl(GWs,CANDLES[i][0],CANDLES[i][1]-9,.6*L(30+i));
+ for(const p of PUD){const warm=p[0]>370,blue=Math.abs(p[0]-240)<70;if(warm||blue){g.globalAlpha=.3*L(p[0]);R(warm?C.warm:C.ice,p[0]-p[2]/2,p[1],p[2],1)}}
+ g.globalAlpha=1;for(let i=0;i<KN;i++)if(pl[i]>0){g.globalAlpha=Math.min(1,pl[i]*1.2);R(pl[i]>.7?C.warm2:pl[i]>.35?C.warm:'#a04a10',px[i],py[i],1,1)}
+ g.globalCompositeOperation='source-over';
+ g.translate(-OX,0);
+ /* fog */
+ {const fd=weather.fogDensity;
+  if(fd>.3){g.globalAlpha=(fd-.3)*.32;R('#2a3f80',0,60,SW,210)}
+  const top=Math.max(50,196-fd*135);
+  if(fd>.4)for(let y0=top;y0<190;y0+=6){const dpB=(y0-top)/(190-top);for(let xi=0;xi<SW;xi+=8){const v=.5+.5*Math.sin((xi-T*3)*.012+y0*.07)*Math.sin((xi+T*2)*.021-y0*.05+T*.04),a=fd*(.1+.3*dpB)*(.25+.75*v);if(a>.02){g.globalAlpha=a;R(C.fog,xi,y0,8,6)}}}}
+ for(let y0=186;y0<270;y0+=3){const dp=(y0-186)/84;for(let xi=0;xi<SW;xi+=4){const v=.5+.5*Math.sin((xi-T*5)*.03+y0*.2)*Math.sin((xi+T*3)*.017-y0*.11+T*.07),a=weather.fogDensity*(.06+.4*dp)*(.3+.7*v);if(a>.015){g.globalAlpha=a;R(C.fog,xi,y0,4,3)}}}
+ g.globalAlpha=1;for(const b of BATS)bat(b);
+ for(let i=0;i<SN;i++)if(sl[i]>0){g.globalAlpha=Math.min(1,sl[i]*4);const c='#8fb0f0',x=sx[i],y=sy[i],a_=.3-sl[i],w=1+Math.round(a_*12),up=Math.round(a_*14*(1-a_*2));R(c,x-w,y,1,1);R(c,x+w,y,1,1);if(sl[i]>.12){R(c,x-1,y-up-1,1,1);R(c,x+1,y-up-1,1,1)}}
+ drawRain(2);
+ g.globalAlpha=1;g.drawImage(vigC,0,0);
+ if(labT<CONFIG.labelSec+1.5){g.globalAlpha=(labT<CONFIG.labelSec?1:1-(labT-CONFIG.labelSec)/1.5)*.85;g.fillStyle='#9fb4e8';g.font='8px monospace';g.textAlign='center';g.fillText(KO[label],SW/2,254);g.fillText(weatherAdmin?'우클릭으로 날씨 설정':'리비도',SW/2,264)}
+ g.globalAlpha=1;
+}
+/* ===== input ===== */
+addEventListener('keydown',e=>{if(!weatherControlVisible()||/INPUT|TEXTAREA/.test(e.target.tagName))return;const n=+e.key;if(n>=1&&n<=5)setWeather(NAMES[n-1])});
+cv.onclick=()=>goHome();
+let ct;cv.onmousemove=()=>{cv.style.cursor='';clearTimeout(ct);ct=setTimeout(()=>cv.style.cursor='none',2000)};
+/* ===== main loop ===== */
+let last=performance.now();
+/* (2027-01-01) 새 성당 날씨 그림(chapelwx.js)이 이 그림판을 숨겨도 수천 조각을 매 프레임 그려 컴퓨터가 느려졌다 → 안 보이면 그리지 않는다. 보일 때도 1초 30번까지만 */
+let cvSeen=true,cvAt=0;
+function loop(now){
+ requestAnimationFrame(loop);
+ if(now-cvAt>500){cvAt=now;cvSeen=!!cv.offsetParent&&getComputedStyle(cv).visibility!=='hidden'}
+ if(!cvSeen){last=now;return}
+ if(now-last<30)return;
+ const dt=Math.min((now-last)/1000,CONFIG.dtMax);last=now;update(dt);draw();
+}
+requestAnimationFrame(loop);
+
+/* ===== 멤버 / 게시판 / 프로필 메뉴 (로컬 목업 – 서버 연결 시 교체) ===== */
+const curJob=()=>store.get('job')||'뱀파이어';
+const nick=()=>store.get('nick')||'이름없는 자';
+const uid=store.get('uid');
+const MEMBERS=[];
+const LOCS=['광장','주점가','카타콤','무덤가','성당','숲'];
+const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fmt=ts=>{const d=new Date(ts),h=d.getHours();return `${d.getFullYear()}년 ${d.getMonth()+1}월 ${d.getDate()}일 ${h<12?'오전':'오후'} ${h%12||12}:${String(d.getMinutes()).padStart(2,'0')}`};
+let tt;function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('show'),2800)}
+function goHome(){stopWorldMap();$('#panel').classList.remove('map-room-panel');setShopScene(false);document.querySelectorAll('.mbtn').forEach(x=>x.classList.remove('on'));$('#feed').hidden=false;$('#panel').hidden=true;$('#panel').classList.remove('mail-panel','quest-panel','map-panel','lqb-on')}
+function applyFx(j,fx,msg){const s=stat(j);for(const k in fx){const lo=k==='신앙심'?-100:0;s[k]=Math.max(lo,Math.min(100,s[k]+fx[k]))}store.set('stats',JSON.stringify(ST));setJob(j);toast(msg+' ('+Object.entries(fx).map(([k,v])=>k+' '+(v>0?'+':'')+v).join(', ')+')')}
+function openPM(id,n,job){openPMConversation(id,n,job)}
+/* (2026-12-22) 흡혈·정화·기도는 서버(game:act)에서 처리 — 하루 1회 제한·알림도 서버가 맡는다. 뱀파이어끼리의 흡혈(suckv) */
+async function serverAct(id,kind,okMsg){
+ if(!id){toast('상대의 계정 정보를 찾을 수 없습니다.');return}
+ try{
+  await window.__LIBIDO_BOOT.naru.mutate('game:act',{token:window.__LIBIDO_BOOT.token,target:id,kind});
+  toast(okMsg);
+  try{const p=await window.__LIBIDO_BOOT.naru.query('game:me',{token:window.__LIBIDO_BOOT.token});if(p){Object.assign(window.__LIBIDO_BOOT.player,p);if(window.LibidoLeftUI&&window.LibidoLeftUI.merge)window.LibidoLeftUI.merge(p)}}catch(e){}
+ }catch(e){toast(e.message||'할 수 없어요.')}
+}
+function profMenu(e,name,job,mine,memberId){
+ e.stopPropagation();
+ if(mine){$('#profile').click();return}
+ const me=curJob(),it=[['✉ 편지 보내기',()=>openMailComposer(memberId,name)],['💬 1:1 대화',()=>openPM(memberId,name,job)],['🤝 거래',()=>{if(window.LibidoTrade&&memberId)window.LibidoTrade.invite(memberId,name);else toast('거래창을 불러오는 중이에요. 잠시 후 다시 눌러 주세요.')}],['🎁 선물',()=>{if(window.LibidoGift&&memberId)window.LibidoGift.open(memberId,name);else toast('선물창을 불러오는 중이에요. 잠시 후 다시 눌러 주세요.')}]];
+ if(me==='뱀파이어'&&job==='성직자')it.push(['🩸 흡혈',()=>serverAct(memberId,'suck','🩸 '+name+'님의 피를 마셨어요.')]);
+ if(me==='뱀파이어'&&job==='뱀파이어')it.push(['🩸 흡혈',()=>serverAct(memberId,'suckv','🩸 '+name+'님의 피를 마셨어요.')]);
+ if(me==='성직자'&&job==='뱀파이어')it.push(['✝ 정화',()=>serverAct(memberId,'purify','✝ '+name+'님을 정화했어요.')]);
+ if(me==='성직자'&&job==='성직자')it.push(['🙏 기도',()=>serverAct(memberId,'pray','🙏 '+name+'님과 함께 기도했어요.')]);
+ showCtx(e,name+' · '+job,it);
+}
+function avatar(n,own,config){const raw=config||(own?window.__LIBIDO_BOOT.player.avatar:null);const src=raw?window.LibidoAvatar.url(raw):null;return `<span class="av">${src?`<img alt="" src="${src}" style="width:100%;height:100%;object-fit:contain;image-rendering:pixelated">`:esc(n[0]||'?')}</span>`}
+let MQ='';function mqMiss(m){return MQ&&!String(m.name||'').toLowerCase().includes(MQ)}
+$('#mq').oninput=e=>{MQ=e.target.value.trim().toLowerCase();renderMembers()};
+function renderMembers(){
+ const l=[{name:nick(),job:curJob(),me:1},...MEMBERS];
+ $('#mcnt').textContent='('+l.length+')';
+ $('#mlist').innerHTML=l.map((m,i)=>`<div class="mi${mqMiss(m)?' mq-hide':''}" data-i="${i}">${avatar(m.name,m.me,m.avatar)}<span>${esc(m.name)}</span><small>${m.job}</small><i class="dot${m.idle?' idle':''}" title="${m.idle?'자리 비움 (30분 이상)':'접속중'}"></i></div>`).join('');
+ setTimeout(fillCut,0);
+ $('#pnick').textContent=nick();
+}
+/* (2026-12-23) 30분 넘게 화면을 비우거나 최소화하면 노란 동그라미. 1분마다 내 상태를 알리고 목록을 새로 받는다 */
+(function(){
+ const IDLE=30*60*1000;let last=Date.now();
+ const mark=()=>{if(document.visibilityState==='visible')last=Date.now()};
+ ['mousemove','mousedown','keydown','touchstart','wheel','scroll'].forEach(ev=>window.addEventListener(ev,mark,{passive:true}));
+ document.addEventListener('visibilitychange',mark);window.addEventListener('focus',mark);
+ /* (2027-01-01) 트래픽 줄이기: 1분마다 받는 목록에는 그림이 없고 버전(av_key)만 온다. 처음 보거나 버전이 바뀐 사람의 그림만 받아 기억해 둔다.
+    새 그림을 받는 동안은 예전 그림을 그대로 보여 준다 */
+ const AVC=new Map();let avSeed=false;
+ const avOf=x=>{const c=AVC.get(String(x.member));return x.avatar||(x.av_key===''?null:(c&&c.av)||CUT_AV.get(String(x.member))||null)};
+ async function avFetch(B,rows){
+  let need=rows.filter(x=>x.av_key&&!x.avatar&&(AVC.get(String(x.member))||{}).key!==x.av_key),got=false;
+  while(need.length){
+   const part=need.slice(0,50),o=await B.naru.query('chatav:avatars',{token:B.token,ids:part.map(x=>String(x.member))})||{};
+   const done=new Set();
+   for(const x of part){const id=String(x.member);if(Object.prototype.hasOwnProperty.call(o,id)){AVC.set(id,{key:x.av_key,av:o[id]||null});done.add(id)}}
+   if(!done.size)break;
+   need=need.filter(x=>!done.has(String(x.member)));got=true;
+   for(const m of MEMBERS){const id=String(m.member);if(done.has(id))m.avatar=AVC.get(id).av}
+  }
+  if(got)renderMembers();
+ }
+ async function beat(){
+  const B=window.__LIBIDO_BOOT;if(!B||!B.naru||!B.token)return;
+  if(!avSeed){avSeed=true;for(const x of B.members||[])if(x.av_key&&x.avatar)AVC.set(String(x.member),{key:x.av_key,av:x.avatar})}
+  try{
+   /* (2026-12-23) 접속 표시 + 능력치 시간 경과를 한 번에 (vitals:beat). 능력치 결과는 leftui.js 가 'libido:vitals' 로 받는다 */
+   const vis=!document.hidden;
+   const v=await B.naru.mutate('vitals:beat',{token:B.token,idle:(Date.now()-last)>=IDLE,tick:vis});
+   if(vis&&v&&!v.ok)window.dispatchEvent(new CustomEvent('libido:vitals',{detail:v}));
+   /* (2026-12-29) 음식 이름 바로잡기 — 접속할 때 한 번만 부른다 (서버가 이미 했으면 바로 끝) */
+   if(!window.__LIBIDO_NAMEFIX){window.__LIBIDO_NAMEFIX=1;B.naru.mutate('gear:namefix').catch(()=>{window.__LIBIDO_NAMEFIX=0})}
+   const a=await B.naru.query('game:players',{token:B.token,lite:1});
+   if(Array.isArray(a)){const uid=(typeof window.__LIBIDO_UID!=='undefined'&&window.__LIBIDO_UID)||(B.player&&(B.player.member||B.player.id));MEMBERS.splice(0,MEMBERS.length,...a.filter(x=>x.member!==uid).map(x=>({member:x.member,name:x.nick,job:x.job,avatar:avOf(x),av_cut:0,bio:x.bio,loc:x.loc,idle:x.idle})));liveApply();renderMembers();await avFetch(B,a)}
+  }catch(e){}
+ }
+ /* (2027-01-01) 접속 중인 멤버를 실시간으로 — 실시간 서버가 들어옴·나감을 바로 알려 준다. 2분마다 받는 나루 목록(소개·위치·자리 비움)은 그대로 두고 그 위에 덧씌운다.
+    실시간이 끊기면 예전처럼 나루 목록만 쓴다 */
+ const LV={ok:false,set:new Map(),gone:new Map()};
+ const myId=()=>{const B=window.__LIBIDO_BOOT||{};return String((typeof window.__LIBIDO_UID!=='undefined'&&window.__LIBIDO_UID)||(B.player&&(B.player.member||B.player.id))||'')};
+ function liveApply(){
+  if(!LV.ok)return;const now=Date.now(),me=myId();
+  for(const [id,t] of LV.gone)if(now-t>10*60e3)LV.gone.delete(id);
+  for(let i=MEMBERS.length-1;i>=0;i--){const id=String(MEMBERS[i].member);if(!LV.set.has(id))MEMBERS.splice(i,1)}   /* 실시간에 없는 사람은 나간 것 (나루 목록은 나간 뒤 5분까지 남아 있다) */
+  for(const [id,p] of LV.set){if(id===me||MEMBERS.some(m=>String(m.member)===id))continue;MEMBERS.push({member:id,name:p[1],job:p[2],avatar:avOf({member:id}),av_cut:0,idle:false})}
+ }
+ function onPres(o){
+  const now=Date.now();
+  if(o.t==='lost'){LV.ok=false;LV.set.clear();return}
+  if(o.t==='all'){LV.ok=true;LV.set=new Map(o.list.map(p=>[String(p[0]),p]));for(const m of MEMBERS){const id=String(m.member);if(!LV.set.has(id))LV.gone.set(id,now)}}
+  else if(o.t==='on'){const id=String(o.p[0]);LV.set.set(id,o.p);LV.gone.delete(id)}
+  else if(o.t==='off'){LV.set.delete(o.id);LV.gone.set(o.id,now)}
+  liveApply();renderMembers();
+ }
+ (function hook(n){if(window.LibidoLive&&window.LibidoLive.onPresence)return window.LibidoLive.onPresence(onPres);if(n<120)setTimeout(()=>hook(n+1),500)})(0);
+ setTimeout(beat,5000);setInterval(beat,120000); /* (2027-01-01) 동접 200명 대비: 1분 → 2분 (나루 저장 한도 분당 300번). leftui.js 의 200초 대비와 짝 */
+})();
+$('#mlist').onclick=e=>{const r=e.target.closest('.mi');if(!r)return;const i=+r.dataset.i,m=i?MEMBERS[i-1]:{name:nick(),job:curJob()};profMenu(e,m.name,m.job,!i,m.member)};
+/* 게시판 */
+let posts=null;try{posts=JSON.parse(store.get('posts')||'null')}catch(e){}
+const save=()=>store.set('posts',JSON.stringify(posts));
+if(window.__LIBIDO_BOOT && window.__LIBIDO_BOOT.posts){posts=window.__LIBIDO_BOOT.posts;}else if(!posts){posts=[];}
+let pending=null,asc=false,editId=null,editText='',editImg;
+$('#floc').innerHTML=LOCS.map(l=>`<option>${l}</option>`).join('');$('#floc').value=store.get('loc')||LOCS[0];$('#floc').onchange=async()=>{store.set('loc',$('#floc').value);try{await window.__LIBIDO_BOOT.naru.mutate('game:move',{token:window.__LIBIDO_BOOT.token,loc:$('#floc').value})}catch(e){toast(e.message||'위치 저장 실패')}};
+function readImg(f,cb){if(!f)return;const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{let k=Math.min(1,900/Math.max(im.width,im.height)),c=document.createElement('canvas'),x=c.getContext('2d'),u='';for(let pass=0;pass<4;pass++){c.width=Math.max(1,Math.round(im.width*k));c.height=Math.max(1,Math.round(im.height*k));x.fillStyle='#17101f';x.fillRect(0,0,c.width,c.height);x.drawImage(im,0,0,c.width,c.height);u=c.toDataURL('image/jpeg',[.78,.68,.58,.48][pass]);if(u.length<48000)break;k*=.82}if(u.length>=60000){toast('사진 용량이 큽니다. 더 작은 사진을 선택해 주세요.');return}cb(u)};im.onerror=()=>toast('사진을 읽을 수 없습니다.');im.src=r.result};r.readAsDataURL(f)}
+const commentCache=new Map(),commentCounts=new Map(),expandedPosts=new Set();
+/* (2026-12-23) 목록 응답이 1 MiB를 넘지 않도록 서버가 아바타·사진 일부를 빼고 보낼 수 있다(av_cut·img_cut).
+   빠진 것만 따로 받아 채운다. 한 번 받은 것은 기억해 두고 다시 받지 않는다 */
+var CUT_AV=new Map(),CUT_IMG=new Map(),cutBusy=false;
+async function fillCut(){
+ if(cutBusy)return;cutBusy=true;
+ try{
+  const B=window.__LIBIDO_BOOT;if(!B||!B.naru)return;
+  const cmts=()=>[].concat(...[...commentCache.values()].map(r=>r||[]));
+  for(let round=0;round<40;round++){
+   let feed=false,mem=false;
+   for(const p of posts){
+    if(p.av_cut&&!p.avatar&&CUT_AV.has(String(p.uid))){p.avatar=CUT_AV.get(String(p.uid))||null;p.av_cut=0;feed=true}
+    if(p.img_cut&&!p.img&&CUT_IMG.has('p'+p.id+'|'+p.img_key)){p.img=CUT_IMG.get('p'+p.id+'|'+p.img_key)||null;p.img_cut=0;feed=true}
+   }
+   for(const m of MEMBERS)if(m.av_cut&&!m.avatar&&CUT_AV.has(String(m.member))){m.avatar=CUT_AV.get(String(m.member))||null;m.av_cut=0;mem=true}
+   for(const c of cmts())if(c.img_cut&&!c.img&&CUT_IMG.has('c'+c.id+'|'+c.img_key)){c.img=CUT_IMG.get('c'+c.id+'|'+c.img_key)||null;c.img_cut=0;feed=true}
+   if(feed){cutBusy='render';renderFeed()}if(mem){cutBusy='render';renderMembers()}cutBusy=true;
+   const ids=[...new Set([...posts.filter(p=>p.av_cut&&!p.avatar).map(p=>String(p.uid)),...MEMBERS.filter(m=>m.av_cut&&!m.avatar).map(m=>String(m.member))])].filter(id=>!CUT_AV.has(id)).slice(0,50);
+   if(ids.length){
+    const o=await B.naru.query('chatav:avatars',{token:B.token,ids})||{};let got=0;
+    for(const id of ids)if(Object.prototype.hasOwnProperty.call(o,id)){CUT_AV.set(id,o[id]||'');got++}
+    if(!got)break;continue;
+   }
+   const p=posts.find(p=>p.img_cut&&!p.img);
+   if(p){const r=await B.naru.query('game:postImg',{token:B.token,id:p.id});CUT_IMG.set('p'+p.id+'|'+p.img_key,(r&&r.img)||'');continue}
+   const c=cmts().find(c=>c.img_cut&&!c.img);
+   if(c){const r=await B.naru.query('game:commentImg',{token:B.token,id:c.id});CUT_IMG.set('c'+c.id+'|'+c.img_key,(r&&r.img)||'');continue}
+   break;
+  }
+ }catch(e){}finally{cutBusy=false}
+}
+let replyTarget=null,pendingCommentImg=null,commentImagePostId=null,editingCommentId=null,editCommentImg=null;
+function commentTreeMarkup(rows,parent=null,depth=0){
+ const children=rows.filter(c=>(c.parent_id??null)===(parent??null));
+ return children.map(c=>{
+  const who=esc(c.nick||'이름없는 자'),secret=Number(c.secret)===1;
+  return `<article class="citem ${depth?'nested':''}" data-comment="${c.id}">
+   <div class="chead"><b>${who}</b><small>${esc(c.job||'')}</small><small>${fmt(c.ts)}</small>${secret?'<span class="csecret">🔒 비밀 답글</span>':''}</div>
+   ${editingCommentId===c.id?`<div class="cedit"><textarea class="cedittext" maxlength="1000">${esc(c.text||'')}</textarea><div class="cpreview">${editCommentImg!==null?editCommentImg?`<img src="${esc(String(editCommentImg))}" alt="첨부 미리보기">`:'' : c.img?`<img src="${esc(String(c.img))}" alt="첨부 사진">`:c.img_cut?'<p class="hint">사진 불러오는 중…</p>':''}</div><div class="crow"><button class="btn ceditpic" type="button" data-id="${c.id}">사진 변경</button><button class="btn ceditrm" type="button" data-id="${c.id}">사진 삭제</button><button class="btn ceditcancel" type="button">취소</button><button class="btn ceditSave" type="button" data-id="${c.id}">저장</button></div></div>`:`<div class="ctext">${esc(c.text||'')}</div>${c.img?`<img class="cimg" src="${esc(String(c.img))}" alt="첨부 사진">`:c.img_cut?'<p class="hint">사진 불러오는 중…</p>':''}`}
+   <div class="cmanage">${c.author===uid?`<button type="button" data-edit-comment="${c.id}">수정</button><button type="button" data-delete-comment="${c.id}">삭제</button>`:''}<button class="replybtn" type="button" data-reply="${c.id}" data-name="${who}">답글 달기</button></div>
+   ${commentTreeMarkup(rows,c.id,depth+1)}
+  </article>`;
+ }).join('');
+}
+function renderFeed(){
+ const l=posts.slice().sort((a,b)=>asc?a.ts-b.ts:b.ts-a.ts);
+ $('#plist').innerHTML=l.length?l.map(p=>{
+  const mine=p.uid===uid,nm=mine?nick():p.name,job=mine?curJob():p.job;
+  let body;
+  if(editId===p.id){const im=editImg===undefined?p.img:editImg;body=`<textarea class="etext" maxlength="1000">${esc(editText)}</textarea><div class="eimg">${im?`<img src="${esc(String(im))}" alt="">`:''}</div><div class="crow"><span><button class="btn ebtn" data-a="pic">사진 변경</button> <button class="btn ebtn" data-a="rm">사진 삭제</button></span><span><button class="btn ebtn" data-a="save">저장</button> <button class="btn ebtn" data-a="cancel">취소</button></span></div>`}
+  else body=`<div class="pt">${esc(p.text)}</div>${p.img?`<img class="pimg" src="${esc(String(p.img))}" alt="">`:p.img_cut?'<p class="hint">사진 불러오는 중…</p>':''}`;
+  const opened=expandedPosts.has(p.id),rows=commentCache.get(p.id)||[],replying=replyTarget?.postId===p.id;
+  const targetName=replying?replyTarget.name:'';
+  return `<div class="post"><div class="ploc">#${esc(p.loc)}</div><div class="ph"><span class="pa" data-id="${p.id}">${avatar(nm,mine,p.avatar)}</span><div><b class="pa" data-id="${p.id}">${esc(nm)}</b><small class="jb">${esc(job)}</small><div class="pd">${fmt(p.ts)}${p.edited?' · 수정됨':''}</div></div>${mine?`<button class="pdel" data-id="${p.id}" title="수정/삭제">⋮</button>`:''}</div>${body}
+   <section class="comments"><button class="btn ctoggle" type="button" data-post="${p.id}">${opened?'댓글 접기':'댓글 보기'} (${commentCounts.get(p.id)??rows.length}개)</button>
+   ${opened?`<div class="cbody"><div class="clist">${commentTreeMarkup(rows)||'<p class="empty">아직 답글이 없습니다.</p>'}</div>
+    <div class="cwrite" data-post="${p.id}">${replying?`<p class="hint">${targetName}님에게 답글 작성 중 <button class="replybtn ccancel" type="button">취소</button></p>`:''}
+     <textarea class="cinput" maxlength="1000" placeholder="${replying?'답글을 남겨보세요.':'이 게시글에 답글을 남겨보세요.'}"></textarea>
+     <div class="cpreview">${pendingCommentImg&&commentImagePostId===p.id?`<img src="${pendingCommentImg}" alt="첨부 미리보기">`:''}</div>
+     <div class="crow"><span><button class="btn cimgbtn" type="button" data-post="${p.id}">사진 첨부</button> <label><input class="csecret" type="checkbox"> 비밀 답글</label></span><button class="btn csend" type="button" data-post="${p.id}">답글 등록</button></div>
+     <p class="hint">비밀 답글은 작성자와 답글 상대, 관리자만 볼 수 있습니다.</p>
+    </div></div>`:''}
+   </section></div>`;
+ }).join(''):'<p class="empty">아직 기록이 없습니다. 첫 소식을 남겨보세요.</p>';
+ setTimeout(fillCut,0);
+}
+$('#plist').oninput=e=>{if(e.target.classList.contains('etext'))editText=e.target.value};
+$('#plist').onclick=async e=>{
+ const t=e.target;
+ const editBtn=t.closest('[data-edit-comment]');
+ if(editBtn){const id=Number(editBtn.dataset.editComment),rows=commentCache.get(Number(editBtn.closest('.post').querySelector('.ctoggle').dataset.post))||[],row=rows.find(x=>x.id===id);editingCommentId=id;editCommentImg=row?.img||null;renderFeed();return}
+ const delBtn=t.closest('[data-delete-comment]');
+ if(delBtn){const id=Number(delBtn.dataset.deleteComment);if(!confirm('이 답글과 그 아래 대댓글을 삭제할까요?'))return;try{await window.__LIBIDO_BOOT.naru.mutate('game:deleteComment',{token:window.__LIBIDO_BOOT.token,id});const postId=Number(delBtn.closest('.post').querySelector('.ctoggle').dataset.post);const rows=await window.__LIBIDO_BOOT.naru.query('game:comments',{token:window.__LIBIDO_BOOT.token,postId});commentCache.set(postId,rows||[]);commentCounts.set(postId,(rows||[]).length);renderFeed();toast('답글을 삭제했습니다.')}catch(err){toast(err.message||'삭제하지 못했습니다.')}return}
+ const editPic=t.closest('.ceditpic');
+ if(editPic){commentImagePostId=Number(editPic.dataset.id);$('#cimg').click();return}
+ if(t.closest('.ceditrm')){editCommentImg=null;renderFeed();return}
+ if(t.closest('.ceditcancel')){editingCommentId=null;editCommentImg=null;renderFeed();return}
+ const editSave=t.closest('.ceditSave');
+ if(editSave){const id=Number(editSave.dataset.id),card=editSave.closest('.citem'),body=card.querySelector('.cedittext').value.trim(),img=editCommentImg;if(!body&&!img){toast('내용이나 사진을 남겨 주세요.');return}editSave.disabled=true;try{await window.__LIBIDO_BOOT.naru.mutate('game:editComment',{token:window.__LIBIDO_BOOT.token,id,text:body,img});const postId=Number(editSave.closest('.post').querySelector('.ctoggle').dataset.post);const rows=await window.__LIBIDO_BOOT.naru.query('game:comments',{token:window.__LIBIDO_BOOT.token,postId});commentCache.set(postId,rows||[]);commentCounts.set(postId,(rows||[]).length);editingCommentId=null;editCommentImg=null;renderFeed();toast('답글을 수정했습니다.')}catch(err){toast(err.message||'수정하지 못했습니다.')}finally{editSave.disabled=false}return}
+ const toggle=t.closest('.ctoggle');
+ if(toggle){const id=Number(toggle.dataset.post);if(expandedPosts.has(id)){expandedPosts.delete(id);if(replyTarget?.postId===id)replyTarget=null;renderFeed();return}expandedPosts.add(id);try{const rows=await window.__LIBIDO_BOOT.naru.query('game:comments',{token:window.__LIBIDO_BOOT.token,postId:id});commentCache.set(id,rows||[]);commentCounts.set(id,(rows||[]).length);renderFeed()}catch(err){expandedPosts.delete(id);toast(err.message||'답글을 불러오지 못했습니다.')}return}
+ const reply=t.closest('.replybtn[data-reply]');
+ if(reply){const card=t.closest('.post'),id=Number(card.querySelector('.ctoggle').dataset.post);replyTarget={postId:id,commentId:Number(reply.dataset.reply),name:reply.dataset.name||'답글 작성자'};renderFeed();return}
+ if(t.closest('.ccancel')){replyTarget=null;renderFeed();return}
+ const pic=t.closest('.cimgbtn');
+ if(pic){commentImagePostId=Number(pic.dataset.post);$('#cimg').click();return}
+ const send=t.closest('.csend');
+ if(send){const id=Number(send.dataset.post),form=send.closest('.cwrite'),body=form.querySelector('.cinput').value.trim(),secret=form.querySelector('.csecret').checked,parent=replyTarget?.postId===id?replyTarget.commentId:null,img=commentImagePostId===id?pendingCommentImg:null;if(!body&&!img){toast('내용이나 사진을 첨부해 주세요.');return}send.disabled=true;try{await window.__LIBIDO_BOOT.naru.mutate('game:comment',{token:window.__LIBIDO_BOOT.token,postId:id,parentId:parent,text:body,img,secret});const rows=await window.__LIBIDO_BOOT.naru.query('game:comments',{token:window.__LIBIDO_BOOT.token,postId:id});commentCache.set(id,rows||[]);commentCounts.set(id,(rows||[]).length);replyTarget=null;pendingCommentImg=null;commentImagePostId=null;renderFeed();toast('답글을 등록했습니다.')}catch(err){toast(err.message||'답글 등록에 실패했습니다.')}finally{send.disabled=false}return}
+ const pa=t.closest('.pa');
+ if(pa){const p=posts.find(x=>String(x.id)===pa.dataset.id);if(p){const mine=p.uid===uid;profMenu(e,mine?nick():p.name,mine?curJob():p.job,mine,p.uid)}return}
+ const d=t.closest('.pdel');
+ if(d){e.stopPropagation();const id=d.dataset.id;showCtx(e,'글 관리',[['✎ 수정',()=>{const p=posts.find(x=>String(x.id)===id);editId=p.id;editText=p.text;editImg=undefined;renderFeed()}],['🗑 삭제',()=>{if(confirm('이 글을 삭제할까요?')){posts=posts.filter(x=>String(x.id)!==id);save();renderFeed()}}]]);return}
+ const im=t.closest('.pimg,.cimg');if(im){$('#lbimg').src=im.src;$('#lb').classList.add('show');return}
+ const b=t.closest('.ebtn');
+ if(b){const a=b.dataset.a,p=posts.find(x=>x.id===editId);
+  if(a==='pic'){$('#eimg').click();return}
+  if(a==='cancel')editId=null;
+  else if(a==='rm')editImg=null;
+  else if(a==='save'){const im2=editImg===undefined?p.img:editImg;if(!editText.trim()&&!im2){toast('내용이나 사진이 필요합니다');return}p.text=editText.trim();p.img=im2;p.edited=1;save();editId=null}
+  renderFeed()}
+};
+$('#eimg').onchange=e=>{readImg(e.target.files[0],u=>{editImg=u;renderFeed()});e.target.value=''};
+const cimg=document.createElement('input');cimg.type='file';cimg.id='cimg';cimg.accept='image/png,image/jpeg,image/webp';cimg.hidden=true;document.body.append(cimg);
+cimg.onchange=e=>{const f=e.target.files[0];if(f)readImg(f,u=>{if(editingCommentId!==null)editCommentImg=u;else pendingCommentImg=u;renderFeed()});e.target.value=''};
+$('#lb').onclick=()=>$('#lb').classList.remove('show');
+addEventListener('keydown',e=>{if(e.key==='Escape')$('#lb').classList.remove('show')});
+
+$('#fsort').onchange=e=>{asc=e.target.value==='old';renderFeed()};
+$('#fimgb').onclick=()=>$('#fimg').click();
+$('#fimg').onchange=e=>{readImg(e.target.files[0],u=>{pending=u;$('#fprev').innerHTML=`<img src="${u}" alt="">`});e.target.value=''};
+$('#fpost').onclick=async()=>{const t=$('#ftext').value.trim();if(!t&&!pending)return;const b=$('#fpost');b.disabled=true;const B=window.__LIBIDO_BOOT;let r;try{r=await B.naru.mutate('game:post',{token:B.token,text:t,img:pending||null})}catch(e){toast(e.message||'게시글 저장에 실패했습니다.');b.disabled=false;return}
+/* (2026-12-23) 저장이 되면 바로 화면에 올린다. 목록 다시 읽기가 실패해도(호출 한도 등) 내 글은 보인다 */
+$('#ftext').value='';pending=null;$('#fprev').innerHTML='';
+if(r&&r.id!=null&&!posts.some(x=>String(x.id)===String(r.id)))posts.push({id:r.id,uid:(B.player&&B.player.member)||uid,name:nick(),job:curJob(),avatar:(B.player&&B.player.avatar)||null,loc:r.loc,text:r.text,img:r.img,edited:0,ts:r.ts});
+renderFeed();b.disabled=false;
+try{const rows=await B.naru.query('game:posts',{token:B.token});if(Array.isArray(rows)){posts=rows.map(p=>({id:p.id,uid:p.author,name:p.nick||'이름없는 자',job:p.job||'',avatar:p.avatar||null,av_cut:p.av_cut,loc:p.loc,text:p.text,img:p.img,img_cut:p.img_cut,img_key:p.img_key,edited:p.edited,ts:p.ts}));renderFeed()}}catch(e){}};
+renderMembers();renderFeed();
+</script>  <script type="module">
+    try {
+      const { createNaru } = await import("https://sdk.naru.pub/sdk/1.1.0/naru.js");
+      const naru = createNaru({ site: "444" });
+      const owner = await naru.auth.session();
+      if (owner && !document.getElementById("libido-owner-banner")) {
+        const bar = document.createElement("aside");
+        bar.id = "libido-owner-banner";
+        bar.innerHTML = '<span>관리자 모드 · 리비도 사이트 관리</span><a href="/admin/">실시간 홈페이지 편집</a><a href="/game/admin.html">게임 데이터 관리</a>';
+        Object.assign(bar.style, {
+          position:"fixed", top:"0", left:"0", right:"0", zIndex:"10000",
+          display:"flex", flexWrap:"wrap", justifyContent:"center", alignItems:"center",
+          gap:"10px", padding:"8px 12px", background:"#260b15",
+          borderBottom:"2px solid #8e5361", color:"#eadde1",
+          font:"12px monospace", boxShadow:"0 3px 12px #000"
+        });
+        for (const a of bar.querySelectorAll("a")) {
+          Object.assign(a.style,{color:"#f0cbd4",border:"1px solid #9b6471",padding:"4px 8px",textDecoration:"none"});
+        }
+        document.body.appendChild(bar);
+        document.body.style.paddingTop = "42px";
+      }
+    } catch (error) { console.warn("관리자 배너 상태 확인 실패", error); }
+  </script>
+<script src="./map-art.js?v=14"></script>
+<script src="./map-gen.js?v=1"></script>
+</body></html>

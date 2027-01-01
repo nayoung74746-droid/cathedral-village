@@ -8,7 +8,7 @@
   var ALL = true, URL_ = "wss://49-247-137-212.sslip.io/libido", on = ALL;
   try { var q = /[?&]live=([01])/.exec(location.search); if (q) sessionStorage.setItem("libido-live", q[1]); var s = sessionStorage.getItem("libido-live"); if (s === "1") on = true; if (s === "0") on = false; } catch (e) {}
   if (!on || typeof WebSocket !== "function") return;
-  var rt = 0, hold = 0, ws = null, ready = false, stop = false, fails = 0, room = null, cur = null, last = [-1, -1], IDS = {}, chatFns = [], badge = null, me = null;
+  var rt = 0, hold = 0, ws = null, ready = false, stop = false, fails = 0, room = null, cur = null, last = [-1, -1], IDS = {}, chatFns = [], badge = null, me = null, presFns = [], pres = null;
   function send(o) { if (ready && ws && ws.readyState === 1) ws.send(JSON.stringify(o)); }
   function call(h, k) { if (h && h[k]) try { h[k].apply(null, [].slice.call(arguments, 2)); } catch (e) { console.warn("[live]", e); } }
   function show() {
@@ -16,7 +16,9 @@
     if (!badge) { badge = document.createElement("div"); badge.style.cssText = "position:fixed;left:6px;bottom:6px;z-index:2147483000;padding:3px 8px;border-radius:10px;font:12px sans-serif;background:#0b0b0bcc;pointer-events:none"; document.body.appendChild(badge); }
     badge.textContent = ready ? "⚡ 실시간 켜짐 (시험)" : stop ? "실시간 꺼짐 — 예전 방식" : "실시간 연결 중…"; badge.style.color = ready ? "#8ff0a8" : "#ffc48a";
   }
-  function lost() { ready = false; room = null; IDS = {}; call(cur, "reset"); show(); }
+  /* (2027-01-01) 접속 중인 멤버 — 서버가 welcome 에 목록(on)을, 그 뒤로 on/off 를 보낸다. 예전 서버면 목록이 안 와서 아무 일도 없다 */
+  function pe(o) { presFns.forEach(function (f) { try { f(o); } catch (e) { console.warn("[live]", e); } }); }
+  function lost() { ready = false; room = null; IDS = {}; call(cur, "reset"); show(); if (pres) { pres = null; pe({ t: "lost" }); } }
   function card(c) { return { member: String(c[1]), x: c[2], y: c[3], nick: c[4], job: c[5], avl: c[6] }; }
   function connect() {
     var b = window.__LIBIDO_BOOT; if (stop) return;
@@ -26,7 +28,9 @@
     w.onopen = function () { w.send(JSON.stringify({ t: "hello", token: b.token })); };
     w.onmessage = function (ev) {
       if (w !== ws) return; var m; try { m = JSON.parse(ev.data); } catch (e) { return; }
-      if (m.t === "welcome") { ready = true; fails = 0; me = m.id; show(); }
+      if (m.t === "welcome") { ready = true; fails = 0; me = m.id; show(); if (Array.isArray(m.on)) { pres = {}; m.on.forEach(function (p) { pres[String(p[0])] = p; }); pe({ t: "all", list: m.on }); } }
+      else if (m.t === "on") { if (pres) { pres[String(m.p[0])] = m.p; pe({ t: "on", p: m.p }); } }
+      else if (m.t === "off") { if (pres) { delete pres[String(m.id)]; pe({ t: "off", id: String(m.id) }); } }
       else if (m.t === "room") { if (m.r !== room) return; IDS = {}; call(cur, "reset"); m.p.forEach(function (c) { IDS[c[0]] = String(c[1]); call(cur, "in", card(c)); }); }
       else if (m.t === "in") { IDS[m.p[0]] = String(m.p[1]); call(cur, "in", card(m.p)); }
       else if (m.t === "out") { var g = IDS[m.n]; delete IDS[m.n]; if (g) call(cur, "out", g); }
@@ -65,6 +69,6 @@
     if (cur) cur.seen = Date.now();
     if (!stop && Date.now() >= hold && (!ws || ws.readyState > 1)) {   /* 서버가 「가득 참·닫힘」으로 기다리라고 한 동안은 그대로 기다린다 */ clearTimeout(rt); fails = 0; connect(); }
   });
-  window.LibidoLive = { all: ALL, ok: function () { return ready; }, attach: attach, chat: function (t) { send({ t: "c", text: String(t || "") }); }, onChat: function (f) { chatFns.push(f); } };
+  window.LibidoLive = { all: ALL, ok: function () { return ready; }, attach: attach, chat: function (t) { send({ t: "c", text: String(t || "") }); }, onChat: function (f) { chatFns.push(f); }, onPresence: function (f) { presFns.push(f); if (pres) try { f({ t: "all", list: Object.keys(pres).map(function (k) { return pres[k]; }) }); } catch (e) {} } };
   connect();
 })();
