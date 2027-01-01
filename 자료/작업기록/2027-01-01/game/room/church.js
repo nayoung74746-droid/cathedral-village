@@ -118,7 +118,7 @@
     var below = 0, after = false;
     [].forEach.call(parent.children, function (c) {
       if (c === el) { after = true; return; }
-      if (!after || c.hidden || c.matches("[data-box]") || getComputedStyle(c).display === "none") return;
+      if (!after || c.hidden || c.matches("[data-box],.mt-log") || getComputedStyle(c).display === "none") return;   /* (2027-01-02) 대화 기록 상자는 빼고 잰다 — 넣으면 지도가 170px 만큼 작아졌다 (기록은 지도 아래로 스크롤) */
       below += c.offsetHeight + 8;
     });
     /* 방 꾸미기 상자가 열려 있으면 그 아래로 스크롤해서 보게 둔다 */
