@@ -141,6 +141,34 @@
 
   /* ---------- 사진 고르기 (작게 줄인 data 주소) ---------- */
   var PHOTO_MAX = 56000;
+  /* (2027-01-02) 프로필 사진은 선명하게: 긴 변 side px 로 줄여 나루 미디어에 올리고 주소만 저장한다 (data 주소는 64KB 한도 때문에 360px·낮은 화질이라 깨져 보였다)
+     올리기에 실패하면(한 시간에 10장 등) 예전처럼 작은 data 주소로 */
+  var SDKU = "https://sdk.naru.pub/sdk/1.2.0/naru.js", naruU = null;
+  function mediaNaru() { var b = window.__LIBIDO_BOOT; if (b && b.naru && b.naru.media && b.naru.media.upload) return Promise.resolve(b.naru); return import(SDKU).then(function (m) { return naruU || (naruU = m.createNaru({ site: "444" })); }); }
+  function sharpBlob(f, side) {
+    return new Promise(function (ok, no) {
+      var u = URL.createObjectURL(f), im = new Image();
+      im.onerror = function () { URL.revokeObjectURL(u); no(new Error("그림을 열지 못했어요.")); };
+      im.onload = function () {
+        URL.revokeObjectURL(u);
+        var w = im.naturalWidth, h = im.naturalHeight, s = Math.min(1, side / Math.max(w, h)), c = document.createElement("canvas");
+        c.width = Math.max(1, Math.round(w * s)); c.height = Math.max(1, Math.round(h * s));
+        var g = c.getContext("2d"); g.imageSmoothingEnabled = s < 1 && Math.max(w, h) > 128; g.imageSmoothingQuality = "high"; g.drawImage(im, 0, 0, c.width, c.height);
+        c.toBlob(function (bl) {
+          if (bl && bl.type === "image/webp") return ok(bl);
+          c.toBlob(function (b2) { b2 ? ok(b2) : no(new Error("그림을 만들지 못했어요.")); }, "image/jpeg", .9);
+        }, "image/webp", .9);
+      };
+      im.src = u;
+    });
+  }
+  function upPhoto(f, img) {
+    if (!/^image\//.test(f.type)) return Promise.reject(new Error("그림 파일(PNG·JPG·WEBP)만 쓸 수 있어요."));
+    if (f.size > 12 * 1024 * 1024) return Promise.reject(new Error("12MB보다 작은 그림을 골라 주세요."));
+    return sharpBlob(f, img ? 1600 : 1200).then(function (bl) {
+      return mediaNaru().then(function (n) { return n.media.upload(bl, { keepOriginal: true }); }).then(function (r) { return r.url; });
+    }).catch(function () { return readImg(f, img ? 900 : 360, PHOTO_MAX); });
+  }
   function readImg(f, maxSide, maxLen) {
     return new Promise(function (ok, no) {
       if (!/^image\//.test(f.type)) return no(new Error("그림 파일(PNG·JPG·WEBP)만 쓸 수 있어요."));
@@ -455,7 +483,8 @@
     $("[data-file]").addEventListener("change", function (e) {
       var f = e.target.files[0]; e.target.value = ""; if (!f) return; $("[data-msg]").textContent = "그림을 줄이는 중…";
       var img = st.tpl === "image";
-      readImg(f, img ? 900 : 360, PHOTO_MAX).then(function (u) { st.photo = u; $("[data-msg]").textContent = ""; pv(); }).catch(function (x) { $("[data-msg]").textContent = "⚠ " + x.message; });
+      $("[data-msg]").textContent = "사진 올리는 중…";
+      upPhoto(f, img).then(function (u) { st.photo = u; $("[data-msg]").textContent = ""; pv(); }).catch(function (x) { $("[data-msg]").textContent = "⚠ " + x.message; });
     });
     pv();
   }
