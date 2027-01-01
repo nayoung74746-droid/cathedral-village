@@ -171,28 +171,15 @@
       return;
     }
     if (box.classList.contains("qx-mob")) box.classList.remove("qx-mob");
-    if (!main || !main.getClientRects().length) { if (shown) { box.classList.remove("on"); shown = false; } return; }
     if (box.parentNode !== col) { col.appendChild(box); if (getComputedStyle(col).position === "static") col.style.position = "relative"; }
     box.querySelector(".ls").style.height = ROWS * ROW_H + "px";
-    /* (2026-12-31) 운영자 요청: 아래 끝 = 왼쪽 「접속중인 멤버」 칸(#members) 아래 끝 (없으면 가운데 큰 틀) */
-    /* (2026-12-31) 왜쪽 「의뢰 진행」을 접으면 멤버 칸이 올라가도 거래소는 그대로 — 멤버 칸을 따라가지 않고,
-       가운데 큰 틀 아래 끝에서 멤버 칸 자리(펼친 때)만큼 위 = 틀 아래 장식 줄 (19px) */
-    var cr = col.getBoundingClientRect(), mb = main.getBoundingClientRect().bottom - 19;
-    /* (2026-12-31) 왜쪽 칸이 가장 길 때는 「의뢰 진행」을 접으면 한 줄 전체가 짧아져 큰 틀도 짧아진다 → 거래소가 올라가고 채팅창도 줄었다.
-       줄 안에서 가장 아래로 갔던 자리를 기억해 두고 위로는 안 올라간다 (창 크기가 바뀜 때만 다시 잰다) */
-    var want = Math.round(mb - cr.top - HQX);
-    /* (2027-01-01) 예전에는 「가장 아래로 갔던 자리」를 계속 기억해서, 화면을 열 때 잠깐 길었던 틀에 맞춰 거래소가 아래로 처져 있었다.
-       이제 「의뢰 진행」을 펼쳤을 때는 늘 지금 줄에 맞추고, 접었을 때만 펼친 때의 자리보다 위로 안 올라간다 */
-    var folded = false; try { folded = localStorage.getItem("libido_todo_open") === "0"; } catch (e) {}
-    if (!folded || LOCK === null) LOCK = want; else if (want > LOCK) LOCK = want;
-    /* (2027-01-02) 운영자 요청: 게시판에서 댓글을 펼치면 가운데 틀이 길어져 거래소가 아래로 내려가던 것 —
-       댓글이 하나라도 펼쳐져 있으면 펼치기 전 자리(CLOCK)에 그대로 둔다. 모두 접으면 다시 지금 줄에 맞춘다 */
-    var openC = false; try { openC = [].some.call(document.querySelectorAll("#main .ctoggle"), function (x) { return /접기/.test(x.textContent); }); } catch (e) {}
-    if (openC && CLOCK !== null) LOCK = Math.min(LOCK, CLOCK); else CLOCK = LOCK;
-    mb = cr.top + LOCK + HQX;
-    var top = Math.round(mb - cr.top - HQX);
+    /* (2027-01-02) 운영자 요청: 자리는 늘 채팅창 바로 밑 (예전: 가운데 큰 틀 아래 끝 → 게시판이 길면 채팅창과 사이가 크게 벌어졌다).
+       채팅창은 줄이지 않고 원래 길이 그대로. 채팅창을 끌어 띄우거나 접으면 거래소는 마지막 자리에 그대로 */
+    if (CH !== null) { CH = null; chat.style.removeProperty("height"); chat.style.removeProperty("max-height"); }
+    var cr = col.getBoundingClientRect(), fl = chat.classList.contains("cw-float") || chat.classList.contains("cw-min");
+    if (!fl || LOCK === null) { var rc = chat.getBoundingClientRect(); LOCK = Math.round(rc.bottom - cr.top + GAP); }
+    var top = LOCK;
     if (box.style.top !== top + "px") box.style.top = top + "px";
-    fitChat(chat, cr.top + top);
     if (!shown) { box.classList.add("on"); shown = true; if (!X || Date.now() - lastLoad > POLL) load(); else draw(); }
   }
   setInterval(place, 1000); addEventListener("resize", place);
