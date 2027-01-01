@@ -405,5 +405,16 @@
     if (/[?&]leftui=1/.test(location.search)) openEdit();
   }
   boot();
+  /* (2027-01-01) 흡혈·정화·함께 기도(game:act)를 어디서 하든(광장·성당·채팅 사진·멤버 칸·프로필) 능력치를 바로 다시 읽는다 —
+     예전에는 프로필 메뉴에서 한 것만 바로 바뀌고 나머지는 1분 뒤 신호 때까지 예전 값이 보였다 */
+  (function () {
+    var of = window.fetch; if (!of) return;
+    window.fetch = function (input) {
+      var pr = of.apply(this, arguments);
+      try { var u = typeof input === "string" ? input : input && input.url;
+        if (/\/_mutate\/game(%3A|:)act\b/.test(u || "")) pr.then(function (r) { if (r && r.ok) setTimeout(function () { try { pull(); } catch (e) {} }, 500); }, function () {}); } catch (e) {}
+      return pr;
+    };
+  })();
   window.LibidoLeftUI = { merge: merge, refresh: function () { update(); pull(); }, edit: openEdit, config: function () { return JSON.parse(JSON.stringify(C)); } };
 })();
