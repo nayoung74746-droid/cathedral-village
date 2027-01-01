@@ -144,8 +144,17 @@
       if (CH !== null) { CH = null; chat.style.removeProperty("max-height"); if (chat.classList.contains("cw-float")) { var hv = chat.style.getPropertyValue("height"); chat.style.removeProperty("height"); if (hv) chat.style.height = hv; } else chat.style.removeProperty("height"); }
       return;
     }
-    var r = chat.getBoundingClientRect(), over = r.bottom - (qTop - GAP);
-    if (over > 1) { var h = Math.max(CHAT_MIN, Math.round(r.height - over)); if (CH !== h) { CH = h; chat.style.setProperty("height", h + "px", "important"); chat.style.setProperty("max-height", h + "px", "important"); } }
+    /* (2027-01-01) 예전에는 줄이기만 하고 다시 늘리지 않아서, 화면을 열 때 잠깐 짧았던 틀에 맞춰 채팅창이 최소(260)로 줄어든 채 남았다.
+       이제 매번 줄이기 전 길이를 다시 재서(같은 프레임 안이라 깜빡임 없음) 거래소 윗줄까지 맞춘다 — 공간이 나면 도로 늘어난다 */
+    if (CH !== null) {
+      var r0 = chat.getBoundingClientRect();
+      var av = Math.round(qTop - GAP - r0.top);
+      if (Math.abs(av - CH) <= 1 || (CH <= CHAT_MIN && av <= CHAT_MIN)) return;   /* 그대로면 손대지 않음 (채팅 스크롤을 건드리지 않게) */
+      if (av > CH) { chat.style.removeProperty("height"); chat.style.removeProperty("max-height"); }   /* 늘릴 공간이 생겼으면 원래 길이를 다시 잰다 */
+    }
+    var r = chat.getBoundingClientRect(), over = r.bottom - (qTop - GAP), h = over > 1 ? Math.max(CHAT_MIN, Math.round(r.height - over)) : null;
+    CH = h;
+    if (h !== null) { chat.style.setProperty("height", h + "px", "important"); chat.style.setProperty("max-height", h + "px", "important"); }
   }
   function place() {
     var chat = document.getElementById("chat"), main = document.getElementById("main"), b = B();
