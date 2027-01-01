@@ -77,7 +77,7 @@ h3{margin:0 0 8px;font:700 15px Cinzel,"Nanum Myeongjo",serif;letter-spacing:.08
 .post{padding:14px 0;border-bottom:1px solid #1d1520}
 .ph{display:flex;align-items:center;gap:10px}.pd{font-size:12px;color:var(--dim)}
 .pdel{margin-left:auto;background:none;border:0;color:var(--dim);cursor:pointer;font-size:18px}
-.pt{margin:10px 0;white-space:pre-wrap;line-height:1.6}
+.pt{margin:10px 0;white-space:pre-wrap;line-height:1.6;font-size:15px}
 .post img{max-width:100%;border:1px solid var(--line)}
 .empty{color:var(--dim);text-align:center;margin-top:40px}
 #band{display:grid;place-items:center;height:46px;padding:0;color:#e6c9a0;text-decoration:none;background-size:100% 100%;font:700 15px "Nanum Myeongjo",serif}
@@ -274,7 +274,7 @@ h3{margin:0 0 8px;font:700 15px Cinzel,"Nanum Myeongjo",serif;letter-spacing:.08
 .chead{display:flex;align-items:center;gap:7px;font-size:11px;color:#c8b6c1}
 .chead small{color:#817583}
 .chead .cav{width:24px;height:24px;font-size:11px}
-.ctext{white-space:pre-wrap;overflow-wrap:anywhere;margin:7px 0;color:#eee3e8;font-size:12px;line-height:1.65}
+.ctext{white-space:pre-wrap;overflow-wrap:anywhere;margin:7px 0;color:#eee3e8;font-size:14px;line-height:1.65}
 .cimg{display:block;max-width:min(100%,360px);max-height:260px;object-fit:contain;cursor:zoom-in;margin:7px 0;border:1px solid #493344}
 .csecret{color:#d98b9b;font-size:10px}
 .replybtn{border:0;background:transparent;color:#c59aaa;font-size:11px;padding:3px 0;cursor:pointer}
@@ -1626,6 +1626,29 @@ async function fillCut(){
  }catch(e){}finally{cutBusy=false}
 }
 let replyTarget=null,pendingCommentImg=null,commentImagePostId=null,editingCommentId=null,editCommentImg=null;
+/* (2027-01-02) 답글 입력칸을 누른 댓글 바로 밑으로 — 예전에는 맨 아래에 열려서 위 댓글을 보며 쓰기 어려웠다 (버그문의 요청)
+   글 목록이 다시 그려질 때마다 옮긴다 · 그 아래 댓글은 흐리게 · 취소하면 원래 자리(맨 아래) */
+(function(){
+ let busy=false;
+ function place(){
+  if(busy)return;busy=true;
+  try{
+   document.querySelectorAll('#plist .cwrite.cw-in').forEach(w=>{if(!replyTarget||Number(w.dataset.post)!==replyTarget.postId){w.classList.remove('cw-in');const b=w.closest('.cbody');b&&b.appendChild(w);}});
+   document.querySelectorAll('#plist .citem.cw-dim').forEach(e=>e.classList.remove('cw-dim'));
+   if(!replyTarget)return;
+   const w=document.querySelector('#plist .cwrite[data-post="'+replyTarget.postId+'"]');if(!w)return;
+   const it=w.closest('.cbody')&&w.closest('.cbody').querySelector('.citem[data-comment="'+replyTarget.commentId+'"]');if(!it)return;
+   const man=[...it.children].find(c=>c.classList.contains('cmanage'))||it.lastElementChild;
+   if(man.nextElementSibling!==w){man.after(w);}
+   w.classList.add('cw-in');
+   w.closest('.cbody').querySelectorAll('.citem').forEach(e=>{if(e!==it&&!e.contains(w)&&(w.compareDocumentPosition(e)&Node.DOCUMENT_POSITION_FOLLOWING))e.classList.add('cw-dim');});
+  }finally{busy=false}
+ }
+ const st=document.createElement('style');st.textContent='#plist .cwrite.cw-in{margin:6px 0 10px 18px;border-left:3px solid #c9a36a;padding-left:10px}#plist .citem.cw-dim{opacity:.55;transition:opacity .2s}';document.head.appendChild(st);
+ function hook(){const pl=document.getElementById('plist');if(!pl)return setTimeout(hook,300);new MutationObserver(()=>{if(!busy)place()}).observe(pl,{childList:true,subtree:true});}
+ hook();
+ document.addEventListener('click',e=>{if(e.target.closest&&e.target.closest('#plist .replybtn[data-reply]'))setTimeout(()=>{place();const w=document.querySelector('#plist .cwrite.cw-in');if(w){w.scrollIntoView({block:'nearest',behavior:'smooth'});const ta=w.querySelector('.cinput');ta&&ta.focus({preventScroll:true});}},250);});
+})();
 /* (2027-01-02) 댓글에도 프로필 사진(동그라미) — 댓글 목록에는 그림이 안 와서, 처음 보는 사람 것만 chatav:avatars 로 받아 기억해 둔다 */
 const CMT_AV=new Map();let cmtAvQ=new Set(),cmtAvT=0;
 function cmtAv(c){
