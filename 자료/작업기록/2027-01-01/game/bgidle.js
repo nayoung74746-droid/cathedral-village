@@ -1,6 +1,7 @@
 /* 뒤에 있을 때 쉬기 (2027-01-01) — 알트탭으로 다른 게임(사이퍼즈 등)을 하는 동안 리비도가 컴퓨터를 덜 쓰게 한다.
    리비도 창이 아닌 곳을 보고 있으면(다른 프로그램을 누름 · 창을 내림 · 다른 탭) 1.5초 뒤부터:
-   · 그림을 그리는 반복(requestAnimationFrame — 광장·성당·지도·날씨·커서 등)을 초당 60번 → 5번으로 줄인다
+   · 그림을 그리는 반복(requestAnimationFrame — 광장·성당·지도·날씨·커서 등)을 초당 60번 → 5번으로 줄이고,
+     3초 뒤부터는 아예 그리지 않는다 (그래픽카드를 전혀 안 쓰게 — 같은 그래픽카드를 쓰는 게임이 멈칫하지 않게). 돌아오면 그 자리부터 다시 그린다
    · CSS 움직임(숨쉬기·반짝임 등)을 멈춘다
    실시간 연결·채팅·자리 알림(타이머)은 그대로라서 다른 사람에게는 계속 그 자리에 있는 것으로 보인다.
    리비도 창을 다시 누르면 바로 원래대로. 끄기: 주소에 ?bgidle=0 */
@@ -9,7 +10,7 @@
   if (window.__bgidle || /[?&]bgidle=0/.test(location.search) || !window.requestAnimationFrame) return;
   window.__bgidle = true;
   var RAF = window.requestAnimationFrame.bind(window), CAF = window.cancelAnimationFrame.bind(window);
-  var FRAME = 200, DELAY = 1500, bg = false, offAt = 0, seq = 0, Q = {}, qn = 0, qt = 0, REAL = {};
+  var FRAME = 200, DELAY = 1500, DEEP = 3000, bgAt = 0, bg = false, offAt = 0, seq = 0, Q = {}, qn = 0, qt = 0, REAL = {};
   function away() {
     if (document.hidden) return true;
     var a = document.activeElement;
@@ -23,7 +24,7 @@
   window.requestAnimationFrame = function (cb) {
     var id = ++seq;
     if (!bg) { REAL[id] = RAF(function (t) { delete REAL[id]; cb(t); }); return id; }
-    Q[id] = cb; qn++; if (!qt) qt = setTimeout(flush, FRAME);
+    Q[id] = cb; qn++; if (!qt && Date.now() - bgAt < DEEP) qt = setTimeout(flush, FRAME);   /* 3초가 지나면 타이머 없이 모아 두기만 (돌아올 때 한 번에) */
     return id;
   };
   window.cancelAnimationFrame = function (id) {
@@ -35,9 +36,9 @@
   css.textContent = "html.bg-idle *,html.bg-idle *::before,html.bg-idle *::after{animation-play-state:paused!important}";
   (document.head || document.documentElement).appendChild(css);
   function set(v) {
-    if (v === bg) return; bg = v;
+    if (v === bg) return; bg = v; bgAt = v ? Date.now() : 0;
     document.documentElement.classList.toggle("bg-idle", v);
-    if (!v && qt) { clearTimeout(qt); flush(); }   /* 돌아오면 밀린 그림을 바로 */
+    if (!v && (qt || qn)) { clearTimeout(qt); flush(); }   /* 돌아오면 밀린 그림을 바로 */
   }
   function check() {
     if (!away()) { offAt = 0; set(false); return; }
