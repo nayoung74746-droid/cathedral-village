@@ -3,7 +3,7 @@
 // 여기가 꺼지면 리비도는 스스로 예전 방식(나루)으로 돌아가요.
 //
 // 받는 것  hello{token} · join{r,x,y} · leave · m{x,y} · b{text} 말풍선 · c{text} 전체 채팅 · ping
-// 보내는 것 welcome{id,users} · room{r,p:[[번호,회원,x,y,이름,직업,외형길이]]} · in{p} · out{n} · s{p:[번호,x,y,…]}
+// 보내는 것 welcome{id,users,on:[[회원,이름,직업]]} · on{p:[회원,이름,직업]} 접속 · off{id} 나감 · room{r,p:[[번호,회원,x,y,이름,직업,외형길이]]} · in{p} · out{n} · s{p:[번호,x,y,…]}
 //          b{n,text} · c{id,nick,job,text,ts} · pong · closed{reason} · full · denied
 const crypto = require('crypto');
 const { WebSocketServer } = require('ws');
@@ -36,6 +36,10 @@ function createLibido({ level, closedReason, count, verify = askNaru }) {
   const raw = (u, s) => { if (u.ws.readyState === 1 && u.ws.bufferedAmount < 262144) { u.ws.send(s); count(Buffer.byteLength(s)); } };
   const send = (u, o) => raw(u, JSON.stringify(o));
   const all = (set, o, except) => { const s = JSON.stringify(o); for (const u of set) if (u !== except) raw(u, s); };
+  // (2027-01-01) 접속 중인 멤버 목록을 바로 알려요 — 한 사람이 창 여러 개여도 한 번만
+  const online = (id) => { for (const o of users) if (o.me.id === id) return true; return false; };
+  const tag = (u) => [u.me.id, u.me.nick, u.me.job];
+  const roster = () => { const m = new Map(); for (const o of users) m.set(o.me.id, tag(o)); return [...m.values()]; };
   const card = (u) => [u.n, u.me.id, u.x, u.y, u.me.nick, u.me.job, u.me.avl];
   const pos = (v) => { v = Math.round(Number(v)); return v >= 0 && v <= 1000 ? v : 0; };
   const text = (v, n) => String(v ?? '').replace(/[\u0000-\u001f]/g, '').trim().slice(0, n);
@@ -80,11 +84,14 @@ function createLibido({ level, closedReason, count, verify = askNaru }) {
         try { me = await who(m.token); } catch { busy = false; return bye({ t: 'retry' }, 4002); }
         if (ws.readyState !== 1) return;
         if (!me) return bye({ t: 'denied' }, 4001);
+        const was = online(me.id);
         // 같은 사람이 다른 창에서 또 들어오면 예전 창의 연결을 닫아요 (한 사람은 한 곳에만)
         for (const o of users) if (o.me.id === me.id) { leave(o); users.delete(o); send(o, { t: 'dup' }); o.ws.close(4004); }
         clearTimeout(late);
         u = { ws, me, n: next++, room: null, x: 0, y: 0, dirty: false, said: 0, chat: 0 };
-        users.add(u); return send(u, { t: 'welcome', id: me.id, users: users.size });
+        users.add(u); send(u, { t: 'welcome', id: me.id, users: users.size, on: roster() });
+        if (!was) all(users, { t: 'on', p: tag(u) }, u);
+        return;
       }
       if (!users.has(u)) return;
       if (m.t === 'join') { const r = String(m.r || ''); if (ROOM.test(r)) join(u, r, m.x, m.y); }
@@ -98,7 +105,7 @@ function createLibido({ level, closedReason, count, verify = askNaru }) {
         all(users, { t: 'c', id: u.me.id, nick: u.me.nick, job: u.me.job, text: s, ts: now });
       } else if (m.t === 'ping') send(u, { t: 'pong', c: m.c });
     });
-    ws.on('close', () => { clearTimeout(late); if (u) { leave(u); users.delete(u); } });
+    ws.on('close', () => { clearTimeout(late); if (u) { leave(u); if (users.delete(u) && !online(u.me.id)) all(users, { t: 'off', id: u.me.id }); } });
   });
 
   (function loop() {
