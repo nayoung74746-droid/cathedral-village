@@ -5,6 +5,7 @@ const path = require('path');
 const { WebSocketServer } = require('ws');
 const W = require('./public/world.js');
 const { createMeter } = require('./traffic.js');
+const { createLibido } = require('./libido.js');
 
 const PORT = Number(process.env.PORT) || 8080;
 const MAX_PLAYERS = Number(process.env.MAX_PLAYERS) || 200;
@@ -37,6 +38,7 @@ function stats() {
   const secs = (now - lastTime) / 1000;
   const s = {
     players: players.size,
+    libido: libido.stats(),
     rooms: Object.fromEntries(Object.keys(W.MAPS).map((r) => [r, roomCount(r)])),
     cpuPercent: +(((cpu.user + cpu.system) / 1e6 / secs) * 100).toFixed(1),
     memoryMB: +(process.memoryUsage().rss / 1048576).toFixed(1),
@@ -57,7 +59,7 @@ const server = http.createServer((req, res) => {
   }
   if (url === '/version') {
     res.writeHead(200, { 'content-type': 'application/json' });
-    return res.end(JSON.stringify({ version: VERSION, started: STARTED, players: players.size }));
+    return res.end(JSON.stringify({ version: VERSION, started: STARTED, players: players.size, libido: libido.stats().users }));
   }
   const file = path.join(PUBLIC, path.normalize(url === '/' ? '/index.html' : url));
   if (!file.startsWith(PUBLIC)) { res.writeHead(403); return res.end(); }
@@ -69,9 +71,15 @@ const server = http.createServer((req, res) => {
 });
 
 const wss = new WebSocketServer({
-  server, maxPayload: 2048,
+  noServer: true, maxPayload: 2048,
   // 위치 데이터를 압축해서 보냄 (트래픽 절약)
   perMessageDeflate: { threshold: 128, serverNoContextTakeover: true, clientNoContextTakeover: true, zlibDeflateOptions: { level: 3 } },
+});
+// 리비도 실시간 통로(/libido)와 성당 마을(그 밖의 주소)을 나눠요
+const libido = createLibido({ level, closedReason: () => meter.closedReason(), count: (n) => { bytesOut += n; bytesOutTotal += n; } });
+server.on('upgrade', (req, socket, head) => {
+  if ((req.url || '').split('?')[0] === '/libido') return libido.upgrade(req, socket, head);
+  wss.handleUpgrade(req, socket, head, (ws) => wss.emit('connection', ws, req));
 });
 const players = new Map(); // id -> player
 let nextId = 1;
