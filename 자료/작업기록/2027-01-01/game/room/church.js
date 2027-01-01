@@ -327,7 +327,7 @@
       },
       out: function (id) { if (OTH[id]) { GONE[id] = Date.now(); drop(id); } },
       pos: function (id, x, y) { var p = OTH[id]; if (p) { p.lv = 1; p.tx = x; p.ty = y; } },
-      bub: function (id, t) { var p = OTH[id]; if (!p || sameBub(p, t, 1)) return; bubble(p, t, 5000); p.emo = emotion(t); p.emoUntil = Date.now() + 5000; },
+      bub: function (id, t) { var p = OTH[id]; if (!p || sameBub(p, t, 1)) return; bubble(p, t, 5000); if (SL) SL.soon(1500); p.emo = emotion(t); p.emoUntil = Date.now() + 5000; },
       reset: function () { Object.keys(OTH).forEach(function (id) { OTH[id].lv = 0; OTH[id].miss = 0; }); }
     }) : null;
     /* 같은 말이 실시간(1)과 나루(0)로 두 번 오면 한 번만 — 다른 쪽에서 온 짝이 있으면 건너뛴다 */
@@ -404,10 +404,12 @@
       e.preventDefault(); var t = input.value.trim(); if (!t) { input.blur(); return; } input.value = "";
       if (t.charAt(0) !== "/") bubble(P, t, 5000); var em = emotion(t); myEmo = em; myEmoUntil = Date.now() + 5000;
       if (LV && t.charAt(0) !== "/") LV.say(t);
-      if (b.naru) b.naru.mutate("church:say", { token: b.token, text: t, x: Math.round(P.x), y: Math.round(P.y) }).then(function (r) { sent = { x: Math.round(P.x), y: Math.round(P.y), t: Date.now() }; if (r && r.msg && r.msg !== t) bubble(P, r.msg, 5000); else if (t.charAt(0) === "/") bubble(P, t, 5000); })
+      if (b.naru) b.naru.mutate("church:say", { token: b.token, text: t, x: Math.round(P.x), y: Math.round(P.y) }).then(function (r) { sent = { x: Math.round(P.x), y: Math.round(P.y), t: Date.now() }; if (r && r.msg && r.msg !== t) bubble(P, r.msg, 5000); else if (t.charAt(0) === "/") bubble(P, t, 5000); if (SL) SL.soon(300); })
         .catch(function (x) { say("⚠ " + esc(x && x.message || "말하지 못했어요")); });
     });
     input.addEventListener("keydown", function (e) { if (e.key === "Escape") { input.blur(); } });
+    /* (2027-01-02) 오늘의 대화 기록 (room/meet.js sayLog) */
+    var SL = window.LibidoMeet && window.LibidoMeet.sayLog ? window.LibidoMeet.sayLog({ form: form, place: function () { return "church"; }, ok: function () { return !gone && cv.isConnected; } }) : null;
 
     /* ---------- (2026-12-29) 촛대 불 켜고 끄기 — 누르면 켜지고 꺼진다. 성당 사람 모두에게 같이 보인다 (church:candle · church:candles) ---------- */
     var CANDLES = [ { hit: [77, 133, 90, 166], tips: [[83, 139]] }, { hit: [189, 136, 202, 166], tips: [[195, 142]] },
@@ -479,7 +481,7 @@
       if (mj === "성직자" && o.job === "성직자") it.push(["🙏 함께 기도", function () { act(o, "pray", "🙏 " + o.nick + "님과 함께 기도했어요."); }]);
       if (mj === "성직자" && o.job === "뱀파이어") it.push(["✝ 정화", function () { act(o, "purify", "✝ " + o.nick + "님을 정화했어요."); }]);
       /* (2027-01-01) 다른 장소처럼 하이파이브·포옹도 (fun.js · 서버 church:funTouch — 같은 장소·가까이) · 초상화는 성당에서 부탁을 받는 쪽이 없어서 뺀다 */
-      if (window.LibidoFun) try { window.LibidoFun.menu(o, "church", say).forEach(function (x) { if (String(x[0]).indexOf("🖼") < 0) it.push(x); }); } catch (e) {}
+      if (window.LibidoFun) try { window.LibidoFun.menu(o, "church", say, function () { return [P.x, P.y]; }).forEach(function (x) { if (String(x[0]).indexOf("🖼") < 0) it.push(x); }); } catch (e) {}
       var m = document.createElement("div"); m.className = "ch-menu"; m.setAttribute("role", "menu");
       m.innerHTML = "<b>" + esc(o.nick) + "<small>" + esc(o.job || "") + "</small></b>";
       it.forEach(function (x) { var bt = document.createElement("button"); bt.type = "button"; bt.setAttribute("role", "menuitem"); bt.textContent = x[0]; bt.onclick = function () { closeMenu(); x[1](); }; m.appendChild(bt); });

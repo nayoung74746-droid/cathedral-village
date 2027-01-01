@@ -273,6 +273,7 @@ h3{margin:0 0 8px;font:700 15px Cinzel,"Nanum Myeongjo",serif;letter-spacing:.08
 .citem.nested{margin-left:18px;border-left-color:#8a5967}
 .chead{display:flex;align-items:center;gap:7px;font-size:11px;color:#c8b6c1}
 .chead small{color:#817583}
+.chead .cav{width:24px;height:24px;font-size:11px}
 .ctext{white-space:pre-wrap;overflow-wrap:anywhere;margin:7px 0;color:#eee3e8;font-size:12px;line-height:1.65}
 .cimg{display:block;max-width:min(100%,360px);max-height:260px;object-fit:contain;cursor:zoom-in;margin:7px 0;border:1px solid #493344}
 .csecret{color:#d98b9b;font-size:10px}
@@ -1575,6 +1576,22 @@ let pending=null,asc=false,editId=null,editText='',editImg;
 $('#floc').innerHTML=LOCS.map(l=>`<option>${l}</option>`).join('');$('#floc').value=store.get('loc')||LOCS[0];$('#floc').onchange=async()=>{store.set('loc',$('#floc').value);try{await window.__LIBIDO_BOOT.naru.mutate('game:move',{token:window.__LIBIDO_BOOT.token,loc:$('#floc').value})}catch(e){toast(e.message||'위치 저장 실패')}};
 function readImg(f,cb){if(!f)return;const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{let k=Math.min(1,900/Math.max(im.width,im.height)),c=document.createElement('canvas'),x=c.getContext('2d'),u='';for(let pass=0;pass<4;pass++){c.width=Math.max(1,Math.round(im.width*k));c.height=Math.max(1,Math.round(im.height*k));x.fillStyle='#17101f';x.fillRect(0,0,c.width,c.height);x.drawImage(im,0,0,c.width,c.height);u=c.toDataURL('image/jpeg',[.78,.68,.58,.48][pass]);if(u.length<48000)break;k*=.82}if(u.length>=60000){toast('사진 용량이 큽니다. 더 작은 사진을 선택해 주세요.');return}cb(u)};im.onerror=()=>toast('사진을 읽을 수 없습니다.');im.src=r.result};r.readAsDataURL(f)}
 const commentCache=new Map(),commentCounts=new Map(),expandedPosts=new Set();
+ /* (2027-01-02) 댓글 수 새로고침 — 예전에는 접속할 때 한 번만 받으려 했는데 그 코드가 renderP 안에 있어 글 목록이 생기기 전이라 늘 실패했다(모든 글 0개). 그 뒤에 올라온 글은 「0개」로 남고 다른 창(지도 글·피드 창)에서 단 댓글도 안 늘었다.
+    45초마다(화면을 볼 때만) · 돌아왔을 때 · 어디서든 댓글을 쓰거나 지운 직후에 다시 받는다. 단추 글자만 고친다 (쓰던 댓글이 지워지지 않게) */
+ (function(){
+  let busy=false,last=0;
+  async function cc(){
+   const B=window.__LIBIDO_BOOT;if(busy||!B||!B.naru||!B.token)return;busy=true;last=Date.now();
+   try{const c=await B.naru.query('game:commentCounts',{token:B.token})||{};
+    for(const p of posts){const n=Number(c[p.id]||0);if(commentCounts.get(p.id)===n)continue;commentCounts.set(p.id,n);
+     const b=document.querySelector('.ctoggle[data-post="'+p.id+'"]');if(b)b.textContent=b.textContent.replace(/\(\d+개\)/,'('+n+'개)')}
+   }catch(e){}finally{busy=false}
+  }
+  window.__libidoCmtCount=cc;
+  setTimeout(cc,1500);setInterval(()=>{if(!document.hidden)cc()},45000);
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-last>15000)cc()});
+  const F=window.fetch;window.fetch=function(u,o){const pr=F.apply(this,arguments);try{if(/_mutate\/game:(comment|deleteComment)\b/.test(String(u&&u.url||u)))pr.then(()=>setTimeout(cc,300),()=>{})}catch(e){}return pr};
+ })();
 /* (2026-12-23) 목록 응답이 1 MiB를 넘지 않도록 서버가 아바타·사진 일부를 빼고 보낼 수 있다(av_cut·img_cut).
    빠진 것만 따로 받아 채운다. 한 번 받은 것은 기억해 두고 다시 받지 않는다 */
 var CUT_AV=new Map(),CUT_IMG=new Map(),cutBusy=false;
@@ -1607,12 +1624,25 @@ async function fillCut(){
  }catch(e){}finally{cutBusy=false}
 }
 let replyTarget=null,pendingCommentImg=null,commentImagePostId=null,editingCommentId=null,editCommentImg=null;
+/* (2027-01-02) 댓글에도 프로필 사진(동그라미) — 댓글 목록에는 그림이 안 와서, 처음 보는 사람 것만 chatav:avatars 로 받아 기억해 둔다 */
+const CMT_AV=new Map();let cmtAvQ=new Set(),cmtAvT=0;
+function cmtAv(c){
+ const id=String(c.author||''),own=id===String(uid);let raw=own?null:CMT_AV.get(id);
+ if(!own&&raw===undefined){const p=posts.find(x=>String(x.uid)===id&&x.avatar);raw=p?p.avatar:(CUT_AV.get(id)||undefined);if(raw===undefined&&id){cmtAvQ.add(id);clearTimeout(cmtAvT);cmtAvT=setTimeout(cmtAvFill,50)}}
+ return avatar(c.nick||'?',own,raw||null).replace('class="av"','class="av cav"');
+}
+async function cmtAvFill(){
+ const B=window.__LIBIDO_BOOT;if(!B||!B.naru)return;
+ const ids=[...cmtAvQ].filter(id=>!CMT_AV.has(id)).slice(0,50);cmtAvQ=new Set();if(!ids.length)return;
+ ids.forEach(id=>CMT_AV.set(id,null));   /* 받는 동안·못 받아도 다시 묻지 않게 */
+ try{const o=await B.naru.query('chatav:avatars',{token:B.token,ids})||{};let got=0;for(const id of ids)if(o[id]){CMT_AV.set(id,o[id]);got++}if(got)renderFeed()}catch(e){}
+}
 function commentTreeMarkup(rows,parent=null,depth=0){
  const children=rows.filter(c=>(c.parent_id??null)===(parent??null));
  return children.map(c=>{
   const who=esc(c.nick||'이름없는 자'),secret=Number(c.secret)===1;
   return `<article class="citem ${depth?'nested':''}" data-comment="${c.id}">
-   <div class="chead"><b>${who}</b><small>${esc(c.job||'')}</small><small>${fmt(c.ts)}</small>${secret?'<span class="csecret">🔒 비밀 답글</span>':''}</div>
+   <div class="chead">${cmtAv(c)}<b>${who}</b><small>${esc(c.job||'')}</small><small>${fmt(c.ts)}</small>${secret?'<span class="csecret">🔒 비밀 답글</span>':''}</div>
    ${editingCommentId===c.id?`<div class="cedit"><textarea class="cedittext" maxlength="1000">${esc(c.text||'')}</textarea><div class="cpreview">${editCommentImg!==null?editCommentImg?`<img src="${esc(String(editCommentImg))}" alt="첨부 미리보기">`:'' : c.img?`<img src="${esc(String(c.img))}" alt="첨부 사진">`:c.img_cut?'<p class="hint">사진 불러오는 중…</p>':''}</div><div class="crow"><button class="btn ceditpic" type="button" data-id="${c.id}">사진 변경</button><button class="btn ceditrm" type="button" data-id="${c.id}">사진 삭제</button><button class="btn ceditcancel" type="button">취소</button><button class="btn ceditSave" type="button" data-id="${c.id}">저장</button></div></div>`:`<div class="ctext">${esc(c.text||'')}</div>${c.img?`<img class="cimg" src="${esc(String(c.img))}" alt="첨부 사진">`:c.img_cut?'<p class="hint">사진 불러오는 중…</p>':''}`}
    <div class="cmanage">${c.author===uid?`<button type="button" data-edit-comment="${c.id}">수정</button><button type="button" data-delete-comment="${c.id}">삭제</button>`:''}<button class="replybtn" type="button" data-reply="${c.id}" data-name="${who}">답글 달기</button></div>
    ${commentTreeMarkup(rows,c.id,depth+1)}
