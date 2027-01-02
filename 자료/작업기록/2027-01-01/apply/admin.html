@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>응모 관리</title>
+<style>
+:root{--bg:#0d0709;--card:#170c10;--line:#4a2028;--ink:#ecdcc8;--dim:#a8907f;--red:#b3192c;--gold:#d9b46a}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:14px/1.5 system-ui,sans-serif;padding:20px 16px}
+h1{font-size:20px;margin:0 0 12px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}
+button,select,input{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:3px;padding:6px 10px}
+button{cursor:pointer}button.p{background:var(--red);border-color:#e0435a}
+.wrap{overflow-x:auto;border:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;min-width:1100px}
+th,td{border-bottom:1px solid #2c1418;padding:6px 8px;text-align:left;vertical-align:top}
+th{background:#1d0e12;position:sticky;top:0;color:var(--gold);font-weight:600}
+td.w{max-width:320px;white-space:pre-wrap;word-break:break-all}
+tr.pick td{background:#1b2412}tr.hold td{background:#2b2210}tr.no td{opacity:.45}tr.sent td{background:#10202a}
+.dim{color:var(--dim)}#msg{color:#ff8d9b}
+input.code{width:130px}
+.tabs{display:flex;gap:6px;margin:4px 0 12px}.tabs button.on{background:#3a1520;border-color:#e0435a}
+pre#newc{background:#120a0c;border:1px solid #4a2028;padding:10px;white-space:pre-wrap;font-size:15px;color:#f0d9a8}
+.grp td{background:#1d0e12;color:#d9b46a;font-weight:600}.used{color:#8fd18f}
+details.mail{border:1px solid var(--line);background:var(--card);padding:8px 12px;margin-bottom:12px}details.mail summary{cursor:pointer;color:var(--gold)}
+details.mail ol{margin:8px 0;padding-left:20px}textarea{width:100%;font:inherit;color:var(--ink);background:#120a0c;border:1px solid var(--line);border-radius:3px;padding:8px}
+pre#mpre{background:#120a0c;border:1px solid #4a2028;padding:10px;white-space:pre-wrap}
+</style>
+</head>
+<body>
+<h1>리비도 초대 관리</h1>
+<div class="bar"><button id="login" hidden class="p">나루 관리자 로그인</button><span id="st0" class="dim"></span></div>
+<div class="tabs"><button data-tab="A" class="on">응모자</button><button data-tab="B">초대코드 (지인)</button></div>
+<section id="tabA">
+<div class="bar">
+  <span id="st" class="dim"></span>
+  <select id="flt"><option value="">전체</option><option value="new">새 응모</option><option value="pick">선정</option><option value="hold">보류</option><option value="no">제외</option><option value="sent">발송함</option></select>
+  <button id="rand">새 응모 중 랜덤 선정…</button>
+  <button id="randh">보류 중 랜덤 선정…</button>
+  <button id="give">선정자에게 코드 발급</button>
+  <button id="csv">선정자 CSV (메일·코드)</button>
+  <button id="csvall">전체 CSV</button>
+  <button id="purge">전체 파기</button>
+  <span id="msg"></span>
+</div>
+<details id="mailbox" class="mail"><summary>✉ 선정자에게 메일 한꺼번에 보내기 (각자 다른 코드 자동으로 넣기)</summary>
+<ol class="dim">
+  <li>[선정자에게 코드 발급]을 먼저 눌러요. 선정자마다 코드가 1개씩 적혀요.</li>
+  <li>아래에 제목·본문을 적어요. <b>{코드}</b>·<b>{트위터}</b> 자리에 사람마다 자기 코드·아이디가 들어가요.</li>
+  <li>[발송 스크립트 복사]를 누르고 <a href="https://script.google.com/home/projects/create" target="_blank" rel="noopener" style="color:#e0a0aa">script.google.com 새 프로젝트</a>를 열어요. 원래 있던 내용을 모두 지우고 붙여 넣은 뒤 ▶[실행]을 눌러요. 처음 한 번은 Gmail 권한을 허용해야 해요.</li>
+  <li><b>하루에 100명 넘게 보내려면</b> [보낼 사람]에서 「1~100번」을 골라 복사해 <b>Gmail 계정 A</b>로 실행하고, 「101~200번」을 골라 복사해 <b>다른 Gmail 계정 B</b>로 실행해요. (계정 B는 script.google.com을 그 계정으로 로그인해서 열어야 해요. 번호는 표의 선정자 순서 그대로예요.)</li>
+  <li>실행 로그에 「남은 사람 0명」이 뜨면 [보낸 걸로 표시]를 눌러요. 개인 Gmail은 하루 100통까지 보낼 수 있어요. 더 남았으면 내일 같은 스크립트를 다시 실행하면 돼요. 이미 받은 사람에게는 다시 보내지 않아요.</li>
+</ol>
+<div class="bar"><input id="mfrom" placeholder="보내는 이름" value="리비도" style="width:140px"><input id="msub" placeholder="제목" style="flex:1;min-width:240px"></div>
+<textarea id="mbody" rows="9"></textarea>
+<div class="bar" style="margin-top:8px"><label class="dim">보낼 사람 <select id="mpart"><option value="all">전체</option></select></label><button id="mscript" class="p">발송 스크립트 복사</button><button id="mprev">미리보기</button><button id="msent">보낸 걸로 표시</button></div>
+<div class="bar"><input id="mtest" type="email" placeholder="시험으로 받을 내 메일" style="width:240px"><button id="mtestbtn">내 메일로 시험 스크립트 복사</button><span id="mst" class="dim"></span></div>
+<pre id="mpre" hidden></pre>
+</details>
+<div class="wrap"><table><thead><tr><th>#</th><th>상태</th><th>초대코드</th><th>트위터</th><th>메일</th><th>생년월일</th><th>성인 글 답</th><th>직업</th><th>해 보고 싶은 것</th><th>경험</th><th>응모 시각</th><th></th></tr></thead><tbody id="tb"></tbody></table></div>
+</section>
+<section id="tabB" hidden>
+<div class="bar">
+  <input id="memo" placeholder="받을 사람 (예: 지인 민지)" maxlength="40">
+  <input id="cnt" type="number" min="1" max="20" value="5" style="width:70px">개
+  <button id="mk" class="p">코드 만들기</button>
+  <span id="st2" class="dim"></span><span id="msg2"></span>
+</div>
+<pre id="newc" hidden></pre>
+<div class="bar"><input id="q2" placeholder="메모·코드·닉네임 찾기"><button id="csv2">코드 CSV</button></div>
+<div class="wrap"><table style="min-width:640px"><thead><tr><th>받을 사람</th><th>코드</th><th>상태</th><th>만든 날</th><th></th></tr></thead><tbody id="tb2"></tbody></table></div>
+</section>
+<script type="module">
+import { createNaru } from "https://sdk.naru.pub/sdk/1.2.0/naru.js";
+const naru = createNaru({ site: "444" });
+const $ = (id) => document.getElementById(id), msg = (t) => { $("msg").textContent = t || ""; };
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+let admin = await naru.auth.session(), rows = [];
+$("login").hidden = !!admin; $("login").onclick = () => naru.auth.signIn();
+const ST = { new: "새 응모", pick: "선정", hold: "보류", no: "제외", sent: "발송함" };
+async function load() {
+  if (!admin) { $("st0").textContent = "관리자로 로그인해야 볼 수 있어요."; return; }
+  $("st0").textContent = "로그인됨"; loadInv();
+  try { rows = (await admin.query("apply:list", {})).rows || []; } catch (e) { msg(e.message); return; }
+  draw();
+}
+function draw() {
+  const f = $("flt").value, c = { new: 0, pick: 0, hold: 0, no: 0, sent: 0 }; rows.forEach((r) => c[r.status]++);
+  $("st").textContent = `전체 ${rows.length} · 새 ${c.new} · 선정 ${c.pick} · 보류 ${c.hold} · 제외 ${c.no} · 발송 ${c.sent}`;
+  $("tb").innerHTML = rows.filter((r) => !f || r.status === f).map((r) => `<tr class="${r.status}" data-id="${r.id}">
+    <td>${r.id}</td><td><select data-k="status">${Object.keys(ST).map((k) => `<option value="${k}"${k === r.status ? " selected" : ""}>${ST[k]}</option>`).join("")}</select></td>
+    <td><input class="code" data-k="code" value="${esc(r.code)}" placeholder="코드"></td>
+    <td><a href="https://x.com/${encodeURIComponent(r.twitter)}" target="_blank" rel="noopener" style="color:#e0a0aa">@${esc(r.twitter)}</a></td>
+    <td>${esc(r.email)}</td><td>${esc(r.birth)}</td><td class="w">${esc(r.adult_ans)}</td><td>${esc(r.job)}</td><td class="w">${esc(r.want)}</td><td>${esc(r.exp)}</td>
+    <td class="dim">${new Date(r.ts).toLocaleString("ko-KR")}</td><td><button data-delapp="${r.id}">삭제</button></td></tr>`).join("");
+}
+async function save(tr) {
+  const id = Number(tr.dataset.id), r = rows.find((x) => x.id === id);
+  r.status = tr.querySelector('[data-k="status"]').value; r.code = tr.querySelector('[data-k="code"]').value.trim();
+  try { await admin.mutate("apply:mark", { id, status: r.status, code: r.code }); msg(""); tr.className = r.status; draw(); } catch (e) { msg(e.message); }
+}
+$("tb").addEventListener("change", (e) => { const tr = e.target.closest("tr"); if (tr) save(tr); });
+$("tb").addEventListener("click", async (e) => {
+  const id = Number(e.target.dataset.delapp); if (!id) return;
+  const r = rows.find((x) => x.id === id); if (!r || !confirm(`#${id} @${r.twitter} 응모를 지울까요? 되돌릴 수 없어요.`)) return;
+  try { await admin.mutate("apply:purge", { id }); rows = rows.filter((x) => x.id !== id); draw(); msg(`#${id} 응모를 지웠어요.`); } catch (x) { msg(x.message); }
+});
+$("flt").onchange = draw;
+/* (2027-01-02) 보류 중에서도 랜덤 선정 — 같은 방식 (선정으로 바꾸고, 코드는 [선정자에게 코드 발급]에서) */
+const randPick = async (st, name, def) => {
+  const pool = rows.filter((r) => r.status === st), n = Number(prompt(`${name} ${pool.length}명 중 몇 명을 랜덤으로 선정할까요?`, Math.min(def, pool.length)));
+  if (!n || n < 1) return;
+  if (!confirm(`${name} ${pool.length}명 중 ${Math.min(n, pool.length)}명을 랜덤으로 뽑아 '선정'으로 바꿀까요?`)) return;
+  for (let i = pool.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [pool[i], pool[j]] = [pool[j], pool[i]]; }
+  for (const r of pool.slice(0, n)) { await admin.mutate("apply:mark", { id: r.id, status: "pick", code: r.code || "" }); r.status = "pick"; }
+  draw(); $("flt").value = "pick"; draw(); msg(`${name}에서 ${Math.min(n, pool.length)}명을 선정했어요. 목록을 「선정」으로 바꿔 보여 드려요.`);
+};
+$("rand").onclick = () => randPick("new", "새 응모", 100);
+$("randh").onclick = () => randPick("hold", "보류", 15);
+function dl(name, list, cols) {
+  const q = (v) => `"${String(v ?? "").replace(/"/g, '""')}"`;
+  const csv = "﻿" + [cols.join(","), ...list.map((r) => cols.map((c) => q(r[c])).join(","))].join("\r\n");
+  const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([csv], { type: "text/csv" })); a.download = name; a.click();
+}
+$("csv").onclick = () => dl("libido_pick.csv", rows.filter((r) => r.status === "pick"), ["email", "twitter", "code"]);
+$("csvall").onclick = () => dl("libido_apply.csv", rows, ["id", "status", "code", "twitter", "email", "birth", "adult_ans", "job", "want", "exp"]);
+$("purge").onclick = async () => {
+  if (prompt('응모자 정보를 모두 지워요. 되돌릴 수 없어요. 지우려면 "파기" 라고 적어 주세요.') !== "파기") return;
+  try { const r = await admin.mutate("apply:purge", { all: true }); msg(`${r.n}건을 파기했어요.`); load(); } catch (e) { msg(e.message); }
+};
+$("give").onclick = async () => {
+  const L = rows.filter((r) => r.status === "pick" && !r.code);
+  if (!L.length) { msg("코드가 없는 선정자가 없어요."); return; }
+  if (!confirm(`선정자 ${L.length}명에게 초대코드를 1개씩 만들어 적을까요?`)) return;
+  for (const r of L) {
+    try { const c = (await admin.mutate("invite:make", { memo: `응모 #${r.id} @${r.twitter}`, n: 1 })).codes[0];
+      await admin.mutate("apply:mark", { id: r.id, status: "pick", code: c }); r.code = c; } catch (e) { msg(e.message); break; }
+  }
+  draw(); msg(`${L.length}명에게 코드를 적었어요. 아래 [✉ 메일 한꺼번에 보내기]로 보내세요.`); loadInv();
+};
+/* ---------- 메일 한꺼번에 보내기 (2026-12-17): 사람마다 코드를 넣은 Gmail 발송 스크립트(Google Apps Script)를 만들어 복사 ---------- */
+const MDEF = { from: "리비도", sub: "[리비도] 초대코드가 도착했어요", body: "{트위터} 님, 안녕하세요.\n리비도 초대 응모에 선정되셨어요!\n\n초대코드: {코드}\n\n아래 주소에서 가입할 때 초대코드를 적어 주세요.\nhttps://444.naru.pub/game/\n\n코드는 한 번만 쓸 수 있으니 다른 사람에게 알려 주지 마세요." };
+const mget = (k) => { try { return localStorage.getItem("libido_mail_" + k); } catch { return null; } };
+const mset = (k, v) => { try { localStorage.setItem("libido_mail_" + k, v); } catch {} };
+$("mfrom").value = mget("from") ?? MDEF.from; $("msub").value = mget("sub") ?? MDEF.sub; $("mbody").value = mget("body") ?? MDEF.body;
+["from", "sub", "body"].forEach((k) => $("m" + k).oninput = () => mset(k, $("m" + k).value));
+const mlist = () => rows.filter((r) => r.status === "pick" && r.code);
+/* (2026-12-23) 100명씩 나눠 보내기 — 개인 Gmail 은 스크립트로 하루 100통이라, 묶음마다 다른 Gmail 계정으로 실행하면 하루에 끝난다 */
+const MCHUNK = 100;
+function mparts() {
+  const sel = $("mpart"), keep = sel.value, n = mlist().length;
+  let h = `<option value="all">전체 (${n}명)</option>`;
+  if (n > MCHUNK) for (let i = 0; i < n; i += MCHUNK) h += `<option value="${i}">${i + 1}~${Math.min(n, i + MCHUNK)}번 (${Math.min(n, i + MCHUNK) - i}명)</option>`;
+  sel.innerHTML = h; if ([...sel.options].some((o) => o.value === keep)) sel.value = keep;
+}
+$("mpart").onfocus = mparts; document.getElementById("mailbox").addEventListener("toggle", mparts);
+const mfill = (s, r) => s.split("{코드}").join(r.code).split("{트위터}").join("@" + r.twitter);
+function mcheck() {
+  const L = mlist(), nocode = rows.filter((r) => r.status === "pick" && !r.code).length;
+  if (nocode) { $("mst").textContent = `코드가 없는 선정자가 ${nocode}명 있어요. [선정자에게 코드 발급]을 먼저 눌러 주세요.`; return null; }
+  if (!L.length) { $("mst").textContent = "보낼 선정자가 없어요. (상태가 '선정'이고 코드가 적힌 사람)"; return null; }
+  if (!$("msub").value.trim() || !$("mbody").value.includes("{코드}")) { $("mst").textContent = "제목을 적고, 본문에 {코드} 를 꼭 넣어 주세요."; return null; }
+  return L;
+}
+$("mprev").onclick = () => { const L = mcheck(); if (!L) return; const r = L[0];
+  $("mpre").hidden = false; $("mpre").textContent = `받는 사람: ${r.email}  (외 ${L.length - 1}명)\n제목: ${mfill($("msub").value, r)}\n\n${mfill($("mbody").value, r)}`; };
+$("mscript").onclick = async () => {
+  let L = mcheck(); if (!L) return;
+  mparts(); const pv = $("mpart").value, part = pv === "all" ? "" : `${+pv + 1}~${Math.min(L.length, +pv + MCHUNK)}번 묶음 · `;
+  if (pv !== "all") L = L.slice(+pv, +pv + MCHUNK);
+  const data = L.map((r) => ({ email: r.email, twitter: r.twitter, code: r.code }));
+  const js = `/* 리비도 초대코드 메일 — ${part}${data.length}명 (${new Date().toLocaleString("ko-KR")} 만듦)
+   ▶[실행]을 누르면 내 Gmail로 한 명씩 보내요. 이미 보낸 사람은 건너뛰니, 하루 한도에 걸리면 내일 다시 실행하면 돼요. */
+const FROM = ${JSON.stringify($("mfrom").value.trim() || "리비도")};
+const SUBJECT = ${JSON.stringify($("msub").value)};
+const BODY = ${JSON.stringify($("mbody").value)};
+const LIST = ${JSON.stringify(data, null, 0).replace(/},{/g, "},\n  {")};
+function sendAll() {
+  const P = PropertiesService.getScriptProperties(), fill = (s, r) => s.split('{코드}').join(r.code).split('{트위터}').join('@' + r.twitter);
+  let n = 0;
+  for (const r of LIST) {
+    if (P.getProperty(r.email) === r.code) continue;
+    if (MailApp.getRemainingDailyQuota() < 1) { Logger.log('오늘 보낼 수 있는 양을 다 썼어요. 내일 다시 [실행]하면 남은 사람에게 이어서 보내요.'); break; }
+    MailApp.sendEmail({ to: r.email, subject: fill(SUBJECT, r), body: fill(BODY, r), name: FROM });
+    P.setProperty(r.email, r.code); n++;
+  }
+  const left = LIST.filter((r) => P.getProperty(r.email) !== r.code).length;
+  Logger.log('이번에 ' + n + '명에게 보냈어요 · 남은 사람 ' + left + '명' + (left ? '' : ' — 관리 페이지에서 [보낸 걸로 표시]를 눌러 주세요.'));
+}
+`;
+  try { await navigator.clipboard.writeText(js); $("mst").textContent = `${part}${data.length}명에게 보낼 스크립트를 복사했어요. script.google.com 새 프로젝트에 붙여 넣고 ▶[실행]을 누르세요.` + (part ? " 다른 묶음은 다른 Gmail 계정으로 실행하세요." : ""); }
+  catch { $("mpre").hidden = false; $("mpre").textContent = js; $("mst").textContent = "복사가 막혔어요. 아래 내용을 모두 선택해 복사해 주세요."; }
+};
+$("mtestbtn").onclick = async () => {
+  const to = $("mtest").value.trim(); mset("test", to);
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(to)) { $("mst").textContent = "시험으로 받을 메일 주소를 적어 주세요."; return; }
+  if (!$("msub").value.trim() || !$("mbody").value.includes("{코드}")) { $("mst").textContent = "제목을 적고, 본문에 {코드} 를 꼭 넣어 주세요."; return; }
+  const r0 = mlist()[0] || { twitter: "test_user", code: "TEST123456" };
+  const js = `/* 리비도 초대코드 메일 — 시험 발송 1통 (선정자에게는 가지 않아요) */
+const FROM = ${JSON.stringify($("mfrom").value.trim() || "리비도")};
+const SUBJECT = ${JSON.stringify("[시험] " + $("msub").value)};
+const BODY = ${JSON.stringify($("mbody").value)};
+const R = ${JSON.stringify({ email: to, twitter: r0.twitter, code: r0.code })};
+function sendTest() {
+  const fill = (s) => s.split('{코드}').join(R.code).split('{트위터}').join('@' + R.twitter);
+  MailApp.sendEmail({ to: R.email, subject: fill(SUBJECT), body: fill(BODY), name: FROM });
+  Logger.log('시험 메일을 ' + R.email + ' 로 보냈어요. 받은편지함(또는 스팸함)을 확인해 보세요. 남은 하루 한도: ' + MailApp.getRemainingDailyQuota());
+}
+`;
+  try { await navigator.clipboard.writeText(js); $("mst").textContent = "시험 스크립트를 복사했어요. script.google.com 새 프로젝트에 붙여 넣고 ▶[실행]을 누르세요."; }
+  catch { $("mpre").hidden = false; $("mpre").textContent = js; $("mst").textContent = "복사가 막혔어요. 아래 내용을 모두 선택해 복사해 주세요."; }
+};
+$("mtest").value = mget("test") || "";
+$("msent").onclick = async () => {
+  const L = mlist(); if (!L.length) { $("mst").textContent = "표시할 선정자가 없어요."; return; }
+  if (!confirm(`코드가 적힌 선정자 ${L.length}명을 '발송함'으로 바꿀까요? (스크립트 로그에 「남은 사람 0명」이 뜬 뒤에 눌러 주세요)`)) return;
+  let k = 0;
+  for (const r of L) { try { await admin.mutate("apply:mark", { id: r.id, status: "sent", code: r.code }); r.status = "sent"; k++; } catch (e) { $("mst").textContent = e.message; break; } }
+  draw(); $("mst").textContent = `${k}명을 '발송함'으로 바꿨어요.`;
+};
+/* ---------- 초대코드 (지인) ---------- */
+let inv = [];
+document.querySelectorAll(".tabs button").forEach((b) => b.onclick = () => {
+  document.querySelectorAll(".tabs button").forEach((x) => x.classList.toggle("on", x === b));
+  $("tabA").hidden = b.dataset.tab !== "A"; $("tabB").hidden = b.dataset.tab !== "B";
+});
+async function loadInv() { try { inv = (await admin.query("invite:list", {})).rows || []; drawInv(); } catch (e) { $("msg2").textContent = e.message; } }
+function drawInv() {
+  const q = $("q2").value.trim().toLowerCase(), used = inv.filter((r) => r.used_by).length;
+  $("st2").textContent = `전체 ${inv.length} · 사용 ${used} · 남음 ${inv.length - used}`;
+  const L = inv.filter((r) => !q || [r.memo, r.code, r.nick].some((v) => String(v || "").toLowerCase().includes(q)));
+  const G = {}; L.forEach((r) => (G[r.memo || "(메모 없음)"] = G[r.memo || "(메모 없음)"] || []).push(r));
+  $("tb2").innerHTML = Object.keys(G).map((m) => `<tr class="grp"><td colspan="5">${esc(m)} · ${G[m].filter((r) => r.used_by).length}/${G[m].length} 사용 <button data-copy="${esc(m)}">남은 코드 복사</button></td></tr>` +
+    G[m].map((r) => `<tr><td></td><td><code>${esc(r.code)}</code></td><td>${r.used_by ? `<span class="used">사용함 · ${esc(r.nick || r.used_by)}</span>` : "남음"}</td><td class="dim">${new Date(r.created_at).toLocaleDateString("ko-KR")}</td><td>${r.used_by ? "" : `<button data-del="${esc(r.code)}">지우기</button>`}</td></tr>`).join("")).join("");
+}
+$("q2").oninput = drawInv;
+$("mk").onclick = async () => {
+  const memo = $("memo").value.trim(), n = Number($("cnt").value) || 5;
+  if (!memo) { $("msg2").textContent = "받을 사람을 적어 주세요."; return; }
+  try { const r = await admin.mutate("invite:make", { memo, n }); $("newc").hidden = false; $("newc").textContent = `${r.memo} — ${r.codes.length}개\n` + r.codes.join("\n"); $("msg2").textContent = ""; $("memo").value = ""; loadInv(); }
+  catch (e) { $("msg2").textContent = e.message; }
+};
+$("tb2").addEventListener("click", async (e) => {
+  const d = e.target.dataset;
+  if (d.copy != null) { const L = inv.filter((r) => (r.memo || "(메모 없음)") === d.copy && !r.used_by).map((r) => r.code).join("\n"); try { await navigator.clipboard.writeText(L); $("msg2").textContent = "복사했어요."; } catch { $("newc").hidden = false; $("newc").textContent = L; } }
+  if (d.del && confirm(d.del + " 코드를 지울까요?")) { try { await admin.mutate("invite:del", { code: d.del }); loadInv(); } catch (x) { $("msg2").textContent = x.message; } }
+});
+$("csv2").onclick = () => dl("libido_codes.csv", inv.map((r) => ({ ...r, state: r.used_by ? "사용함" : "남음" })), ["memo", "code", "state", "nick"]);
+load();
+</script>
+</body>
+</html>
