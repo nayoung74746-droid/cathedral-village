@@ -346,9 +346,9 @@
         var atEnd = LOG.scrollHeight - LOG.scrollTop - LOG.clientHeight < 24, e = LOG.querySelector(".e"); if (e) e.remove();
         rows.forEach(function (x) {
           if (x.id <= last) return; last = x.id;
-          var s = String(x.text || ""), sys = s.charAt(0) === "\u0001"; s = s.replace(/^\u0001/, "");
+          var s = String(x.text || ""), sys = s.charAt(0) === "\u0001"; s = s.replace(/^\u0001/, "").replace(/\u0002[TR]$/, "");   /* (2027-01-02) 갈증 표시는 말풍선에만 · 송곳니(\uE0F1)는 아래에서 🦷 로 (전에는 ☒ 로 보였다) */
           var d = document.createElement("div"); d.className = "l" + (sys ? " sys" : "");
-          d.innerHTML = "<small>" + hm(x.ts) + "</small>" + (sys ? "" : "<b class='" + (x.job === "뱀파이어" ? "v" : "c") + "'>" + esc(x.nick) + "</b>") + esc(s);
+          d.innerHTML = "<small>" + hm(x.ts) + "</small>" + (sys ? "" : "<b class='" + (x.job === "뱀파이어" ? "v" : "c") + "'>" + esc(x.nick) + "</b>") + esc(s).replace(/\uE0F1/g, "🦷");
           LOG.appendChild(d);
         });
         var all = LOG.querySelectorAll(".l"); for (var i = 0; i < all.length - 200; i++) all[i].remove();

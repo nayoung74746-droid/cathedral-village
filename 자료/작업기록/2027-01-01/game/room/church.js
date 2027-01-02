@@ -274,6 +274,7 @@
     var from = host.__chFrom; host.__chFrom = null;
     /* (2026-12-31) 기도실에서 새로고침했으면 성당에 들어오자마자 기도실로 (staymap.js) */
     if (window.__chGoPrayer) { window.__chGoPrayer = 0; prayer(host, choice); return; }
+    if (window.__chGoRoom) { window.__chGoRoom = 0; goRoom.click(); return; }   /* (2027-01-02) [🏠 내 방으로] → 성당 홀 없이 사제관 */
     var box = document.createElement("div"); box.className = "ch-scene";
     box.innerHTML = "<div class='ch-stage'><canvas class='ch-cv' width='" + W + "' height='" + H + "' aria-label='성당 안. 방향키로 걷고, 다른 사람을 누르면 할 수 있는 일이 나와요'></canvas><div class='ch-ov'></div></div>" +
       "<p class='ch-hint' aria-live='polite'></p>" +
