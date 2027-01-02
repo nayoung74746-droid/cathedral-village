@@ -19,7 +19,7 @@ function start() {
     "#chat .cav{width:24px;height:24px;flex:none;border-radius:50%;overflow:hidden;background:#2a1d33;border:1px solid var(--gold,#c9a45c);display:inline-grid;place-items:center;font-size:11px;color:var(--gold,#c9a45c)}" +
     "#chat .cav img{width:100%;height:100%;object-fit:cover;image-rendering:pixelated}" +
     "#log .cmsg{display:flex;gap:7px;align-items:flex-start;margin:0 0 5px}#log .cmsg>div{flex:1;min-width:0;word-break:break-word}" +
-    "#log .cmsg b{color:#fbebcf}#log .cmsg small{color:var(--dim,#998);font-size:10px;margin-left:4px}" +
+    "#log .cmsg .cav,#log .cmsg b,#log .pmb:not(.mine) .cav,#log .pmb:not(.mine) .pmnm{cursor:pointer}#log .cmsg b:hover,#log .pmb .pmnm:hover{text-decoration:underline}#log .cmsg b{color:#fbebcf}#log .cmsg small{color:var(--dim,#998);font-size:10px;margin-left:4px}" +
     /* 1:1 메신저: 목록 화면 / 대화 화면 (‹ 뒤로가기) */
     "#chat.pmL #log,#chat.pmL .inp{display:none!important}#chat.pmL #pm-list{flex:1;max-height:none!important;border-bottom:0}#chat.pmC #pm-list{display:none!important}" +
     "#pmbar{display:none;align-items:center;gap:6px;margin-top:7px;padding:4px 2px 6px;border-bottom:1px solid var(--line,#3a2a3a)}#chat.pmC #pmbar{display:flex}" +
@@ -57,7 +57,7 @@ function start() {
   function onAll() { var t = document.getElementById("t2"); return t && t.classList.contains("on"); }
   /* 전체 탭 */
   /* (2027-01-01) 실시간(game/live.js)으로 온 말 — 나루 목록에 같은 말이 들어올 때까지 붙여 보여 준다 */
-  var LQ = [], LROWS = [], lqN = 0, lastLoad = 0;
+  var LQ = [], LROWS = [], lqN = 0, lastLoad = 0, JOB = {};
   function merge(rows) {
     LQ = LQ.filter(function (x) { return Date.now() - x.at < 60000 && !rows.some(function (r) { return String(r.a) === x.a && r.text === x.text && Math.abs(Number(r.ts) - x.ts) < 20000; }); });
     return LQ.slice().reverse().concat(rows).sort(function (a, b) { return Number(b.ts) - Number(a.ts); }).slice(0, 50);
@@ -65,7 +65,7 @@ function start() {
   if (window.LibidoLive) window.LibidoLive.onChat(function (x) { x.id = "L" + (++lqN); x.at = Date.now(); LQ.push(x); if (onAll() && lastLoad) renderAll(LROWS); });
   function renderAll(rows) {
     LROWS = rows || []; rows = merge(LROWS).reverse();
-    rows.forEach(function (r) { if (r.a && r.a !== "sys" && r.avatar) AV[String(r.a)] = r.avatar; });
+    rows.forEach(function (r) { if (r.a && r.a !== "sys" && r.avatar) AV[String(r.a)] = r.avatar; if (r.a && r.a !== "sys" && r.job) JOB[String(r.a)] = r.job; });
     var key = rows.length ? rows[rows.length - 1].id + ":" + rows.length : "0";
     /* (2027-01-01) 채팅에는 그림이 안 온다 — 처음 보는 사람 것만 한 번 받아 새로고침할 때까지 쓴다. 못 받은 그림은 다음 번에 다시 묻는다 */
     if (key === lastKey && log.querySelector("[data-cav-all]")) { need(rows.filter(function (r) { return r.a && r.a !== "sys"; }).map(function (r) { return String(r.a); })); return; }
@@ -122,7 +122,6 @@ function start() {
   }
   ["t1", "t2"].forEach(function (k) { var t = document.getElementById(k); if (t) new MutationObserver(pmMode).observe(t, { attributes: true, attributeFilter: ["class"] }); });
   /* 1:1 에서 얼굴·이름을 누르면 접속 멤버와 같은 메뉴(#ctx: 편지 · 1:1 · 거래 + 다른 스크립트가 붙이는 프로필 보기 · 친구 신청 · 방 구경하기) */
-  var JOB = {};
   function toast(m) { var t = document.getElementById("toast"); if (!t) return; t.textContent = m; t.classList.add("show"); clearTimeout(toast.t); toast.t = setTimeout(function () { t.classList.remove("show"); }, 2800); }
   function jobOf(id) {
     if (id in JOB) return Promise.resolve(JOB[id]);
@@ -150,7 +149,7 @@ function start() {
     jobOf(id).then(function (job) {
       var cx = document.getElementById("ctx"); if (!cx) return;
       var it = [["✉ 편지 보내기", function () { mailTo(nick); }],
-        ["💬 1:1 대화", function () { var r = pml && pml.querySelector('.pmrow[data-peer="' + String(id).replace(/"/g, "") + '"]'); if (r && !r.classList.contains("on")) r.click(); }],
+        ["💬 1:1 대화", function () { var r = pml && pml.querySelector('.pmrow[data-peer="' + String(id).replace(/"/g, "") + '"]'); if (r) { if (!r.classList.contains("on")) r.click(); } else if (window.__openPM) window.__openPM(id, nick, job); }],
         ["🤝 거래", function () { if (window.LibidoTrade) window.LibidoTrade.invite(id, nick); else toast("거래 기능은 준비 중입니다"); }],
         ["🎁 선물", function () { if (window.LibidoGift) window.LibidoGift.open(id, nick); }]];
       /* 직업에 따라: 뱀파이어→성직자 흡혈 · 성직자→성직자 함께 기도 · 성직자→뱀파이어 정화 (성당과 같은 서버 game:act) */
@@ -165,6 +164,13 @@ function start() {
       cx.style.display = "block"; cx.style.left = Math.min(x, innerWidth - 170) + "px"; cx.style.top = Math.min(y, innerHeight - 130) + "px";
     });
   }
+  /* (2027-01-02) 전체 채팅에서도 그림·이름을 누르면 같은 메뉴 (프로필 보기·친구 신청은 relui.js 가 메뉴에 더한다) */
+  log.addEventListener("click", function (e) {
+    var t = e.target.closest && e.target.closest(".cmsg .cav, .cmsg b"); if (!t) return;
+    var m = t.closest(".cmsg"), av = m.querySelector("[data-cav-id]"), id = av && av.getAttribute("data-cav-id"), nb = m.querySelector("b");
+    if (!id || id === ME || !nb) return;
+    peerMenu(e, id, nb.textContent.replace(/^👑/, "").trim());
+  });
   log.addEventListener("click", function (e) {
     var t = e.target.closest && e.target.closest(".pmb:not(.mine) .cav, .pmb:not(.mine) .pmnm"); if (!t) return;
     var on = pml && pml.querySelector(".pmrow.on"); if (!on) return;
