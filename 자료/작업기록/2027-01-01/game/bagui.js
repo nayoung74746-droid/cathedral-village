@@ -65,7 +65,7 @@
   }
   function cat(n) { var i = S.info[n]; return (i && i.c) || (ICON[n] && ICON[n][1]) || "shop"; }
   function fxText(fx) { if (!fx) return ""; return Object.keys(fx).filter(function (k) { return fx[k]; }).map(function (k) { return k + " " + (fx[k] > 0 ? "+" : "") + fx[k]; }).join(" · "); }
-  /* (2027-01-02) 버그문의 요청: 직업별로 나눠 보기 — 성직자 전용 · 뱀파이어 전용 · 공용 (S.info[이름].job) */
+  /* (2027-01-02) 버그문의 요청: 직업별로 나눠 보기 (속성 이름은 data-bjob — data-job 단추가 보이면 prologue.js 가 첫 편지를 띄운다) — 성직자 전용 · 뱀파이어 전용 · 공용 (S.info[이름].job) */
   var JOBS = [["all", "모두"], ["성직자", "✝ 성직자 전용"], ["뱀파이어", "🩸 뱀파이어 전용"], ["none", "공용"]];
   function jobOf(n) { return (S.info[n] && S.info[n].job) || ""; }
   function jobOk(n) { var j = jobOf(n); return JOB === "all" || (JOB === "none" ? !j : j === JOB); }
@@ -146,7 +146,7 @@
       "<select data-sort aria-label='정렬'>" + SORTS.map(function (s) { return "<option value='" + s[0] + "'" + (s[0] === SORT ? " selected" : "") + ">" + s[1] + "</option>"; }).join("") + "</select>" +
       "<input type='search' data-q placeholder='이름 찾기' value='" + esc(Q) + "' aria-label='이름 찾기'>" +
       "<span class='bg-gold'>가진 골드 " + (S.gold || 0).toLocaleString("ko-KR") + " G</span></div>" +
-      "<div class='bg-tabs bg-jobs'>" + JOBS.map(function (c) { var n = S.items.filter(function (x) { var j = jobOf(x.n); return c[0] === "all" || (c[0] === "none" ? !j : j === c[0]); }).length; return "<button type='button' data-job='" + c[0] + "' class='" + (JOB === c[0] ? "on" : "") + "'>" + c[1] + "<small>" + n + "</small></button>"; }).join("") + "</div>" +
+      "<div class='bg-tabs bg-jobs'>" + JOBS.map(function (c) { var n = S.items.filter(function (x) { var j = jobOf(x.n); return c[0] === "all" || (c[0] === "none" ? !j : j === c[0]); }).length; return "<button type='button' data-bjob='" + c[0] + "' class='" + (JOB === c[0] ? "on" : "") + "'>" + c[1] + "<small>" + n + "</small></button>"; }).join("") + "</div>" +
       "<div class='bg-tabs'>" + CATS.map(function (c) { var n = c[0] === "all" ? S.items.length : (cnt[c[0]] || 0); return "<button type='button' data-cat='" + c[0] + "' class='" + (CAT === c[0] ? "on" : "") + "'>" + c[1] + "<small>" + n + "</small></button>"; }).join("") + "</div>" +
       "<div class='bg-grid'>" + (cells.length ? cells.join("") : "<p class='bg-empty'>" + (S.items.length ? (JOB !== "all" ? "이 직업·분류에는 가진 물건이 없어요." : "이 분류에는 가진 물건이 없어요.") : "가방이 비어 있어요. 지도 → 숲에서 탐험하거나 상점에서 사 보세요.") + "</p>") + "</div>" +
       "<div class='bg-pager'><button type='button' data-pg='-1'" + (PAGE ? "" : " disabled") + ">◀ 앞</button><span>" + (PAGE + 1) + " / " + pages + "</span><button type='button' data-pg='1'" + (PAGE < pages - 1 ? "" : " disabled") + ">다음 ▶</button></div></section>";
@@ -184,7 +184,7 @@
     var t = e.target.closest("button"); if (!t) return;
     var b = B();
     if (t.dataset.cat) { CAT = t.dataset.cat; PAGE = 0; draw(); return; }
-    if (t.dataset.job) { JOB = t.dataset.job; PAGE = 0; draw(); return; }
+    if (t.dataset.bjob) { JOB = t.dataset.bjob; PAGE = 0; draw(); return; }
     if (t.dataset.pg) { PAGE = Math.max(0, PAGE + Number(t.dataset.pg)); draw(); return; }
     if (t.dataset.it != null) { SEL = t.dataset.it; N = 1; delete NEW[SEL]; saveNew(); draw(); return; }
     var x = S.items.filter(function (y) { return y.n === SEL; })[0]; if (!x) return;
