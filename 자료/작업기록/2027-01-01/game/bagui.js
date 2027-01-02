@@ -101,7 +101,7 @@
     ".bg-n{display:flex;gap:4px;align-items:center;justify-content:center;font-size:13px;color:#c9a0a8}.bg-n button{width:26px;height:24px;padding:0;background:#3b1a22;border:1px solid #6b3a44}.bg-n b{min-width:34px;text-align:center;color:#ffe2a0}.bg-n .all{width:auto;padding:0 8px}" +
     ".bg-hint{color:#a8979f;font-size:13px}" +
     /* ② 아래: 보유 아이템 */
-    ".bg-bot{display:grid;grid-template-rows:auto auto 1fr auto;gap:10px;padding:12px 18px 14px;min-height:0}" +
+    ".bg-bot{display:grid;grid-template-rows:auto auto auto 1fr auto;gap:10px;padding:12px 18px 14px;min-height:0}" +
     ".bg-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.bg-head h2{margin:0;font-size:18px;color:#ffe2a0;letter-spacing:.2em}.bg-gold{margin-left:auto;color:#d6b36a;font-variant-numeric:tabular-nums}" +
     ".bg-head select,.bg-head input{font:13px 'Nanum Myeongjo',serif;color:#efe3d6;background:#1a0a0e;border:1px solid #6b3a44;padding:4px 8px}.bg-head input{width:120px}" +
     ".bg-tabs{display:flex;gap:4px;flex-wrap:wrap}.bg-tabs button{padding:5px 12px;background:#3b1a22;border:1px solid #6b3a44;font-size:13px}.bg-tabs button.on{background:#7a1f33;border-color:#d6b36a;color:#ffe2a0}.bg-tabs small{color:#c9a0a8;margin-left:3px}" +
@@ -137,7 +137,7 @@
   }
   function bottom() {
     var L = list(), pages = Math.max(1, Math.ceil(L.length / PER)); if (PAGE > pages - 1) PAGE = pages - 1;
-    var cnt = {}; S.items.forEach(function (x) { var c = cat(x.n); cnt[c] = (cnt[c] || 0) + 1; });
+    var cnt = {}, JL = S.items.filter(function (x) { return jobOk(x.n); }); JL.forEach(function (x) { var c = cat(x.n); cnt[c] = (cnt[c] || 0) + 1; });
     var cells = L.slice(PAGE * PER, PAGE * PER + PER).map(function (x) {
       return "<button type='button' class='bg-cell" + (SEL === x.n ? " on" : "") + "' data-it='" + esc(x.n) + "' title='" + esc(shown(x.n)) + " ×" + x.q + "'>" + icon(x.n) + "<span class='q'>" + x.q + "</span>" + (NEW[x.n] ? "<span class='nw'>새</span>" : "") + "</button>";
     });
@@ -147,7 +147,7 @@
       "<input type='search' data-q placeholder='이름 찾기' value='" + esc(Q) + "' aria-label='이름 찾기'>" +
       "<span class='bg-gold'>가진 골드 " + (S.gold || 0).toLocaleString("ko-KR") + " G</span></div>" +
       "<div class='bg-tabs bg-jobs'>" + JOBS.map(function (c) { var n = S.items.filter(function (x) { var j = jobOf(x.n); return c[0] === "all" || (c[0] === "none" ? !j : j === c[0]); }).length; return "<button type='button' data-bjob='" + c[0] + "' class='" + (JOB === c[0] ? "on" : "") + "'>" + c[1] + "<small>" + n + "</small></button>"; }).join("") + "</div>" +
-      "<div class='bg-tabs'>" + CATS.map(function (c) { var n = c[0] === "all" ? S.items.length : (cnt[c[0]] || 0); return "<button type='button' data-cat='" + c[0] + "' class='" + (CAT === c[0] ? "on" : "") + "'>" + c[1] + "<small>" + n + "</small></button>"; }).join("") + "</div>" +
+      "<div class='bg-tabs'>" + CATS.map(function (c) { var n = c[0] === "all" ? JL.length : (cnt[c[0]] || 0); return "<button type='button' data-cat='" + c[0] + "' class='" + (CAT === c[0] ? "on" : "") + "'>" + c[1] + "<small>" + n + "</small></button>"; }).join("") + "</div>" +
       "<div class='bg-grid'>" + (cells.length ? cells.join("") : "<p class='bg-empty'>" + (S.items.length ? (JOB !== "all" ? "이 직업·분류에는 가진 물건이 없어요." : "이 분류에는 가진 물건이 없어요.") : "가방이 비어 있어요. 지도 → 숲에서 탐험하거나 상점에서 사 보세요.") + "</p>") + "</div>" +
       "<div class='bg-pager'><button type='button' data-pg='-1'" + (PAGE ? "" : " disabled") + ">◀ 앞</button><span>" + (PAGE + 1) + " / " + pages + "</span><button type='button' data-pg='1'" + (PAGE < pages - 1 ? "" : " disabled") + ">다음 ▶</button></div></section>";
   }
