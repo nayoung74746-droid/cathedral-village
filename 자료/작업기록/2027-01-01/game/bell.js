@@ -26,6 +26,10 @@
   function tabOf(i) { for (var x = 1; x < TABS.length; x++) if ((TABS[x][2] || []).indexOf(i.k) >= 0) return TABS[x][0]; return "etc"; }
   function ikey(i) { return [i.k, i.ts, i.nick || "", i.post || "", i.id || "", i.title || ""].join("|"); }
   function readAt(i) { return Number(RD[ikey(i)]) || 0; }
+  /* (2027-01-02) 버그문의: 알림 하나만 눌러 봤는데 창을 닫으면 나머지 댓글 알림까지 모두 「확인함」이 됐다 → 어느 글에 답글이 달렸는지 놓침
+     댓글·언급(ment·reply)은 그 알림을 직접 누르거나 [댓글 모두 확인]을 눌러야만 확인함이 된다. 다른 알림은 예전처럼 칸을 보고 떠나면 확인함 */
+  function one(i) { return i.k === "ment" || i.k === "reply"; }
+  function mark(list) { var now = Date.now(); list.forEach(function (i) { if (!readAt(i)) RD[ikey(i)] = now; }); try { localStorage.setItem(RK, JSON.stringify(RD)); } catch (e) {} }
   function keep(i) {
     if (stay(i)) return true;
     var t = tabOf(i); if (i.ts <= Math.max(Number(H[t]) || 0, Number(H.__all) || 0)) return false;
@@ -36,7 +40,7 @@
     if (!VIEW) return;
     var t = VIEW.t, now = Date.now(); VIEW = null;
     /* (2026-12-31) [전체] 칸에서 봐도 보이던 알림을 모두 「확인함」으로 (예전에는 분류 칸에서만) */
-    all.forEach(function (i) { if (!stay(i) && (t === "all" || tabOf(i) === t) && !readAt(i)) RD[ikey(i)] = now; });
+    all.forEach(function (i) { if (!stay(i) && !one(i) && (t === "all" || tabOf(i) === t) && !readAt(i)) RD[ikey(i)] = now; });
     for (var k in RD) if (now - RD[k] > 15 * 86400000) delete RD[k];
     try { localStorage.setItem(RK, JSON.stringify(RD)); } catch (e) {}
     items = all.filter(keep); paint();
@@ -200,7 +204,7 @@
       "#lbpnl .tb button.on{width:66px;background:#e7d6b0;color:#2a1418;font-weight:700;border-color:#6b4e3a}#lbpnl .tb button:hover{filter:brightness(1.15)}" +
       "#lbpnl .tb button i{position:absolute;top:2px;left:2px;margin:0;padding:0 3px;background:#b8324a;color:#fff;font:10px/1.4 " + G + "}#lbpnl .tb button.on i{color:#fff}" +
       "#lbpnl .pp{flex:1;min-width:0;overflow:auto;background:#e7d6b0;border:2px solid #6b4e3a;box-shadow:inset 0 0 0 3px #cdb589;padding:10px 12px 8px;color:#2a1418}" +
-      "#lbpnl .ph{padding-bottom:7px;margin-bottom:4px;border-bottom:2px solid #2a1418;font-size:13px}" +
+      "#lbpnl .ph .cmtall{float:right;font:12px 'Nanum Myeongjo',serif;padding:1px 8px;background:#3b1a22;color:#ffe2a0;border:1px solid #6b3a44;cursor:pointer}#lbpnl .ph .cmtall:hover{border-color:#d6b36a}#lbpnl .ph{padding-bottom:7px;margin-bottom:4px;border-bottom:2px solid #2a1418;font-size:13px}" +
       "#lbpnl .it{display:flex;align-items:center;gap:8px;padding:9px 2px;background:none;border:0;border-bottom:2px dashed #b89c70;color:#2a1418;font:12px/1.55 " + G + "}#lbpnl .it .tx{flex:1;min-width:0}" +
       "#lbpnl .it:hover{background:#dcc898}#lbpnl .it.new{background:none}#lbpnl .it.new b:before{content:none}#lbpnl .it.new:hover{background:#dcc898}" +
       "#lbpnl .it b{color:#2a1418}#lbpnl .it q{color:#5a3a2c}#lbpnl .it small{color:#6a4a3a;font-size:11px}#lbpnl .it .rt{color:#7a1f33;font-weight:400}#lbpnl .it.rd{opacity:.62}" +
@@ -224,9 +228,9 @@
       return "<div role='button' tabindex='0' class='it" + (nw ? " new" : "") + (readAt(i) ? " rd" : "") + "' data-n='" + n + "'><div class='tx'>" + icon(i) + text(i) + "<small>" + ago(i.ts) + (readAt(i) ? " · 확인함 · " + left(readAt(i)) : "") + (RTXT[ROUTE[i.k]] && !/data-go=/.test(text(i)) ? " · <b class='rt'>" + RTXT[ROUTE[i.k]] + " ▸</b>" : "") + "</small></div>" + (nw ? "<span class='seal' aria-label='안 읽음'></span>" : "") + "</div>"; }).join("");
     var cxCard = cxs.length && (TAB === "all" || TAB === "codex") ? "<div class='cxc'><div class='h'>" + pxi(6) + "<b>도감 칸 " + cxs.length + "개 완성!</b></div><p>" + esc(cxs.slice(0, 3).map(function (i) { return i.title; }).join(" · ")) + (cxs.length > 3 ? " 외 " + (cxs.length - 3) : "") + "</p><button type='button' data-cxall" + (CXBUSY ? " disabled" : "") + ">" + (CXBUSY ? "받는 중…" : "보상 " + cxs.length + "개 모두 받기") + "</button>" + (fold ? "<button type='button' class='cxo' data-tab='codex'>하나씩 보기 ▸</button>" : "") + "</div>" : "";
     var tname = (TABS.filter(function (t) { return t[0] === TAB; })[0] || ["", "전체"])[1], cnt = items.filter(function (i) { return inTab(i, TAB); }).length;
-    pnl.innerHTML = "<div class='hd'><span>" + pxi(21) + "알림 편지함</span><button type='button' data-x>닫기</button></div><div class='bx'><div class='tb'>" + tabs + "</div><div class='pp'><div class='ph'><b>" + esc(tname) + " · " + cnt + "통</b></div>" + (TAB === "notice" && ADM() ? nform() : "") + (TAB === "quest" ? qsec() : "") + cxCard +
+    pnl.innerHTML = "<div class='hd'><span>" + pxi(21) + "알림 편지함</span><button type='button' data-x>닫기</button></div><div class='bx'><div class='tb'>" + tabs + "</div><div class='pp'><div class='ph'><b>" + esc(tname) + " · " + cnt + "통</b>" + ((TAB === "all" || TAB === "cmt") && items.some(function (i) { return one(i) && inTab(i, TAB) && !readAt(i); }) ? "<button type='button' class='cmtall' data-cmtall>✓ 댓글 모두 확인</button>" : "") + "</div>" + (TAB === "notice" && ADM() ? nform() : "") + (TAB === "quest" ? qsec() : "") + cxCard +
       (rows || (cxCard ? "" : "<div class='em'>" + (TAB === "all" ? "새 알림이 없어요." : TAB === "notice" ? "아직 공지가 없어요." : "이 분류의 새 알림이 없어요.") + "<br>(최근 " + (TAB === "notice" ? 30 : 14) + "일)</div>")) +
-      "<p class='ft'>빨간 봉인 = 아직 안 읽은 편지 · 분류 칸을 눌러 확인한 알림은 24시간 뒤 사라져요. 공지는 남아요.</p></div></div>";
+      "<p class='ft'>빨간 봉인 = 아직 안 읽은 편지 · 댓글 알림은 눌러 봐야 확인함이 돼요 · 확인한 알림은 24시간 뒤 사라져요. 공지는 남아요.</p></div></div>";
     void shown;
     document.body.appendChild(pnl); place();
     if (TAB !== "notice") VIEW = { t: TAB, at: Date.now() };
@@ -242,12 +246,13 @@
       var nd = e.target.closest("[data-ndel]");
       if (nd) { e.stopPropagation(); if (confirm("이 공지를 지울까요?")) adminDo("notice:del", { id: Number(nd.getAttribute("data-ndel")) }, function () {}); return; }
       if (e.target.closest("[data-cxall]")) { e.stopPropagation(); claimAll(); return; }
+      if (e.target.closest("[data-cmtall]")) { e.stopPropagation(); mark(items.filter(function (i) { return one(i) && inTab(i, TAB); })); VIEW = null; open(); return; }
       var tb = e.target.closest("[data-tab]");
       if (tb) { e.stopPropagation(); if (tb.getAttribute("data-tab") === TAB) return; leave(); TAB = tb.getAttribute("data-tab"); try { localStorage.setItem(TK, TAB); } catch (x) {} open(); return; }
       var g = e.target.closest("[data-go]");
       if (g) { close(); go(g.getAttribute("data-go"), g.getAttribute("data-id")); return; }
       var b = e.target.closest("[data-n]"); if (!b) return;
-      var it = items[Number(b.dataset.n)]; close();
+      var it = items[Number(b.dataset.n)]; if (it && one(it)) mark([it]); close();
       if (it && it.post) jump(it.post); else if (it) route(it);
     });
     pnl.addEventListener("input", function (e) { var t = e.target; if (t.matches("[data-nt]")) ND.title = t.value; else if (t.matches("[data-nb]")) ND.body = t.value; else if (t.matches("[data-nk]")) ND.kind = t.value; });
@@ -303,7 +308,9 @@
       if (!el) el = (document.querySelector(".ctoggle[data-post='" + postId + "']") || {}).closest ? document.querySelector(".ctoggle[data-post='" + postId + "']").closest(".post") : null;
       if (!el) return;
       var t = el.querySelector(".ctoggle");
-      if (t && /댓글 보기/.test(t.textContent)) t.click();
+      /* (2027-01-02) 버그문의: 댓글이 이미 펼쳐져 있으면 예전 목록 그대로라 새 답글이 안 보였다 → 접었다가 다시 펼쳐 새로 불러온다 */
+      if (t && /댓글 접기/.test(t.textContent)) { t.click(); setTimeout(function () { var t2 = document.querySelector(".ctoggle[data-post='" + postId + "']"); if (t2 && /댓글 보기/.test(t2.textContent)) t2.click(); }, 60); }
+      else if (t && /댓글 보기/.test(t.textContent)) t.click();
       setTimeout(function () { var e2 = document.querySelector(".ctoggle[data-post='" + postId + "']"); e2 = e2 && e2.closest(".post"); if (e2 && e2.scrollIntoView) e2.scrollIntoView({ block: "start", behavior: "smooth" }); }, 500);
     }, 150);
   }
