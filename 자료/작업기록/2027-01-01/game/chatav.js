@@ -149,7 +149,7 @@ function start() {
     jobOf(id).then(function (job) {
       var cx = document.getElementById("ctx"); if (!cx) return;
       var it = [["✉ 편지 보내기", function () { mailTo(nick); }],
-        ["💬 1:1 대화", function () { var r = pml && pml.querySelector('.pmrow[data-peer="' + String(id).replace(/"/g, "") + '"]'); if (r) { if (!r.classList.contains("on")) r.click(); } else if (window.__openPM) window.__openPM(id, nick, job); }],
+        ["💬 1:1 대화", function () { if (window.__openPM) { window.__openPM(id, nick, job); return; } var r = pml && pml.querySelector('.pmrow[data-peer="' + String(id).replace(/"/g, "") + '"]'); if (r && !r.classList.contains("on")) r.click(); }],
         ["🤝 거래", function () { if (window.LibidoTrade) window.LibidoTrade.invite(id, nick); else toast("거래 기능은 준비 중입니다"); }],
         ["🎁 선물", function () { if (window.LibidoGift) window.LibidoGift.open(id, nick); }]];
       /* 직업에 따라: 뱀파이어→성직자 흡혈 · 성직자→성직자 함께 기도 · 성직자→뱀파이어 정화 (성당과 같은 서버 game:act) */
